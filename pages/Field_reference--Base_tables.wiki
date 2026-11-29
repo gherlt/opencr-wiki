@@ -19,7 +19,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Activities|Activities]] (92)
 * [[#Address types|Address types]] (8)
 * [[#Artist relation types|Artist relation types]] (22)
-* [[#Artwork relation types|Artwork relation types]] (41)
+* [[#Artwork relation types|Artwork relation types]] (43)
 * [[#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]] (47)
 * [[#Biography types|Biography types]] (2)
 * [[#Communication types|Communication types]] (10)
@@ -241,7 +241,7 @@ To delete the entry, change each of these records to another entry or clear the 
 
 Each link has a reverse wording, which the other artwork shows. The list contains both wordings, so a link can be entered on either work. See [[Relations]].
 
-41 entries:
+43 entries:
 <div style="column-width:15em; column-gap:2em;">
 * is part of
 * has part
@@ -284,6 +284,8 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 * was reworked as
 * is study after
 * has study
+* is colour variant of
+* has colour variant
 </div>
 
 == Attributes (marks and inscriptions) ==

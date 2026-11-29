@@ -74,7 +74,7 @@ Varias estructuras describen obras que constan de más de una pieza o que perten
 * '''Ediciones''' (obra gráfica): una entrada por edición: la tirada normal, las pruebas de artista, las pruebas de estado, el ''bon à tirer'', etc., cada una con su tipo, su número de ejemplares y su numeración. Cada edición tiene sus propias secciones de materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
 * '''Ejemplares''': las fundiciones o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
 * '''Ejemplares individuales''': ejemplares físicos concretos, como una fundición o una estampa, con su identificación, su inscripción y su poseedor. Se introducen en una página propia.
-* '''Obras relacionadas''': enlaces como ''es estudio preparatorio para'', ''es copia de'' o ''es una versión de''. Introduzca cada enlace una sola vez; la dirección inversa se muestra automáticamente, y la ventana emergente rechaza el mismo enlace una segunda vez. Solo pueden enlazarse obras del mismo artista.
+* '''Obras relacionadas''': enlaces como ''es estudio preparatorio para'', ''es copia de'', ''es una versión de'' o ''es variante de color de''. Introduzca cada enlace una sola vez; la dirección inversa se muestra automáticamente, y la ventana emergente rechaza el mismo enlace una segunda vez. Solo pueden enlazarse obras del mismo artista.
 
 <!--T:13-->
 {| class="wikitable"

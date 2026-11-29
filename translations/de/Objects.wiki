@@ -74,7 +74,7 @@ Mehrere Strukturen beschreiben Werke, die aus mehr als einem Stück bestehen ode
 * '''Auflagen''' (Grafik): ein Eintrag je Auflage: die reguläre Auflage, Künstlerexemplare, Zustandsdrucke, das ''Bon à tirer'' usw., jeweils mit Art, Zahl der Abzüge und Nummerierung. Jede Auflage hat eigene Abschnitte für Materialien und Techniken, Attribute, Maße, Beteiligte, Daten und Anmerkungen.
 * '''Exemplare''': die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine Auflage.
 * '''Einzelexemplare''': einzelne physische Exemplare, etwa ein Guss oder ein Abzug, mit ihrer Kennzeichnung, ihrer Inschrift und ihrem Besitzer. Sie werden auf einer eigenen Seite erfasst.
-* '''Verknüpfte Werke''': Verknüpfungen wie ''ist vorbereitende Studie für'', ''ist Kopie nach'' oder ''ist Version von''. Erfassen Sie jede Verknüpfung einmal; die umgekehrte Richtung wird automatisch angezeigt, und das Pop-up lehnt dieselbe Verknüpfung ein zweites Mal ab. Nur Werke desselben Künstlers lassen sich verknüpfen.
+* '''Verknüpfte Werke''': Verknüpfungen wie ''ist vorbereitende Studie für'', ''ist Kopie nach'', ''ist Version von'' oder ''ist Farbvariante von''. Erfassen Sie jede Verknüpfung einmal; die umgekehrte Richtung wird automatisch angezeigt, und das Pop-up lehnt dieselbe Verknüpfung ein zweites Mal ab. Nur Werke desselben Künstlers lassen sich verknüpfen.
 
 <!--T:13-->
 {| class="wikitable"

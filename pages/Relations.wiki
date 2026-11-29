@@ -72,6 +72,8 @@ The ''Related objects'' section offers these links. The pop-up shows each pair w
 |-
 | is version of || has version
 |-
+| is colour variant of || has colour variant
+|-
 | is copy after || has copy
 |-
 | is replica of || has replica
@@ -100,6 +102,9 @@ The ''Related objects'' section offers these links. The pop-up shows each pair w
 |-
 | is related to || is related to
 |}
+
+<!--T:27-->
+'''Colour variants.''' Use ''is colour variant of'' when two works come from the same printing surface, for example the same plate, and only the colour differs: they are inked differently, one is printed in black only, or one is coloured by hand. The printing surface itself has not been changed, so this is neither a new state of the print nor a version: do not use ''is version of'' for it. The link joins two works that are catalogued separately. Example: Fernando Bellver's [https://open.cr/eng/object_viewdetail?objectID=11924 hand-coloured ''Salomé''] ''is colour variant of'' the [https://open.cr/eng/object_viewdetail?objectID=11923 ''Salomé'' without hand-colouring], whose page shows ''has colour variant''.
 
 <!--T:10-->
 A study for a painting is a catalogue relation, not a member of a suite. Plate 3 of a portfolio of twelve is a member of a suite, not a catalogue relation.

@@ -72,6 +72,8 @@ Der Abschnitt ''Verknüpfte Werke'' bietet diese Verknüpfungen. Das Pop-up zeig
 |-
 | ist Version von || hat Version
 |-
+| ist Farbvariante von || hat Farbvariante
+|-
 | ist Kopie nach || hat Kopie
 |-
 | ist Replik von || hat Replik
@@ -100,6 +102,9 @@ Der Abschnitt ''Verknüpfte Werke'' bietet diese Verknüpfungen. Das Pop-up zeig
 |-
 | hat Bezug zu || hat Bezug zu
 |}
+
+<!--T:27-->
+'''Farbvarianten.''' Verwenden Sie ''ist Farbvariante von'', wenn zwei Werke von derselben Druckform stammen, zum Beispiel von derselben Platte, und sich nur in der Farbe unterscheiden: weil sie unterschiedlich eingefärbt sind, weil eines nur in Schwarz gedruckt ist oder weil eines von Hand koloriert ist. Die Druckform selbst wurde nicht verändert, daher ist dies weder ein neuer Zustand der Grafik noch eine Version: Verwenden Sie dafür nicht ''ist Version von''. Die Verknüpfung verbindet zwei einzeln verzeichnete Werke. Beispiel: Die [https://open.cr/deu/object_viewdetail?objectID=11924 handkolorierte ''Salomé''] von Fernando Bellver ''ist Farbvariante von'' der [https://open.cr/deu/object_viewdetail?objectID=11923 ''Salomé'' ohne Handkolorierung], auf deren Seite ''hat Farbvariante'' steht.
 
 <!--T:10-->
 Eine Studie zu einem Gemälde ist eine Werkverzeichnis-Beziehung, kein Teil einer Suite. Blatt 3 einer Mappe mit zwölf Blättern gehört zu einer Suite und ist keine Werkverzeichnis-Beziehung.

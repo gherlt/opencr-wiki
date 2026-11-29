@@ -72,6 +72,8 @@ La sección ''Obras relacionadas'' ofrece estos enlaces. La ventana emergente mu
 |-
 | es una versión de || tiene como versión
 |-
+| es variante de color de || tiene variante de color
+|-
 | es copia de || tiene como copia
 |-
 | es réplica de || tiene como réplica
@@ -100,6 +102,9 @@ La sección ''Obras relacionadas'' ofrece estos enlaces. La ventana emergente mu
 |-
 | está relacionado con || está relacionado con
 |}
+
+<!--T:27-->
+'''Variantes de color.''' Use ''es variante de color de'' cuando dos obras proceden de la misma superficie de impresión, por ejemplo la misma plancha, y solo se diferencian en el color: porque se han entintado de otra manera, porque una está estampada solo en negro o porque una está iluminada a mano. La superficie de impresión en sí no se ha modificado, así que no se trata ni de un nuevo estado de la estampa ni de una versión: no use ''es una versión de'' en este caso. El enlace une dos obras catalogadas por separado. Ejemplo: la [https://open.cr/spa/object_viewdetail?objectID=11924 ''Salomé'' iluminada] de Fernando Bellver ''es variante de color de'' la [https://open.cr/spa/object_viewdetail?objectID=11923 ''Salomé'' sin iluminar], en cuya página se lee ''tiene variante de color''.
 
 <!--T:10-->
 Un estudio para un cuadro es una relación de catálogo, no un miembro de una suite. La lámina 3 de una carpeta de doce es un miembro de una suite, no una relación de catálogo.

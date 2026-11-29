@@ -74,7 +74,7 @@ Several structures describe works that consist of, or belong to, more than one p
 * '''Editions''' (prints): one entry per edition: the regular edition, artist's proofs, trial proofs, the ''bon à tirer'' and so on, each with its kind, its number of impressions and its numbering. Each edition has its own sections for materials and techniques, attributes, dimensions, agents, dates and notes.
 * '''Copies''': the casts or copies of a sculpture or multiple, with the same sections as an edition.
 * '''Individual copies''': single physical copies, such as one cast or one impression, with their identification, inscription and holder. They are entered on a page of their own.
-* '''Related objects''': links such as ''is preparatory study for'', ''is copy after'' or ''is version of''. Enter each link once; the reverse direction is shown automatically, and the pop-up refuses the same link a second time. Only works of the same artist can be linked.
+* '''Related objects''': links such as ''is preparatory study for'', ''is copy after'', ''is version of'' or ''is colour variant of''. Enter each link once; the reverse direction is shown automatically, and the pop-up refuses the same link a second time. Only works of the same artist can be linked.
 
 <!--T:13-->
 {| class="wikitable"
