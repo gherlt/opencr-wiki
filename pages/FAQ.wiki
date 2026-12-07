@@ -4,7 +4,7 @@
 <!--T:1-->
 == About openCR ==
 ; What is openCR?
-: A platform on which artists, their heirs and catalogue editors compile and publish catalogues raisonnés. See [[Visiting openCR]] for a tour, and ''About the project'' on [https://open.cr open.cr].
+: A platform on which artists, their heirs and catalogue editors compile and publish catalogues raisonnés. See [[Features]] for what it can do, [[Visiting openCR]] for a tour, and ''About the project'' on [https://open.cr open.cr].
 
 <!--T:2-->
 ; Is it free?

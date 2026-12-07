@@ -1,6 +1,7 @@
 
 * navigation
 ** mainpage|mainpage-description
+** Features|Features
 ** recentchanges-url|recentchanges
 * Visitor guide
 ** Visiting openCR|Visiting openCR

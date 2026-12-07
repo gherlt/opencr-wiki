@@ -1,0 +1,61 @@
+<languages/>
+{{Draft}}
+<translate>
+<!--T:1-->
+[https://open.cr openCR] is a platform for compiling, publishing and consulting catalogues raisonnés. This page sums up what it can do; the links lead to the pages that explain each feature.
+
+<!--T:2-->
+== For visitors ==
+* '''Free to consult.''' Every published catalogue is open to everyone, without an account. See [[Visiting openCR]].
+* '''Three languages.''' The site can be read in English, Spanish and German; standard terms, such as types of works and materials, change with the language. See [[Visiting openCR#Languages|Languages]].
+* '''Search and filters.''' One search covers all catalogues. An artist's works can be filtered by type, year, tags and title, and shown as a text list, a list with images or a gallery. See [[Browsing a catalogue]].
+* '''Search by photo.''' Upload a photo of a work, and openCR shows the most similar works in the artist's catalogue. See [[Search by photo]].
+* '''Everything about a work on one page.''' Images, materials, dimensions, signatures, editions, ownership history, exhibitions and literature, as far as they are known and may be published. See [[Reading an artwork page]].
+* '''The sources behind the facts.''' Where the authors have recorded where a piece of information comes from, a small book icon shows it. See [[Sources and citations#Reading sources|Reading sources]].
+* '''The artist's life and career.''' Chronology, bibliography, exhibitions, awards and texts about the artist. See [[Biography, bibliography and exhibitions]].
+* '''Works for sale.''' A page per artist shows the works on offer, with filters for type, seller and price. openCR leads you to the seller; it does not sell anything itself. See [[Reading an artwork page#Works for sale|Works for sale]].
+* '''Accessible view.''' A switch on the detail pages adds words to the icons, enlarges the buttons and writes out sources and notes.
+
+<!--T:3-->
+== With a free account ==
+* '''Favourites.''' Bookmark works in your own lists, with comments. See [[Your account#Favourites|Favourites]].
+* '''Cart.''' Collect works in a personal working list. See [[Your account#Cart|Cart]].
+* '''PRO menu.''' More lists and filters, for example works grouped by year or decade, or laid out as a draft of a printed catalogue.
+
+<!--T:4-->
+== For artists, heirs and catalogue editors ==
+The features below are for those who build a catalogue. Where to begin: [[Building a catalogue raisonné]].
+
+<!--T:5-->
+=== Building the catalogue ===
+* '''Each fact entered once.''' Works, people, publications and exhibitions are records that point to each other: a museum, a book or an exhibition is entered once and linked from every work. See [[How openCR is structured]] and [[Relations]].
+* '''Editing on the page itself.''' You see the page as it is and change it in pop-ups, entry by entry. See [[Objects#Sections of the artwork's page|Sections of the artwork's page]].
+* '''Many works at once.''' Upload a whole folder of photos, use templates for recurring techniques, or duplicate an existing record. See [[Objects#Creating an object|Creating an object]].
+* '''Complex works.''' Parts of a triptych, suites and portfolios, print editions and proofs, casts and single copies. See [[Objects#Multi-part works, suites and editions|Multi-part works, suites and editions]].
+* '''Shared vocabularies.''' Materials, types, countries and many other terms are picked from lists that openCR translates; the colours come from the Getty Art & Architecture Thesaurus. See [[Objects#Describing the work|Describing the work]].
+* '''Sources for every statement.''' Cite letters, reports, conversations or books for a record or a single field. See [[Sources and citations]].
+* '''Corrections and supplements.''' Record what another source says about the same work, next to your own data. See [[Objects#Classification|Classification]].
+
+<!--T:6-->
+=== Keeping the data in order ===
+* '''Duplicate check.''' openCR compares new photos, or the images of a whole catalogue, and two records of the same work can be merged. See [[Objects#Finding and merging duplicates|Finding and merging duplicates]].
+* '''Data maintenance.''' Lists find gaps in the whole catalogue: works without image, title, dimensions or year, duplicated references, missing translations, or works missing from a printed catalogue raisonné. See [[Objects#Before publishing|Before publishing]].
+* '''Who changed it, and when.''' Editors see when a record was created and last changed, and by whom.
+
+<!--T:7-->
+=== Publishing ===
+* '''You decide what is public.''' Each record, and many single entries, can be published or kept private; owners can appear without their name. See [[How openCR is structured#What the public sees|What the public sees]].
+* '''Several languages.''' Biographies, descriptions, titles and notes can be written in each language; public notes without a translation are translated automatically. See [[How openCR is structured#Languages|Languages]].
+* '''Images and rights.''' Each image can credit its photographer. Images of artists whose rights are managed by a collecting society are not shown on open.cr. See [[Objects#Images|Images]].
+* '''On the way to the printed book.''' Draft layouts with one or two works per page, and XML files for Adobe InDesign.
+
+<!--T:8-->
+=== Selling ===
+* '''Offers.''' Artists, galleries and dealers can offer works, with the condition, prices per country and a link to their own page. See [[Dealers and offers]].
+
+<!--T:9-->
+== Getting your catalogue on openCR ==
+Artists and the heirs of an artist can have their catalogue on openCR, and an existing list of works in a spreadsheet or database can be imported. See [[FAQ#For artists and heirs|For artists and heirs]].
+</translate>
+
+[[Category:About this wiki]]

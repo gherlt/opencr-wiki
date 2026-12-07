@@ -70,13 +70,13 @@ Las publicaciones, los eventos y las entradas del directorio se enlazan entre s�
 
 <!--T:15-->
 == Lo que ve el público ==
-Nada se publica por accidente. Varios ajustes deciden lo que ve un visitante:
+Los editores deciden qué se publica. Varios ajustes deciden lo que ve un visitante:
 
 <!--T:16-->
 * '''Público''' en los datos principales de cada registro: mientras no esté marcado, solo los editores ven el registro. Es el interruptor habitual entre borrador y publicado.
 * '''Público''' en muchas secciones: entradas concretas pueden quedar ocultas aunque el registro esté publicado. Una obra puede ser pública mientras una entrada de su historial de propiedad sigue siendo privada.
 * '''Ajustes de privacidad en el directorio''': tres ajustes separados de una entrada del directorio. ''Proveniencia: privada'' la muestra como «Colección privada» en los historiales de propiedad; ''Transacciones: privadas'' oculta su nombre en las ventas; ''Colección: privada'' oculta la lista de artistas que colecciona. Así un coleccionista puede aparecer en el catálogo sin que sus compras se hagan públicas.
-* '''Tipo de registro''' en las obras, que fija el administrador de la plataforma: los ''datos principales'' son las obras mismas. Los ''datos de corrección'' y los ''datos suplementarios'' son registros adicionales vinculados a un registro principal y mostrados debajo de él; nunca aparecen como obras propias en listas e informes.
+* '''Tipo de registro''' en las obras: los ''datos principales'' son las obras mismas. Los ''datos de corrección'' y los ''datos suplementarios'' son registros adicionales vinculados a un registro principal y mostrados debajo de él; nunca aparecen como obras propias en listas e informes.
 * '''Notas no públicas''': cada nota tiene su propia casilla '''Público'''. Una nota no pública solo la ven los editores del catálogo, aunque el registro sea público.
 
 <!--T:17-->
@@ -85,7 +85,7 @@ La interfaz de openCR está disponible en '''inglés''', '''español''' y '''ale
 
 <!--T:18-->
 * Los '''vocabularios''' se traducen una vez, de forma centralizada. Si falta una traducción, los visitantes ven el término inglés en lugar de un espacio vacío.
-* Los '''textos escritos por los editores''', como biografías, descripciones de eventos, otros títulos y observaciones publicadas, se introducen por separado para cada idioma. Una biografía que no se ha redactado en el idioma del visitante '''no''' se muestra en absoluto, así que decida pronto qué idiomas cubrirá cada catálogo. La sección ''Artista - idiomas seleccionados'' del artista recoge esa decisión.
+* Los '''textos escritos por los editores''', como biografías, descripciones de eventos, otros títulos y observaciones publicadas, se introducen por separado para cada idioma. Si una biografía no se ha redactado en el idioma del visitante, se muestra el texto en inglés o, en su defecto, en otro idioma, así que decida pronto qué idiomas cubrirá cada catálogo. La sección ''Artista - idiomas seleccionados'' del artista recoge esa decisión.
 
 <!--T:19-->
 == Véase también ==

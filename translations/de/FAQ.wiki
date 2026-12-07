@@ -4,7 +4,7 @@ Häufige Fragen
 <!--T:1-->
 == Über openCR ==
 ; Was ist openCR?
-: Eine Plattform, auf der Künstler, ihre Erben und Bearbeiter Werkverzeichnisse erstellen und veröffentlichen. Siehe [[Visiting openCR/de|openCR besuchen]] für einen Rundgang und ''Über das Projekt'' auf [https://open.cr/deu/index open.cr].
+: Eine Plattform, auf der Künstler, ihre Erben und Bearbeiter Werkverzeichnisse erstellen und veröffentlichen. Siehe [[Features/de|Funktionen]], [[Visiting openCR/de|openCR besuchen]] für einen Rundgang und ''Über das Projekt'' auf [https://open.cr/deu/index open.cr].
 
 <!--T:2-->
 ; Ist es kostenlos?

@@ -3,9 +3,11 @@ The English pages of this wiki are the reference version. The pages are being tr
 Each translated page is a subpage of the English one, for example [[Glossary/es]] and [[Glossary/de]]. The language bar at the top of a page links its versions. When an English page changes, the passages concerned are marked as outdated in the translations until they are updated. The progress per language is shown on [[Special:LanguageStats/es]] and [[Special:LanguageStats/de]].
 
 == Status ==
-As of 16 October 2026:
+As of 7 December 2026:
 {| class="wikitable"
 ! Part !! Spanish !! German
+|-
+| [[Features]] || translated || translated
 |-
 | Visitor guide (8 pages) || translated || translated
 |-
@@ -23,6 +25,8 @@ As of 16 October 2026:
 == Translated pages ==
 {| class="wikitable"
 ! English !! Spanish !! German
+|-
+| [[Features]] || [[Features/es|Funciones]] || [[Features/de|Funktionen]]
 |-
 | colspan="3" | '''Visitor guide'''
 |-
@@ -71,6 +75,6 @@ As of 16 October 2026:
 * The translations use the terms that openCR shows in Spanish and German: the names of menus, sections and fields as they appear on the site and in the forms, and the entries of the lists. The address is formal (''usted'', ''Sie'').
 * German follows the Duden spelling, for example ''Werkverzeichnis''.
 * Mistakes found in the Spanish and German interface while translating are being corrected in openCR itself. Until that correction is published, a few names in the translated pages can differ slightly from what the site shows.
-* Forms that exist only in English, such as those for dealers and offers, are quoted with their English names.
+* Pages that exist only in English, such as ''My offerings'', are quoted with their English names.
 
 [[Category:About this wiki]]

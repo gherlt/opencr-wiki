@@ -4,7 +4,7 @@ Preguntas frecuentes
 <!--T:1-->
 == Sobre openCR ==
 ; ¿Qué es openCR?
-: Una plataforma en la que artistas, sus herederos y editores de catálogos elaboran y publican catálogos razonados. Véase [[Visiting openCR/es|Visitar openCR]] para un recorrido, y ''Acerca del proyecto'' en [https://open.cr/spa/index open.cr].
+: Una plataforma en la que artistas, sus herederos y editores de catálogos elaboran y publican catálogos razonados. Véanse [[Features/es|Funciones]], [[Visiting openCR/es|Visitar openCR]] para un recorrido, y ''Acerca del proyecto'' en [https://open.cr/spa/index open.cr].
 
 <!--T:2-->
 ; ¿Es gratuito?
