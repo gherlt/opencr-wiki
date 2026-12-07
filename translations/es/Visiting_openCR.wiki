@@ -16,13 +16,13 @@ El menú de la parte superior lleva a:
 * '''Inicio''': la página de inicio;
 * '''Acerca del proyecto''': qué es openCR y a quién se dirige;
 * '''Artistas''': la lista de todos los artistas;
-* '''Contacto''': un formulario para escribir al equipo de openCR;
+* '''Contacto''': cómo escribir por correo electrónico al equipo de openCR;
 * '''Iniciar sesión''' y '''Registrarse''': véase [[Your account/es|Su cuenta]];
 * el '''idioma''' del sitio.
 
 <!--T:5-->
 == Idiomas ==
-El sitio puede mostrarse en '''inglés''', '''español''' o '''alemán'''; el idioma se cambia con la entrada de idioma del menú. La interfaz, los nombres de los tipos y materiales y la mayoría de los demás términos estándar cambian con el idioma. Los textos escritos por los autores del catálogo, como títulos, biografías y descripciones, aparecen en los idiomas en que se redactaron. Una biografía que no se ha redactado en su idioma no se muestra; por eso, si a una página parece faltarle la biografía, pruebe con otro idioma.
+El sitio puede mostrarse en '''inglés''', '''español''' o '''alemán'''; el idioma se cambia con la entrada de idioma del menú. La interfaz, los nombres de los tipos y materiales y la mayoría de los demás términos estándar cambian con el idioma. Los textos escritos por los autores del catálogo, como títulos, biografías y descripciones, aparecen en los idiomas en que se redactaron. Un texto sobre el artista que no se ha redactado en su idioma se muestra en inglés o, en su defecto, en otro idioma.
 
 <!--T:6-->
 == El catálogo de un artista ==
@@ -42,14 +42,18 @@ La página de cada artista se abre con un menú que guía por su catálogo:
 |-
 | '''Premios''' || Premios y distinciones
 |-
-| '''Menú PRO''' || El área de trabajo de los editores del catálogo (solo para editores registrados)
+| '''Buscar por foto''' || Encuentra una obra a partir de una foto (véase [[Search by photo/es|Buscar por foto]])
+|-
+| '''Obras en venta''' || Las obras del artista que galerías, marchantes o el propio artista ofrecen en venta (véase [[Reading an artwork page/es#Obras en venta|Obras en venta]])
+|-
+| '''Menú PRO''' || Más listas y filtros para usuarios que han iniciado sesión; para los editores del catálogo, su área de trabajo. Solo se muestra si ha iniciado sesión.
 |}
 
 <!--T:8-->
 Una entrada del menú en '''gris''' significa que el catálogo aún no tiene registros de ese tipo.
 
 <!--T:9-->
-Debajo del menú, la página del artista muestra los datos básicos y el texto de la biografía, y ofrece accesos rápidos a las obras: '''Descubre por tipo de objeto''', '''Descubre por año''' y '''Descubre por marcador''', así como la sección '''Últimos objetos añadidos'''. '''Más detalles del artista''' lleva a una página más completa con los datos de contacto, otros nombres y las relaciones del artista, en la medida en que estén publicados.
+Debajo del menú, la página del artista muestra los datos básicos y, bajo '''Sobre el artista''', el comienzo de un texto sobre el artista (''Seguir leyendo'' lo abre entero), y ofrece accesos rápidos a las obras: '''Descubre por tipo de objeto''', '''Descubre por año''' y '''Descubre por marcador''', así como la sección '''Últimos objetos añadidos'''. '''Más detalles del artista''' lleva a una página más completa con los datos de contacto, otros nombres y las relaciones del artista, en la medida en que estén publicados.
 
 <!--T:10-->
 == Buscar ==

@@ -10,60 +10,68 @@ Dieser Bereich ist vom Werkverzeichnis selbst getrennt: Angebote ändern nie die
 <!--T:3-->
 == Händler ==
 Ein Händler ist ein Verkäufer mit eigenem openCR-Zugang, verknüpft mit einem [[Directory/de|Adressbucheintrag]], unter dem er Besuchern erscheint. Händler werden vom '''Plattform-Administrator''' angelegt und verwaltet:
-* der '''Login user''' und der '''Directory record''' des Händlers (ein Zugang und ein Adressbucheintrag je Händler);
-* ob der Händler '''Active''' ist, und optional der Zeitraum der Vereinbarung (''Active from'', ''Active to'');
-* optional ein '''Monthly budget''' und seine Währung;
-* die Künstler, für die der Händler werben darf ('''Cleared to advertise''').
+* die Rolle des Händlerkontos, ''Inserent'' oder ''Inserent unbegrenzt'';
+* das '''Benutzerkonto''' und der '''Adressbuch-Eintrag''' des Händlers (ein Zugang und ein Adressbucheintrag je Händler);
+* ob der Händler '''Aktiv''' ist, und optional der Zeitraum der Vereinbarung (''Aktiv ab'', ''Aktiv bis'');
+* optional ein '''Monatsbudget''' und seine Währung;
+* die '''Freigegebenen Künstler''', deren Werke der Händler anbieten darf.
 
 <!--T:4-->
-Ein Händler kann nur Angebote für Werke von Künstlern anlegen, für die er freigegeben ist. Die Freigabe allein legt noch kein Angebot an.
+Ein ''Inserent'' kann nur öffentliche Werke der öffentlichen Künstler dieser Liste anbieten. Ein ''Inserent unbegrenzt'' kann öffentliche Werke jedes öffentlichen Künstlers anbieten; jedes Angebot setzt dessen Künstler auf die Liste. Die Liste allein legt noch kein Angebot an. Wird ein Künstler von der Liste genommen, werden nach einer Warnung die Angebote des Händlers für diesen Künstler gelöscht. Händler sehen die Werkverzeichnisse wie Besucher und können sie nicht ändern.
 
 <!--T:5-->
 == Angebote ==
-Angebote werden auf der Seite '''Works for sale''' angelegt und bearbeitet, die Sie über die Übersicht erreichen; dieser Bereich ist nur auf Englisch verfügbar. Wer dort welche Angebote sieht:
-* ein '''Händler''' sieht und verwaltet seine eigenen Angebote;
-* ein '''Künstler-Admin''' oder '''Künstler-Experte''' sieht und verwaltet die Angebote, in denen seine Künstler ihr eigenes Werk verkaufen;
-* der '''Plattform-Administrator''' sieht und verwaltet alle Angebote.
+Angebote werden auf der Website der Bearbeiter angelegt, artist.open.cr.
+* '''Ein Werk:''' Auf der Seite des Werks legt das Plus-Symbol neben '''Meine Angebote''' (''Zu meinen Angeboten hinzufügen'') ein Angebot an und öffnet es in einem Pop-up. Dort stehen die Angebote des Werks, seiner Auflagen und seiner Bestandteile, jedes mit einem Stift zum Ändern, einem Symbol zum Kopieren und einem Papierkorb zum Löschen. ''Dieses Angebot kopieren'' ist für ein zweites Exemplar desselben Werks gedacht: Preise und Texte werden kopiert, die Exemplar- und die Lagernummer nicht.
+* '''Mehrere Werke:''' Legen Sie sie in den [[Your account/de#Warenkorb|Warenkorb]], haken Sie sie dort an und klicken Sie auf ''Zu meinen Angeboten hinzufügen''. Jedes wird zu einem Angebot und verlässt den Warenkorb.
+* '''Das Werk eines Künstlers im Allgemeinen:''' ''Meine Verkaufsangebote'' in der Übersicht öffnet die Seite '''My offerings''' (nur auf Englisch), die alle Ihre Angebote auflistet. ''New general advert (whole artist)'' legt dort eine Anzeige für den Künstler an.
+Ein neues Angebot ist '''nicht öffentlich''': Besucher sehen es erst, wenn Sie ''Öffentlich: Besucher sehen dieses Angebot'' anhaken. Wer welche Angebote anlegen und verwalten kann:
+* ein '''Händler''': seine eigenen;
+* ein '''Künstler-Admin''': die, in denen seine Künstler ihr eigenes Werk verkaufen. Ein '''Künstler-Experte''' kann nicht verkaufen;
+* der '''Plattform-Administrator''': alle.
 
 <!--T:6-->
-Ein Angebot erfasst:
+Das Pop-up eines Angebots hat diese Felder:
 {| class="wikitable"
 ! Feld !! Bedeutung
 |-
-| ''Selling dealer'' || Der verkaufende Händler. Leer lassen, wenn der Künstler sein eigenes Werk verkauft.
+| ''Verkauf durch'' || Der Händler oder der Künstler, der sein eigenes Werk verkauft. Wählen kann hier nur, wer unter mehr als einem Namen verkaufen darf.
 |-
-| ''Artist'' || Der Künstler, dessen Werk angeboten wird. Immer erforderlich, auch bei Angeboten von Händlern.
+| ''Angeboten wird'' || Das Werk selbst, eine seiner Auflagen oder einer seiner Bestandteile.
 |-
-| ''Work type'' und ''Work ID'' || Das angebotene Werk: das Kunstwerk selbst (''Object''), eine seiner Grafik- oder Skulpturauflagen (''Object print edition'', ''SculptureEdition'') oder einer seiner Bestandteile (''ObjectPart''), mit seiner ID. Es muss ein Werk des Künstlers des Angebots sein. Lassen Sie beide leer für eine allgemeine Anzeige für das Werk des Künstlers.
+| ''Exemplar'' || Welches Exemplar angeboten wird, zum Beispiel 12/50. Wer mehrere Exemplare hat, legt für jedes ein Angebot an.
 |-
-| ''Reference / order no.'' || Die eigene Artikel- oder Bestellnummer des Verkäufers.
+| ''Lagernummer'' || Die eigene Nummer des Verkäufers für das Stück. Besucher sehen sie.
 |-
-| ''Price'' und ''Currency'' || Der geforderte Preis.
+| ''Zustand'' und ''Anmerkung zum Zustand'' || Eine von acht Stufen, von ''makellos'' bis ''sehr schlecht'' (das Pop-up erklärt die gewählte Stufe), und die eigenen Worte des Verkäufers zum Zustand.
 |-
-| ''Price on request'' || Zeigt „Preis auf Anfrage“ statt des Preises.
+| ''Preise'' || Eine Zeile je Land und Währung. Ein Preis kann für ein Land, für die Europäische Union oder für alle anderen Länder gelten und wird als netto, inkl. MwSt. oder inkl. MwSt. mit Differenzbesteuerung gekennzeichnet.
 |-
-| ''Object condition'' || Der Zustand des angebotenen Werks.
+| ''Preis auf Anfrage'' || Zeigt ''Preis auf Anfrage'' statt der Preise.
 |-
-| ''Runs from'' und ''Runs to'' || Der Zeitraum, in dem das Angebot angezeigt wird. Leer lassen für keine Begrenzung.
+| ''Sichtbar ab'' und ''Sichtbar bis'' || Der Zeitraum, in dem das Angebot angezeigt wird. Leer lassen für keine Begrenzung.
 |-
-| ''Default text'' und ''Default URL'' || Der Text der Anzeige und der Link zur eigenen Seite des Verkäufers über das Werk. Die URL muss mit ''http://'' oder ''https://'' beginnen.
+| ''Text'' und ''Link zu Ihrer Seite dieses Angebots'' || Der Text des Angebots und der Link zur eigenen Seite des Verkäufers darüber, für alle Sprachen.
 |-
-| Texte je Sprache || Optionaler Text und Link in weiteren Sprachen. Gibt es keine für die Sprache des Besuchers, werden der Standardtext und der Standardlink angezeigt.
+| ''Andere Sprachen'' || Eigener Text, Link und eigene Anmerkung zum Zustand für eine Sprache. Gibt es sie nicht, werden die für alle Sprachen angezeigt.
+|-
+| ''Öffentlich: Besucher sehen dieses Angebot'' || Veröffentlicht das Angebot. Das öffentliche Angebot eines Werks braucht einen Preis oder ''Preis auf Anfrage''.
 |}
 
 <!--T:7-->
 == Was Besucher sehen ==
-Auf der Seite eines Werks erscheinen Angebote unter '''Zum Verkauf''', solange der Zeitraum des Angebots das heutige Datum einschließt: zuerst die Angebote für das Werk selbst, dann die für seine Auflagen und Bestandteile, jeweils mit der Auflage oder dem Bestandteil beschriftet. Die Angebote eines Händlers werden nur angezeigt, solange der Händler ''Active'' ist und das heutige Datum im eigenen Zeitraum des Händlers liegt (''Active from'', ''Active to''). Jedes Angebot zeigt den Verkäufer (''Erhältlich bei'': den Adressbucheintrag des Händlers oder den Künstler), den Zustand, den Preis oder ''Preis auf Anfrage'' und den Text. Sein Link, '''Zur Seite des Verkäufers''', führt zur URL des Angebots; ein Angebot ohne URL zeigt stattdessen '''Beim Verkäufer anfragen''', das eine Seite öffnet, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet.
+Auf der Seite eines Werks erscheinen öffentliche Angebote unter '''Zum Verkauf''', solange der Zeitraum des Angebots das heutige Datum einschließt: zuerst die Angebote für das Werk selbst, dann die für seine Auflagen, mit den Angaben zur Auflage, und für seine Bestandteile. Die Angebote eines Händlers werden nur angezeigt, solange der Händler ''Aktiv'' ist und das heutige Datum im eigenen Zeitraum des Händlers liegt (''Aktiv ab'', ''Aktiv bis''). Jedes Angebot zeigt den Verkäufer (''Erhältlich bei'': den Adressbucheintrag des Händlers oder den Künstler), das Exemplar, den Zustand, die Preise oder ''Preis auf Anfrage'', die Lagernummer und den Text. Sein Link, '''Zur Seite des Verkäufers''', führt zur Seite des Verkäufers über das Angebot; ein Angebot ohne Link zeigt stattdessen '''Beim Verkäufer anfragen''', das eine Seite öffnet, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet.
 
 <!--T:8-->
-Allgemeine Anzeigen erscheinen unter '''Werke zum Verkauf''' auf der Künstlerseite und auf den Seiten der Werke des Künstlers.
+'''Werke zum Verkauf''' im Menü des Künstlers führt alle öffentlichen Werke des Künstlers zusammen, die angeboten werden, mit Filtern für Objekttyp, Verkäufer und Preis (siehe [[Reading an artwork page/de#Werke zum Verkauf|Werke zum Verkauf]]). Allgemeine Anzeigen erscheinen unter '''Werke zum Verkauf''' auf der Künstlerseite und auf den Seiten der Werke des Künstlers.
 
 <!--T:9-->
 == Häufige Fehler ==
-* '''Erst die Freigabe.''' Das Angebot eines Händlers für einen Künstler, für den er nicht freigegeben ist, lässt sich nicht speichern. Bitten Sie den Plattform-Administrator, die Freigabe hinzuzufügen.
-* '''Künstler fehlt.''' Jedes Angebot braucht seinen Künstler, auch wenn ein Händler verkauft.
-* '''Werk eines anderen Künstlers.''' Das angebotene Werk muss zum Künstler des Angebots gehören; sonst lässt sich das Angebot nicht speichern.
-* '''Ein Angebot beenden.''' Um ein Angebot nicht mehr anzuzeigen, setzen Sie ''Runs to'' auf den letzten Tag, an dem es erscheinen soll. Um alle Angebote eines Händlers zu stoppen, entfernt der Plattform-Administrator den Haken bei ''Active''.
+* '''Das Angebot erscheint nicht.''' Prüfen Sie, ob ''Öffentlich: Besucher sehen dieses Angebot'' angehakt ist, ob das heutige Datum in seinem Zeitraum liegt und, beim Angebot eines Händlers, ob der Händler ''Aktiv'' ist.
+* '''Der Künstler lässt sich nicht anbieten.''' Bei einem Händler mit einem Konto ''Inserent'' muss der Künstler auf der Liste stehen. Bitten Sie den Plattform-Administrator, ihn hinzuzufügen.
+* '''Ein Angebot beenden.''' Um ein Angebot nicht mehr anzuzeigen, entfernen Sie den Haken bei ''Öffentlich'' oder setzen Sie ''Sichtbar bis'' auf den letzten Tag, an dem es erscheinen soll. Um alle Angebote eines Händlers zu stoppen, entfernt der Plattform-Administrator den Haken bei ''Aktiv''.
+* '''Löschen ist endgültig.''' Ein gelöschtes Angebot ist weg, mit seinen Preisen und Texten; ein gelöschter Händler nimmt alle seine Angebote mit.
+* '''Angebotene Werke lassen sich nicht löschen.''' Ein Werk, eine Auflage oder ein Bestandteil mit einem Angebot lässt sich erst nach dem Angebot löschen.
 
 <!--T:10-->
 == Siehe auch ==

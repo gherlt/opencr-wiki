@@ -14,6 +14,8 @@ Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf de
 |-
 | Materialien & Techniken || Woraus das Werk besteht: Öl, Leinwand, Papier, Acryl, Radierung usw.
 |-
+| Farben || Die Farben des Werks
+|-
 | Attribute || Zeichen und Inschriften: signiert, datiert, nummeriert, gestempelt, mit ihrer Stelle und dem Text auf dem Werk
 |-
 | Maße || Die Maße, eine Zeile je gemessenem Teil (zum Beispiel Bild, Blatt, Rahmen)
@@ -45,6 +47,8 @@ Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf de
 | Verknüpfte Werke || Links zu anderen Werken: Studie für, Kopie von, Version von und Ähnliches
 |-
 | Anmerkungen || Notizen zum Werk, öffentlich oder nicht
+|-
+| Korrekturen und Ergänzungen || Datensätze mit dem, was eine andere Quelle korrigiert oder ergänzt
 |}
 Die Abbildungen erscheinen in der linken Spalte der Seite. Im ''Bearbeitungsmodus'' fügt ''Ein Bild hochladen'' eine hinzu, und ''Bildermanagement'' listet sie auf (siehe [[Objects/de#Abbildungen|Abbildungen]]).
 
@@ -70,8 +74,9 @@ Die Startseite des Künstlers zeigt die Hauptdaten. Die Abschnitte stehen auf de
 |-
 | Künstlerspezifische Tags/Inhaltsmarkierungen || Die eigenen Schlagwörter des Künstlers, um Werke zu gruppieren
 |-
-| Künstler - Zusätzliche Beschreibungen || Die Biographien, eine je Sprache und Art (Lebenslauf oder kunsthistorische Biographie)
+| Werke in Sammlungen || Die Museen, Institutionen und Sammler, die Werke des Künstlers besitzen
 |}
+Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text je Sprache und Art (''Leben'' oder ''Kunst'').
 
 <!--T:5-->
 == Publikationen ==
@@ -132,4 +137,4 @@ Die Startseite des Künstlers zeigt die Hauptdaten. Die Abschnitte stehen auf de
 |-
 | Beschreibung || Ein Text über den Eintrag
 |}
-Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich derzeit nicht ändern): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'', ''Künstler in der Sammlung'', ''Werke in Besitz'' (aus Provenienzen), ''Beteiligter'' und ''Auf Werken genannt''.
+Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich auch hier ausfüllen): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'', ''Künstler in der Sammlung'', ''Werke in Besitz'' (aus Provenienzen), ''Beteiligter'' und ''Auf Werken genannt''.

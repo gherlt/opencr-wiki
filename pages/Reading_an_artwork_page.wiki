@@ -9,8 +9,8 @@ The page of an artwork (''Object details'') brings together everything the catal
 * '''Images''' of the work. Click an image to enlarge it. For a suite, the page shows the images of the works in the suite.
 * The '''artist''' and the work's '''Reference''': its number in the catalogue raisonné.
 * The '''title''', the '''type of work''' (painting, print, sculpture and so on), the '''date''' and the '''place''' of creation. Dates can be approximate; words such as ''approximate'', ''before'' or ''after'' say how certain they are.
-* For works in a '''suite''' (a series such as a portfolio of prints): the suite they belong to and their position in it. On the suite itself: the works it includes.
-* The '''materials and techniques''', for example oil on canvas or etching on paper.
+* For works in a '''suite''' or another group (a portfolio, a series, a book): the group they belong to and their position in it. On the record of the group itself: the works it includes.
+* The '''materials and techniques''', for example oil on canvas or etching on paper, with the '''colours''' where they are recorded.
 
 <!--T:3-->
 == Description ==
@@ -64,10 +64,10 @@ Names of people, institutions, exhibitions and publications are usually links: t
 
 <!--T:7-->
 == Works for sale ==
-If a work is for sale through a gallery, a dealer or the artist, the page shows the offer under '''Available for sale''': the seller (''Available from''), the condition, the price or ''Price on request'', and a short text. '''See the seller's page''' leads to the seller's own page about the offer; where there is none, '''Ask the seller''' opens a page that names the work and lists the seller's published contact details. An offer can also be for one edition or one part of the work; it is then labelled with that edition or part.
+If a work is for sale through a gallery, a dealer or the artist, the page shows the offer under '''Available for sale''': the seller (''Available from''), which copy is offered, the condition, the price or ''Price on request'', the seller's stock number and a short text. A seller can ask different prices in different countries; each price says whether VAT is included. '''See the seller's page''' leads to the seller's own page about the offer; where there is none, '''Ask the seller''' opens a page that names the work and lists the seller's published contact details. An offer can also be for one edition or one part of the work; it is then labelled with that edition or part.
 
 <!--T:8-->
-Adverts for the artist's work in general appear under '''Works by this artist for sale''', on the artist's page and on the pages of the artist's works.
+'''Works for sale''' in the artist's menu lists all the artist's works that are on offer, with the offers under each work. You can filter them by type of work, seller and price. Prices are compared in one currency, as the sellers give them; nothing is converted. Works with ''Price on request'' come after the priced ones when you filter by price. The menu item is grey while nothing is for sale. Adverts for the artist's work in general appear under '''Works by this artist for sale''', on the artist's page and on the pages of the artist's works.
 </translate>
 
 {{Visitor guide}}

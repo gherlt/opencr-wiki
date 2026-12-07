@@ -29,7 +29,7 @@ Werke haben untereinander die meisten Arten von Verknüpfungen. Jede Art hat ihr
 |-
 | '''Bestandteile''' || Abschnitt ''Bestandteile des Objektes'' || Ein Werk aus mehreren Stücken, etwa ein Triptychon oder eine Assemblage
 |-
-| '''Suite''' || ''Gruppe (Suite)'' in den Hauptdaten: ''Kopf einer Gruppe'' bei der Suite; ''Mitglied einer Gruppe'' mit dem ''Kopf der Gruppe'' und der ''Position'' bei jedem zugehörigen Werk. ''Art der Gruppe'' (Suite, Mappe, Installation, Gruppe, Buch oder Serie) wird beim Kopf und bei jedem zugehörigen Werk festgelegt. || Einzeln verzeichnete Werke, die eine Serie bilden, etwa eine Grafikmappe
+| '''Suite''' || ''Gruppe (Suite)'' in den Hauptdaten: ''Kopf einer Gruppe'' bei der Suite; ''Mitglied einer Gruppe'' mit dem ''Kopf der Gruppe'' und der ''Position'' bei jedem zugehörigen Werk. ''Art der Gruppe'' (Suite, Mappe, Installation, Werkgruppe, Buch oder Serie) wird nur beim Kopf festgelegt. || Einzeln verzeichnete Werke, die eine Serie bilden, etwa eine Grafikmappe
 |-
 | '''Grafikauflagen''' || Abschnitt ''Auflagen'' || Die Abzüge einer Grafik: reguläre Auflage, Künstlerexemplare, Zustandsdrucke usw.
 |-
@@ -37,7 +37,7 @@ Werke haben untereinander die meisten Arten von Verknüpfungen. Jede Art hat ihr
 |-
 | '''Werkverzeichnis-Beziehungen''' || ''Verknüpfte Werke'' || Kunsthistorische Verknüpfungen: Studie, Version, Kopie, Modell usw.
 |-
-| '''Korrektur- und Ergänzungsdatensätze''' || Vom Plattform-Administrator festgelegt; unter dem Hauptdatensatz angezeigt || Zusätzliche Datensätze, die einen Hauptdatensatz korrigieren oder ergänzen
+| '''Korrektur- und Ergänzungsdatensätze''' || Abschnitt ''Korrekturen und Ergänzungen''; unter dem Hauptdatensatz angezeigt || Zusätzliche Datensätze, die einen Hauptdatensatz korrigieren oder ergänzen
 |}
 
 <!--T:8-->
@@ -226,7 +226,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Directory/de|Adressbuch]] || ''Künstler - Beziehungen Adressbuch'' || Galerist, Verleger, Sammler, Mentor, Familie, Erbe und andere
 |-
-| Adressbuch || (kein Abschnitt; beim Adressbucheintrag als ''Künstler in der Sammlung'' angezeigt) || Institutionen, die Werke des Künstlers besitzen
+| Adressbuch || ''Werke in Sammlungen'' (dieselbe Verknüpfung wie ''Künstler in der Sammlung'' beim Adressbucheintrag) || Institutionen, die Werke des Künstlers besitzen
 |-
 | Adressbuch || ''Verwertungsgesellschaft'' (Hauptdaten) || Die Gesellschaft, die die Rechte des Künstlers wahrnimmt
 |-

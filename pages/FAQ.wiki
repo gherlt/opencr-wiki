@@ -16,7 +16,7 @@
 
 <!--T:4-->
 ; Is openCR a shop?
-: No. openCR documents works; it does not sell them. Galleries, dealers or the artist can show works for sale, which then appear on the work's page, or on the artist's page, with a link to the seller.
+: No. openCR documents works; it does not sell them. Galleries, dealers or the artist can show works for sale, which then appear on the work's page, on the artist's page ''Works for sale'' or on the artist's main page, with a link to the seller.
 
 <!--T:5-->
 == Using the catalogues ==
@@ -30,6 +30,8 @@
 <!--T:7-->
 ; Why can't I find a particular work?
 : Check the filters on the artist's ''Objects'' page; works without a known year only appear with ''with Unknown date''. Catalogues are built up over time, so the work may not be published yet. See [[Browsing a catalogue]].
+; Why does a work show no image?
+: The image may not be published yet. ''Not shown for copyright reasons'' means that the artist's rights are managed by a collecting society; the images of those artists are not shown on open.cr.
 
 <!--T:8-->
 ; Where does the information come from, and how reliable is it?
@@ -46,20 +48,20 @@
 <!--T:11-->
 == Contributing information ==
 ; I own a work by an artist on openCR. What can I do?
-: Use '''Contact the artist''' on a page of the artist's work, or the contact form of openCR. The catalogue's authors decide whether and how your work is included, and whether your name is published.
+: Use '''Contact the artist''' on a page of the artist's work, or write to info @ open.cr. The catalogue's authors decide whether and how your work is included, and whether your name is published.
 
 <!--T:12-->
 ; I have found a mistake.
-: Write to the artist or the catalogue's authors through '''Contact the artist''' on the work's page, or use the contact form of openCR.
+: Write to the artist or the catalogue's authors through '''Contact the artist''' on the work's page, or to info @ open.cr.
 
 <!--T:13-->
 == For artists and heirs ==
 ; Can I have my catalogue on openCR?
-: Artists and the heirs of an artist can. Because images of works may only be published by their rightful owners, new catalogue editors are verified before they can enter data, and they accept the legal conditions. Get in touch through the contact form of openCR.
+: Artists and the heirs of an artist can. Because images of works may only be published by their rightful owners, new catalogue editors are verified before they can enter data, and they accept the legal conditions. Write to info @ open.cr.
 
 <!--T:14-->
 ; I already have a list of works in a spreadsheet or a database. Does that help?
-: Yes. Structured data can be imported; describe your case through the contact form.
+: Yes. Structured data can be imported; describe your case in an email to info @ open.cr.
 
 <!--T:15-->
 ; Where do I learn how to build a catalogue?

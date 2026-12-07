@@ -42,7 +42,7 @@ Die Reihenfolge ist eine Orientierung, keine Regel. In der Praxis wächst das Ad
 <!--T:7-->
 === Ein Werk erfassen ===
 Innerhalb eines Werks hat sich diese Reihenfolge bewährt:
-# '''Hauptdaten:''' Titel (oder bei Werken ohne Titel den Haken bei ''Das Werk hat einen Titel'' entfernen), ''Objekttyp'', Entstehungsdatum, ''Referenz''. Lassen Sie ''Öffentlich'' ohne Haken, im Erstellungsformular und in den Hauptdaten.
+# '''Hauptdaten:''' Titel (oder bei Werken ohne Titel den Haken bei ''Das Werk hat einen Titel'' entfernen), ''Objekttyp'', Entstehungsdatum, ''Referenz''. Entfernen Sie im Erstellungsformular den zunächst gesetzten Haken bei ''Öffentlich'', damit das Werk vorerst ein Entwurf bleibt.
 # '''Bestandteile des Objektes''', wenn das Werk aus mehreren Teilen besteht. Andere Abschnitte können sich auf einen einzelnen Teil beziehen, daher müssen die Teile zuerst existieren.
 # '''Physische Beschreibung:''' ''Materialien & Techniken'', ''Maße'', ''Attribute'' (Signaturen und Inschriften).
 # '''Personen und Geschichte:''' ''Beteiligte'', ''Provenienz'', ''Transaktionen'', ''Daten/Dauer''.
@@ -70,7 +70,7 @@ Die meisten Projekte verbinden beides: Sie beginnen mit den Abbildungen, um eine
 
 <!--T:13-->
 == Vom Entwurf zur Veröffentlichung ==
-Alles, was Sie anlegen, ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter.
+Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter. Bei neuen Werken ist ''Öffentlich'' zunächst angehakt: Entfernen Sie den Haken im Erstellungsformular, wenn das Werk ein Entwurf bleiben soll.
 
 <!--T:14-->
 # '''Erfassen''' Sie den Datensatz, ohne ''Öffentlich'' anzuhaken, und vervollständigen Sie seine Abschnitte.
@@ -87,7 +87,7 @@ Alles, was Sie anlegen, ist ein Entwurf, solange ''Öffentlich'' nicht angehakt 
 
 <!--T:16-->
 == Wer was darf ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet. Innerhalb dieser Werkverzeichnisse haben '''Künstler-Admins''' und '''Künstler-Experten''' derzeit die gleichen Rechte.
+Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet. Innerhalb dieser Werkverzeichnisse haben '''Künstler-Admins''' und '''Künstler-Experten''' die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
 
 <!--T:17-->
 == Siehe auch ==

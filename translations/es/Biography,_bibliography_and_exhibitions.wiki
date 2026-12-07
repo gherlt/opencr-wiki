@@ -9,7 +9,7 @@ Además de las obras, el catálogo de un artista documenta su vida y su carrera,
 La página '''Biografía''' es la '''cronología''' del artista: acontecimientos fechados de su vida y su carrera, año por año, como becas, encargos, colaboraciones, fundaciones, ponencias y homenajes. Cada entrada muestra su tipo y su lugar; '''► + info''' abre la entrada completa.
 
 <!--T:3-->
-El texto biográfico redactado se muestra en la página principal del artista, no aquí. Solo aparece en los idiomas en que se ha redactado.
+Los textos sobre el artista no se muestran aquí: la página principal del artista muestra el comienzo de uno bajo '''Sobre el artista''', y ''Seguir leyendo'' abre la página con los textos completos. Si un texto no se ha redactado en su idioma, lo verá en inglés o, en su defecto, en otro idioma.
 
 <!--T:4-->
 == Bibliografía ==

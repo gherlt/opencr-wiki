@@ -9,8 +9,8 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 * '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Bei einer Suite zeigt die Seite die Abbildungen der Werke der Suite.
 * Der '''Künstler''' und die '''Referenz''' des Werks: seine Nummer im Werkverzeichnis.
 * Der '''Titel''', der '''Objekttyp''' (Gemälde, Grafik, Skulptur usw.), das '''Datum''' und der '''Ort''' der Entstehung. Datumsangaben können ungefähr sein; Wörter wie ''geschätzt'', ''vor'' oder ''nach'' zeigen, wie sicher sie sind.
-* Bei Werken einer '''Suite''' (einer Serie, etwa einer Grafikmappe): die Suite, zu der sie gehören, und ihre Position darin. Bei der Suite selbst: die Werke, die sie umfasst.
-* Die '''Materialien und Techniken''', zum Beispiel Öl auf Leinwand oder Radierung auf Papier.
+* Bei Werken einer '''Suite''' oder einer anderen Gruppe (einer Mappe, einer Serie, eines Buchs): die Gruppe, zu der sie gehören, und ihre Position darin. Beim Datensatz der Gruppe selbst: die Werke, die sie umfasst.
+* Die '''Materialien und Techniken''', zum Beispiel Öl auf Leinwand oder Radierung auf Papier, mit den '''Farben''', wo sie erfasst sind.
 
 <!--T:3-->
 == Beschreibung ==
@@ -64,7 +64,7 @@ Namen von Personen, Institutionen, Ausstellungen und Publikationen sind meist Li
 
 <!--T:7-->
 == Werke zum Verkauf ==
-Wird ein Werk von einer Galerie, einem Kunsthändler oder dem Künstler zum Verkauf angeboten, zeigt die Seite das Angebot unter '''Zum Verkauf''': den Verkäufer (''Erhältlich bei''), den Zustand, den Preis oder ''Preis auf Anfrage'' und einen kurzen Text. '''Zur Seite des Verkäufers''' führt zur eigenen Seite des Verkäufers über das Angebot; gibt es keine, öffnet '''Beim Verkäufer anfragen''' eine Seite, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet. Ein Angebot kann auch eine Auflage oder einen Teil des Werks betreffen; es ist dann mit dieser Auflage oder diesem Teil beschriftet.
+Wird ein Werk von einer Galerie, einem Kunsthändler oder dem Künstler zum Verkauf angeboten, zeigt die Seite das Angebot unter '''Zum Verkauf''': den Verkäufer (''Erhältlich bei''), das angebotene Exemplar, den Zustand, den Preis oder ''Preis auf Anfrage'', die Lagernummer des Verkäufers und einen kurzen Text. Ein Verkäufer kann je nach Land verschiedene Preise verlangen; bei jedem Preis steht, ob die MwSt. enthalten ist. '''Zur Seite des Verkäufers''' führt zur eigenen Seite des Verkäufers über das Angebot; gibt es keine, öffnet '''Beim Verkäufer anfragen''' eine Seite, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet. Ein Angebot kann auch eine Auflage oder einen Teil des Werks betreffen; es ist dann mit dieser Auflage oder diesem Teil beschriftet.
 
 <!--T:8-->
-Anzeigen für das Werk des Künstlers im Allgemeinen erscheinen unter '''Werke zum Verkauf''', auf der Künstlerseite und auf den Seiten seiner Werke.
+'''Werke zum Verkauf''' im Menü des Künstlers führt alle Werke des Künstlers auf, die angeboten werden, mit den Angeboten unter jedem Werk. Sie können sie nach Objekttyp, Verkäufer und Preis filtern. Preise werden in einer Währung verglichen, so wie die Verkäufer sie angeben; umgerechnet wird nichts. Beim Filtern nach Preis stehen Werke mit ''Preis auf Anfrage'' hinter denen mit Preis. Der Menüpunkt ist grau, solange nichts zum Verkauf steht. Anzeigen für das Werk des Künstlers im Allgemeinen erscheinen unter '''Werke zum Verkauf''', auf der Künstlerseite und auf den Seiten seiner Werke.

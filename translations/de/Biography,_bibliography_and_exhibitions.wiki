@@ -9,7 +9,7 @@ Neben den Werken dokumentiert das Werkverzeichnis eines Künstlers dessen Leben 
 Die Seite '''Biographie''' ist die '''Chronologie''' des Künstlers: datierte Ereignisse aus Leben und Laufbahn, Jahr für Jahr, etwa Stipendien, Aufträge, Zusammenarbeiten, Gründungen, Vorträge und Ehrungen. Jeder Eintrag zeigt seine Art und seinen Ort; '''► + info''' öffnet den vollständigen Eintrag.
 
 <!--T:3-->
-Der geschriebene Biographietext erscheint auf der Hauptseite des Künstlers, nicht hier. Er wird nur in den Sprachen angezeigt, in denen er verfasst wurde.
+Die Texte über den Künstler stehen nicht hier: Die Hauptseite des Künstlers zeigt unter '''Über den Künstler''' den Anfang eines Textes, und ''Weiterlesen'' öffnet die Seite mit den ganzen Texten. Wurde ein Text nicht in Ihrer Sprache verfasst, sehen Sie ihn auf Englisch oder ersatzweise in einer anderen Sprache.
 
 <!--T:4-->
 == Bibliographie ==

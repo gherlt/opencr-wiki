@@ -38,7 +38,7 @@ En el ''Modo de edición'', el icono de más junto al encabezado de una sección
 La página también muestra dónde aparece la entrada en otros registros. Estas listas se modifican en esos registros, no aquí:
 * ''Relaciones con artistas'': las relaciones de los artistas con la entrada, introducidas en la [[Artists/es#Contactos, relaciones y colecciones|página del artista]];
 * ''Publicaciones (como editor)'' y ''Publicaciones (como autor)'': las publicaciones que la entrada publicó o escribió, introducidas en los ''Partícipes'' de la publicación;
-* ''Artistas en la colección'': los artistas cuyas obras posee la entrada como colección (por ahora no puede modificarse en las páginas de edición);
+* ''Artistas en la colección'': los artistas cuyas obras posee la entrada como colección (los mismos enlaces que las ''Obras en colecciones'' de los artistas; en el ''Modo de edición'' puede añadir los artistas que usted edita);
 * ''Obras en propiedad'': las obras que la entrada posee o poseyó, a partir de sus historiales de propiedad;
 * ''Partícipe'': las obras en las que intervino la entrada, por función, a partir de sus ''Partícipes'';
 * ''Mencionado en obras'': las obras cuyas marcas e inscripciones nombran la entrada, por ejemplo en una dedicatoria.

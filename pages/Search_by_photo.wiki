@@ -2,30 +2,31 @@
 {{Draft}}
 <translate>
 <!--T:1-->
-The catalogue raisonné of Enrique Brinkmann at [https://www.enriquebrinkmann.es enriquebrinkmann.es] can find a work from a photo. You upload a photo of a work, the page compares it with the photos of all published works in the catalogue and lists the 15 most similar ones. It is meant for owners who want to know whether their work is already in the catalogue, and under which entry. So far the photo search exists only on that site.
+openCR can find a work from a photo. You upload a photo of a work, the page compares it with the photos of all published works in one artist's catalogue and lists the 15 most similar ones. It is meant for owners who want to know whether their work is already in the catalogue, and under which entry. The photo search exists on [https://open.cr open.cr] and, for the catalogue of Enrique Brinkmann, on [https://www.enriquebrinkmann.es enriquebrinkmann.es].
 
 <!--T:2-->
 == Where to find it ==
-In the menu on the right of the site: '''Search by photo''' (in Spanish ''Buscar por foto'', in German ''Suche per Foto''), or directly at [https://www.enriquebrinkmann.es/reports/image_search.php?lang=eng enriquebrinkmann.es/reports/image_search.php].
+* '''On open.cr''': '''Search by photo''' in the menu of the artist's pages, or the box '''Discover by photo''' on the artist's page. The menu item is grey while the photo search is not available for that catalogue.
+* '''On enriquebrinkmann.es''': '''Search by photo''' in the menu on the right of the site, or directly at [https://www.enriquebrinkmann.es/reports/image_search.php?lang=eng enriquebrinkmann.es/reports/image_search.php].
 
 <!--T:3-->
 == Taking the photo ==
 The search compares whole pictures. It finds a work reliably only when the photo shows the work alone, and all of it:
-* taken '''straight from the front''', not at an angle;
+* taken '''straight from the front''', not at an angle: the edges of the work run parallel to the edges of the photo;
 * '''cut exactly to the edges of the work''': no wall or background around it;
 * '''without frame or passe-partout''';
 * '''complete''': a detail or part of the work is not enough;
 * '''without reflections or glare''', for example from glass.
 
 <!--T:4-->
-Crop and straighten the photo before you upload it, for example with the photo editor on your phone: the page does not crop or correct anything. Sketches on the page show photos that work and photos that do not.
+Crop and straighten the photo and correct its perspective before you upload it, for example with the photo editor on your phone: the page does not crop or correct anything. Sketches on the page show photos that work and photos that do not.
 
 <!--T:5-->
-The photo can be a JPEG, PNG or WebP file of up to 25 MB and 50 megapixels; iPhone photos in HEIC format can be exported as JPEG. Photos taken with the phone turned sideways are turned upright automatically. Your photo is used for the search only and deleted right away; it is not stored. The number of searches per hour is limited.
+The photo can be a JPEG, PNG or WebP file, on open.cr also a TIFF; iPhone photos in HEIC format can be exported as JPEG. On open.cr it may have up to 10 MB, and you can search once every 5 minutes; the page needs cookies. On enriquebrinkmann.es it may have up to 25 MB and 50 megapixels, and the number of searches per hour is limited. Your photo is used for the search only and deleted right away; it is not stored.
 
 <!--T:6-->
 == The results ==
-After a few seconds the page lists up to 15 works in two groups, the most similar first, numbered from 1 to 15 across both groups. Each work is shown with its picture, its '''Reference''' in the catalogue, its title, the type of work and the date. Click a work to open its page.
+After a few seconds the page lists up to 15 works in two groups, the most similar first. Each work is shown with its picture and its main data. Click a work to open its page.
 
 <!--T:7-->
 === Probably your work ===
@@ -40,7 +41,7 @@ The rest of the list: works that look like your photo, not matches. They are ord
 
 <!--T:9-->
 == If your work is not listed ==
-Click '''My work is not in this list'''. The page that opens suggests trying again first with a photo taken straight from the front and cut exactly to the edges of the work: a photo with wall, frame or a part cut off almost never finds the work. If the work still does not appear, it may not be in the catalogue yet, or it may have no published photo. The page then says where to write and what to send: good images of the front and the back of the work, its title, dimensions, support and technique, year of creation and provenance.
+Try again first with a photo taken straight from the front and cut exactly to the edges of the work: a photo with wall, frame or a part cut off almost never finds the work. If the work still does not appear, it may not be in the catalogue yet, or it may have no published photo. On open.cr, you can write to the artist or the catalogue's authors (see [[FAQ]]). On enriquebrinkmann.es, '''My work is not in this list''' says where to write. Send good images of the front and the back of the work, its title, dimensions, support and technique, year of creation and provenance.
 
 <!--T:10-->
 == What a match does not prove ==

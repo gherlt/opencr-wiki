@@ -14,6 +14,8 @@ This page lists the sections of each entity, named as they appear on the record'
 |-
 | Materials & Techniques || What the work is made of: oil, canvas, paper, acrylic, etching and so on
 |-
+| Colours || The colours of the work
+|-
 | Attributes || Marks and inscriptions: signed, dated, numbered, stamped, with their location and the text on the work
 |-
 | Dimensions || The dimensions, one row per measured part (for example image, sheet, frame)
@@ -45,6 +47,8 @@ This page lists the sections of each entity, named as they appear on the record'
 | Related objects || Links to other works: study for, copy of, version of and similar
 |-
 | Notes || Remarks on the work, public or private
+|-
+| Corrections and supplements || Records with what another source corrects or adds
 |}
 The images are shown in the left-hand column of the page. In ''Edit Mode'', ''Upload an image'' adds one and ''Images management'' lists them (see [[Objects#Images|Images]]).
 
@@ -70,8 +74,9 @@ The artist's home page shows the main data. The sections are on the details page
 |-
 | Artist-specific tags || The artist's own keywords for grouping artworks
 |-
-| Artist - additional descriptions || The biographies, one per language and type (life biography or art-historical biography)
+| Works in collections || The museums, institutions and collectors that hold works by the artist
 |}
+The biographies have a page of their own, ''About the artist'', with one text per language and kind (''Life'' or ''Art'').
 
 <!--T:5-->
 == Publications ==
@@ -132,7 +137,7 @@ The artist's home page shows the main data. The sections are on the details page
 |-
 | Description || A text about the entry
 |}
-The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' cannot be changed at present): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'', ''Artists in the collection'', ''Objects in property'' (from ownership histories), ''Agent'' and ''Named on works''.
+The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' can also be filled here): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'', ''Artists in the collection'', ''Objects in property'' (from ownership histories), ''Agent'' and ''Named on works''.
 </translate>
 
 {{Editor guide}}

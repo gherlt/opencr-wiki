@@ -29,7 +29,7 @@ Las obras tienen entre sí el conjunto de enlaces más rico. Cada tipo tiene su 
 |-
 | '''Partes''' || Sección ''Partes del objeto'' || Una obra hecha de varias piezas, como un tríptico o un ensamblaje
 |-
-| '''Suite''' || ''Grupo (suite)'' en los datos principales: ''Cabecera de un grupo'' en la suite; ''Miembro de un grupo'', con la ''Cabecera del grupo'' y la ''Posición'', en cada miembro. El ''Tipo de grupo'' (suite, carpeta, instalación, grupo, libro o serie) se fija en la cabecera y en cada miembro. || Obras catalogadas por separado que forman una serie, como una carpeta de estampas
+| '''Suite''' || ''Grupo (suite)'' en los datos principales: ''Cabecera de un grupo'' en la suite; ''Miembro de un grupo'', con la ''Cabecera del grupo'' y la ''Posición'', en cada miembro. El ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie) se fija solo en la cabecera. || Obras catalogadas por separado que forman una serie, como una carpeta de estampas
 |-
 | '''Ediciones de obra gráfica''' || Sección ''Ediciones'' || Los ejemplares de una estampa: tirada normal, pruebas de artista, pruebas de estado, etc.
 |-
@@ -37,7 +37,7 @@ Las obras tienen entre sí el conjunto de enlaces más rico. Cada tipo tiene su 
 |-
 | '''Relaciones de catálogo''' || ''Obras relacionadas'' || Enlaces histórico-artísticos: estudio, versión, copia, modelo, etc.
 |-
-| '''Registros de corrección y suplementarios''' || Los fija el administrador de la plataforma; se muestran debajo del registro principal || Registros adicionales que corrigen o complementan un registro principal
+| '''Registros de corrección y suplementarios''' || Sección ''Correcciones y suplementos''; se muestran debajo del registro principal || Registros adicionales que corrigen o complementan un registro principal
 |}
 
 <!--T:8-->
@@ -226,7 +226,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Directory/es|Directorio]] || ''Artista - Relaciones con el directorio'' || Galerista, editor, coleccionista, mentor, familia, heredero y otros
 |-
-| Directorio || (ninguna sección; se muestra en la entrada del directorio como ''Artistas en la colección'') || Instituciones que poseen obras del artista
+| Directorio || ''Obras en colecciones'' (el mismo enlace que los ''Artistas en la colección'' de la entrada del directorio) || Instituciones que poseen obras del artista
 |-
 | Directorio || ''Entidad de gestión'' (datos principales) || La entidad que gestiona los derechos del artista
 |-

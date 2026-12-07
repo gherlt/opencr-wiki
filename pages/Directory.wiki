@@ -38,7 +38,7 @@ In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a
 The page also shows where the entry appears in other records. These lists are changed in those records, not here:
 * ''Relations with Artist'': the artists' relations to the entry, entered on the [[Artists#Contacts, relations and collections|artist's page]];
 * ''Publications (as publisher)'' and ''Publications (as author)'': the publications the entry published or wrote, entered in the publication's ''Agents'';
-* ''Artists in the collection'': the artists whose works the entry holds as a collection (it cannot be changed on the editing pages at present);
+* ''Artists in the collection'': the artists whose works the entry holds as a collection (the same links as the artists' ''Works in collections''; in ''Edit Mode'' you can add the artists you edit);
 * ''Objects in property'': the works the entry owns or owned, from their ownership histories;
 * ''Agent'': the works in which the entry was involved, by role, from their ''Agents'';
 * ''Named on works'': the works whose marks and inscriptions name the entry, for example in a dedication.

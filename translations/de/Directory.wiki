@@ -38,7 +38,7 @@ Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Ab
 Die Seite zeigt auch, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden in jenen Datensätzen geändert, nicht hier:
 * ''Beziehungen zum Künstler'': die Beziehungen der Künstler zum Eintrag, erfasst auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]];
 * ''Publikationen (als Verleger)'' und ''Publikationen (als Autor)'': die Publikationen, die der Eintrag verlegt oder geschrieben hat, erfasst unter ''Beteiligte'' der Publikation;
-* ''Künstler in der Sammlung'': die Künstler, deren Werke der Eintrag als Sammlung besitzt (die Liste lässt sich derzeit auf den Bearbeitungsseiten nicht ändern);
+* ''Künstler in der Sammlung'': die Künstler, deren Werke der Eintrag als Sammlung besitzt (dieselben Verknüpfungen wie ''Werke in Sammlungen'' bei den Künstlern; im ''Bearbeitungsmodus'' können Sie die Künstler hinzufügen, die Sie bearbeiten);
 * ''Werke in Besitz'': die Werke, die der Eintrag besitzt oder besaß, aus ihren Provenienzen;
 * ''Beteiligter'': die Werke, an denen der Eintrag beteiligt war, nach Rolle, aus ihren Abschnitten ''Beteiligte'';
 * ''Auf Werken genannt'': die Werke, deren Zeichen und Inschriften den Eintrag nennen, zum Beispiel in einer Widmung.

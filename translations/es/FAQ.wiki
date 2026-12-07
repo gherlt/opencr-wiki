@@ -16,7 +16,7 @@ Preguntas frecuentes
 
 <!--T:4-->
 ; ¿Es openCR una tienda?
-: No. openCR documenta obras; no las vende. Las galerías, los marchantes o el propio artista pueden mostrar obras en venta, que aparecen entonces en la página de la obra, o en la página del artista, con un enlace al vendedor.
+: No. openCR documenta obras; no las vende. Las galerías, los marchantes o el propio artista pueden mostrar obras en venta, que aparecen entonces en la página de la obra, en la página ''Obras en venta'' del artista o en su página principal, con un enlace al vendedor.
 
 <!--T:5-->
 == Uso de los catálogos ==
@@ -30,6 +30,8 @@ Preguntas frecuentes
 <!--T:7-->
 ; ¿Por qué no encuentro una obra determinada?
 : Compruebe los filtros de la página ''Obras'' del artista; las obras sin año conocido solo aparecen con ''con Fecha desconocida''. Los catálogos se construyen con el tiempo, así que puede que la obra aún no esté publicada. Véase [[Browsing a catalogue/es|Explorar un catálogo]].
+; ¿Por qué una obra no muestra ninguna imagen?
+: Puede que la imagen aún no esté publicada. ''No se muestra por derechos de autor'' significa que una entidad de gestión administra los derechos del artista; las imágenes de esos artistas no se muestran en open.cr.
 
 <!--T:8-->
 ; ¿De dónde procede la información y qué fiabilidad tiene?
@@ -46,20 +48,20 @@ Preguntas frecuentes
 <!--T:11-->
 == Aportar información ==
 ; Tengo una obra de un artista que está en openCR. ¿Qué puedo hacer?
-: Utilice '''Contacta al artista''' en una página de una obra del artista, o el formulario de contacto de openCR. Los autores del catálogo deciden si incluyen su obra y cómo, y si se publica su nombre.
+: Utilice '''Contacta al artista''' en una página de una obra del artista, o escriba a info @ open.cr. Los autores del catálogo deciden si incluyen su obra y cómo, y si se publica su nombre.
 
 <!--T:12-->
 ; He encontrado un error.
-: Escriba al artista o a los autores del catálogo mediante '''Contacta al artista''' en la página de la obra, o utilice el formulario de contacto de openCR.
+: Escriba al artista o a los autores del catálogo mediante '''Contacta al artista''' en la página de la obra, o a info @ open.cr.
 
 <!--T:13-->
 == Para artistas y herederos ==
 ; ¿Puedo tener mi catálogo en openCR?
-: Los artistas y los herederos de un artista pueden tenerlo. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, los nuevos editores de catálogos se verifican antes de que puedan introducir datos, y aceptan las condiciones legales. Póngase en contacto a través del formulario de contacto de openCR.
+: Los artistas y los herederos de un artista pueden tenerlo. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, los nuevos editores de catálogos se verifican antes de que puedan introducir datos, y aceptan las condiciones legales. Escriba a info @ open.cr.
 
 <!--T:14-->
 ; Ya tengo una lista de obras en una hoja de cálculo o en una base de datos. ¿Sirve de algo?
-: Sí. Los datos estructurados pueden importarse; describa su caso a través del formulario de contacto.
+: Sí. Los datos estructurados pueden importarse; describa su caso en un correo a info @ open.cr.
 
 <!--T:15-->
 ; ¿Dónde aprendo a crear un catálogo?

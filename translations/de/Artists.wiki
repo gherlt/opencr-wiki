@@ -9,14 +9,14 @@ Diese Seite erklärt, was der Künstler-Datensatz enthält und wie man ihn einri
 
 <!--T:3-->
 == Wer an einem Künstler arbeitet ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Experte'''. Beide Rollen haben derzeit die gleichen Rechte in den Werkverzeichnissen ihrer Künstler. Um Bearbeiter für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den Plattform-Administrator.
+Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Experte'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Um Bearbeiter für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den Plattform-Administrator.
 
 <!--T:4-->
 Neue Künstler legt der Plattform-Administrator an. Dabei wird auch der Name des Ordners für die Bilddateien des Künstlers festgelegt. Er wird im Hintergrund verwaltet und nie umbenannt, damit bestehende Abbildungen weiter funktionieren; die Hauptdaten zeigen ihn als ''Bildordner'', der sich nicht ändern lässt.
 
 <!--T:25-->
 == Die Seiten des Künstlers ==
-Ein Künstler hat zwei Seiten. Die Startseite zeigt die Hauptdaten: die Namen, die Lebensdaten und die Adresse. ''Noch mehr Details des Künstlers'' führt zur Detailseite mit den übrigen Abschnitten. Die Startseite hat keine eigene Schaltfläche ''Bearbeitungsmodus'': Sie öffnet sich im ''Bearbeitungsmodus'' über den Namen des Künstlers auf einer Seite, die bereits im ''Bearbeitungsmodus'' ist, zum Beispiel auf der Seite eines Werks. Im ''Bearbeitungsmodus'' haben die meisten Abschnitte neben ihrer Überschrift ein Plus-Symbol, das in einem Pop-up einen Eintrag hinzufügt, einen Stift vor jedem Eintrag und einen Papierkorb dahinter. Tags und Vorlagen werden auf eigenen Seiten bearbeitet (siehe unten).
+Ein Künstler hat drei Seiten. Die Startseite zeigt die Hauptdaten: die Namen, die Lebensdaten und die Adresse. ''Noch mehr Details des Künstlers'' führt zur Detailseite mit den übrigen Abschnitten. ''Über den Künstler'' enthält die Texte über den Künstler. Jede Seite hat eine eigene Schaltfläche ''Bearbeitungsmodus''. Im ''Bearbeitungsmodus'' haben die meisten Abschnitte neben ihrer Überschrift ein Plus-Symbol, das in einem Pop-up einen Eintrag hinzufügt, einen Stift vor jedem Eintrag und einen Papierkorb dahinter. Tags und Vorlagen werden auf eigenen Seiten bearbeitet (siehe unten).
 
 <!--T:5-->
 == Die Hauptdaten ==
@@ -29,7 +29,7 @@ Die Hauptdaten eines Künstlers werden in einem Pop-up bearbeitet: Auf der Start
 <!--T:6-->
 === Geburt und Tod ===
 * Geburt und Tod haben jeweils Tag, Monat, Jahr und einen Zusatz sowie Stadt und Land. Erfassen Sie, was bekannt ist, und versehen Sie unsichere Datierungen mit einem Zusatz (geschätzt, vor, nach usw.), statt sie leer zu lassen.
-* Ein Monat braucht ein Jahr, ein Tag braucht einen Monat, und ein Zusatz braucht ein Jahr. Das Sterbedatum darf nicht vor dem Geburtsdatum liegen.
+* Ein Monat braucht ein Jahr, und ein Tag braucht einen Monat. Ein Zusatz kann ohne Jahr stehen. Das Sterbedatum darf nicht vor dem Geburtsdatum liegen.
 
 <!--T:8-->
 === Adresse ===
@@ -51,13 +51,13 @@ Nur der Plattform-Administrator kann diese Einstellungen ändern; andere Bearbei
 
 <!--T:9-->
 == Biographien ==
-Die Biographien erscheinen auf der Detailseite des Künstlers unter ''Künstler - Zusätzliche Beschreibungen'', ein Text je Sprache und Art. Jede ist mit ihrer ''Art der Beschreibung'' gekennzeichnet:
+Die Texte über den Künstler stehen auf der Seite '''Über den Künstler''', je einer pro Sprache und Art:
 * '''Leben''': der Lebenslauf (Vita);
 * '''Kunst''': die kunsthistorische Biographie.
-Derzeit lassen sie sich auf den Bearbeitungsseiten weder hinzufügen noch ändern; wenden Sie sich an den Plattform-Administrator.
+Die Startseite zeigt im Feld ''Über den Künstler'' den Anfang des Textes ''Leben'' oder, wenn es keinen gibt, des Textes ''Kunst''; ''Weiterlesen'' öffnet die Seite. Dort fügt im ''Bearbeitungsmodus'' das Plus-Symbol neben ''Leben'' oder ''Kunst'' einen Text in einer Sprache hinzu, die noch keinen hat, der Stift ändert einen Text, und der Papierkorb löscht ihn.
 
 <!--T:10-->
-Für jede Sprache, in der das Werkverzeichnis veröffentlicht wird, ist eine Biographie nötig. Eine fehlende Biographie wird '''nicht''' durch eine andere Sprache ersetzt: Besucher, die das Werkverzeichnis in einer Sprache ohne Biographie lesen, sehen gar keine Biographie. Einfache Formatierungen sind möglich, halten Sie den Text aber schlicht.
+Schreiben Sie eine Biographie für jede Sprache, in der das Werkverzeichnis veröffentlicht wird. Fehlt eine, sehen Besucher den englischen Text oder ersatzweise den Text in einer anderen Sprache, mit dem Namen dieser Sprache. Die Texte sind unformatiert; Zeilenumbrüche bleiben erhalten.
 
 <!--T:11-->
 == Alternative Namen ==
@@ -74,7 +74,7 @@ Jeder alternative Name hat einen eigenen Haken ''Öffentlich'', der bei einem ne
 == Kontakte, Beziehungen und Sammlungen ==
 * '''Kontaktinformation''': Telefonnummern, E-Mail-Adressen, Websites, soziale Medien und andere. Jeder Kontakt hat einen eigenen Haken ''Öffentlich'', der bei einem neuen Kontakt nicht gesetzt ist; meist wird nur die Website oder eine berufliche Adresse veröffentlicht. E-Mail- und Webadressen werden geprüft, und derselbe Kontakt kann nicht zweimal erfasst werden.
 * '''Künstler - Beziehungen Adressbuch''': die Personen und Institutionen im Umfeld des Künstlers, etwa Galerist, Verleger, Sammler, Freund, Mentor, Schüler, Mäzen, Repräsentant, Familie und Erbe. Jede Beziehung verweist auf einen [[Directory/de|Adressbucheintrag]] und kann auch eines der Ereignisse des Künstlers nennen. Sie hat einen eigenen Haken ''Öffentlich'', der bei einer neuen Beziehung gesetzt ist; die öffentliche Seite zeigt die Beziehung nur, solange auch der Adressbucheintrag öffentlich ist. Derselbe Eintrag mit derselben Beziehung kann nicht zweimal erfasst werden.
-* '''Sammlungen''': Die Institutionen, die Werke des Künstlers besitzen, erscheinen bei ihren Adressbucheinträgen unter ''Künstler in der Sammlung''. Sie lassen sich derzeit auf den Bearbeitungsseiten nicht ändern.
+* '''Werke in Sammlungen''': die Museen, Institutionen und Sammler, die Werke des Künstlers besitzen. Jeder ist ein Adressbucheintrag, der dieselbe Verknüpfung von der anderen Seite zeigt, unter ''Künstler in der Sammlung''; hinzufügen lässt sie sich auf beiden Seiten. Jede hat einen eigenen Haken ''Öffentlich''; Besucher sehen sie nur, solange auch der Adressbucheintrag öffentlich ist und seine Sammlung nicht privat hält.
 
 <!--T:14-->
 Um eine Person oder Institution mit dem Künstler zu verbinden, verwenden Sie ''Künstler - Beziehungen Adressbuch''. Einen Adressbucheintrag mit dem Werkverzeichnis des Künstlers zu verknüpfen, ist etwas anderes: Dadurch können die Bearbeiter des Künstlers den Eintrag bearbeiten und ihn auch dann sehen und verwenden, wenn er nicht öffentlich ist (siehe [[Directory/de#Gemeinsam für mehrere Werkverzeichnisse|Adressbuch]]). Über eine Beziehung sagt das nichts aus.
@@ -105,7 +105,7 @@ Die eigenen Schlagwörter des Künstlers, um Werke zu gruppieren, im Abschnitt '
 * ''Ort''.
 
 <!--T:19-->
-Ein Tag kann einen Gültigkeitszeitraum haben (''Jahr von'', ''Jahr bis''), was für Perioden und Epochen nützlich ist. Der unter ''Tag'' eingegebene Name ist der interne Name; die Bezeichnung, die Besucher sehen, wird je Sprache als Übersetzung erfasst. Tags gehören zu einem Künstler; nur allgemeine Tags, die der Plattform-Administrator einrichtet, werden in jedem Werkverzeichnis angeboten. Ein Tag lässt sich nur löschen, solange kein Werk und kein noch ausstehender Upload ihn verwendet. Tags werden den Werken im Abschnitt ''Tags (Inhaltsmarkierungen)'' des Werks zugeordnet.
+Ein Tag kann einen Gültigkeitszeitraum haben (''Jahr von'', ''Jahr bis'', jeweils mit einem Zusatz), was für Perioden und Epochen nützlich ist. Der unter ''Tag'' eingegebene Name ist der interne Name; die Bezeichnung, die Besucher sehen, wird je Sprache als Übersetzung erfasst. Tags gehören zu einem Künstler; nur allgemeine Tags, die der Plattform-Administrator einrichtet, werden in jedem Werkverzeichnis angeboten. Ein Tag lässt sich nur löschen, solange kein Werk und kein noch ausstehender Upload ihn verwendet. Tags werden den Werken im Abschnitt ''Tags (Inhaltsmarkierungen)'' des Werks zugeordnet.
 
 <!--T:20-->
 === Vorlagen ===
@@ -124,7 +124,7 @@ Bitten Sie dann den Plattform-Administrator, ''Öffentlich (auf open.cr sichtbar
 * '''Alias oder alternative Namen.''' Der ''Alias'' in den Hauptdaten ist der Kurzname im Werkverzeichnis. Pseudonyme und andere Namen gehören zu den alternativen Namen, auch wenn ihr Abschnitt ''Alias des Künstlers'' heißt.
 * '''Adresse mit dem Künstler veröffentlicht.''' ''Öffentlich (auf open.cr sichtbar)'' und ''Adresse öffentlich'' sind getrennte Schalter; prüfen Sie beide.
 * '''Beziehungen oder Verknüpfungen mit dem Werkverzeichnis.''' Eine Beziehung (Galerist, Verleger usw.) wird in ''Künstler - Beziehungen Adressbuch'' erfasst. Einen Adressbucheintrag mit dem Werkverzeichnis zu verknüpfen, erlaubt den Bearbeitern des Künstlers nur, ihn zu bearbeiten und zu verwenden.
-* '''Biographien in nur einer Sprache.''' Ohne Übersetzung verschwindet die Biographie für Besucher in anderen Sprachen.
+* '''Biographien in nur einer Sprache.''' Ohne Übersetzung bekommen Besucher, die das Werkverzeichnis in einer anderen Sprache lesen, einen fremdsprachigen Text.
 * '''Einen Künstler löschen.''' Nur der Plattform-Administrator kann einen Künstler löschen, und nur, solange keine Werke oder anderen Datensätze auf ihn verweisen. Um ein Werkverzeichnis von open.cr zu nehmen, bitten Sie stattdessen den Plattform-Administrator, den Haken bei ''Öffentlich (auf open.cr sichtbar)'' zu entfernen.
 
 <!--T:24-->

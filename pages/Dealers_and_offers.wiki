@@ -10,60 +10,68 @@ This area is separate from the catalogue itself: offers never change the catalog
 <!--T:3-->
 == Dealers ==
 A dealer is a seller with their own openCR login, linked to one [[Directory|directory]] entry, which is how the dealer appears to visitors. Dealers are set up and managed by the '''platform administrator''':
+* the role of the dealer's account, ''Advertiser'' or ''Advertiser unlimited'';
 * the '''Login user''' and the '''Directory record''' of the dealer (one login and one directory entry per dealer);
 * whether the dealer is '''Active''', and optionally the period of the agreement (''Active from'', ''Active to'');
 * optionally a '''Monthly budget''' and its currency;
-* the artists the dealer is '''Cleared to advertise'''.
+* the '''Cleared artists''', whose works the dealer may offer.
 
 <!--T:4-->
-A dealer can only create offers for works by artists they are cleared for. The clearance alone does not create any offer.
+An ''Advertiser'' can offer public works by the public artists on that list only. An ''Advertiser unlimited'' can offer public works by any public artist; each offer adds its artist to the list. Being on the list does not create any offer. Taking an artist off the list deletes the dealer's offers for that artist, after a warning. Dealers see the catalogues as visitors do and cannot change them.
 
 <!--T:5-->
 == Offers ==
-Offers are created and edited on the '''Works for sale''' page, reached from the dashboard. Who sees which offers there:
-* a '''dealer''' sees and manages their own offers;
-* an '''artist administrator''' or '''artist expert''' sees and manages the offers in which their artists sell their own work;
-* the '''platform administrator''' sees and manages all offers.
+Offers are made on the editors' site, artist.open.cr.
+* '''One work:''' on the work's page, the plus icon next to '''My offerings''' (''Add to my offerings'') creates an offer and opens it in a pop-up. The offers of the work, its editions and its parts are listed there, each with a pencil to change it, an icon to copy it and a bin to delete it. ''Copy this offering'' is meant for a second copy of the same work: prices and texts are copied, the copy number and the stock number are not.
+* '''Several works:''' put them in the [[Your account#Cart|cart]], tick them there and click ''Add to my offerings''. Each becomes one offer and leaves the cart.
+* '''An artist's work in general:''' ''My works for sale'' on the dashboard opens the page '''My offerings''' (in English only), which lists all your offers. ''New general advert (whole artist)'' there makes an advert for the artist.
+A new offer is '''not public''': visitors see it only once you tick ''Public: visitors see this offer''. Who can make and manage which offers:
+* a '''dealer''': their own;
+* an '''artist administrator''': those in which their artists sell their own work. An '''artist expert''' cannot sell;
+* the '''platform administrator''': all of them.
 
 <!--T:6-->
-An offer records:
+The pop-up of an offer has these fields:
 {| class="wikitable"
 ! Field !! Meaning
 |-
-| ''Selling dealer'' || The dealer who sells. Leave it empty when the artist sells their own work.
+| ''Seller'' || The dealer, or the artist selling their own work. It can be chosen only by those who may sell in more than one name.
 |-
-| ''Artist'' || The artist whose work is offered. Always required, also for dealers' offers.
+| ''What is offered'' || The work itself, one of its editions or one of its parts.
 |-
-| ''Work type'' and ''Work ID'' || The work offered: the artwork itself (''Object''), one of its print or sculpture editions (''Object print edition'', ''SculptureEdition'') or one of its parts (''ObjectPart''), with its ID. It must be a work of the offer's artist. Leave both empty for a general advert for the artist's work.
+| ''Copy'' || Which copy is offered, for example 12/50. A seller with several copies makes one offer for each.
 |-
-| ''Reference / order no.'' || The seller's own item or order number.
+| ''Stock number'' || The seller's own number for the item. Visitors see it.
 |-
-| ''Price'' and ''Currency'' || The asking price.
+| ''Condition'' and ''Condition note'' || One of eight grades, from ''pristine'' to ''very poor'' (the pop-up explains the grade you choose), and the seller's own words about the condition.
 |-
-| ''Price on request'' || Shows "price on request" instead of the price.
+| ''Prices'' || One line per country and currency. A price can hold for one country, for the European Union or for all other countries, and is marked as net, incl. VAT, or incl. VAT under the margin scheme.
 |-
-| ''Object condition'' || The condition of the offered work.
+| ''Price on request'' || Shows ''Price on request'' instead of the prices.
 |-
-| ''Runs from'' and ''Runs to'' || The period in which the offer is shown. Leave them empty for no limit.
+| ''Shown from'' and ''Shown until'' || The period in which the offer is shown. Leave them empty for no limit.
 |-
-| ''Default text'' and ''Default URL'' || The text of the advert and the link to the seller's own page about it. The URL must start with ''http://'' or ''https://''.
+| ''Text'' and ''Link to your page of this offer'' || The text of the offer and the link to the seller's own page about it, for all languages.
 |-
-| Texts per language || Optional text and link in further languages. Where none exists for the visitor's language, the default text and link are shown.
+| ''Other languages'' || A text, link and condition note of its own for a language. Where there is none, the ones for all languages are shown.
+|-
+| ''Public: visitors see this offer'' || Publishes the offer. A public offer of a work needs a price or ''Price on request''.
 |}
 
 <!--T:7-->
 == What visitors see ==
-On the page of an artwork, offers appear under '''Available for sale''' while the offer's run period includes today: first the offers for the artwork itself, then those for its editions and parts, each labelled with the edition or part. A dealer's offers are shown only while the dealer is ''Active'' and today lies within the dealer's own period (''Active from'', ''Active to''). Each offer shows the seller (''Available from'': the dealer's directory entry, or the artist), the condition, the price or ''Price on request'', and the text. Its link, '''See the seller's page''', leads to the offer's URL; an offer without a URL shows '''Ask the seller''' instead, which opens a page that names the work and lists the seller's published contact details.
+On the page of an artwork, public offers appear under '''Available for sale''' while the period of the offer includes today: first the offers for the artwork itself, then those for its editions, with the details of the edition, and its parts. A dealer's offers are shown only while the dealer is ''Active'' and today lies within the dealer's own period (''Active from'', ''Active to''). Each offer shows the seller (''Available from'': the dealer's directory entry, or the artist), the copy, the condition, the prices or ''Price on request'', the stock number and the text. Its link, '''See the seller's page''', leads to the seller's page about the offer; an offer without a link shows '''Ask the seller''' instead, which opens a page that names the work and lists the seller's published contact details.
 
 <!--T:8-->
-General adverts appear under '''Works by this artist for sale''' on the artist's page and on the pages of the artist's works.
+'''Works for sale''' in the artist's menu brings together all the artist's public works that are on offer, with filters for the type of work, the seller and the price (see [[Reading an artwork page#Works for sale|Works for sale]]). General adverts appear under '''Works by this artist for sale''' on the artist's page and on the pages of the artist's works.
 
 <!--T:9-->
 == Common pitfalls ==
-* '''Clearance first.''' A dealer's offer for an artist they are not cleared for cannot be saved. Ask the platform administrator to add the clearance.
-* '''Artist missing.''' Every offer needs its artist, even when a dealer sells.
-* '''Work of another artist.''' The work offered must belong to the offer's artist; otherwise the offer cannot be saved.
-* '''Ending an offer.''' To stop showing an offer, set ''Runs to'' to the last day it should appear. To stop all offers of a dealer, the platform administrator unticks ''Active''.
+* '''The offer does not appear.''' Check that ''Public: visitors see this offer'' is ticked, that today lies within its period and, for a dealer's offer, that the dealer is ''Active''.
+* '''The artist cannot be offered.''' A dealer with an ''Advertiser'' account needs the artist on the list. Ask the platform administrator to add the artist.
+* '''Ending an offer.''' To stop showing an offer, untick ''Public'' or set ''Shown until'' to the last day it should appear. To stop all offers of a dealer, the platform administrator unticks ''Active''.
+* '''Deleting is final.''' A deleted offer is gone, with its prices and texts; a deleted dealer takes all its offers along.
+* '''Works on offer cannot be deleted.''' A work, edition or part with an offer can be deleted only after the offer.
 
 <!--T:10-->
 == See also ==

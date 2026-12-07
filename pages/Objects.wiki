@@ -13,11 +13,11 @@ There are several ways in, all leading to the same kind of record:
 * '''Easy object creation''' in the ''PRO menu'': the quick way to add a single work with its image.
 * '''Easy object creation – step by step''' in the ''PRO menu'': the same, in a form that leads through the work's data one step at a time.
 * '''Mass New Objects Upload''' under ''Mass Upload'': creates one object per uploaded image, for a whole folder at once. A screen of default values applies to the whole batch, among them the object type, the year of creation, the title, the suite, a template, tags, the measurements, the photographer and the image settings, attributes, up to two agents, and a source that is cited on every uploaded image; everything else is added afterwards, work by work.
-* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form.
+* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form. All editors of the artist see the open batches and can work on them together.
 * '''Duplicate record''', at the top of an artwork's page in ''Edit Mode'', opens a page in a new tab where you tick which sections to copy into a new work. The copy's title and reference start with "copy of".
 
 <!--T:4-->
-Easy object creation and the step-by-step form start a new object with ''Public'' unticked, so it stays a draft until you publish it; opened from ''Mass upload with duplicate check'', Easy object creation takes the batch's ''Image Public'' instead. In a mass upload, ''Object Public'' among the default values is ticked unless you untick it; a duplicated record keeps the ''Public'' of the original.
+A new object starts '''public''': ''Public'' is ticked in Easy object creation and in the step-by-step form, and ''Object Public'' among the values of both mass uploads. Untick it to keep the work a draft until you publish it. A duplicated record keeps the ''Public'' of the original.
 
 <!--T:5-->
 == The main data ==
@@ -33,7 +33,7 @@ The main data of the work are edited in a pop-up: in ''Edit Mode'', the pencil b
 <!--T:7-->
 === Classification ===
 * '''Type of work''' says what kind of work it is: painting, print, sculpture, drawing, photography, installation and so on. It is required, and it decides which type-specific fields and sections apply (see below).
-* '''Correction and supplementary records''' correct or supplement an existing artwork. They are shown below the work they belong to, each with its own pencil for its main data, and never appear as artworks of their own. Their record type and the work they belong to cannot be set in the pop-up; ask the platform administrator.
+* '''Correction and supplementary records''' correct or supplement an existing artwork. They are shown below the work they belong to, each with its own pencil for its main data, and never appear as artworks of their own. In ''Edit Mode'', the plus icon next to ''Corrections and supplements'' creates one: choose the kind, the source that justifies it and, if you like, a comment, and tick the sections to copy from the work. Then change what the source says differently.
 * '''Status web''' and '''Status print''' under ''Editorial status'' record how far the work has got for the website and for the printed catalogue. They are notes for the team: they publish or hide nothing. The two selection lists at the top of the page change them as well.
 * Where the information comes from is recorded with '''sources''', for the artwork as a whole, for single fields and for each measurement. See [[Sources and citations]].
 
@@ -41,7 +41,7 @@ The main data of the work are edited in a pop-up: in ''Edit Mode'', the pencil b
 === Date and place of creation ===
 * Enter what is known: '''Year''', and where known '''Month''' and '''Day'''. A month needs a year, and a day needs a month.
 * For a period of several years, '''From year''' holds the first year and ''Year'' the last.
-* Qualify uncertain dates with the '''Qualifier''' (approximate, before, after, earliest, at latest and so on) instead of leaving them empty.
+* Qualify uncertain dates with the '''Qualifier''' (approximate, before, after, earliest, at latest and so on) instead of leaving them empty. A qualifier can also stand without a year, for example ''unknown''.
 * '''Place''' and '''Country''' record where the work was made.
 
 <!--T:9-->
@@ -58,19 +58,20 @@ Notes are not entered in the main data. On the artwork's page in edit mode, the 
 
 <!--T:25-->
 == Sections of the artwork's page ==
-In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a new entry, the pencil before an entry opens it, and the bin after it deletes it. The page reloads after saving. The exceptions are the tags (coloured buttons, see [[#Tags|below]]), the individual copies (a page of their own) and the images (''Images management'').
+In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a new entry, the pencil before an entry opens it, and the bin after it deletes it. In a pop-up, Ctrl+Enter saves. The page reloads after saving. Deleting an entry also deletes its notes and sources; the question before deleting names them. Next to its ID, the work shows its editors when the record was created and last changed, and by whom. The exceptions are the tags (coloured buttons, see [[#Tags|below]]), the individual copies (a page of their own) and the images (''Images management'').
 
 <!--T:11-->
 == Describing the work ==
 * '''Materials & Techniques''': what the work is made of, such as oil on canvas, or etching on paper. The list of materials is long; type to search it. Each entry has a position that sets the order, and can have a quantity with its unit, a brand, the paper with its model and weight, and the country of origin. ''Apply template'' (for the work as a whole only) adds the lines of a template for this type of work, a general one or one of the artist's own, after the existing lines (see [[Artists#Templates|Templates]]).
+* '''Colours''': the colours of the work, of a part or of an edition, or of a single entry of ''Materials & Techniques''. They are picked from the colours of the Getty Art & Architecture Thesaurus (AAT); each can have a note, such as a Pantone number.
 * '''Dimensions''': one row per measured part, for example image, sheet and frame. A row has up to three values (typically height × width × depth), each with its qualifier, and one unit for the whole row: centimetres unless you choose another.
 * '''Attributes''': every mark on the work: signed, dated, numbered, stamped, monogrammed, watermarked and many more. Each entry can have its location on the work, the text on the work as it is written, and a [[Directory|directory]] entry, for example the person named in a dedication; that entry is never the artist. An identical entry (same attribute, text, location and directory entry) is refused.
 
 <!--T:12-->
 == Multi-part works, suites and editions ==
 Several structures describe works that consist of, or belong to, more than one piece. The page [[Relations]] explains them in detail; in short:
-* '''Parts of the object''': one work made of several pieces, such as a triptych. Each part has a name and its own sections for materials and techniques, attributes, dimensions and agents. Create the parts '''first''', then add those entries under the part they belong to.
-* '''Suites''': separately catalogued works that form a series, such as a portfolio of prints. In the main data, ''Group (suite)'' makes the suite's own record the ''Head of a group''; each member is a ''Member of a group'', with the ''Head of the group'' and its ''Position'' in the series.
+* '''Parts of the object''': one work made of several pieces, such as a triptych. Each part has a name, entered in English (a list offers standard names with their translations), and its own sections for materials and techniques, attributes, dimensions and agents. Create the parts '''first''', then add those entries under the part they belong to.
+* '''Suites''': separately catalogued works that form a series, such as a portfolio of prints. In the main data, ''Group (suite)'' makes the suite's own record the ''Head of a group'', with its ''Kind of group'' (suite, portfolio, installation, group of works, book or series), which the pages show; each member is a ''Member of a group'', with the ''Head of the group'' and its ''Position'' in the series.
 * '''Editions''' (prints): one entry per edition: the regular edition, artist's proofs, trial proofs, the ''bon à tirer'' and so on, each with its kind, its number of impressions and its numbering. Each edition has its own sections for materials and techniques, attributes, dimensions, agents, dates and notes.
 * '''Copies''': the casts or copies of a sculpture or multiple, with the same sections as an edition.
 * '''Individual copies''': single physical copies, such as one cast or one impression, with their identification, inscription and holder. They are entered on a page of their own.
@@ -112,12 +113,19 @@ Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', o
 * '''Set as main image for web''' (public images only) makes it the work's only main image, the thumbnail in lists and galleries, and moves it to the front. Each work should have '''exactly one'''. The list ''Objects with several or no main image'' in ''Data maintenance'' finds works whose images include no main image, or several.
 * '''Use for web''' and '''Use for CR''' mark the images meant for the website and for the printed catalogue raisonné. Thumbnails in search results come only from images with ''Use for web'' ticked; the artwork's own page shows all its public images.
 * Choose the photographer in '''Photographer (directory)''' and tick ''Name the photographer under the image'' to show the credit. Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
+* '''Relationship to the work''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it empty for an ordinary picture.
 * Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own, on its page.
 * Never rename an image file by hand, and remove images only through the image tools. Otherwise the catalogue and the stored files drift apart.
 
+<!--T:26-->
+== Finding and merging duplicates ==
+When you choose a photo in Easy object creation or in the step-by-step form, openCR compares it with the artist's catalogue images and shows possible duplicates before anything is saved. To check a whole catalogue, use '''Check for duplicate images''' in ''Data maintenance'', under ''Images''. It finds the same file, or pictures of the same work, under two records. For each pair of works:
+* '''Not a duplicate''' when they are two different works that look alike, or '''Two works, same image''' when the same file rightly belongs to both. The pair does not come back among the duplicates, and you can link the two works at the same time.
+* '''Merge records''' when one work was entered twice. A new page shows the two records, A and B, side by side, with the differences in yellow. Choose which main data to keep and, section by section, ''Use A'', ''Use B'' or ''Combine''; ''Proceed'' then merges them after a last question. Links from other records pass to the work that stays. The other record is deleted, and this cannot be undone.
+
 <!--T:20-->
 == Tags ==
-'''Tags''' assign keywords (epochs, styles, periods, topics, places) to the work: the artist's own tags and the general ones. In ''Edit Mode'', the plus icon opens a pop-up with the tags the work does not have yet. The tags the work has are shown as green buttons and the artist's other tags as red ones; a click on a button removes or adds that tag. The artist's own tags are defined once per artist, in the [[Artists|artist's]] ''Artist-specific tags''.
+'''Tags''' assign keywords (epochs, styles, periods, topics, places) to the work: the artist's own tags and the general ones. In ''Edit Mode'', the plus icon opens a pop-up with the tags the work does not have yet. The tags the work has are shown as green buttons and the artist's other tags, and the general tags already used on the artist's works, as red ones; a click on a button removes or adds that tag. The artist's own tags are defined once per artist, in the [[Artists|artist's]] ''Artist-specific tags''.
 
 <!--T:21-->
 == Before publishing ==

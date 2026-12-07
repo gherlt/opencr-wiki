@@ -13,11 +13,11 @@ Hay varias vías, y todas llevan al mismo tipo de registro:
 * '''Creación rápida de objeto''' en el ''Menú PRO'': la vía rápida para añadir una sola obra con su imagen.
 * '''Creación rápida de objeto – paso a paso''' en el ''Menú PRO'': lo mismo, en un formulario que recorre los datos de la obra paso a paso.
 * '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la suite, una plantilla, los marcadores de contenido, las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos partícipes y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
-* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso.
+* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
 * '''Duplicar registro''', en la parte superior de la página de una obra en el ''Modo de edición'', abre en una pestaña nueva una página en la que usted marca qué secciones se copian en una obra nueva. El título y la referencia de la copia empiezan por «copy of».
 
 <!--T:4-->
-La Creación rápida de objeto y el formulario paso a paso empiezan una obra nueva con ''Público'' sin marcar, así que sigue siendo un borrador hasta que la publique; abierta desde ''Carga masiva con comprobación de duplicados'', la Creación rápida de objeto toma en su lugar la ''Imagen Pública'' del lote. En una carga masiva, ''Objeto Público'' está marcado entre los valores por defecto salvo que usted lo desmarque; un registro duplicado conserva el ''Público'' del original.
+Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un borrador hasta que la publique. Un registro duplicado conserva el ''Público'' del original.
 
 <!--T:5-->
 == Los datos principales ==
@@ -33,7 +33,7 @@ Los datos principales de la obra se editan en una ventana emergente: en el ''Mod
 <!--T:7-->
 === Clasificación ===
 * '''Tipo de obra''' indica qué clase de obra es: cuadro, obra gráfica, escultura, dibujo, fotografía, instalación, etc. Es obligatorio y determina qué campos y secciones específicos se aplican (véase más abajo).
-* Los '''registros de corrección y suplementarios''' corrigen o complementan una obra existente. Se muestran debajo de la obra a la que pertenecen, cada uno con su propio lápiz para sus datos principales, y nunca aparecen como obras propias. Su tipo de registro y la obra a la que pertenecen no pueden fijarse en la ventana emergente; pídaselo al administrador de la plataforma.
+* Los '''registros de corrección y suplementarios''' corrigen o complementan una obra existente. Se muestran debajo de la obra a la que pertenecen, cada uno con su propio lápiz para sus datos principales, y nunca aparecen como obras propias. En el ''Modo de edición'', el icono de más junto a ''Correcciones y suplementos'' crea uno: elija el tipo, la fuente que lo justifica y, si lo desea, un comentario, y marque las secciones que se copian de la obra. Después cambie lo que la fuente dice de otro modo.
 * '''Estado web''' y '''Estado impresión''', bajo ''Estado editorial'', registran lo avanzada que está la obra para el sitio web y para el catálogo impreso. Son notas para el equipo: no publican ni ocultan nada. Las dos listas de selección de la parte superior de la página también los cambian.
 * De dónde procede la información se registra con '''fuentes''', para la obra en su conjunto, para campos concretos y para cada medida. Véase [[Sources and citations/es|Fuentes y citas]].
 
@@ -41,7 +41,7 @@ Los datos principales de la obra se editan en una ventana emergente: en el ''Mod
 === Fecha y lugar de creación ===
 * Introduzca lo que se sabe: '''Año''' y, si se conocen, '''Mes''' y '''Día'''. Un mes necesita un año, y un día necesita un mes.
 * Para un periodo de varios años, '''Desde el año''' contiene el primer año y ''Año'' el último.
-* Califique las fechas inciertas con el '''Calificador''' (aproximado, antes de, después de, como muy pronto, como muy tarde, etc.) en lugar de dejarlas vacías.
+* Califique las fechas inciertas con el '''Calificador''' (aproximado, antes de, después de, como muy pronto, como muy tarde, etc.) en lugar de dejarlas vacías. Un calificador también puede ir sin año, por ejemplo cuando la fecha se desconoce.
 * '''Lugar''' y '''País''' registran dónde se hizo la obra.
 
 <!--T:9-->
@@ -58,19 +58,20 @@ Las notas no se introducen en los datos principales. En la página de la obra, e
 
 <!--T:25-->
 == Secciones de la página de la obra ==
-En el ''Modo de edición'', el icono de más junto al encabezado de una sección abre una ventana emergente para una entrada nueva, el lápiz delante de una entrada la abre y la papelera detrás de ella la borra. La página se recarga después de guardar. Las excepciones son los marcadores de contenido (botones de colores, véase [[#Marcadores de contenido|más abajo]]), los ejemplares individuales (una página propia) y las imágenes (''Gestión imágenes'').
+En el ''Modo de edición'', el icono de más junto al encabezado de una sección abre una ventana emergente para una entrada nueva, el lápiz delante de una entrada la abre y la papelera detrás de ella la borra. En una ventana emergente, Ctrl+Intro guarda. La página se recarga después de guardar. Al borrar una entrada se borran también sus observaciones y fuentes; la pregunta previa las nombra. Junto a su ID, la obra muestra a sus editores cuándo y por quién se creó y se modificó por última vez el registro. Las excepciones son los marcadores de contenido (botones de colores, véase [[#Marcadores de contenido|más abajo]]), los ejemplares individuales (una página propia) y las imágenes (''Gestión imágenes'').
 
 <!--T:11-->
 == Describir la obra ==
 * '''Materiales & Técnicas''': de qué está hecha la obra, como óleo sobre lienzo o aguafuerte sobre papel. La lista de materiales es larga; escriba para buscar en ella. Cada entrada tiene una posición que fija el orden, y puede tener una cantidad con su unidad, una marca comercial, el papel con su modelo y su gramaje, y el país de origen. ''Aplicar plantilla'' (solo para la obra en su conjunto) añade, detrás de las líneas existentes, las líneas de una plantilla para este tipo de obra, una general o una propia del artista (véase [[Artists/es#Plantillas|Plantillas]]).
+* '''Colores''': los colores de la obra, de una parte o de una edición, o de una sola entrada de ''Materiales & Técnicas''. Se eligen entre los colores del Art & Architecture Thesaurus (AAT) de Getty; cada uno puede llevar una nota, como un número Pantone.
 * '''Dimensiones''': una fila por cada parte medida, por ejemplo imagen, hoja y marco. Una fila tiene hasta tres valores (normalmente altura × anchura × profundidad), cada uno con su calificador, y una unidad para toda la fila: centímetros, salvo que elija otra.
 * '''Atributos''': cada marca de la obra: firmado, fechado, numerado, sellado, monogramado, con filigrana y muchas más. Cada entrada puede tener su ubicación en la obra, el texto que figura en la obra tal como está escrito y una entrada del [[Directory/es|directorio]], por ejemplo la persona nombrada en una dedicatoria; esa entrada nunca es el artista. Una entrada idéntica (mismo atributo, texto, ubicación y entrada del directorio) se rechaza.
 
 <!--T:12-->
 == Obras de varias partes, suites y ediciones ==
 Varias estructuras describen obras que constan de más de una pieza o que pertenecen a un conjunto. La página [[Relations/es|Relaciones]] las explica en detalle; en resumen:
-* '''Partes del objeto''': una obra hecha de varias piezas, como un tríptico. Cada parte tiene un nombre y sus propias secciones de materiales y técnicas, atributos, dimensiones y partícipes. Cree las partes '''primero''' y añada después esas entradas bajo la parte a la que pertenecen.
-* '''Suites''': obras catalogadas por separado que forman una serie, como una carpeta de estampas. En los datos principales, ''Grupo (suite)'' convierte el registro propio de la suite en la ''Cabecera de un grupo''; cada obra que forma parte de ella es un ''Miembro de un grupo'', con la ''Cabecera del grupo'' y su ''Posición'' en la serie.
+* '''Partes del objeto''': una obra hecha de varias piezas, como un tríptico. Cada parte tiene un nombre, que se introduce en inglés (una lista ofrece nombres habituales con sus traducciones), y sus propias secciones de materiales y técnicas, atributos, dimensiones y partícipes. Cree las partes '''primero''' y añada después esas entradas bajo la parte a la que pertenecen.
+* '''Suites''': obras catalogadas por separado que forman una serie, como una carpeta de estampas. En los datos principales, ''Grupo (suite)'' convierte el registro propio de la suite en la ''Cabecera de un grupo'', con su ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie), que aparece en las páginas; cada obra que forma parte de ella es un ''Miembro de un grupo'', con la ''Cabecera del grupo'' y su ''Posición'' en la serie.
 * '''Ediciones''' (obra gráfica): una entrada por edición: la tirada normal, las pruebas de artista, las pruebas de estado, el ''bon à tirer'', etc., cada una con su tipo, su número de ejemplares y su numeración. Cada edición tiene sus propias secciones de materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
 * '''Ejemplares''': las fundiciones o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
 * '''Ejemplares individuales''': ejemplares físicos concretos, como una fundición o una estampa, con su identificación, su inscripción y su poseedor. Se introducen en una página propia.
@@ -112,12 +113,19 @@ Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Mo
 * '''Fijar como imagen principal web''' (solo imágenes públicas) la convierte en la única imagen principal de la obra, la miniatura en listas y galerías, y la pone en primer lugar. Cada obra debe tener '''exactamente una'''. El listado ''Objetos con varias o ninguna imagen principal'' de ''Mantenimiento de datos'' encuentra las obras entre cuyas imágenes no hay ninguna imagen principal, o hay varias.
 * '''Usar para web''' y '''Usar para CR''' marcan las imágenes destinadas al sitio web y al catálogo razonado impreso. Las miniaturas de los resultados de búsqueda proceden solo de imágenes con ''Usar para web'' marcado; la página de la obra muestra todas sus imágenes públicas.
 * Elija el fotógrafo en '''Fotógrafo (directorio)''' y marque ''Nombrar al fotógrafo bajo la imagen'' para mostrar el crédito. Describa lo que muestra la imagen (anverso, reverso, detalle, firma) y use la casilla ''Pública'' propia de la imagen.
+* '''Relación con la obra''' indica cuándo una imagen no es una imagen normal de la obra: ''Vista histórica'' (un estado anterior), ''Imagen comparativa'', ''Reconstrucción'', ''Imagen de conservación'' y otras. Aparece en el pie de la imagen. Déjela vacía en una imagen normal.
 * Las imágenes se suben y se gestionan para la obra en su conjunto; un ejemplar individual también puede tener imágenes propias, en su página.
 * No cambie nunca a mano el nombre de un archivo de imagen, y elimine imágenes solo con las herramientas de imágenes. De lo contrario, el catálogo y los archivos guardados dejan de coincidir.
 
+<!--T:26-->
+== Encontrar y fusionar duplicados ==
+Cuando elige una foto en la Creación rápida de objeto o en el formulario paso a paso, openCR la compara con las imágenes del catálogo del artista y muestra los posibles duplicados antes de guardar nada. Para comprobar un catálogo entero, use '''Comprobar imágenes duplicadas''' en ''Mantenimiento de datos'', bajo ''Imágenes''. Encuentra el mismo archivo, o imágenes de la misma obra, en dos registros. Para cada par de obras:
+* '''No es duplicado''' cuando son dos obras distintas que se parecen, o '''Dos obras, misma imagen''' cuando el mismo archivo corresponde con razón a ambas. El par no vuelve a aparecer entre los duplicados, y puede enlazar las dos obras al mismo tiempo.
+* '''Fusionar registros''' cuando una obra se ha introducido dos veces. Una página nueva muestra los dos registros, A y B, uno junto a otro, con las diferencias en amarillo. Elija qué datos principales se conservan y, sección por sección, ''Usar A'', ''Usar B'' o ''Combinar''; ''Proceder'' los fusiona entonces tras una última pregunta. Los enlaces de otros registros pasan a la obra que queda. El otro registro se elimina, y esto no se puede deshacer.
+
 <!--T:20-->
 == Marcadores de contenido ==
-Los '''Marcadores de contenido''' asignan a la obra palabras clave (épocas, estilos, periodos, temas, lugares): los marcadores propios del artista y los generales. En el ''Modo de edición'', el icono de más abre una ventana emergente con los marcadores que la obra aún no tiene. Los marcadores que tiene la obra se muestran como botones verdes, y los demás marcadores del artista, como botones rojos; un clic en un botón quita o añade ese marcador. Los marcadores propios del artista se definen una vez por artista, en los ''Marcadores de contenido específicos del artista'' del [[Artists/es|artista]].
+Los '''Marcadores de contenido''' asignan a la obra palabras clave (épocas, estilos, periodos, temas, lugares): los marcadores propios del artista y los generales. En el ''Modo de edición'', el icono de más abre una ventana emergente con los marcadores que la obra aún no tiene. Los marcadores que tiene la obra se muestran como botones verdes, y los demás marcadores del artista, así como los generales ya usados en sus obras, como botones rojos; un clic en un botón quita o añade ese marcador. Los marcadores propios del artista se definen una vez por artista, en los ''Marcadores de contenido específicos del artista'' del [[Artists/es|artista]].
 
 <!--T:21-->
 == Antes de publicar ==

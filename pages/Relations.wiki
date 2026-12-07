@@ -29,7 +29,7 @@ Artworks have the richest set of links among themselves. Each kind has its own p
 |-
 | '''Parts''' || ''Parts of the object'' section || One work made of several pieces, such as a triptych or an assembly
 |-
-| '''Suite''' || ''Group (suite)'' in the main data: ''Head of a group'' on the suite; ''Member of a group'', with the ''Head of the group'' and the ''Position'', on each member. ''Kind of group'' (suite, folder, installation, group, book or series) is set on the head and on each member. || Separately catalogued works forming a series, such as a portfolio of prints
+| '''Suite''' || ''Group (suite)'' in the main data: ''Head of a group'' on the suite; ''Member of a group'', with the ''Head of the group'' and the ''Position'', on each member. ''Kind of group'' (suite, portfolio, installation, group of works, book or series) is set on the head only. || Separately catalogued works forming a series, such as a portfolio of prints
 |-
 | '''Print editions''' || ''Editions'' section || The impressions of a print: regular edition, artist's proofs, trial proofs and so on
 |-
@@ -37,7 +37,7 @@ Artworks have the richest set of links among themselves. Each kind has its own p
 |-
 | '''Catalogue relations''' || ''Related objects'' || Art-historical links: study, version, copy, model and so on
 |-
-| '''Correction and supplementary records''' || Set by the platform administrator; shown below the main record || Additional records that correct or supplement a main record
+| '''Correction and supplementary records''' || ''Corrections and supplements'' section; shown below the main record || Additional records that correct or supplement a main record
 |}
 
 <!--T:8-->
@@ -226,7 +226,7 @@ The table lists, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Directory]] || ''Artist - Relations with the directory'' || Gallerist, publisher, collector, mentor, family, heir and others
 |-
-| Directory || (no section; shown on the directory entry as ''Artists in the collection'') || Institutions holding works by the artist
+| Directory || ''Works in collections'' (the same link as the directory entry's ''Artists in the collection'') || Institutions holding works by the artist
 |-
 | Directory || ''Collecting society'' (main data) || The society managing the artist's rights
 |-

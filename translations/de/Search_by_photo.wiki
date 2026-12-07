@@ -2,30 +2,31 @@
 Suche per Foto
 
 <!--T:1-->
-Das Werkverzeichnis von Enrique Brinkmann auf [https://www.enriquebrinkmann.es enriquebrinkmann.es] kann ein Werk anhand eines Fotos finden. Sie laden ein Foto eines Werks hoch, die Seite vergleicht es mit den Fotos aller veröffentlichten Werke im Werkverzeichnis und zeigt Ihnen die 15 ähnlichsten. Sie ist für Besitzer gedacht, die wissen möchten, ob ihr Werk schon im Werkverzeichnis steht, und unter welchem Eintrag. Bisher gibt es die Suche per Foto nur auf dieser Website.
+openCR kann ein Werk anhand eines Fotos finden. Sie laden ein Foto eines Werks hoch, die Seite vergleicht es mit den Fotos aller veröffentlichten Werke im Werkverzeichnis eines Künstlers und zeigt Ihnen die 15 ähnlichsten. Sie ist für Besitzer gedacht, die wissen möchten, ob ihr Werk schon im Werkverzeichnis steht, und unter welchem Eintrag. Die Suche per Foto gibt es auf [https://open.cr/deu/index open.cr] und, für das Werkverzeichnis von Enrique Brinkmann, auf [https://www.enriquebrinkmann.es enriquebrinkmann.es].
 
 <!--T:2-->
 == Wo Sie sie finden ==
-Im Menü rechts auf der Website: '''Suche per Foto''' (auf Spanisch ''Buscar por foto'', auf Englisch ''Search by photo''), oder direkt unter [https://www.enriquebrinkmann.es/reports/image_search.php?lang=deu enriquebrinkmann.es/reports/image_search.php].
+* '''Auf open.cr''': '''Suche per Foto''' im Menü der Künstlerseiten oder das Feld '''Entdecken über Foto''' auf der Künstlerseite. Der Menüpunkt ist grau, solange die Suche per Foto für dieses Werkverzeichnis nicht verfügbar ist.
+* '''Auf enriquebrinkmann.es''': '''Suche per Foto''' im Menü rechts auf der Website, oder direkt unter [https://www.enriquebrinkmann.es/reports/image_search.php?lang=deu enriquebrinkmann.es/reports/image_search.php].
 
 <!--T:3-->
 == Das Foto aufnehmen ==
 Die Suche vergleicht ganze Bilder. Sie findet ein Werk nur dann zuverlässig, wenn das Foto nur das Werk zeigt, und zwar ganz:
-* '''von vorn''' aufgenommen, nicht schräg;
+* '''von vorn''' aufgenommen, nicht schräg: Die Kanten des Werks verlaufen parallel zu den Rändern des Fotos;
 * '''genau an den Kanten des Werks zugeschnitten''': keine Wand und kein Hintergrund drumherum;
 * '''ohne Rahmen und ohne Passepartout''';
 * '''vollständig''': ein Ausschnitt oder ein Teil des Werks genügt nicht;
 * '''ohne Spiegelungen oder Glanzlichter''', zum Beispiel vom Glas.
 
 <!--T:4-->
-Schneiden Sie das Foto zu und richten Sie es gerade aus, bevor Sie es hochladen, zum Beispiel mit der Foto-App Ihres Handys: Die Seite schneidet und korrigiert nichts. Skizzen auf der Seite zeigen Fotos, die funktionieren, und Fotos, die nicht funktionieren.
+Schneiden Sie das Foto zu, richten Sie es gerade aus und korrigieren Sie die Perspektive, bevor Sie es hochladen, zum Beispiel mit der Foto-App Ihres Handys: Die Seite schneidet und korrigiert nichts. Skizzen auf der Seite zeigen Fotos, die funktionieren, und Fotos, die nicht funktionieren.
 
 <!--T:5-->
-Das Foto kann eine JPEG-, PNG- oder WebP-Datei mit höchstens 25 MB und 50 Megapixeln sein; HEIC-Fotos vom iPhone lassen sich als JPEG exportieren. Fotos, die mit seitlich gehaltenem Handy aufgenommen wurden, werden automatisch aufgerichtet. Ihr Foto wird nur für die Suche verwendet und sofort gelöscht; es wird nicht gespeichert. Die Zahl der Suchen pro Stunde ist begrenzt.
+Das Foto kann eine JPEG-, PNG- oder WebP-Datei sein, auf open.cr auch eine TIFF-Datei; HEIC-Fotos vom iPhone lassen sich als JPEG exportieren. Auf open.cr darf es höchstens 10 MB haben, und Sie können alle 5 Minuten eine Suche starten; die Seite braucht Cookies. Auf enriquebrinkmann.es darf es höchstens 25 MB und 50 Megapixel haben, und die Zahl der Suchen pro Stunde ist begrenzt. Ihr Foto wird nur für die Suche verwendet und sofort gelöscht; es wird nicht gespeichert.
 
 <!--T:6-->
 == Die Ergebnisse ==
-Nach einigen Sekunden zeigt die Seite bis zu 15 Werke in zwei Gruppen, das ähnlichste zuerst, über beide Gruppen hinweg von 1 bis 15 nummeriert. Jedes Werk erscheint mit seinem Bild, seiner '''Referenz''' im Werkverzeichnis, seinem Titel, dem Objekttyp und dem Datum. Klicken Sie auf ein Werk, um seine Seite zu öffnen.
+Nach einigen Sekunden zeigt die Seite bis zu 15 Werke in zwei Gruppen, das ähnlichste zuerst. Jedes Werk erscheint mit seinem Bild und seinen Hauptdaten. Klicken Sie auf ein Werk, um seine Seite zu öffnen.
 
 <!--T:7-->
 === Wahrscheinlich Ihr Werk ===
@@ -40,7 +41,7 @@ Der Rest der Liste: Werke, die Ihrem Foto ähneln, keine Treffer. Sie sind nach 
 
 <!--T:9-->
 == Wenn Ihr Werk nicht dabei ist ==
-Klicken Sie auf '''Mein Werk ist nicht in dieser Liste'''. Die Seite, die sich öffnet, schlägt vor, es zuerst noch einmal mit einem Foto zu versuchen, das von vorn aufgenommen und genau an den Kanten des Werks zugeschnitten ist: Ein Foto mit Wand, Rahmen oder abgeschnittenem Teil findet das Werk fast nie. Erscheint das Werk auch dann nicht, steht es vielleicht noch nicht im Werkverzeichnis oder hat kein veröffentlichtes Foto. Die Seite sagt dann, wohin Sie schreiben und was Sie schicken können: gute Bilder der Vorder- und der Rückseite des Werks, Titel, Maße, Bildträger und Technik, Entstehungsjahr und Provenienz.
+Versuchen Sie es zuerst noch einmal mit einem Foto, das von vorn aufgenommen und genau an den Kanten des Werks zugeschnitten ist: Ein Foto mit Wand, Rahmen oder abgeschnittenem Teil findet das Werk fast nie. Erscheint das Werk auch dann nicht, steht es vielleicht noch nicht im Werkverzeichnis oder hat kein veröffentlichtes Foto. Auf open.cr können Sie dem Künstler oder den Autoren des Werkverzeichnisses schreiben (siehe [[FAQ/de|Häufige Fragen]]). Auf enriquebrinkmann.es steht unter '''Mein Werk ist nicht in dieser Liste''', wohin Sie schreiben können. Schicken Sie gute Bilder der Vorder- und der Rückseite des Werks, Titel, Maße, Bildträger und Technik, Entstehungsjahr und Provenienz.
 
 <!--T:10-->
 == Was ein Treffer nicht beweist ==

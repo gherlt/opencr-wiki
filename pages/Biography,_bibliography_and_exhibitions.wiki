@@ -9,7 +9,7 @@ Besides the works, an artist's catalogue documents the artist's life and career,
 The '''Biography''' page is the artist's '''chronology''': dated events of their life and career, year by year, such as grants, commissions, collaborations, foundations, lectures and honours. Each entry shows its kind and place; '''► + info''' opens the full entry.
 
 <!--T:3-->
-The written biography text is shown on the artist's main page, not here. It appears only in the languages in which it has been written.
+The written texts about the artist are not shown here: the artist's main page shows the beginning of one under '''About the artist''', and ''Continue reading'' opens the page with the whole texts. Where a text has not been written in your language, you see it in English or, failing that, in another language.
 
 <!--T:4-->
 == Bibliography ==

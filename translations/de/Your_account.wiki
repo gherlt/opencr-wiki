@@ -24,7 +24,7 @@ Alle gemerkten Werke stehen auf der Seite '''Favoritenliste''', die Sie über ''
 
 <!--T:6-->
 == Warenkorb ==
-Das '''Warenkorb'''-Symbol neben einem Werk fügt es Ihrer Auswahl hinzu. Der Warenkorb listet die ausgewählten Werke auf; Sie können die Menge ändern, einzelne Werke entfernen oder den Warenkorb leeren. Er ist eine persönliche Arbeitsliste, etwa um Werke zu sammeln, die Sie interessieren. Er bestellt oder kauft nichts.
+Das '''Warenkorb'''-Symbol neben einem Werk, in den Listen und neben dem Titel auf der Werkseite, fügt es Ihrer Auswahl hinzu; ein weiterer Klick fügt es noch einmal hinzu. Solange der Warenkorb Werke enthält, zeigt die oberste Zeile das Symbol mit ihrer Anzahl. Der Warenkorb listet die ausgewählten Werke auf, jedes mit einem Link zu seiner Seite; Sie können die Menge ändern, einzelne Werke entfernen oder den Warenkorb leeren. Er gehört zu Ihrem Konto und ist beim nächsten Einloggen noch da. Er ist eine persönliche Arbeitsliste, etwa um Werke zu sammeln, die Sie interessieren. Er bestellt oder kauft nichts. Verkäufer können aus den Werken in ihrem Warenkorb Angebote machen (siehe [[Dealers and offers/de|Händler und Angebote]]).
 
 <!--T:7-->
 == Für Künstler und Erben ==

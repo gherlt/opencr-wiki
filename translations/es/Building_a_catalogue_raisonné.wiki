@@ -42,7 +42,7 @@ El orden es una orientación, no una regla. En la práctica, el directorio crece
 <!--T:7-->
 === Introducir una obra ===
 Dentro de una obra, este orden funciona bien:
-# '''Datos principales:''' título (o desmarque ''La obra tiene título'' en las obras sin título), ''Tipo de obra'', fecha de creación, ''Referencia''. Deje ''Público'' sin marcar, en el formulario de creación y en los datos principales.
+# '''Datos principales:''' título (o desmarque ''La obra tiene título'' en las obras sin título), ''Tipo de obra'', fecha de creación, ''Referencia''. Desmarque ''Público'' en el formulario de creación, donde está marcado al principio, para que la obra siga siendo de momento un borrador.
 # '''Partes del objeto''', si la obra consta de varias partes. Otras secciones pueden referirse a una parte concreta, así que las partes deben existir primero.
 # '''Descripción física:''' ''Materiales & Técnicas'', ''Dimensiones'', ''Atributos'' (firmas e inscripciones).
 # '''Personas e historia:''' ''Partícipes'', ''Proveniencia'', ''Transacciones'', ''Fechas''.
@@ -70,7 +70,7 @@ La mayoría de los proyectos combinan ambas: empiezan por las imágenes para ten
 
 <!--T:13-->
 == Del borrador a la publicación ==
-Todo lo que cree es un borrador mientras ''Público'' no esté marcado. Los borradores solo los ven los editores.
+Un registro es un borrador mientras ''Público'' no esté marcado. Los borradores solo los ven los editores. Las obras nuevas empiezan con ''Público'' marcado: desmárquelo en el formulario de creación si la obra debe seguir siendo un borrador.
 
 <!--T:14-->
 # '''Introduzca''' el registro con ''Público'' sin marcar y complete sus secciones.
@@ -87,7 +87,7 @@ Todo lo que cree es un borrador mientras ''Público'' no esté marcado. Los borr
 
 <!--T:16-->
 == Quién puede hacer qué ==
-Cada editor está asignado a uno o varios artistas. Dentro de esos catálogos, los '''administradores de artista''' y los '''expertos de artista''' tienen actualmente los mismos derechos.
+Cada editor está asignado a uno o varios artistas. Dentro de esos catálogos, los '''administradores de artista''' y los '''expertos de artista''' tienen los mismos derechos, salvo que solo los administradores de artista pueden [[Dealers and offers/es|ofrecer obras en venta]] en nombre del artista.
 
 <!--T:17-->
 == Véase también ==

@@ -42,7 +42,7 @@ The order is a guide, not a rule. In practice the directory grows throughout the
 <!--T:7-->
 === Entering an artwork ===
 Within one artwork, this order works well:
-# '''Main data:''' title (or untick ''The work has a title'' for untitled works), ''Type of work'', creation date, ''Reference''. Leave ''Public'' unticked, in the creation form and in the main data.
+# '''Main data:''' title (or untick ''The work has a title'' for untitled works), ''Type of work'', creation date, ''Reference''. Untick ''Public'' in the creation form, where it is ticked at first, to keep the work a draft for now.
 # '''Parts of the object''', if the work consists of several parts. Other sections can refer to a single part, so the parts must exist first.
 # '''Physical description:''' ''Materials & Techniques'', ''Dimensions'', ''Attributes'' (signatures and inscriptions).
 # '''People and history:''' ''Agents'', ''Provenance'', ''Transactions'', ''Dates''.
@@ -70,7 +70,7 @@ Most projects combine both: they start from the images to get an overview of the
 
 <!--T:13-->
 == From draft to publication ==
-Everything you create starts as a draft as long as ''Public'' is not ticked. Drafts are visible to editors only.
+A record is a draft as long as ''Public'' is not ticked. Drafts are visible to editors only. New artworks start with ''Public'' ticked: untick it in the creation form if the work is to stay a draft.
 
 <!--T:14-->
 # '''Enter''' the record with ''Public'' unticked and complete its sections.
@@ -87,7 +87,7 @@ Everything you create starts as a draft as long as ''Public'' is not ticked. Dra
 
 <!--T:16-->
 == Who can do what ==
-Each editor is assigned to one or more artists. Within those catalogues, '''artist administrators''' and '''artist experts''' currently have the same rights.
+Each editor is assigned to one or more artists. Within those catalogues, '''artist administrators''' and '''artist experts''' have the same rights, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
 
 <!--T:17-->
 == See also ==

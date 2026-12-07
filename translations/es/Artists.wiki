@@ -9,14 +9,14 @@ Esta página explica qué contiene el registro del artista y cómo configurarlo.
 
 <!--T:3-->
 == Quién trabaja en un artista ==
-Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''experto de artista'''. Ambos roles tienen actualmente los mismos derechos dentro de los catálogos de sus artistas. Para añadir o quitar editores de un artista, póngase en contacto con el administrador de la plataforma.
+Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''experto de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Para añadir o quitar editores de un artista, póngase en contacto con el administrador de la plataforma.
 
 <!--T:4-->
 Los artistas nuevos los da de alta el administrador de la plataforma. En ese momento se fija también el nombre de la carpeta para los archivos de imagen del artista. Se gestiona en segundo plano y nunca se renombra, para que las imágenes existentes sigan funcionando; los datos principales la muestran como ''Carpeta de imágenes'', que no puede modificarse.
 
 <!--T:25-->
 == Las páginas del artista ==
-Un artista tiene dos páginas. La página de inicio muestra los datos principales: los nombres, las fechas de vida y la dirección. ''Más detalles del artista'' lleva a la página de detalles con las demás secciones. La página de inicio no tiene un botón ''Modo de edición'' propio: se abre en el ''Modo de edición'' desde el nombre del artista en una página que ya está en el ''Modo de edición'', por ejemplo la página de una obra. En el ''Modo de edición'', la mayoría de las secciones tienen junto a su encabezado un icono de más que añade una entrada en una ventana emergente, un lápiz delante de cada entrada y una papelera detrás de ella. Los marcadores de contenido y las plantillas se editan en páginas propias (véase más abajo).
+Un artista tiene tres páginas. La página de inicio muestra los datos principales: los nombres, las fechas de vida y la dirección. ''Más detalles del artista'' lleva a la página de detalles con las demás secciones. ''Sobre el artista'' contiene los textos sobre el artista. Cada página tiene su propio botón ''Modo de edición''. En el ''Modo de edición'', la mayoría de las secciones tienen junto a su encabezado un icono de más que añade una entrada en una ventana emergente, un lápiz delante de cada entrada y una papelera detrás de ella. Los marcadores de contenido y las plantillas se editan en páginas propias (véase más abajo).
 
 <!--T:5-->
 == Los datos principales ==
@@ -29,7 +29,7 @@ Los datos principales de un artista se editan en una ventana emergente: en la p�
 <!--T:6-->
 === Nacimiento y fallecimiento ===
 * El nacimiento y el fallecimiento tienen cada uno día, mes, año y calificador, además de ciudad y país. Introduzca lo que se sabe y califique las fechas inciertas (aproximado, antes de, después de, etc.) en lugar de dejarlas vacías.
-* Un mes necesita un año, un día necesita un mes y un calificador necesita un año. La fecha de fallecimiento no puede ser anterior a la de nacimiento.
+* Un mes necesita un año, y un día necesita un mes. Un calificador puede ir sin año. La fecha de fallecimiento no puede ser anterior a la de nacimiento.
 
 <!--T:8-->
 === Dirección ===
@@ -51,13 +51,13 @@ Solo el administrador de la plataforma puede cambiar estos ajustes; los demás e
 
 <!--T:9-->
 == Biografías ==
-Las biografías se muestran en la página de detalles del artista bajo ''Artista - Descripciones adicionales'', un texto por idioma y tipo. Cada una lleva su ''Tipo de descripción'':
+Los textos sobre el artista están en la página '''Sobre el artista''', uno por idioma y tipo:
 * '''Vida''': la biografía vital (vita);
 * '''Arte''': la biografía histórico-artística.
-Por ahora no pueden añadirse ni modificarse en las páginas de edición; pídaselo al administrador de la plataforma.
+La página de inicio muestra en el recuadro ''Sobre el artista'' el comienzo del texto de vida o, si no lo hay, del de arte; ''Seguir leyendo'' abre la página. Allí, en el ''Modo de edición'', el icono de más junto a ''Vida'' o ''Arte'' añade un texto en un idioma que aún no lo tiene, el lápiz modifica un texto y la papelera lo borra.
 
 <!--T:10-->
-Hace falta una biografía para cada idioma en que se publica el catálogo. Una biografía que falta '''no''' se sustituye por otro idioma: los visitantes que leen el catálogo en un idioma sin biografía no ven ninguna biografía. Se admite un formato sencillo, pero mantenga el texto sobrio.
+Redacte una biografía para cada idioma en que se publica el catálogo. Si falta alguna, los visitantes ven el texto en inglés o, en su defecto, en otro idioma, con el nombre de ese idioma. Los textos no llevan formato; se conservan los saltos de línea.
 
 <!--T:11-->
 == Nombres alternativos ==
@@ -74,7 +74,7 @@ Cada nombre alternativo tiene su propia casilla ''Público'', que está marcada 
 == Contactos, relaciones y colecciones ==
 * '''Información de contacto''': teléfonos, direcciones de correo electrónico, sitios web, redes sociales y otros. Cada contacto tiene su propia casilla ''Público'', que está sin marcar en un contacto nuevo; normalmente solo se publica el sitio web o una dirección profesional. Las direcciones de correo electrónico y las direcciones web se comprueban, y el mismo contacto no puede introducirse dos veces.
 * '''Artista - Relaciones con el directorio''': las personas e instituciones del entorno del artista, como galerista, editor, coleccionista, amigo, mentor, discípulo, mecenas, representante, familia y heredero. Cada relación remite a una entrada del [[Directory/es|directorio]] y puede nombrar además uno de los eventos del artista. Tiene su propia casilla ''Público'', que está marcada en una relación nueva; la página pública muestra la relación solo mientras la entrada del directorio también es pública. La misma entrada con la misma relación no puede introducirse dos veces.
-* '''Colecciones''': las instituciones que poseen obras del artista aparecen en sus entradas del directorio, bajo ''Artistas en la colección''. Por ahora no pueden modificarse en las páginas de edición.
+* '''Obras en colecciones''': los museos, instituciones y coleccionistas que poseen obras del artista. Cada uno es una entrada del directorio, que muestra el mismo enlace desde el otro lado, bajo ''Artistas en la colección''; puede añadirse en cualquiera de las dos páginas. Cada uno tiene su propia casilla ''Público''; los visitantes lo ven solo mientras la entrada del directorio también es pública y no mantiene privada su colección.
 
 <!--T:14-->
 Para relacionar a una persona o una institución con el artista, use ''Artista - Relaciones con el directorio''. Vincular una entrada del directorio al catálogo del artista es otra cosa: permite a los editores del artista editar la entrada, y verla y usarla incluso mientras no es pública (véase [[Directory/es#Compartido entre catálogos|Directorio]]). No dice nada sobre una relación.
@@ -105,7 +105,7 @@ Las palabras clave propias del artista para agrupar las obras, en la sección ''
 * ''Ubicación''.
 
 <!--T:19-->
-Un marcador puede tener un periodo de validez (''Año desde'', ''Año hasta''), útil para periodos y épocas. El nombre que se introduce en ''Etiqueta'' es el nombre interno; el rótulo que ven los visitantes se introduce por idioma, como traducción. Los marcadores pertenecen a un artista; solo los marcadores generales, que configura el administrador de la plataforma, se ofrecen en todos los catálogos. Un marcador solo puede borrarse mientras ninguna obra ni ninguna carga pendiente lo usa. Los marcadores se asignan a las obras en la sección ''Marcadores de contenido'' de la obra.
+Un marcador puede tener un periodo de validez (''Año desde'', ''Año hasta'', cada uno con un calificador), útil para periodos y épocas. El nombre que se introduce en ''Etiqueta'' es el nombre interno; el rótulo que ven los visitantes se introduce por idioma, como traducción. Los marcadores pertenecen a un artista; solo los marcadores generales, que configura el administrador de la plataforma, se ofrecen en todos los catálogos. Un marcador solo puede borrarse mientras ninguna obra ni ninguna carga pendiente lo usa. Los marcadores se asignan a las obras en la sección ''Marcadores de contenido'' de la obra.
 
 <!--T:20-->
 === Plantillas ===
@@ -124,7 +124,7 @@ Después pida al administrador de la plataforma que marque ''Público (se muestr
 * '''Alias frente a nombres alternativos.''' El ''Alias'' de los datos principales es el nombre corto del catálogo. Los seudónimos y otros nombres van en los nombres alternativos, aunque su sección se titule ''Alias del artista''.
 * '''Dirección publicada junto con el artista.''' ''Público (se muestra en open.cr)'' y ''Dirección pública'' son interruptores separados; compruebe ambos.
 * '''Relaciones frente a vínculos con el catálogo.''' Una relación (galerista, editor, etc.) se introduce en ''Artista - Relaciones con el directorio''. Vincular una entrada del directorio al catálogo solo permite a los editores del artista editarla y usarla.
-* '''Biografías en un solo idioma.''' Sin traducción, la biografía desaparece para los visitantes de otros idiomas.
+* '''Biografías en un solo idioma.''' Sin traducción, los visitantes que leen el catálogo en otro idioma encuentran un texto en lengua extranjera.
 * '''Borrar un artista.''' Solo el administrador de la plataforma puede borrar un artista, y solo mientras ninguna obra ni ningún otro registro se refiera a él. Para retirar un catálogo de open.cr, pida en su lugar al administrador de la plataforma que desmarque ''Público (se muestra en open.cr)''.
 
 <!--T:24-->

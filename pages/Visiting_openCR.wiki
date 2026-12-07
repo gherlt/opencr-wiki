@@ -16,13 +16,13 @@ The menu at the top leads to:
 * '''Home''': the start page;
 * '''About the project''': what openCR is and who it is for;
 * '''Artists''': the list of all artists;
-* '''Contact''': a form to write to the openCR team;
+* '''Contact''': how to reach the openCR team by email;
 * '''Log in''' and '''Register''': see [[Your account]];
 * the '''language''' of the site.
 
 <!--T:5-->
 == Languages ==
-The site can be shown in '''English''', '''Spanish''' or '''German'''; switch with the language entry in the menu. The interface, the names of types and materials and most other standard terms change with the language. Texts written by the catalogue's authors, such as titles, biographies and descriptions, appear in the languages in which they were written. A biography that has not been written in your language is not shown, so if a page seems to lack its biography, try another language.
+The site can be shown in '''English''', '''Spanish''' or '''German'''; switch with the language entry in the menu. The interface, the names of types and materials and most other standard terms change with the language. Texts written by the catalogue's authors, such as titles, biographies and descriptions, appear in the languages in which they were written. A text about the artist that has not been written in your language is shown in English or, failing that, in another language.
 
 <!--T:6-->
 == An artist's catalogue ==
@@ -42,14 +42,18 @@ Each artist's page opens with a menu that leads through their catalogue:
 |-
 | '''Awards''' || Prizes and distinctions
 |-
-| '''PRO menu''' || The working area for the catalogue's editors (only for registered editors)
+| '''Search by photo''' || Finds a work from a photo of it (see [[Search by photo]])
+|-
+| '''Works for sale''' || The artist's works that galleries, dealers or the artist offer for sale (see [[Reading an artwork page#Works for sale|Works for sale]])
+|-
+| '''PRO menu''' || More lists and filters for logged-in users; for the catalogue's editors, their working area. Shown only when you are logged in.
 |}
 
 <!--T:8-->
 A menu item shown in '''grey''' means that the catalogue has no entries of that kind yet.
 
 <!--T:9-->
-Below the menu, the artist's page shows the basic data and the biography text, and offers quick ways into the works: '''Discover by object type''', '''Discover by years''' and '''Discover by tags''', and the '''Last added objects'''. '''More artist details''' leads to a fuller page with contact details, other names and relations of the artist, as far as they are published.
+Below the menu, the artist's page shows the basic data and, under '''About the artist''', the beginning of a text about them (''Continue reading'' opens all of it), and offers quick ways into the works: '''Discover by object type''', '''Discover by years''' and '''Discover by tags''', and the '''Last added objects'''. '''More artist details''' leads to a fuller page with contact details, other names and relations of the artist, as far as they are published.
 
 <!--T:10-->
 == Searching ==

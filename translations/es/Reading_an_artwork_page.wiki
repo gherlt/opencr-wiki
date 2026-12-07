@@ -9,8 +9,8 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 * '''Imágenes''' de la obra. Haga clic en una imagen para ampliarla. En una suite, la página muestra las imágenes de las obras de la suite.
 * El '''artista''' y la '''Referencia''' de la obra: su número en el catálogo razonado.
 * El '''título''', el '''tipo de obra''' (cuadro, obra gráfica, escultura, etc.), la '''fecha''' y el '''lugar''' de creación. Las fechas pueden ser aproximadas; palabras como ''aproximado'', ''antes de'' o ''después de'' indican su grado de certeza.
-* En las obras de una '''suite''' (una serie, como una carpeta de estampas): la suite a la que pertenecen y su posición en ella. En la propia suite: las obras que incluye.
-* Los '''materiales y técnicas''', por ejemplo óleo sobre lienzo o aguafuerte sobre papel.
+* En las obras de una '''suite''' o de otro grupo (una carpeta, una serie, un libro): el grupo al que pertenecen y su posición en él. En el registro del propio grupo: las obras que incluye.
+* Los '''materiales y técnicas''', por ejemplo óleo sobre lienzo o aguafuerte sobre papel, con los '''colores''' cuando constan.
 
 <!--T:3-->
 == Descripción ==
@@ -64,7 +64,7 @@ Los nombres de personas, instituciones, exposiciones y publicaciones suelen ser 
 
 <!--T:7-->
 == Obras en venta ==
-Si una obra está en venta a través de una galería, un marchante o el propio artista, la página muestra la oferta bajo '''Obra en venta''': el vendedor (''Disponible a través de''), el estado, el precio o ''Precio a consultar'', y un texto breve. '''Ver la página del vendedor''' lleva a la página propia del vendedor sobre la oferta; cuando no la hay, '''Pregunta al vendedor''' abre una página que nombra la obra y muestra los datos de contacto publicados del vendedor. Una oferta también puede referirse a una edición o a una parte de la obra; entonces se indica esa edición o parte.
+Si una obra está en venta a través de una galería, un marchante o el propio artista, la página muestra la oferta bajo '''Obra en venta''': el vendedor (''Disponible a través de''), qué ejemplar se ofrece, el estado, el precio o ''Precio a consultar'', el número de inventario del vendedor y un texto breve. Un vendedor puede pedir precios distintos según el país; cada precio indica si incluye el IVA. '''Ver la página del vendedor''' lleva a la página propia del vendedor sobre la oferta; cuando no la hay, '''Pregunta al vendedor''' abre una página que nombra la obra y muestra los datos de contacto publicados del vendedor. Una oferta también puede referirse a una edición o a una parte de la obra; entonces se indica esa edición o parte.
 
 <!--T:8-->
-Los anuncios de la obra del artista en general aparecen bajo '''Obras en venta''', en la página del artista y en las páginas de sus obras.
+'''Obras en venta''', en el menú del artista, reúne todas las obras del artista que están en venta, con las ofertas debajo de cada obra. Puede filtrarlas por tipo de obra, vendedor y precio. Los precios se comparan en una sola moneda, tal como los indican los vendedores; no se convierte nada. Al filtrar por precio, las obras con ''Precio a consultar'' aparecen después de las que tienen precio. La entrada del menú está en gris mientras no hay nada en venta. Los anuncios de la obra del artista en general aparecen bajo '''Obras en venta''', en la página del artista y en las páginas de sus obras.

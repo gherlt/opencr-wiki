@@ -24,7 +24,7 @@ All your bookmarks are on the '''Favourites List''' page, reached through '''Fav
 
 <!--T:6-->
 == Cart ==
-The '''cart''' icon next to a work adds it to your selection. The cart lists the selected works; you can change the quantity, remove single works or empty the cart. It is a personal working list, for example to collect works you are interested in. It does not order or buy anything.
+The '''cart''' icon next to a work, in the lists and beside the title on the work's page, adds it to your selection; another click adds it once more. While the cart holds works, the top line shows the icon with their number. The cart lists the selected works, each with a link to its page; you can change the quantity, remove single works or empty the cart. It belongs to your account and is still there the next time you log in. It is a personal working list, for example to collect works you are interested in. It does not order or buy anything. Sellers can turn the works in their cart into offers (see [[Dealers and offers]]).
 
 <!--T:7-->
 == For artists and heirs ==

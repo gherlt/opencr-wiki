@@ -16,13 +16,13 @@ Das Menü oben führt zu:
 * '''Startseite''': die Startseite;
 * '''Über das Projekt''': was openCR ist und für wen es gedacht ist;
 * '''Künstler''': die Liste aller Künstler;
-* '''Kontakt''': ein Formular, um dem openCR-Team zu schreiben;
+* '''Kontakt''': wie Sie das openCR-Team per E-Mail erreichen;
 * '''Einloggen''' und '''Registrieren''': siehe [[Your account/de|Ihr Konto]];
 * die '''Sprache''' der Website.
 
 <!--T:5-->
 == Sprachen ==
-Die Website kann auf '''Englisch''', '''Spanisch''' oder '''Deutsch''' angezeigt werden; die Sprache wechseln Sie über den Spracheintrag im Menü. Die Oberfläche, die Bezeichnungen von Typen und Materialien und die meisten anderen Standardbegriffe wechseln mit der Sprache. Texte, die die Autoren des Werkverzeichnisses geschrieben haben, etwa Titel, Biographien und Beschreibungen, erscheinen in den Sprachen, in denen sie verfasst wurden. Eine Biographie, die nicht in Ihrer Sprache verfasst wurde, wird nicht angezeigt; scheint einer Seite also die Biographie zu fehlen, versuchen Sie es mit einer anderen Sprache.
+Die Website kann auf '''Englisch''', '''Spanisch''' oder '''Deutsch''' angezeigt werden; die Sprache wechseln Sie über den Spracheintrag im Menü. Die Oberfläche, die Bezeichnungen von Typen und Materialien und die meisten anderen Standardbegriffe wechseln mit der Sprache. Texte, die die Autoren des Werkverzeichnisses geschrieben haben, etwa Titel, Biographien und Beschreibungen, erscheinen in den Sprachen, in denen sie verfasst wurden. Ein Text über den Künstler, der nicht in Ihrer Sprache verfasst wurde, wird auf Englisch oder ersatzweise in einer anderen Sprache angezeigt.
 
 <!--T:6-->
 == Das Werkverzeichnis eines Künstlers ==
@@ -42,14 +42,18 @@ Die Seite jedes Künstlers beginnt mit einem Menü, das durch das Werkverzeichni
 |-
 | '''Auszeichnungen''' || Preise und Auszeichnungen
 |-
-| '''PRO-Menü''' || Der Arbeitsbereich für die Bearbeiter des Werkverzeichnisses (nur für registrierte Bearbeiter)
+| '''Suche per Foto''' || Findet ein Werk anhand eines Fotos (siehe [[Search by photo/de|Suche per Foto]])
+|-
+| '''Werke zum Verkauf''' || Die Werke des Künstlers, die Galerien, Händler oder der Künstler selbst zum Verkauf anbieten (siehe [[Reading an artwork page/de#Werke zum Verkauf|Werke zum Verkauf]])
+|-
+| '''PRO-Menü''' || Weitere Listen und Filter für eingeloggte Benutzer; für die Bearbeiter des Werkverzeichnisses ihr Arbeitsbereich. Wird nur angezeigt, wenn Sie eingeloggt sind.
 |}
 
 <!--T:8-->
 Ein '''grau''' dargestellter Menüpunkt bedeutet, dass das Werkverzeichnis noch keine Einträge dieser Art enthält.
 
 <!--T:9-->
-Unter dem Menü zeigt die Künstlerseite die Basisdaten und den Text der Biographie und bietet schnelle Zugänge zu den Werken: '''Entdecken über Objekttyp''', '''Entdecken über Jahre''' und '''Entdecken über Inhaltsmarkierung''' sowie den Bereich '''Zuletzt hinzugefügte Objekte'''. '''Noch mehr Details des Künstlers''' führt zu einer ausführlicheren Seite mit Kontaktdaten, weiteren Namen und Beziehungen des Künstlers, soweit diese veröffentlicht sind.
+Unter dem Menü zeigt die Künstlerseite die Basisdaten und unter '''Über den Künstler''' den Anfang eines Textes (''Weiterlesen'' öffnet ihn ganz) und bietet schnelle Zugänge zu den Werken: '''Entdecken über Objekttyp''', '''Entdecken über Jahre''' und '''Entdecken über Inhaltsmarkierung''' sowie den Bereich '''Zuletzt hinzugefügte Objekte'''. '''Noch mehr Details des Künstlers''' führt zu einer ausführlicheren Seite mit Kontaktdaten, weiteren Namen und Beziehungen des Künstlers, soweit diese veröffentlicht sind.
 
 <!--T:10-->
 == Suchen ==

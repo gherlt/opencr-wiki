@@ -24,7 +24,7 @@ Todas las obras guardadas están en la página '''Lista de favoritos''', a la qu
 
 <!--T:6-->
 == Carrito ==
-El icono del '''carrito''' junto a una obra la añade a su selección. El carrito muestra las obras seleccionadas; puede cambiar la cantidad, quitar obras sueltas o vaciar el carrito. Es una lista de trabajo personal, por ejemplo para reunir obras que le interesan. No encarga ni compra nada.
+El icono del '''carrito''' junto a una obra, en las listas y al lado del título en la página de la obra, la añade a su selección; otro clic la añade una vez más. Mientras el carrito contiene obras, la línea superior muestra el icono con su número. El carrito muestra las obras seleccionadas, cada una con un enlace a su página; puede cambiar la cantidad, quitar obras sueltas o vaciar el carrito. Pertenece a su cuenta y sigue ahí la próxima vez que inicie sesión. Es una lista de trabajo personal, por ejemplo para reunir obras que le interesan. No encarga ni compra nada. Los vendedores pueden convertir en ofertas las obras de su carrito (véase [[Dealers and offers/es|Marchantes y ofertas]]).
 
 <!--T:7-->
 == Para artistas y herederos ==

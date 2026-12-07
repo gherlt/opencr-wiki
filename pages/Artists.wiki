@@ -9,14 +9,14 @@ This page explains what the artist record holds and how to set it up. For the li
 
 <!--T:3-->
 == Who works on an artist ==
-Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist expert'''. Both roles currently have the same rights within their artists' catalogues. To add or remove editors for an artist, contact the platform administrator.
+Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist expert'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). To add or remove editors for an artist, contact the platform administrator.
 
 <!--T:4-->
 New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the main data show it as ''Image folder'', which cannot be changed.
 
 <!--T:25-->
 == The artist's pages ==
-An artist has two pages. The home page shows the main data: the names, the life dates and the address. ''More artist details'' leads to the details page with the other sections. The home page has no ''Edit Mode'' button of its own: it opens in ''Edit Mode'' from the artist's name on a page that is already in ''Edit Mode'', for example a work's page. In ''Edit Mode'', most sections have a plus icon next to their heading that adds an entry in a pop-up, a pencil before each entry and a bin after it. Tags and templates are edited on pages of their own (see below).
+An artist has three pages. The home page shows the main data: the names, the life dates and the address. ''More artist details'' leads to the details page with the other sections. ''About the artist'' holds the texts about the artist. Each page has its own ''Edit Mode'' button. In ''Edit Mode'', most sections have a plus icon next to their heading that adds an entry in a pop-up, a pencil before each entry and a bin after it. Tags and templates are edited on pages of their own (see below).
 
 <!--T:5-->
 == The main data ==
@@ -29,7 +29,7 @@ The main data of an artist are edited in a pop-up: on the artist's home page in 
 <!--T:6-->
 === Birth and death ===
 * Birth and death each have a day, a month, a year and a qualifier, plus city and country. Enter what is known and qualify uncertain dates (approximate, before, after and so on) instead of leaving them empty.
-* A month needs a year, a day needs a month, and a qualifier needs a year. The date of death cannot be before the date of birth.
+* A month needs a year, and a day needs a month. A qualifier can stand without a year. The date of death cannot be before the date of birth.
 
 <!--T:8-->
 === Address ===
@@ -51,13 +51,13 @@ Only the platform administrator can change these settings; other editors see the
 
 <!--T:9-->
 == Biographies ==
-The biographies are shown on the artist's details page under ''Artist - additional descriptions'', one text per language and type. Each is marked with its ''Description type'':
+The texts about the artist are on the page '''About the artist''', one per language and kind:
 * '''Life''': the life biography (vita);
 * '''Art''': the art-historical biography.
-At present they cannot be added or changed on the editing pages; ask the platform administrator.
+The home page shows the beginning of the life text, or of the art text where there is no life text, in the box ''About the artist''; ''Continue reading'' opens the page. There, in ''Edit Mode'', the plus icon next to ''Life'' or ''Art'' adds a text in a language that has none yet, the pencil changes a text and the bin deletes it.
 
 <!--T:10-->
-A biography is needed for each language the catalogue is published in. A biography is '''not''' replaced by another language when it is missing: visitors who read the catalogue in a language without a biography see no biography at all. Simple formatting is possible, but keep the text plain.
+Write a biography for each language the catalogue is published in. Where one is missing, visitors see the English text or, failing that, the text in another language, with the name of that language. The texts are plain text; line breaks are kept.
 
 <!--T:11-->
 == Alternative names ==
@@ -74,7 +74,7 @@ Each alternative name has its own ''Public'' tick, which is ticked for a new nam
 == Contacts, relations and collections ==
 * '''Contact details''': phone numbers, email addresses, websites, social media and others. Each contact has its own ''Public'' tick, which is unticked for a new contact; usually only the website or a professional address is published. Email and web addresses are checked, and the same contact cannot be entered twice.
 * '''Artist - Relations with the directory''': the people and institutions around the artist, such as gallerist, publisher, collector, friend, mentor, disciple, patron, representative, family and heir. Each relation points to a [[Directory|directory]] entry and can also name one of the artist's events. It has its own ''Public'' tick, which is ticked for a new relation; the public page shows the relation only while the directory entry is public too. The same entry with the same relation cannot be entered twice.
-* '''Collections''': the institutions that hold works by the artist appear on their directory entries, under ''Artists in the collection''. They cannot be changed on the editing pages at present.
+* '''Works in collections''': the museums, institutions and collectors that hold works by the artist. Each one is a directory entry, which shows the same link from the other side, under ''Artists in the collection''; it can be added on either page. Each has its own ''Public'' tick; visitors see it only while the directory entry is public too and does not keep its collection private.
 
 <!--T:14-->
 To connect a person or an institution with the artist, use ''Artist - Relations with the directory''. Linking a directory entry to the artist's catalogue is something different: it lets the artist's editors edit the entry, and see and use it even while it is not public (see [[Directory#Shared between catalogues|Directory]]). It says nothing about a relationship.
@@ -105,7 +105,7 @@ The artist's own keywords for grouping artworks, in the section ''Artist-specifi
 * ''Location''.
 
 <!--T:19-->
-A tag can have a period of validity (''Year from'', ''Year to''), which is useful for periods and epochs. The name entered under ''Tag'' is the internal name; the label visitors see is entered per language, as a translation. Tags belong to one artist; only general tags, set up by the platform administrator, are offered in every catalogue. A tag can be deleted only while no artwork or pending upload uses it. Tags are assigned to artworks in the artwork's ''Tags'' section.
+A tag can have a period of validity (''Year from'', ''Year to'', each with a qualifier), which is useful for periods and epochs. The name entered under ''Tag'' is the internal name; the label visitors see is entered per language, as a translation. Tags belong to one artist; only general tags, set up by the platform administrator, are offered in every catalogue. A tag can be deleted only while no artwork or pending upload uses it. Tags are assigned to artworks in the artwork's ''Tags'' section.
 
 <!--T:20-->
 === Templates ===
@@ -124,7 +124,7 @@ Then ask the platform administrator to tick ''Public (shown on open.cr)''.
 * '''Alias versus alternative names.''' The ''Alias'' in the main data is the catalogue's short name. Pseudonyms and other names belong in the alternative names, even though their section is headed ''Alias of the artist''.
 * '''Address published with the artist.''' ''Public (shown on open.cr)'' and ''Address public'' are separate switches; check both.
 * '''Relations versus catalogue links.''' A relation (gallerist, publisher and so on) is entered in ''Artist - Relations with the directory''. Linking a directory entry to the catalogue only lets the artist's editors edit and use it.
-* '''Biographies in one language only.''' Without a translation, the biography disappears for visitors in other languages.
+* '''Biographies in one language only.''' Without a translation, visitors who read the catalogue in another language get a foreign-language text.
 * '''Deleting an artist.''' Only the platform administrator can delete an artist, and only while no artworks or other records refer to it. To take a catalogue off open.cr, ask the platform administrator to untick ''Public (shown on open.cr)'' instead.
 
 <!--T:24-->

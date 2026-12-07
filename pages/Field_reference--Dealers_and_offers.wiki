@@ -13,51 +13,62 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 |-
 | '''Active''' || Tick while the dealer is active. Offers of an inactive dealer are not shown to visitors. || tick box || 
 |-
-| '''Active from (optional)''' || Start of the agreement with the dealer; the dealer's offers are shown only from this day. Leave empty for no limit. || date || 
+| '''Active from''' || Start of the agreement with the dealer; the dealer's offers are shown only from this day. Leave empty for no limit. || date || 
 |-
-| '''Active to (optional)''' || End of the agreement with the dealer; the dealer's offers are shown only up to this day. Leave empty for no limit. || date || 
+| '''Active to''' || End of the agreement with the dealer; the dealer's offers are shown only up to this day. Leave empty for no limit. || date || 
 |-
-| '''Monthly budget (optional)''' || Monthly budget for the dealer's adverts, if any. || number || 
+| '''Monthly budget''' || Monthly budget for the dealer's adverts, if any. || number || 
 |-
-| '''Budget currency''' || Currency of the monthly budget. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+| '''Currency''' || Currency of the monthly budget. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
 |}
 
 == Clearance ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Cleared to advertise these artists''' || An artist the dealer may create offers for. The clearance alone does not create an offer. || link to an artist || 
+| '''Cleared artists''' || An artist the dealer may create offers for. The clearance alone does not create an offer. || link to an artist || 
 |}
 
 == Offers ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Artist''' || The artist whose work is offered. Always required, also for dealers' offers. || link to an artist<br />'''required''' || 
+| '''Seller''' || The dealer who sells, or the artist selling their own work. || list || 
 |-
-| '''Selling dealer (leave blank = artist sells own work)''' || The dealer who sells. Leave empty when the artist sells their own work. || link to a dealer || 
+| '''What is offered''' || The work itself, one of its editions or one of its parts. || list || 
 |-
-| '''Work type''' || What is offered: the artwork itself (Object), one of its print or sculpture editions, or one of its parts. Leave it empty, with Work ID, for a general advert for the artist's work. || list || Object, ObjectPart, Object print edition, SculptureEdition
+| '''Copy''' || Which copy you offer, for example 12/50 or A.P. 3/10. || text || 
 |-
-| '''Work ID''' || The number of the work offered, for example the artwork's ID. || number || 
+| '''Stock number''' || Your own stock number for this copy. Visitors see it, and it goes into the subject of their e-mail to you. || text || 
 |-
-| '''Reference / order no. (cross-reference)''' || The seller's own item or order number. || text || 
+| '''Condition''' || The condition of the offered copy. The form shows what the chosen grade means. || list || pristine, near pristine, excellent, very good, good, fair, poor, very poor
 |-
-| '''Price''' || The asking price. || number || 
+| '''Condition note''' || In your own words, what the grade does not say, for example "faint toning in the lower margin". || text || 
 |-
-| '''Currency''' || Currency of the price. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+| '''Price on request''' || Tick to show "price on request" instead of the prices. || tick box || 
 |-
-| '''Price on request''' || Tick to show "price on request" instead of the price. || tick box || 
+| '''Shown from (optional)''' || First day the offer is shown. Leave empty for no limit. || date || 
 |-
-| '''Object condition''' || The condition of the offered work. || list || pristine, near pristine, very good, good, fair, poor, very poor
+| '''Shown until (optional)''' || Last day the offer is shown. Leave empty for no limit. || date || 
 |-
-| '''Runs from (optional)''' || First day the offer is shown. Leave empty for no limit. || date || 
+| '''Text''' || Text of the offer, used in every language without a text of its own. || text || 
 |-
-| '''Runs to (optional)''' || Last day the offer is shown. Leave empty for no limit. || date || 
+| '''Link to your page of this offer''' || Link to the seller's own page about the offer, used in every language without a link of its own. || text || 
 |-
-| '''Default text''' || Text of the advert, used in every language without a text of its own. || text || 
+| '''Public: visitors see this offer''' || Tick to show the offer to visitors. A new offer stays hidden until you tick it. A public offer of a work needs a price or "Price on request". || tick box || 
+|}
+
+== Offer prices ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Default URL''' || Link to the seller's own page about the offer, used in every language without a link of its own. || text || 
+| '''Country''' || The country this price holds for. "European Union" = all EU countries; "All other countries" = every country without a line of its own. One line per country and currency. || list || 
+|-
+| '''Currency''' || Currency of the amount. || list<br />'''required''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Amount''' || The asking price. || number<br />'''required''' || 
+|-
+| '''The amount is''' || Net (VAT not included), incl. VAT, or incl. VAT under the margin scheme, where VAT is not shown separately. || list<br />'''required''' || net, incl. VAT, incl. VAT not shown separately (margin scheme)
 |}
 
 == Offer texts per language ==
@@ -66,9 +77,11 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 |-
 | '''Language''' || Language of this text. || list || German, English, French, Italian, Spanish
 |-
-| '''Text''' || Text of the advert in this language. || text || 
+| '''Text in this language''' || Text of the offer in this language. || text || 
 |-
-| '''URL''' || Link for visitors reading in this language. || text || 
+| '''Link in this language''' || Link for visitors reading in this language. || text || 
+|-
+| '''Condition note in this language''' || The condition note in this language. || text || 
 |}
 
 == See also ==

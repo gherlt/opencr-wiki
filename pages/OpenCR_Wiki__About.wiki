@@ -8,7 +8,7 @@ The wiki is maintained by the openCR team. Only authorised editors can change pa
 The descriptions are checked against the openCR software and its forms. The [[Field reference]] is generated from the forms and the field notes of the software, so that it stays in step with them. Pages marked as ''draft'' are still being reviewed.
 
 == Feedback ==
-Questions, corrections and suggestions are welcome through the contact form on [https://open.cr open.cr].
+Questions, corrections and suggestions are welcome by email to info @ open.cr.
 
 == Reuse ==
 See [[OpenCR Wiki:Copyrights|Copyrights]] for how the texts of this wiki may be reused.
