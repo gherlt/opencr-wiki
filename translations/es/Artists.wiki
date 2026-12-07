@@ -46,7 +46,7 @@ Solo el administrador de la plataforma puede cambiar estos ajustes; los demás e
 * '''Alias''' es el nombre corto del artista en listas y menús desplegables. Cada artista tiene el suyo: la ventana emergente rechaza un alias que ya tiene otro artista.
 * '''Idioma predeterminado''' es el idioma principal del catálogo del artista. Actualmente ninguna página lo usa.
 * '''Control de duplicados de imágenes''' fija con qué rigor se comparan las imágenes nuevas con las demás imágenes del artista.
-* '''Miembro de una entidad de gestión''' y '''Entidad de gestión''' registran si los derechos del artista los gestiona una entidad de gestión, y cuál (por ejemplo VG Bild-Kunst). La entidad es una entrada del [[Directory/es|directorio]] con la actividad ''Entidad de gestión de derechos''. Las imágenes de un miembro no se copian a open.cr, y las copias que ya están allí se eliminan.
+* '''Miembro de una entidad de gestión''' y '''Entidad de gestión''' registran si los derechos del artista los gestiona una entidad de gestión, y cuál (por ejemplo VG Bild-Kunst). La entidad es una entrada del [[Directory/es|directorio]] con la actividad ''Entidad de gestión de derechos''. Las imágenes de las obras de un miembro no se muestran en open.cr.
 * '''Entrada propia en el directorio''' es la persona del [[Directory/es|directorio]] que es el artista.
 
 <!--T:9-->

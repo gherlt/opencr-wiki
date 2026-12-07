@@ -46,7 +46,7 @@ Nur der Plattform-Administrator kann diese Einstellungen ändern; andere Bearbei
 * '''Alias''' ist der Kurzname des Künstlers in Listen und Auswahlmenüs. Jeder Künstler hat seinen eigenen: Das Pop-up lehnt einen Alias ab, den bereits ein anderer Künstler hat.
 * '''Standardsprache''' ist die Hauptsprache des Werkverzeichnisses des Künstlers. Derzeit verwendet keine Seite sie.
 * '''Duplikatprüfung der Bilder''' legt fest, wie streng neue Abbildungen mit den anderen Abbildungen des Künstlers verglichen werden.
-* '''Mitglied einer Verwertungsgesellschaft''' und '''Verwertungsgesellschaft''' halten fest, ob und bei welcher Gesellschaft die Rechte des Künstlers wahrgenommen werden (zum Beispiel VG Bild-Kunst). Die Gesellschaft ist ein [[Directory/de|Adressbucheintrag]] mit der Aktivität ''Verwertungsgesellschaft''. Die Abbildungen eines Mitglieds werden nicht nach open.cr kopiert, und Kopien, die bereits dort sind, werden entfernt.
+* '''Mitglied einer Verwertungsgesellschaft''' und '''Verwertungsgesellschaft''' halten fest, ob und bei welcher Gesellschaft die Rechte des Künstlers wahrgenommen werden (zum Beispiel VG Bild-Kunst). Die Gesellschaft ist ein [[Directory/de|Adressbucheintrag]] mit der Aktivität ''Verwertungsgesellschaft''. Abbildungen der Werke eines Mitglieds werden auf open.cr nicht gezeigt.
 * '''Eigener Adressbuch-Eintrag''' ist die Person im [[Directory/de|Adressbuch]], die der Künstler ist.
 
 <!--T:9-->

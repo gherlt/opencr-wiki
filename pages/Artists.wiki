@@ -46,7 +46,7 @@ Only the platform administrator can change these settings; other editors see the
 * '''Alias''' is the artist's short name in lists and drop-down menus. Each artist has their own: the pop-up refuses an alias another artist already has.
 * '''Default language''' is the main language of the artist's catalogue. No page uses it at present.
 * '''Duplicate check of images''' sets how strictly new images are compared with the artist's other images.
-* '''Member of a collecting society''' and '''Collecting society''' record whether, and with which society, the artist's rights are managed (for example VG Bild-Kunst). The society is a [[Directory|directory]] entry with the activity ''Collecting society''. The images of a member are not copied to open.cr, and copies already there are removed.
+* '''Member of a collecting society''' and '''Collecting society''' record whether, and with which society, the artist's rights are managed (for example VG Bild-Kunst). The society is a [[Directory|directory]] entry with the activity ''Collecting society''. Images of a member's works are not shown on open.cr.
 * '''Own address-book entry''' is the person in the [[Directory|directory]] who is the artist.
 
 <!--T:9-->
