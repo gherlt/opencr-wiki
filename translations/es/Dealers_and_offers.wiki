@@ -27,7 +27,7 @@ Las ofertas se crean en el sitio de los editores, artist.open.cr.
 * '''La obra de un artista en general:''' ''Mis obras en venta'', en el panel de control, abre la página '''My offerings''' (solo en inglés), que enumera todas sus ofertas. Allí, ''New general advert (whole artist)'' crea un anuncio del artista.
 Una oferta nueva '''no es pública''': los visitantes la ven solo cuando usted marca ''Pública: los visitantes ven esta oferta''. Quién puede crear y gestionar qué ofertas:
 * un '''marchante''': las suyas;
-* un '''administrador de artista''': aquellas en las que sus artistas venden su propia obra. Un '''experto de artista''' no puede vender;
+* un '''administrador de artista''': aquellas en las que sus artistas venden su propia obra. Un '''redactor de artista''' no puede vender;
 * el '''administrador de la plataforma''': todas.
 
 <!--T:6-->

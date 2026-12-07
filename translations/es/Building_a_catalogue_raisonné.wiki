@@ -87,7 +87,7 @@ Un registro es un borrador mientras ''Público'' no esté marcado. Los borradore
 
 <!--T:16-->
 == Quién puede hacer qué ==
-Cada editor está asignado a uno o varios artistas. Dentro de esos catálogos, los '''administradores de artista''' y los '''expertos de artista''' tienen los mismos derechos, salvo que solo los administradores de artista pueden [[Dealers and offers/es|ofrecer obras en venta]] en nombre del artista.
+Cada editor está asignado a uno o varios artistas. Dentro de esos catálogos, los '''administradores de artista''' y los '''redactores de artista''' tienen los mismos derechos, salvo que solo los administradores de artista pueden [[Dealers and offers/es|ofrecer obras en venta]] en nombre del artista.
 
 <!--T:17-->
 == Véase también ==

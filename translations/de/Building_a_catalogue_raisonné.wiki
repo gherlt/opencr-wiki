@@ -87,7 +87,7 @@ Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entw�
 
 <!--T:16-->
 == Wer was darf ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet. Innerhalb dieser Werkverzeichnisse haben '''Künstler-Admins''' und '''Künstler-Experten''' die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
+Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet. Innerhalb dieser Werkverzeichnisse haben '''Künstler-Admins''' und '''Künstler-Bearbeiter''' die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
 
 <!--T:17-->
 == Siehe auch ==

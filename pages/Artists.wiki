@@ -9,7 +9,7 @@ This page explains what the artist record holds and how to set it up. For the li
 
 <!--T:3-->
 == Who works on an artist ==
-Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist expert'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). To add or remove editors for an artist, contact the platform administrator.
+Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). To add or remove editors for an artist, contact the platform administrator.
 
 <!--T:4-->
 New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the main data show it as ''Image folder'', which cannot be changed.

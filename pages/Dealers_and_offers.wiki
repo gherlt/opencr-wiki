@@ -27,7 +27,7 @@ Offers are made on the editors' site, artist.open.cr.
 * '''An artist's work in general:''' ''My works for sale'' on the dashboard opens the page '''My offerings''' (in English only), which lists all your offers. ''New general advert (whole artist)'' there makes an advert for the artist.
 A new offer is '''not public''': visitors see it only once you tick ''Public: visitors see this offer''. Who can make and manage which offers:
 * a '''dealer''': their own;
-* an '''artist administrator''': those in which their artists sell their own work. An '''artist expert''' cannot sell;
+* an '''artist administrator''': those in which their artists sell their own work. An '''artist editor''' cannot sell;
 * the '''platform administrator''': all of them.
 
 <!--T:6-->

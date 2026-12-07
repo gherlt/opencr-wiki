@@ -87,7 +87,7 @@ A record is a draft as long as ''Public'' is not ticked. Drafts are visible to e
 
 <!--T:16-->
 == Who can do what ==
-Each editor is assigned to one or more artists. Within those catalogues, '''artist administrators''' and '''artist experts''' have the same rights, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
+Each editor is assigned to one or more artists. Within those catalogues, '''artist administrators''' and '''artist editors''' have the same rights, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
 
 <!--T:17-->
 == See also ==

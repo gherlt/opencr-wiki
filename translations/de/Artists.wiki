@@ -9,7 +9,7 @@ Diese Seite erklärt, was der Künstler-Datensatz enthält und wie man ihn einri
 
 <!--T:3-->
 == Wer an einem Künstler arbeitet ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Experte'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Um Bearbeiter für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den Plattform-Administrator.
+Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Bearbeiter'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Um Bearbeiter für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den Plattform-Administrator.
 
 <!--T:4-->
 Neue Künstler legt der Plattform-Administrator an. Dabei wird auch der Name des Ordners für die Bilddateien des Künstlers festgelegt. Er wird im Hintergrund verwaltet und nie umbenannt, damit bestehende Abbildungen weiter funktionieren; die Hauptdaten zeigen ihn als ''Bildordner'', der sich nicht ändern lässt.

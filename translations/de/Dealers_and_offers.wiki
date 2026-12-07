@@ -27,7 +27,7 @@ Angebote werden auf der Website der Bearbeiter angelegt, artist.open.cr.
 * '''Das Werk eines Künstlers im Allgemeinen:''' ''Meine Verkaufsangebote'' in der Übersicht öffnet die Seite '''My offerings''' (nur auf Englisch), die alle Ihre Angebote auflistet. ''New general advert (whole artist)'' legt dort eine Anzeige für den Künstler an.
 Ein neues Angebot ist '''nicht öffentlich''': Besucher sehen es erst, wenn Sie ''Öffentlich: Besucher sehen dieses Angebot'' anhaken. Wer welche Angebote anlegen und verwalten kann:
 * ein '''Händler''': seine eigenen;
-* ein '''Künstler-Admin''': die, in denen seine Künstler ihr eigenes Werk verkaufen. Ein '''Künstler-Experte''' kann nicht verkaufen;
+* ein '''Künstler-Admin''': die, in denen seine Künstler ihr eigenes Werk verkaufen. Ein '''Künstler-Bearbeiter''' kann nicht verkaufen;
 * der '''Plattform-Administrator''': alle.
 
 <!--T:6-->
