@@ -15,7 +15,7 @@ As of 13 December 2026:
 |-
 | [[Field reference]] (9 pages) || translated || translated || translated, to be reviewed || translated, to be reviewed
 |-
-| Side menu || not yet || not yet || not yet || not yet
+| Side menu || translated || translated || translated || translated
 |}
 
 == Translated pages ==

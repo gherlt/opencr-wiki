@@ -110,6 +110,8 @@ Only the overview page `Field reference` uses the Translate extension.
 
 `tools/check_translation.py LANG` checks the translations of the guides
 without the wiki: missing units, markup, links and headings.
+`tools/check_labels.py LANG` checks that they quote the names openCR itself shows
+in that language.
 
 ## Conventions
 
