@@ -16,7 +16,7 @@ Häufige Fragen
 
 <!--T:4-->
 ; Ist openCR ein Shop?
-: Nein. openCR dokumentiert Werke; es verkauft sie nicht. Galerien, Kunsthändler oder der Künstler können Werke zum Verkauf zeigen, die dann auf der Seite des Werks, auf der Seite ''Werke zum Verkauf'' des Künstlers oder auf seiner Hauptseite erscheinen, mit einem Link zum Verkäufer.
+: Nein. openCR dokumentiert Werke; es verkauft sie nicht. Galerien, Kunsthändler oder der Künstler können Werke zum Verkauf zeigen, die dann auf der Seite des Werks, auf der Seite ''Werke zum Verkauf'' des Künstlers oder auf seiner Hauptseite erscheinen, mit einem Link zum Verkäufer. Die Angebote stammen vom Verkäufer; openCR prüft die angebotenen Stücke nicht.
 
 <!--T:5-->
 == Die Werkverzeichnisse nutzen ==
@@ -35,11 +35,13 @@ Häufige Fragen
 
 <!--T:8-->
 ; Woher stammen die Angaben, und wie verlässlich sind sie?
-: Vom Künstler, von den Erben oder von den Bearbeitern des Werkverzeichnisses, die entscheiden, was veröffentlicht wird. Die Seite jedes Werks nennt, wer die Daten bereitgestellt hat. Unsichere Angaben sind als solche gekennzeichnet, zum Beispiel mit ''geschätzt'' oder ''vor''.
+: Vom Künstler, von den Erben oder von den Bearbeitern des Werkverzeichnisses, die entscheiden, was veröffentlicht wird. Ein kleines Buchsymbol kennzeichnet die Angaben, deren Quellen erfasst sind. Am Ende der Seite eines Werks stehen die Katalogisierer, sofern das Werkverzeichnis sie nennt, und der Tag der letzten Änderung. Unsichere Angaben sind als solche gekennzeichnet, zum Beispiel mit ''ungefähr'', ''vor'' oder ''wahrscheinlich''.
 
 <!--T:9-->
 ; Warum zeigt die Geschichte eines Werks keine Namen von Eigentümern?
-: Eigentümer werden nur mit ihrer Zustimmung genannt. Viele Sammler bleiben lieber anonym.
+: Eigentümer werden nur mit ihrer Zustimmung genannt. Viele Sammler bleiben lieber anonym; die Seite zeigt dann ''Privatsammlung''. ''[...]'' bedeutet etwas anderes: In der Geschichte fehlt jemand, und niemand weiß, wer.
+; Wie erfahre ich von neuen Werken eines Künstlers?
+: Legen Sie ein Konto an und klicken Sie auf das Herz hinter dem Namen des Künstlers: openCR schickt Ihnen dann eine E-Mail, wenn es etwas Neues gibt. Siehe [[Your account/de#Künstlern und Werken folgen|Künstlern und Werken folgen]]. Ohne Konto zeigt die Liste ''Zuletzt geändert'' auf der Künstlerseite die neuesten Änderungen.
 
 <!--T:10-->
 ; Darf ich die Abbildungen verwenden?

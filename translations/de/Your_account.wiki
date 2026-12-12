@@ -6,13 +6,13 @@ Um die Werkverzeichnisse auf openCR einzusehen, brauchen Sie kein Konto. Ein Kon
 
 <!--T:2-->
 == Registrieren und einloggen ==
-'''Registrieren''' im Menü oben legt ein Konto an; Sie bestätigen es über einen Link, der an Ihre E-Mail-Adresse geschickt wird. '''Einloggen''' öffnet das Anmeldefenster.
+'''Registrieren''' im Menü oben legt ein Konto an. Zum Schutz vor Spam schaltet das openCR-Team jedes neue Konto von Hand frei; bis dahin können Sie sich nicht einloggen. '''Einloggen''' öffnet das Anmeldefenster: Geben Sie Ihre E-Mail-Adresse oder Ihren Alias und Ihr Passwort ein. Der Alias darf kein @ enthalten.
 
 <!--T:3-->
 Nach dem Einloggen bietet das Menü oben:
 * '''Übersicht''': Ihre persönliche Startseite, mit dem Link zu Ihren Favoriten;
 * '''Warenkorb''': Ihre Auswahl an Werken (siehe unten);
-* '''Einstellungen''': Ihr Profil und Ihr Passwort;
+* '''Einstellungen''': Ihr Profil, Ihr Passwort und die E-Mails, die Sie erhalten möchten;
 * '''Ausloggen'''.
 
 <!--T:4-->
@@ -21,6 +21,14 @@ In den Werklisten sehen eingeloggte Besucher neben jedem Werk ein '''Herz'''. Kl
 
 <!--T:5-->
 Alle gemerkten Werke stehen auf der Seite '''Favoritenliste''', die Sie über '''Favoriten''' in Ihrer Übersicht erreichen: jedes Werk mit Abbildung, Titel, Liste und Kommentar. Dort können Sie ein Werk in eine andere Liste verschieben, den Kommentar ändern oder die Markierung entfernen. Ihre Favoriten sehen nur Sie.
+
+<!--T:9-->
+== Künstlern und Werken folgen ==
+openCR kann Ihnen eine E-Mail schicken, wenn es etwas Neues gibt. Hinter dem Namen eines Künstlers sehen eingeloggte Besucher auf den Künstlerseiten von open.cr ein '''Herz''': Klicken Sie darauf, um dem Künstler zu folgen. Auch den Werken auf Ihren Favoritenlisten folgen Sie damit.
+* '''Was die E-Mails enthalten:''' neue Werke, Ereignisse und Publikationen der Künstler, denen Sie folgen, und Änderungen an Ihren Lieblingswerken. Keine Werbung und keine Preise.
+* '''Abonnieren:''' Der erste Klick auf ein Herz zeigt die Bedingungen. Haben Sie zugestimmt, schickt openCR einen Link an die Adresse in Ihrem Profil; die E-Mails beginnen erst, wenn Sie damit bestätigt haben. Der Link gilt 7 Tage.
+* '''Wie oft:''' einmal am Tag oder einmal in der Woche, montags, und nur, wenn es etwas Neues gibt. Das wählen Sie unter ''E-Mails zu dem, was Sie verfolgen'' in Ihren ''Einstellungen''.
+* '''Beenden:''' mit dem Link in jeder E-Mail oder in Ihren ''Einstellungen''. Um einem einzelnen Künstler nicht mehr zu folgen, klicken Sie noch einmal auf das gefüllte Herz.
 
 <!--T:6-->
 == Warenkorb ==

@@ -28,7 +28,7 @@ Die Seite einer Publikation (''Details Publikation'') zeigt ihre bibliographisch
 
 <!--T:8-->
 == Seiten von Ausstellungen und anderen Ereignissen ==
-Die Seite eines Ereignisses (''Details Ereignis'') zeigt seinen Namen und seine Art sowie die Abschnitte '''In Beziehung stehende Künstler''' mit ihrer Rolle (zum Beispiel ''Ausstellender Künstler''), '''Orte und Daten''' und '''In Beziehung stehende Werke''': bei einer Ausstellung die gezeigten Werke.
+Die Seite eines Ereignisses (''Details Ereignis'') zeigt seinen Namen und seine Art sowie die Abschnitte '''In Beziehung stehende Künstler''' mit ihrer Rolle (zum Beispiel ''Ausstellender Künstler''), '''Orte und Daten''' und '''Verknüpfte Werke''': bei einer Ausstellung die gezeigten Werke.
 
 <!--T:9-->
 == Seiten von Personen und Institutionen ==

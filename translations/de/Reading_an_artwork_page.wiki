@@ -8,7 +8,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 == Oben ==
 * '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Bei einer Suite zeigt die Seite die Abbildungen der Werke der Suite.
 * Der '''Künstler''' und die '''Referenz''' des Werks: seine Nummer im Werkverzeichnis.
-* Der '''Titel''', der '''Objekttyp''' (Gemälde, Grafik, Skulptur usw.), das '''Datum''' und der '''Ort''' der Entstehung. Datumsangaben können ungefähr sein; Wörter wie ''geschätzt'', ''vor'' oder ''nach'' zeigen, wie sicher sie sind.
+* Der '''Titel''', der '''Objekttyp''' (Gemälde, Grafik, Skulptur usw.), das '''Datum''' und der '''Ort''' der Entstehung. Datumsangaben können ungefähr sein; Wörter wie ''ungefähr'', ''vor'' oder ''nach'' zeigen, wie sicher sie sind.
 * Bei Werken einer '''Suite''' oder einer anderen Gruppe (einer Mappe, einer Serie, eines Buchs): die Gruppe, zu der sie gehören, und ihre Position darin. Beim Datensatz der Gruppe selbst: die Werke, die sie umfasst.
 * Die '''Materialien und Techniken''', zum Beispiel Öl auf Leinwand oder Radierung auf Papier, mit den '''Farben''', wo sie erfasst sind.
 
@@ -19,7 +19,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |-
 | '''Attribute''' || Signaturen, Datierungen, Nummern, Stempel und andere Zeichen auf dem Werk, mit ihrem Wortlaut und ihrer Position, zum Beispiel ''signiert und datiert, Frontseite unten rechts''
 |-
-| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. Klassifikationen wie ''auf Sicht'' (innerhalb des Rahmens gemessen) oder ''geschätzt'' zeigen, wie sie ermittelt wurden.
+| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. Klassifikationen in Klammern wie ''Lichtmaß'' (innerhalb des Rahmens gemessen) oder ''ungefähr'' zeigen, wie sie ermittelt wurden.
 |-
 | '''Bestandteile des Objektes''' || Bei Werken aus mehreren Stücken, etwa einem Triptychon: jeder Teil mit eigenen Angaben
 |-
@@ -29,7 +29,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |-
 | '''Weitere Titel''' || Weitere Titel des Werks: Übersetzungen, alternative Titel oder Titel, die in bestimmten Publikationen oder von bestimmten Eigentümern verwendet werden
 |-
-| '''Anmerkungen''' || Weitere Informationen der Autoren des Werkverzeichnisses
+| '''Anmerkungen''' || Weitere Informationen der Autoren des Werkverzeichnisses. Eine Notiz ohne Text in Ihrer Sprache wird automatisch übersetzt; eine Zeile unter den Anmerkungen nennt dann die Originalsprache.
 |}
 
 <!--T:4-->
@@ -39,11 +39,13 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |-
 | '''Beteiligte''' || Personen und Institutionen, die an der Entstehung des Werks beteiligt waren: Drucker, Verleger, Gießerei, Mitarbeiter
 |-
+| '''Zuschreibung''' || Meinungen darüber, ob das Werk vom Künstler stammt: die Entscheidung (''anerkannt'', ''unsicher'', ''abgelehnt'' oder ''in Prüfung''), das Verhältnis zum Künstler, etwa ''Zuschreibung an'' oder ''Werkstatt von'', und das Datum. ''frühere Meinung'' kennzeichnet eine Meinung, die nicht mehr gilt. Das Fragezeichen hinter einem Eintrag erklärt die Begriffe.
+|-
 | '''Daten/Dauer''' || Datierte Ereignisse im Leben des Werks: wann es fertiggestellt, gedruckt, signiert, restauriert wurde usw.
 |-
 | '''Ausstellungen''' || Die Ausstellungen, in denen das Werk gezeigt wurde
 |-
-| '''Provenienz''' || Die früheren und heutigen Eigentümer mit ihren Besitzzeiträumen, soweit sie veröffentlicht werden dürfen
+| '''Provenienz''' || Die früheren und heutigen Eigentümer mit ihren Besitzzeiträumen, soweit sie veröffentlicht werden dürfen; soweit bekannt, auch wo sie waren und wie sie das Werk erworben haben, zum Beispiel ''Kauf'', ''Geschenk'' oder ''Erbschaft''. ''Wahrscheinlich'' oder ''Möglicherweise'' steht vor einem Eigentümer, der nicht sicher ist, ''Leihgabe'' vor jemandem, der das Werk hatte, ohne sein Eigentümer zu sein. ''[...]'' kennzeichnet eine Lücke: Dort fehlt jemand, und niemand weiß, wer.
 |-
 | '''Referenzen''' || Die Publikationen, in denen das Werk erwähnt oder abgebildet ist, mit Seiten- und Abbildungsnummer
 |-
@@ -53,18 +55,19 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |}
 
 <!--T:5-->
-Namen von Personen, Institutionen, Ausstellungen und Publikationen sind meist Links: Sie führen zur jeweiligen Seite, zum Beispiel zu allem, was das Werkverzeichnis über eine Galerie enthält. Ein kleines Buchsymbol hinter einem Wert kennzeichnet seine Quellen: Zeigen Sie mit dem Mauszeiger darauf, um ihre Titel zu sehen, oder klicken oder tippen Sie es an, um sie aufzulisten (siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]]).
+Namen von Personen, Institutionen, Ausstellungen und Publikationen sind meist Links: Sie führen zur jeweiligen Seite, zum Beispiel zu allem, was das Werkverzeichnis über eine Galerie enthält. Ein kleines Buchsymbol hinter einem Wert oder einem Eintrag kennzeichnet seine Quellen: Zeigen Sie mit dem Mauszeiger darauf, um ihre Titel zu sehen, oder klicken oder tippen Sie es an, um sie aufzulisten (siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]]).
 
 <!--T:6-->
 == Unten ==
 * '''Quellen''', sofern das Werk welche hat: die Zahl seiner Quellenangaben und die zum Werk als Ganzem, die zeigen, woher die Angaben zum Werk stammen (siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]]).
-* Der '''Copyright'''-Hinweis für die Abbildungen.
+* Der '''Copyright'''-Hinweis für die Abbildungen, gefolgt von den Personen, die das Werkverzeichnis erarbeitet haben (''Katalogisierer''), sofern das Werkverzeichnis sie nennt.
 * '''Teile diese Seite''': Links, um die Seite zu teilen.
 * '''Kontaktiere den Künstler''': Wege, den Künstler oder die Autoren des Werkverzeichnisses zu erreichen, soweit sie diese veröffentlichen. ''E-Mail über open.cr'' öffnet Ihr eigenes E-Mail-Programm mit einer Nachricht an die Adresse des Künstlers bei openCR. Nutzen Sie es, um eine Frage zum Werk zu stellen oder Informationen weiterzugeben, etwa wenn Sie das Werk besitzen oder eine fehlende Ausstellung kennen.
+* '''Stand''': der Tag der letzten Änderung am Werk, die Besucher sehen können. Ein Werk, das seit dem 7. Dezember 2026 nicht geändert wurde, zeigt kein Datum.
 
 <!--T:7-->
 == Werke zum Verkauf ==
-Wird ein Werk von einer Galerie, einem Kunsthändler oder dem Künstler zum Verkauf angeboten, zeigt die Seite das Angebot unter '''Zum Verkauf''': den Verkäufer (''Erhältlich bei''), das angebotene Exemplar, den Zustand, den Preis oder ''Preis auf Anfrage'', die Lagernummer des Verkäufers und einen kurzen Text. Ein Verkäufer kann je nach Land verschiedene Preise verlangen; bei jedem Preis steht, ob die MwSt. enthalten ist. '''Zur Seite des Verkäufers''' führt zur eigenen Seite des Verkäufers über das Angebot; gibt es keine, öffnet '''Beim Verkäufer anfragen''' eine Seite, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet. Ein Angebot kann auch eine Auflage oder einen Teil des Werks betreffen; es ist dann mit dieser Auflage oder diesem Teil beschriftet.
+Wird ein Werk von einer Galerie, einem Kunsthändler oder dem Künstler zum Verkauf angeboten, zeigt die Seite das Angebot unter '''Zum Verkauf''': den Verkäufer (''Erhältlich bei''), das angebotene Exemplar, den Zustand, den Preis oder ''Preis auf Anfrage'', die Lagernummer des Verkäufers und einen kurzen Text. Ein Verkäufer kann je nach Land verschiedene Preise verlangen; bei jedem Preis steht, ob die MwSt. enthalten ist. '''Zur Seite des Verkäufers''' führt zur eigenen Seite des Verkäufers über das Angebot; gibt es keine, öffnet '''Beim Verkäufer anfragen''' eine Seite, die das Werk nennt und die veröffentlichten Kontaktdaten des Verkäufers auflistet. Ein Angebot kann auch eine Auflage oder einen Teil des Werks betreffen; es ist dann mit dieser Auflage oder diesem Teil beschriftet. Unter jedem Angebot steht ein Hinweis, dass es vom Verkäufer stammt und dass open.cr das angebotene Stück nicht geprüft hat. Ist der Künstler der Verkäufer, kommt hinzu, dass der Verkäufer auch dieses Werkverzeichnis bearbeitet.
 
 <!--T:8-->
 '''Werke zum Verkauf''' im Menü des Künstlers führt alle Werke des Künstlers auf, die angeboten werden, mit den Angeboten unter jedem Werk. Sie können sie nach Objekttyp, Verkäufer und Preis filtern. Preise werden in einer Währung verglichen, so wie die Verkäufer sie angeben; umgerechnet wird nichts. Beim Filtern nach Preis stehen Werke mit ''Preis auf Anfrage'' hinter denen mit Preis. Der Menüpunkt ist grau, solange nichts zum Verkauf steht. Anzeigen für das Werk des Künstlers im Allgemeinen erscheinen unter '''Werke zum Verkauf''', auf der Künstlerseite und auf den Seiten seiner Werke.

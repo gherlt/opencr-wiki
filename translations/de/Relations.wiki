@@ -162,7 +162,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Directory/de|Adressbuch]] || ''Beteiligte'' || Drucker, Verleger, Gießerei, Fotograf, Mitautor und andere beteiligte Personen
 |-
-| Adressbuch || ''Provenienz'' || Die Eigentümer
+| Adressbuch || ''Provenienz'' || Die Eigentümer und diejenigen, die das Werk als Leihgabe hatten
 |-
 | Adressbuch || ''Transaktionen'' || Verkäufer, Käufer und Vermittler eines Verkaufs
 |-
@@ -214,7 +214,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Directory/de|Adressbuch]] || ''In Beziehung stehende Beteiligte'' || Veranstalter, Kuratoren, Galerien, Sponsoren und andere
 |-
-| [[Objects/de|Werke]] || ''In Beziehung stehende Werke'' || Die gezeigten Werke (dieselbe Verknüpfung wie die ''Ausstellungen'' des Werks)
+| [[Objects/de|Werke]] || ''Verknüpfte Werke'' || Die gezeigten Werke (dieselbe Verknüpfung wie die ''Ausstellungen'' des Werks)
 |-
 | [[Publications/de|Publikationen]] || ''In Beziehung stehende Publikationen'' || Publikationen über das Ereignis (dieselbe Verknüpfung wie ''In Beziehung stehende Ereignisse'' bei der Publikation)
 |}

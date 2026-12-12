@@ -19,7 +19,7 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |-
 | '''Atributos''' || Firmas, fechas, números, sellos y otras marcas de la obra, con lo que dicen y dónde están, por ejemplo ''firmado y fechado, frente abajo derecha''
 |-
-| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Clasificaciones como ''vista'' (medida dentro del marco) o ''aproximado'' indican cómo se tomaron.
+| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Las clasificaciones entre paréntesis, como ''a la vista'' (medida dentro del marco) o ''aproximado'', indican cómo se tomaron.
 |-
 | '''Partes del objeto''' || En obras compuestas de varias piezas, como un tríptico: cada parte con sus propios datos
 |-
@@ -29,7 +29,7 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |-
 | '''Otros títulos''' || Otros títulos de la obra: traducciones, títulos alternativos o títulos usados en determinadas publicaciones o por determinados propietarios
 |-
-| '''Observaciones''' || Información adicional de los autores del catálogo
+| '''Observaciones''' || Información adicional de los autores del catálogo. Una nota sin texto en su idioma se traduce automáticamente; una línea debajo de las notas nombra entonces el idioma original.
 |}
 
 <!--T:4-->
@@ -39,11 +39,13 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |-
 | '''Partícipes''' || Personas e instituciones que intervinieron en la realización de la obra: imprenta, editorial, fundición, colaboradores
 |-
+| '''Atribución''' || Opiniones sobre si la obra es del artista: la decisión (''aceptado'', ''incierto'', ''rechazado'' o ''en revisión''), la relación con el artista, como ''atribuido a'' o ''taller de'', y la fecha. ''opinión anterior'' señala una opinión que ya no es válida. El signo de interrogación detrás de una entrada explica los términos.
+|-
 | '''Fechas''' || Acontecimientos fechados de la vida de la obra: cuándo se terminó, estampó, firmó, restauró, etc.
 |-
 | '''Exposiciones''' || Las exposiciones en las que se mostró la obra
 |-
-| '''Proveniencia''' || Los propietarios anteriores y actuales, con sus periodos de propiedad, en la medida en que puedan publicarse
+| '''Proveniencia''' || Los propietarios anteriores y actuales, con sus periodos de propiedad, en la medida en que puedan publicarse; cuando se sabe, también dónde estaban y cómo adquirieron la obra, por ejemplo ''compra'', ''regalo'' o ''herencia''. ''Probablemente'' o ''Posiblemente'' precede a un propietario que no es seguro, y ''Préstamo'', a alguien que tuvo la obra sin ser su propietario. ''[...]'' señala una laguna: ahí falta alguien, y nadie sabe quién.
 |-
 | '''Referencias''' || Las publicaciones en las que se menciona o reproduce la obra, con página y número de ilustración
 |-
@@ -53,18 +55,19 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |}
 
 <!--T:5-->
-Los nombres de personas, instituciones, exposiciones y publicaciones suelen ser enlaces: llevan a la página correspondiente, por ejemplo a todo lo que el catálogo contiene sobre una galería. Un pequeño icono de libro detrás de un valor indica sus fuentes: señálelo con el puntero para ver los títulos de las fuentes, o haga clic en él o tóquelo para enumerarlas (véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]]).
+Los nombres de personas, instituciones, exposiciones y publicaciones suelen ser enlaces: llevan a la página correspondiente, por ejemplo a todo lo que el catálogo contiene sobre una galería. Un pequeño icono de libro detrás de un valor o de una entrada indica sus fuentes: señálelo con el puntero para ver los títulos de las fuentes, o haga clic en él o tóquelo para enumerarlas (véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]]).
 
 <!--T:6-->
 == En la parte inferior ==
 * '''Fuentes''', si la obra tiene alguna: el número de sus citas y las de la obra en su conjunto, que indican de dónde procede la información sobre la obra (véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]]).
-* La nota de '''copyright''' de las imágenes.
+* La nota de '''copyright''' de las imágenes, seguida de las personas que elaboraron el catálogo (''Catalogación''), si el catálogo las nombra.
 * '''Comparte con otros''': enlaces para compartir la página.
 * '''Contacta al artista''': formas de contactar con el artista o con los autores del catálogo, en la medida en que las publiquen. ''EMail a través de open.cr'' abre su propio programa de correo con un mensaje a la dirección del artista en openCR. Utilícelo para hacer una pregunta sobre la obra o para compartir información, por ejemplo si es propietario de la obra o conoce una exposición que no figura.
+* '''Última actualización''': el día del último cambio de la obra que pueden ver los visitantes. Una obra que no se ha modificado desde el 7 de diciembre de 2026 no muestra ninguna fecha.
 
 <!--T:7-->
 == Obras en venta ==
-Si una obra está en venta a través de una galería, un marchante o el propio artista, la página muestra la oferta bajo '''Obra en venta''': el vendedor (''Disponible a través de''), qué ejemplar se ofrece, el estado, el precio o ''Precio a consultar'', el número de inventario del vendedor y un texto breve. Un vendedor puede pedir precios distintos según el país; cada precio indica si incluye el IVA. '''Ver la página del vendedor''' lleva a la página propia del vendedor sobre la oferta; cuando no la hay, '''Pregunta al vendedor''' abre una página que nombra la obra y muestra los datos de contacto publicados del vendedor. Una oferta también puede referirse a una edición o a una parte de la obra; entonces se indica esa edición o parte.
+Si una obra está en venta a través de una galería, un marchante o el propio artista, la página muestra la oferta bajo '''Obra en venta''': el vendedor (''Disponible a través de''), qué ejemplar se ofrece, el estado, el precio o ''Precio a consultar'', el número de inventario del vendedor y un texto breve. Un vendedor puede pedir precios distintos según el país; cada precio indica si incluye el IVA. '''Ver la página del vendedor''' lleva a la página propia del vendedor sobre la oferta; cuando no la hay, '''Pregunta al vendedor''' abre una página que nombra la obra y muestra los datos de contacto publicados del vendedor. Una oferta también puede referirse a una edición o a una parte de la obra; entonces se indica esa edición o parte. Debajo de cada oferta, un aviso dice que procede del vendedor y que open.cr no ha examinado la pieza ofrecida. Cuando el vendedor es el artista, añade que el vendedor también edita este catálogo.
 
 <!--T:8-->
 '''Obras en venta''', en el menú del artista, reúne todas las obras del artista que están en venta, con las ofertas debajo de cada obra. Puede filtrarlas por tipo de obra, vendedor y precio. Los precios se comparan en una sola moneda, tal como los indican los vendedores; no se convierte nada. Al filtrar por precio, las obras con ''Precio a consultar'' aparecen después de las que tienen precio. La entrada del menú está en gris mientras no hay nada en venta. Los anuncios de la obra del artista en general aparecen bajo '''Obras en venta''', en la página del artista y en las páginas de sus obras.

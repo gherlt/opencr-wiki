@@ -10,7 +10,8 @@ Funciones
 * '''Tres idiomas.''' El sitio puede leerse en inglés, español y alemán; los términos estándar, como los tipos de obra y los materiales, cambian con el idioma. Véase [[Visiting openCR/es#Idiomas|Idiomas]].
 * '''Búsqueda y filtros.''' Una sola búsqueda abarca todos los catálogos. Las obras de un artista pueden filtrarse por tipo, año, marcadores y título, y mostrarse como lista de texto, lista con imágenes o galería. Véase [[Browsing a catalogue/es|Explorar un catálogo]].
 * '''Buscar por foto.''' Suba una foto de una obra y openCR le muestra las obras más parecidas del catálogo del artista. Véase [[Search by photo/es|Buscar por foto]].
-* '''Todo sobre una obra en una página.''' Imágenes, materiales, dimensiones, firmas, ediciones, historial de propiedad, exposiciones y bibliografía, en la medida en que se conocen y pueden publicarse. Véase [[Reading an artwork page/es|Leer la página de una obra]].
+* '''Novedades.''' La página de cada artista muestra las obras añadidas por última vez y lleva a una lista de los registros modificados más recientemente. Véase [[Browsing a catalogue/es#Accesos directos desde la página del artista|Accesos directos desde la página del artista]].
+* '''Todo sobre una obra en una página.''' Imágenes, materiales, dimensiones, firmas, ediciones, atribución, historial de propiedad, exposiciones y bibliografía, en la medida en que se conocen y pueden publicarse. Véase [[Reading an artwork page/es|Leer la página de una obra]].
 * '''Las fuentes de los datos.''' Cuando los autores han registrado de dónde procede una información, un pequeño icono de libro lo muestra. Véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]].
 * '''La vida y la carrera del artista.''' Cronología, bibliografía, exposiciones, premios y textos sobre el artista. Véase [[Biography, bibliography and exhibitions/es|Biografía, bibliografía y exposiciones]].
 * '''Obras en venta.''' Una página por artista muestra las obras que se ofrecen, con filtros por tipo, vendedor y precio. openCR le lleva hasta el vendedor; no vende nada por sí mismo. Véase [[Reading an artwork page/es#Obras en venta|Obras en venta]].
@@ -20,6 +21,7 @@ Funciones
 == Con una cuenta gratuita ==
 * '''Favoritos.''' Guarde obras en sus propias listas, con comentarios. Véase [[Your account/es#Favoritos|Favoritos]].
 * '''Carrito.''' Reúna obras en una lista de trabajo personal. Véase [[Your account/es#Carrito|Carrito]].
+* '''Novedades por correo.''' Siga a un artista con el corazón detrás de su nombre, y openCR le escribe cuando hay algo nuevo del artista o cuando cambia una de sus obras favoritas. Véase [[Your account/es#Seguir artistas y obras|Seguir artistas y obras]].
 * '''Menú PRO.''' Más listas y filtros, por ejemplo obras agrupadas por año o por década, o dispuestas como borrador de un catálogo impreso.
 
 <!--T:4-->
@@ -32,20 +34,25 @@ Las funciones siguientes son para quienes elaboran un catálogo. Por dónde empe
 * '''Edición en la propia página.''' Usted ve la página tal como es y la modifica en ventanas emergentes, entrada por entrada. Véase [[Objects/es#Secciones de la página de la obra|Secciones de la página de la obra]].
 * '''Muchas obras a la vez.''' Suba una carpeta entera de fotos, use plantillas para las técnicas que se repiten o duplique un registro existente. Véase [[Objects/es#Crear una obra|Crear una obra]].
 * '''Obras complejas.''' Las partes de un tríptico, suites y carpetas, ediciones y pruebas de obra gráfica, fundiciones y ejemplares individuales. Véase [[Objects/es#Obras de varias partes, suites y ediciones|Obras de varias partes, suites y ediciones]].
+* '''Atribución.''' Registre las opiniones sobre si una obra es del artista, de su taller o no es suya. Véase [[Objects/es#Atribución|Atribución]].
+* '''Historial de propiedad en detalle.''' Para cada propietario: cómo adquirió la obra, dónde estaba y hasta qué punto es seguro; los préstamos y las lagunas de la historia tienen entradas propias. Véase [[Objects/es#Proveniencia|Proveniencia]].
 * '''Vocabularios comunes.''' Materiales, tipos, países y muchos otros términos se eligen de listas que openCR traduce; los colores proceden del Art & Architecture Thesaurus de Getty. Véase [[Objects/es#Describir la obra|Describir la obra]].
-* '''Fuentes para cada afirmación.''' Cite cartas, informes, conversaciones o libros para un registro o para un solo campo. Véase [[Sources and citations/es|Fuentes y citas]].
+* '''Fuentes para cada afirmación.''' Cite cartas, informes, conversaciones o libros para un registro, para un solo campo o para una sola entrada, como un propietario o una edición. Véase [[Sources and citations/es|Fuentes y citas]].
 * '''Correcciones y suplementos.''' Registre lo que otra fuente dice de la misma obra, junto a sus propios datos. Véase [[Objects/es#Clasificación|Clasificación]].
 
 <!--T:6-->
 === Mantener los datos en orden ===
 * '''Comprobación de duplicados.''' openCR compara las fotos nuevas, o las imágenes de un catálogo entero, y dos registros de la misma obra pueden fusionarse. Véase [[Objects/es#Encontrar y fusionar duplicados|Encontrar y fusionar duplicados]].
 * '''Mantenimiento de datos.''' Unos listados detectan lagunas en todo el catálogo: obras sin imagen, título, dimensiones o año, referencias duplicadas, traducciones que faltan u obras que faltan en un catálogo razonado impreso. Véase [[Objects/es#Antes de publicar|Antes de publicar]].
-* '''Quién lo cambió y cuándo.''' Los editores ven cuándo y por quién se creó y se modificó por última vez un registro.
+* '''Quién lo cambió y cuándo.''' Los editores ven cuándo y por quién se creó y se modificó por última vez un registro; una lista muestra los registros del artista modificados por última vez, y un correo diario puede informar de los cambios. Véase [[Building a catalogue raisonné/es#Seguir los cambios|Seguir los cambios]].
+* '''Una red de seguridad para las obras eliminadas.''' Una obra solo se elimina tras una confirmación escrita y la contraseña del editor, y durante 60 días puede recuperarse. Véase [[Objects/es#Eliminar una obra|Eliminar una obra]].
 
 <!--T:7-->
 === Publicar ===
 * '''Usted decide qué es público.''' Cada registro, y muchas entradas concretas, pueden publicarse o mantenerse privados; los propietarios pueden aparecer sin su nombre. Véase [[How openCR is structured/es#Lo que ve el público|Lo que ve el público]].
 * '''Varios idiomas.''' Biografías, descripciones, títulos y observaciones pueden redactarse en cada idioma; las observaciones públicas sin traducción se traducen automáticamente. Véase [[How openCR is structured/es#Idiomas|Idiomas]].
+* '''Lectores sin derechos de edición.''' A un comisario o a un heredero se le puede permitir ver el catálogo completo, con las obras aún no publicadas, sin que pueda cambiar nada. Véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]].
+* '''Reconocimiento a los catalogadores.''' La página de cada obra puede nombrar a las personas que elaboraron el catálogo. Véase [[Artists/es#Catalogadores|Catalogadores]].
 * '''Imágenes y derechos.''' Cada imagen puede nombrar a su fotógrafo. Las imágenes de artistas cuyos derechos administra una entidad de gestión no se muestran en open.cr. Véase [[Objects/es#Imágenes|Imágenes]].
 * '''Camino del libro impreso.''' Borradores maquetados con una o dos obras por página, y ficheros XML para Adobe InDesign.
 

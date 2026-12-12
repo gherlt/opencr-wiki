@@ -32,11 +32,13 @@ Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf de
 |-
 | Beteiligte || Personen und Institutionen, die am Werk beteiligt sind: Drucker, Verleger, Gießerei, Fotograf, Mitautor
 |-
+| Zuschreibung || Die Meinungen darüber, ob das Werk vom Künstler stammt
+|-
 | Daten/Dauer || Datierte Ereignisse im Leben des Werks, etwa Signieren, Drucken oder Restaurieren
 |-
 | Ausstellungen || Die Ausstellungen, in denen das Werk gezeigt wurde
 |-
-| Provenienz || Die Abfolge der Eigentümer
+| Provenienz || Die Abfolge der Eigentümer, mit Leihgaben und Lücken
 |-
 | Transaktionen || Verkäufe und Auktionen
 |-
@@ -115,7 +117,7 @@ Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text
 |-
 | Beschreibung || Ein Text über das Ereignis, einer je Sprache
 |-
-| In Beziehung stehende Werke || Die gezeigten Werke, mit der Referenz, dem Leihgeber und dem in der Ausstellung verwendeten Titel
+| Verknüpfte Werke || Die gezeigten Werke, mit der Referenz, dem Leihgeber und dem in der Ausstellung verwendeten Titel
 |-
 | Abbildungen Ereignis || Abbildungen des Ereignisses, etwa Ausstellungsansichten oder Plakate
 |}
@@ -137,4 +139,4 @@ Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text
 |-
 | Beschreibung || Ein Text über den Eintrag
 |}
-Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich auch hier ausfüllen): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'', ''Künstler in der Sammlung'', ''Werke in Besitz'' (aus Provenienzen), ''Beteiligter'' und ''Auf Werken genannt''.
+Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich auch hier ausfüllen): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'' und je eine Liste für jede andere Rolle, etwa ''Publikationen (als Herausgeber)'', ''Künstler in der Sammlung'', ''Werke in Besitz'' (aus Provenienzen), ''Beteiligter'' und ''Auf Werken genannt''.

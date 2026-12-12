@@ -10,7 +10,8 @@ Funktionen
 * '''Drei Sprachen.''' Die Website lässt sich auf Englisch, Spanisch und Deutsch lesen; Standardbegriffe wie Objekttypen und Materialien wechseln mit der Sprache. Siehe [[Visiting openCR/de#Sprachen|Sprachen]].
 * '''Suche und Filter.''' Eine einzige Suche umfasst alle Werkverzeichnisse. Die Werke eines Künstlers lassen sich nach Typ, Jahr, Tags und Titel filtern und als Textliste, als Liste mit Abbildungen oder als Galerie anzeigen. Siehe [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]].
 * '''Suche per Foto.''' Laden Sie ein Foto eines Werks hoch, und openCR zeigt die ähnlichsten Werke im Werkverzeichnis des Künstlers. Siehe [[Search by photo/de|Suche per Foto]].
-* '''Alles über ein Werk auf einer Seite.''' Abbildungen, Materialien, Maße, Signaturen, Auflagen, Provenienz, Ausstellungen und Literatur, soweit sie bekannt sind und veröffentlicht werden dürfen. Siehe [[Reading an artwork page/de|Eine Werkseite lesen]].
+* '''Was neu ist.''' Die Seite jedes Künstlers zeigt die zuletzt hinzugefügten Werke und führt zu einer Liste der zuletzt geänderten Datensätze. Siehe [[Browsing a catalogue/de#Abkürzungen von der Künstlerseite|Abkürzungen von der Künstlerseite]].
+* '''Alles über ein Werk auf einer Seite.''' Abbildungen, Materialien, Maße, Signaturen, Auflagen, Zuschreibung, Provenienz, Ausstellungen und Literatur, soweit sie bekannt sind und veröffentlicht werden dürfen. Siehe [[Reading an artwork page/de|Eine Werkseite lesen]].
 * '''Die Quellen der Angaben.''' Wo die Autoren festgehalten haben, woher eine Angabe stammt, zeigt es ein kleines Buchsymbol. Siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]].
 * '''Leben und Laufbahn des Künstlers.''' Chronologie, Bibliographie, Ausstellungen, Auszeichnungen und Texte über den Künstler. Siehe [[Biography, bibliography and exhibitions/de|Biographie, Bibliographie und Ausstellungen]].
 * '''Werke zum Verkauf.''' Eine Seite je Künstler zeigt die angebotenen Werke, mit Filtern für Typ, Verkäufer und Preis. openCR führt Sie zum Verkäufer; es verkauft selbst nichts. Siehe [[Reading an artwork page/de#Werke zum Verkauf|Werke zum Verkauf]].
@@ -20,6 +21,7 @@ Funktionen
 == Mit einem kostenlosen Konto ==
 * '''Favoriten.''' Merken Sie sich Werke in eigenen Listen, mit Kommentaren. Siehe [[Your account/de#Favoriten|Favoriten]].
 * '''Warenkorb.''' Sammeln Sie Werke in einer persönlichen Arbeitsliste. Siehe [[Your account/de#Warenkorb|Warenkorb]].
+* '''Neuigkeiten per E-Mail.''' Folgen Sie einem Künstler mit dem Herz hinter seinem Namen, und openCR schreibt Ihnen, wenn es etwas Neues vom Künstler gibt oder sich eines Ihrer Lieblingswerke ändert. Siehe [[Your account/de#Künstlern und Werken folgen|Künstlern und Werken folgen]].
 * '''PRO-Menü.''' Weitere Listen und Filter, zum Beispiel Werke nach Jahren oder Jahrzehnten gruppiert oder als Entwurf eines gedruckten Werkverzeichnisses angeordnet.
 
 <!--T:4-->
@@ -32,20 +34,25 @@ Die folgenden Funktionen sind für alle, die ein Werkverzeichnis aufbauen. Womit
 * '''Bearbeiten direkt auf der Seite.''' Sie sehen die Seite, wie sie ist, und ändern sie in Pop-ups, Eintrag für Eintrag. Siehe [[Objects/de#Abschnitte der Werkseite|Abschnitte der Werkseite]].
 * '''Viele Werke auf einmal.''' Laden Sie einen ganzen Ordner mit Fotos hoch, verwenden Sie Vorlagen für wiederkehrende Techniken oder kopieren Sie einen vorhandenen Datensatz. Siehe [[Objects/de#Ein Werk anlegen|Ein Werk anlegen]].
 * '''Komplexe Werke.''' Die Teile eines Triptychons, Suiten und Mappen, Grafikauflagen und Probedrucke, Güsse und Einzelexemplare. Siehe [[Objects/de#Mehrteilige Werke, Suiten und Auflagen|Mehrteilige Werke, Suiten und Auflagen]].
+* '''Zuschreibung.''' Halten Sie die Meinungen darüber fest, ob ein Werk vom Künstler, aus seiner Werkstatt oder nicht von ihm stammt. Siehe [[Objects/de#Zuschreibung|Zuschreibung]].
+* '''Provenienz im Einzelnen.''' Zu jedem Eigentümer: wie er das Werk erworben hat, wo er war und wie sicher das ist; Leihgaben und Lücken in der Geschichte haben eigene Einträge. Siehe [[Objects/de#Provenienz|Provenienz]].
 * '''Gemeinsame Vokabulare.''' Materialien, Typen, Länder und viele andere Begriffe werden aus Listen gewählt, die openCR übersetzt; die Farben stammen aus dem Art & Architecture Thesaurus von Getty. Siehe [[Objects/de#Das Werk beschreiben|Das Werk beschreiben]].
-* '''Quellen für jede Aussage.''' Belegen Sie einen Datensatz oder ein einzelnes Feld mit Briefen, Gutachten, Gesprächen oder Büchern. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+* '''Quellen für jede Aussage.''' Belegen Sie einen Datensatz, ein einzelnes Feld oder einen einzelnen Eintrag, etwa einen Eigentümer oder eine Auflage, mit Briefen, Gutachten, Gesprächen oder Büchern. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
 * '''Korrekturen und Ergänzungen.''' Halten Sie fest, was eine andere Quelle über dasselbe Werk sagt, neben Ihren eigenen Daten. Siehe [[Objects/de#Klassifizierung|Klassifizierung]].
 
 <!--T:6-->
 === Die Daten in Ordnung halten ===
 * '''Dublettenprüfung.''' openCR vergleicht neue Fotos oder die Abbildungen eines ganzen Werkverzeichnisses, und zwei Datensätze desselben Werks lassen sich zusammenführen. Siehe [[Objects/de#Dubletten finden und zusammenführen|Dubletten finden und zusammenführen]].
 * '''Datenpflege.''' Listen finden Lücken im ganzen Werkverzeichnis: Werke ohne Abbildung, Titel, Maße oder Jahr, doppelte Referenzen, fehlende Übersetzungen oder Werke, die in einem gedruckten Werkverzeichnis fehlen. Siehe [[Objects/de#Vor dem Veröffentlichen|Vor dem Veröffentlichen]].
-* '''Wer es geändert hat und wann.''' Bearbeiter sehen, wann und von wem ein Datensatz angelegt und zuletzt geändert wurde.
+* '''Wer es geändert hat und wann.''' Bearbeiter sehen, wann und von wem ein Datensatz angelegt und zuletzt geändert wurde; eine Liste zeigt die zuletzt geänderten Datensätze des Künstlers, und eine tägliche E-Mail kann die Änderungen melden. Siehe [[Building a catalogue raisonné/de#Änderungen verfolgen|Änderungen verfolgen]].
+* '''Ein Sicherheitsnetz für gelöschte Werke.''' Ein Werk wird erst nach einer eingetippten Bestätigung und dem Passwort des Bearbeiters gelöscht, und 60 Tage lang lässt es sich zurückholen. Siehe [[Objects/de#Ein Werk löschen|Ein Werk löschen]].
 
 <!--T:7-->
 === Veröffentlichen ===
 * '''Sie entscheiden, was öffentlich ist.''' Jeder Datensatz und viele einzelne Einträge lassen sich veröffentlichen oder privat halten; Eigentümer können ohne ihren Namen erscheinen. Siehe [[How openCR is structured/de#Was die Öffentlichkeit sieht|Was die Öffentlichkeit sieht]].
 * '''Mehrere Sprachen.''' Biographien, Beschreibungen, Titel und Anmerkungen lassen sich in jeder Sprache verfassen; öffentliche Anmerkungen ohne Übersetzung werden automatisch übersetzt. Siehe [[How openCR is structured/de#Sprachen|Sprachen]].
+* '''Leser ohne Bearbeitungsrechte.''' Kuratoren oder Erben können das ganze Werkverzeichnis mit den noch nicht veröffentlichten Werken sehen, ohne etwas ändern zu können. Siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]].
+* '''Die Katalogisierer werden genannt.''' Die Seite jedes Werks kann die Personen nennen, die das Werkverzeichnis erarbeitet haben. Siehe [[Artists/de#Katalogisierer|Katalogisierer]].
 * '''Bilder und Rechte.''' Jede Abbildung kann ihren Fotografen nennen. Abbildungen von Künstlern, deren Rechte eine Verwertungsgesellschaft wahrnimmt, werden auf open.cr nicht gezeigt. Siehe [[Objects/de#Abbildungen|Abbildungen]].
 * '''Auf dem Weg zum gedruckten Buch.''' Entwürfe mit einem oder zwei Werken je Seite und XML-Dateien für Adobe InDesign.
 

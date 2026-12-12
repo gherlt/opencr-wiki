@@ -1,0 +1,34 @@
+<!--T:Page display title-->
+Hauptseite
+
+<!--T:1-->
+'''openCR''' ist eine Plattform, auf der '''Werkverzeichnisse''' erarbeitet, veröffentlicht und eingesehen werden: vollständige, wissenschaftliche Dokumentationen des Werks eines Künstlers. Zu jedem Werk dokumentiert ein Werkverzeichnis Abbildungen, Materialien, Maße, Inschriften, Provenienz, Ausstellungen und die Literatur, in der es erwähnt wird.
+
+<!--T:2-->
+Dieses Wiki erklärt, wie openCR funktioniert. Es richtet sich an alle, die auf openCR Werkverzeichnisse aufbauen, die '''Künstler-Admins''', und an die Besucher, die sie nutzen. Die Seite '''[[Features/de|Funktionen]]''' fasst zusammen, was openCR kann.
+
+<!--T:3-->
+Das Wiki ist im Aufbau. Seiten, die als ''Entwurf'' gekennzeichnet sind, können sich noch ändern.
+
+<!--T:4-->
+== Für Bearbeiter von Werkverzeichnissen ==
+* '''[[How openCR is structured/de|Wie openCR aufgebaut ist]]''': die Bausteine eines Werkverzeichnisses und wie sie zusammenpassen
+* '''[[Building a catalogue raisonné/de|Ein Werkverzeichnis aufbauen]]''': eine empfohlene Reihenfolge der Arbeit, von der Planung bis zur Veröffentlichung
+* '''Die Arten von Datensätzen:''' [[Artists/de|Künstler]] · [[Objects/de|Werke]] · [[Publications/de|Publikationen]] · [[Events/de|Ereignisse]] · [[Directory/de|Adressbuch]] · [[Dealers and offers/de|Händler und Angebote]]
+* '''[[Relations/de|Beziehungen]]''': wie Datensätze verknüpft sind, innerhalb einer Art und zwischen verschiedenen Arten
+* '''[[Sources and citations/de|Quellen und Quellenangaben]]''': festhalten, woher jede Angabe stammt
+* '''[[Field reference|Feldreferenz]]''': jedes Feld jedes Formulars, erklärt (auf Englisch)
+
+<!--T:5-->
+== Für Besucher ==
+* '''[[Visiting openCR/de|openCR besuchen]]''': ein kurzer Rundgang durch die Website, ihre Sprachen und die Suche
+* '''[[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]]''': die Werke eines Künstlers finden, filtern und sortieren
+* '''[[Reading an artwork page/de|Eine Werkseite lesen]]''': was Ihnen jeder Abschnitt einer Werkseite sagt
+* '''[[Search by photo/de|Suche per Foto]]''': ein Werk anhand eines Fotos finden
+* '''[[Biography, bibliography and exhibitions/de|Biographie, Bibliographie und Ausstellungen]]''': Chronologie, Literatur, Ausstellungen und Auszeichnungen des Künstlers
+* '''[[Your account/de|Ihr Konto]]''': Registrierung, Favoriten, Künstlern folgen und der Warenkorb
+* '''[[Glossary/de|Glossar]]''' und '''[[FAQ/de|Häufige Fragen]]'''
+
+<!--T:6-->
+== Über dieses Wiki ==
+Die englischen Seiten sind die maßgebliche Fassung. Der Leitfaden für Besucher und der Leitfaden für Bearbeiter sind auch auf Spanisch, Deutsch, Französisch und Italienisch verfügbar; siehe den [[OpenCR Wiki:Translations|Stand der Übersetzungen]]. Wie die Inhalte weiterverwendet werden dürfen, steht unter [[OpenCR Wiki:Copyrights/de|Urheberrecht und Lizenz]].

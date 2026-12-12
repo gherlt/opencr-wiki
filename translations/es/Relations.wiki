@@ -162,7 +162,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Directory/es|Directorio]] || ''Partícipes'' || Imprenta, editorial, fundición, fotógrafo, coautor y otras personas implicadas
 |-
-| Directorio || ''Proveniencia'' || Los propietarios
+| Directorio || ''Proveniencia'' || Los propietarios y quienes tuvieron la obra en préstamo
 |-
 | Directorio || ''Transacciones'' || Vendedor, comprador e intermediario de una venta
 |-
@@ -214,7 +214,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Directory/es|Directorio]] || ''Partícipes relacionados'' || Organizadores, comisarios, galerías, patrocinadores y otros
 |-
-| [[Objects/es|Obras]] || ''Objetos relacionados'' || Las obras mostradas (el mismo enlace que las ''Exposiciones'' de la obra)
+| [[Objects/es|Obras]] || ''Obras relacionadas'' || Las obras mostradas (el mismo enlace que las ''Exposiciones'' de la obra)
 |-
 | [[Publications/es|Publicaciones]] || ''Publicaciones relacionadas'' || Publicaciones sobre el evento (el mismo enlace que los ''Eventos relacionados'' de la publicación)
 |}

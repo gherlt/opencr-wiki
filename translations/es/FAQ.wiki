@@ -16,7 +16,7 @@ Preguntas frecuentes
 
 <!--T:4-->
 ; ¿Es openCR una tienda?
-: No. openCR documenta obras; no las vende. Las galerías, los marchantes o el propio artista pueden mostrar obras en venta, que aparecen entonces en la página de la obra, en la página ''Obras en venta'' del artista o en su página principal, con un enlace al vendedor.
+: No. openCR documenta obras; no las vende. Las galerías, los marchantes o el propio artista pueden mostrar obras en venta, que aparecen entonces en la página de la obra, en la página ''Obras en venta'' del artista o en su página principal, con un enlace al vendedor. Las ofertas proceden del vendedor; openCR no examina las piezas ofrecidas.
 
 <!--T:5-->
 == Uso de los catálogos ==
@@ -35,11 +35,13 @@ Preguntas frecuentes
 
 <!--T:8-->
 ; ¿De dónde procede la información y qué fiabilidad tiene?
-: Del artista, de los herederos o de los editores del catálogo, que deciden qué se publica. La página de cada obra indica quién aportó los datos. La información incierta se marca como tal, por ejemplo con ''aproximado'' o ''antes de''.
+: Del artista, de los herederos o de los editores del catálogo, que deciden qué se publica. Un pequeño icono de libro señala los datos cuyas fuentes están registradas. Al pie de la página de una obra encontrará a los catalogadores, si el catálogo los nombra, y el día de la última actualización. La información incierta se marca como tal, por ejemplo con ''aproximado'', ''antes de'' o ''probablemente''.
 
 <!--T:9-->
 ; ¿Por qué la historia de una obra no muestra nombres de propietarios?
-: Los propietarios solo se nombran con su consentimiento. Muchos coleccionistas prefieren permanecer en el anonimato.
+: Los propietarios solo se nombran con su consentimiento. Muchos coleccionistas prefieren permanecer en el anonimato; la página dice entonces ''Colección privada''. ''[...]'' significa otra cosa: en la historia falta alguien, y nadie sabe quién.
+; ¿Cómo me entero de las obras nuevas de un artista?
+: Cree una cuenta y haga clic en el corazón que aparece detrás del nombre del artista: openCR le envía entonces un correo cuando hay algo nuevo. Véase [[Your account/es#Seguir artistas y obras|Seguir artistas y obras]]. Sin cuenta, la lista ''Modificados recientemente'' de la página del artista muestra los últimos cambios.
 
 <!--T:10-->
 ; ¿Puedo usar las imágenes?
@@ -57,7 +59,7 @@ Preguntas frecuentes
 <!--T:13-->
 == Para artistas y herederos ==
 ; ¿Puedo tener mi catálogo en openCR?
-: Los artistas y los herederos de un artista pueden tenerlo. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, los nuevos editores de catálogos se verifican antes de que puedan introducir datos, y aceptan las condiciones legales. Escriba a info @ open.cr.
+: Los artistas y los herederos de un artista pueden tenerlo. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, los nuevos editores de catálogos se verifican antes de que puedan introducir datos, y aceptan las condiciones de uso. Escriba a info @ open.cr.
 
 <!--T:14-->
 ; Ya tengo una lista de obras en una hoja de cálculo o en una base de datos. ¿Sirve de algo?

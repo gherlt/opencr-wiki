@@ -30,7 +30,7 @@ Eine Quelle hat die folgenden Felder. Welche davon das Formular anbietet, hängt
 |-
 | '''Personen''' || Eine Zeile je Rolle der Art, zum Beispiel ''Absender'' und ''Empfänger'' eines Briefs. Jede Person ist ein Eintrag im [[Directory/de|Adressbuch]] oder ein [[Artists/de|Künstler]] und wird mit ''Name suchen'' gefunden. Wenn niemand sagen kann, wer es war, wählen Sie '''Unbekannt''': Prüfer unbekannt, Eigentümer unbekannt.
 |-
-| '''Datum''' || Tag, Monat und Jahr, jeweils optional, mit einem Zusatz wie ''geschätzt''. Arten, die einen Zeitraum umfassen, haben ''Datum (von)'' und ''Datum (bis)''.
+| '''Datum''' || Tag, Monat und Jahr, jeweils optional, mit einem Zusatz wie ''ungefähr''. Arten, die einen Zeitraum umfassen, haben ''Datum (von)'' und ''Datum (bis)''.
 |-
 | '''Stadt''', '''Land''' || Wo die Quelle geschrieben, ausgestellt oder aufbewahrt wurde.
 |-
@@ -78,7 +78,7 @@ Jede Art hat ihre eigenen Rollen. Eine als ''Pflicht'' markierte Rolle muss eine
 |-
 | '''Persönliche Mitteilung''' || Informant (Pflicht), Empfänger || Datum
 |-
-| '''Untersuchung des Objekts''' || Prüfer (Pflicht) || Datum, Stadt und Land
+| '''Physische Untersuchung des Objekts''' || Prüfer (Pflicht) || Datum, Stadt und Land
 |-
 | '''Film / Video''' || Regisseur, Produzent || Datum von–bis, Sprache, Referenznummer, Originaltitel
 |-
@@ -94,7 +94,7 @@ Jede Art hat ihre eigenen Rollen. Eine als ''Pflicht'' markierte Rolle muss eine
 <!--T:9-->
 === Die Art wählen ===
 * Angaben aus einem Gespräch, am Telefon oder auf informellem Weg, zum Beispiel vom Künstler, von einem Erben, einem Eigentümer oder einem Händler, sind eine '''Persönliche Mitteilung''' mit dieser Person als ''Informant''.
-* Eine Untersuchung des Werks selbst, zum Beispiel um es zu vermessen, ist eine '''Untersuchung des Objekts'''. Die schriftliche Stellungnahme eines Sachverständigen ist ein '''Gutachten'''.
+* Eine Untersuchung des Werks selbst, zum Beispiel um es zu vermessen, ist eine '''Physische Untersuchung des Objekts'''. Die schriftliche Stellungnahme eines Sachverständigen ist ein '''Gutachten'''.
 * Fotos, Scans oder Dokumente, die Ihnen jemand überlassen hat, sind '''Überlassenes Material''', mit dieser Person oder Institution als ''Lieferant''.
 * Gedruckte und veröffentlichte Werke gehören in die Bibliographie: Erfassen Sie sie als [[Publications/de|Publikationen]] und führen Sie sie mit einer Quelle der Art '''Publikation''' an. Unveröffentlichte Briefe, E-Mails, Zertifikate, Rechnungen, Manuskripte und Tagebücher sind Quellen ihrer eigenen Art, keine Publikationen.
 * Verwenden Sie '''Sonstiges Dokument''' nur, wenn keine andere Art passt.
@@ -126,7 +126,7 @@ Eine Quellenangabe verbindet einen Datensatz oder eines seiner Felder mit einer 
 |}
 
 <!--T:13-->
-Wer einen Datensatz bearbeiten darf, darf auch seine Quellenangaben hinzufügen, ändern und entfernen. Die Quellenangaben eines Maßes richten sich nach seinem Werk, die einer Adresse nach ihrem Adressbucheintrag, die einer Beziehung nach einem der beiden Einträge, die sie verbindet, und die eines alternativen Namens nach seinem Künstler. Die Quellenangaben einer Quelle dürfen diejenigen ändern, die die Quelle ändern dürfen.
+Wer einen Datensatz bearbeiten darf, darf auch seine Quellenangaben hinzufügen, ändern und entfernen. Die Quellenangaben eines Maßes oder eines anderen Eintrags auf der Seite eines Werks richten sich nach dem Werk, die einer Abbildung nach dem Datensatz, zu dem sie gehört, die einer Adresse nach ihrem Adressbucheintrag, die einer Beziehung nach einem der beiden Einträge, die sie verbindet, und die eines alternativen Namens nach seinem Künstler. Die Quellenangaben einer Quelle dürfen diejenigen ändern, die die Quelle ändern dürfen.
 
 <!--T:14-->
 === Fundstelle ===
@@ -156,7 +156,7 @@ Wer einen Datensatz bearbeiten darf, darf auch seine Quellenangaben hinzufügen,
 <!--T:15-->
 === Quellenangaben hinzufügen ===
 Quellenangaben werden auf der Seite des Datensatzes selbst hinzugefügt, in der Ansicht der Bearbeiter (''Bearbeitungsmodus''): auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle. Die Schaltflächen werden denjenigen angezeigt, die den Datensatz bearbeiten dürfen.
-* ''Quelle hinzufügen'', ein kleines Buch mit einem Pluszeichen hinter einem Wert, belegt diesen Wert. Maße, Adressen, Beziehungen und alternative Namen, die auf der Seite stehen, haben eine eigene Schaltfläche. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
+* ''Quelle hinzufügen'', ein kleines Buch mit einem Pluszeichen hinter einem Wert, belegt diesen Wert. Maße, Adressen, Beziehungen und alternative Namen, die auf der Seite stehen, haben eine eigene Schaltfläche. Ebenso auf der Seite eines Werks jeder weitere Titel, Beteiligte, jede Zuschreibung, jeder Eintrag der Provenienz, jeder Verkauf, jeder Bestandteil, jede Auflage, jedes Exemplar und Einzelexemplar sowie jede Abbildung eines Werks, eines Ereignisses oder einer Publikation. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
 * ''Quelle für den ganzen Datensatz hinzufügen'', unter '''Quellen''' am Ende der Seite, belegt den Datensatz als Ganzes.
 * ''Bearbeiten'' und ''Entfernen'' stehen im Kasten, der die Quellen eines Werts auflistet, und in der Liste ''Quellen'' am Ende der Seite. ''Entfernen'' fragt vorher nach.
 Jede Schaltfläche öffnet das '''Quellenangaben-Fenster'''. ''Speichern'' speichert die Quellenangabe sofort und für sich allein, und die Seite wird neu geladen, um sie zu zeigen; ''Abbrechen'' schließt das Fenster, ohne zu speichern.
@@ -183,14 +183,14 @@ An zwei weiteren Stellen lassen sich Quellen zuordnen:
 
 <!--T:18-->
 === Wer was sieht ===
-Besucher sehen eine Quellenangabe nur, wenn sowohl die Quellenangabe als auch ihre Quelle ''Öffentlich'' sind. In der Ansicht der Bearbeiter werden alle Quellenangaben gezeigt; die für Besucher verborgenen sind mit ''(nicht öffentlich)'' gekennzeichnet.
+Besucher sehen eine Quellenangabe nur, wenn sowohl die Quellenangabe als auch ihre Quelle ''Öffentlich'' sind. In der Ansicht der Bearbeiter werden alle Quellenangaben gezeigt; die für Besucher verborgenen sind mit ''(nicht öffentlich)'' gekennzeichnet. Verbirgt ein Eintrag den Namen einer Person, zum Beispiel als ''Privatsammlung'' in einer Provenienz, sehen Besucher auch seine Quellen nicht, denn sie könnten den Namen verraten.
 
 <!--T:19-->
 == Das frühere Feld für die Datenquelle ==
 Bis Oktober 2026 hatten Werke und ihre Maße ein einziges Feld ''Art der Datenquelle'' mit der zugehörigen Quelle. Quellen und Quellenangaben haben es ersetzt. Seine Werte wurden zu Quellenangaben für den ganzen Datensatz:
 * eine Publikation (ein Werkverzeichnis, Literatur): eine Quelle der Art ''Publikation'', mit der ''Referenz'' des Werks als ''Katalognummer'', wo das Werk eine hatte;
 * der Künstler, die Erben, ein Verlag oder ein Eigentümer: eine ''Persönliche Mitteilung'' mit dieser Person als ''Informant'';
-* eine Untersuchung des Objekts: eine ''Untersuchung des Objekts''.
+* eine physische Untersuchung des Objekts: eine ''Physische Untersuchung des Objekts''.
 Wo die alten Daten keine Person nannten, ist der Informant oder Prüfer ''Unbekannt''. Wenn Sie wissen, wer es war, wenden Sie sich an den Plattform-Administrator, der die Quelle ergänzen kann.
 
 <!--T:20-->

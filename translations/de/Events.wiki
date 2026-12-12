@@ -36,7 +36,7 @@ Der Papierkorb hinter den Hauptdaten löscht das ganze Ereignis mit seinen Orten
 
 <!--T:6-->
 == Wo und wann ==
-'''Orte und Daten''' hält fest, wo und wann das Ereignis stattfand: Veranstaltungsort, Stadt und Land sowie die Daten von und bis. Jedes Datum hat Tag, Monat und Jahr und einen Zusatz für unsichere Datierungen (geschätzt, vor usw.); lassen Sie Tag und Monat leer, wenn sie nicht bekannt sind. Ein Ort kann auch eine Dauer mit ihrer Zeiteinheit haben, zum Beispiel bei einer Performance; die Seite zeigt sie nach den Daten. Mindestens Veranstaltungsort, Stadt, Land oder Anfangsjahr müssen ausgefüllt sein.
+'''Orte und Daten''' hält fest, wo und wann das Ereignis stattfand: Veranstaltungsort, Stadt und Land sowie die Daten von und bis. Jedes Datum hat Tag, Monat und Jahr und einen Zusatz für unsichere Datierungen (ungefähr, vor usw.); lassen Sie Tag und Monat leer, wenn sie nicht bekannt sind. Ein Ort kann auch eine Dauer mit ihrer Zeiteinheit haben, zum Beispiel bei einer Performance; die Seite zeigt sie nach den Daten. Mindestens Veranstaltungsort, Stadt, Land oder Anfangsjahr müssen ausgefüllt sein.
 
 <!--T:7-->
 Eine Wanderausstellung ist '''ein''' Ereignis mit mehreren Orten, einem je Station und mit eigenen Daten. Sie ist nicht ein eigenes Ereignis je Station.
@@ -52,7 +52,7 @@ Bei einer Wanderausstellung kann ein Beteiligter auf einen Ort beschränkt werde
 
 <!--T:10-->
 == Gezeigte Werke ==
-'''In Beziehung stehende Werke''' listet die Werke auf, die bei dem Ereignis gezeigt wurden, vor allem bei einer Ausstellung oder Messe. Sein Plus-Symbol erscheint nur bei Arten von Ereignissen, die Werke umfassen können (siehe [[#Die Hauptdaten|oben]]). Für jedes Werk lässt sich festhalten:
+'''Verknüpfte Werke''' listet die Werke auf, die bei dem Ereignis gezeigt wurden, vor allem bei einer Ausstellung oder Messe. Sein Plus-Symbol erscheint nur bei Arten von Ereignissen, die Werke umfassen können (siehe [[#Die Hauptdaten|oben]]). Für jedes Werk lässt sich festhalten:
 * die '''Referenz''': zum Beispiel die Nummer des Werks im Ausstellungskatalog oder seine Losnummer;
 * der '''Titel in der Ausstellung''', wenn das Werk unter einem anderen Titel gezeigt wurde;
 * der '''Leihgeber''': der [[Directory/de|Adressbucheintrag]], der das Werk ausgeliehen hat.

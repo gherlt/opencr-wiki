@@ -19,6 +19,7 @@ Das Menü oben führt zu:
 * '''Kontakt''': wie Sie das openCR-Team per E-Mail erreichen;
 * '''Einloggen''' und '''Registrieren''': siehe [[Your account/de|Ihr Konto]];
 * die '''Sprache''' der Website.
+Die Zeile am Ende jeder Seite führt zur Datenschutzerklärung, zu den Nutzungsbedingungen, zum Impressum und zu diesem Wiki.
 
 <!--T:5-->
 == Sprachen ==
@@ -53,7 +54,7 @@ Die Seite jedes Künstlers beginnt mit einem Menü, das durch das Werkverzeichni
 Ein '''grau''' dargestellter Menüpunkt bedeutet, dass das Werkverzeichnis noch keine Einträge dieser Art enthält.
 
 <!--T:9-->
-Unter dem Menü zeigt die Künstlerseite die Basisdaten und unter '''Über den Künstler''' den Anfang eines Textes (''Weiterlesen'' öffnet ihn ganz) und bietet schnelle Zugänge zu den Werken: '''Entdecken über Objekttyp''', '''Entdecken über Jahre''' und '''Entdecken über Inhaltsmarkierung''' sowie den Bereich '''Zuletzt hinzugefügte Objekte'''. '''Noch mehr Details des Künstlers''' führt zu einer ausführlicheren Seite mit Kontaktdaten, weiteren Namen und Beziehungen des Künstlers, soweit diese veröffentlicht sind.
+Unter dem Menü zeigt die Künstlerseite die Basisdaten und unter '''Über den Künstler''' den Anfang eines Textes (''Weiterlesen'' öffnet ihn ganz) und bietet schnelle Zugänge zu den Werken: '''Entdecken über Objekttyp''', '''Entdecken über Jahre''' und '''Entdecken über Inhaltsmarkierung''', die zuletzt hinzugefügten Werke und die Liste '''Zuletzt geändert''' (siehe [[Browsing a catalogue/de#Abkürzungen von der Künstlerseite|Abkürzungen von der Künstlerseite]]). '''Noch mehr Details des Künstlers''' führt zu einer ausführlicheren Seite mit Kontaktdaten, weiteren Namen und Beziehungen des Künstlers, soweit diese veröffentlicht sind.
 
 <!--T:10-->
 == Suchen ==

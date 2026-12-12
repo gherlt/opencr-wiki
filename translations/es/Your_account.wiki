@@ -6,13 +6,13 @@ No necesita una cuenta para consultar los catálogos de openCR. Una cuenta añad
 
 <!--T:2-->
 == Registrarse e iniciar sesión ==
-'''Registrarse''' en el menú superior crea una cuenta; usted la confirma mediante un enlace que se envía a su dirección de correo electrónico. '''Iniciar sesión''' abre la ventana de inicio de sesión.
+'''Registrarse''' en el menú superior crea una cuenta. Para evitar el correo basura, el equipo de openCR activa a mano cada cuenta nueva; hasta entonces no puede iniciar sesión. '''Iniciar sesión''' abre la ventana de inicio de sesión: introduzca su dirección de correo electrónico o su alias, y su contraseña. El alias no puede contener el signo @.
 
 <!--T:3-->
 Una vez iniciada la sesión, el menú superior ofrece:
 * '''Panel de control''': su página de inicio personal, con el enlace a sus favoritos;
 * '''Carrito''': su selección de obras (véase más abajo);
-* '''Configuración''': su perfil y su contraseña;
+* '''Configuración''': su perfil, su contraseña y los correos que quiere recibir;
 * '''Salir'''.
 
 <!--T:4-->
@@ -22,13 +22,21 @@ En las listas de obras, quien ha iniciado sesión ve un '''corazón''' junto a c
 <!--T:5-->
 Todas las obras guardadas están en la página '''Lista de favoritos''', a la que se llega a través de '''Favoritos''' en su panel de control: cada obra con su imagen, título, lista y comentario. Allí puede mover una obra a otra lista, cambiar el comentario o quitar la obra. Sus favoritos solo los ve usted.
 
+<!--T:9-->
+== Seguir artistas y obras ==
+openCR puede enviarle un correo cuando hay algo nuevo. Detrás del nombre de un artista, en las páginas del artista en open.cr, los visitantes que han iniciado sesión ven un '''corazón''': haga clic en él para seguir al artista. Las obras de sus listas de favoritos cuentan también como seguidas.
+* '''Qué contienen los correos:''' obras, eventos y publicaciones nuevos de los artistas que sigue, y cambios en sus obras favoritas. Sin publicidad ni precios.
+* '''Suscribirse:''' el primer clic en un corazón muestra las condiciones. Cuando las haya aceptado, openCR envía un enlace a la dirección de su perfil; los correos empiezan solo después de que usted lo haya confirmado con él. El enlace es válido durante 7 días.
+* '''Con qué frecuencia:''' una vez al día, o una vez a la semana, los lunes, y solo si hay algo nuevo. Elíjalo en ''Correos sobre lo que sigue'', en su ''Configuración''.
+* '''Darse de baja:''' con el enlace de cada correo o en su ''Configuración''. Para dejar de seguir a un solo artista, haga clic de nuevo en el corazón relleno.
+
 <!--T:6-->
 == Carrito ==
 El icono del '''carrito''' junto a una obra, en las listas y al lado del título en la página de la obra, la añade a su selección; otro clic la añade una vez más. Mientras el carrito contiene obras, la línea superior muestra el icono con su número. El carrito muestra las obras seleccionadas, cada una con un enlace a su página; puede cambiar la cantidad, quitar obras sueltas o vaciar el carrito. Pertenece a su cuenta y sigue ahí la próxima vez que inicie sesión. Es una lista de trabajo personal, por ejemplo para reunir obras que le interesan. No encarga ni compra nada. Los vendedores pueden convertir en ofertas las obras de su carrito (véase [[Dealers and offers/es|Marchantes y ofertas]]).
 
 <!--T:7-->
 == Para artistas y herederos ==
-Los artistas, y los herederos de un artista, pueden tener su catálogo en openCR. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, se verifica la identidad de los nuevos editores de catálogos antes de que puedan introducir datos, y estos aceptan las condiciones legales. Véase ''Acerca del proyecto'' en [https://open.cr/spa/index open.cr] y las [[FAQ/es|Preguntas frecuentes]].
+Los artistas, y los herederos de un artista, pueden tener su catálogo en openCR. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, se verifica la identidad de los nuevos editores de catálogos antes de que puedan introducir datos, y estos aceptan las condiciones de uso. Véase ''Acerca del proyecto'' en [https://open.cr/spa/index open.cr] y las [[FAQ/es|Preguntas frecuentes]].
 
 <!--T:8-->
 Una vez dados de alta, los editores de catálogos trabajan en el '''Menú PRO'''; todo lo relativo a ello está en la [[How openCR is structured/es|guía para editores]].

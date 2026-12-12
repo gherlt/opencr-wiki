@@ -32,11 +32,13 @@ Esta página enumera las secciones de cada entidad, con el nombre que tienen en 
 |-
 | Partícipes || Personas e instituciones que intervienen en la obra: imprenta, editorial, fundición, fotógrafo, coautor
 |-
+| Atribución || Las opiniones sobre si la obra es del artista
+|-
 | Fechas || Acontecimientos fechados de la vida de la obra, como la firma, la estampación o la restauración
 |-
 | Exposiciones || Las exposiciones en las que se mostró la obra
 |-
-| Proveniencia || El historial de propiedad
+| Proveniencia || El historial de propiedad, con préstamos y lagunas
 |-
 | Transacciones || Ventas y subastas
 |-
@@ -115,7 +117,7 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 |-
 | Descripción || Un texto sobre el evento, uno por idioma
 |-
-| Objetos relacionados || Las obras mostradas, con la referencia, el prestador y el título usado en la exposición
+| Obras relacionadas || Las obras mostradas, con la referencia, el prestador y el título usado en la exposición
 |-
 | Imágenes del evento || Imágenes del evento, como vistas de la instalación o carteles
 |}
@@ -137,4 +139,4 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 |-
 | Descripción || Un texto sobre la entrada
 |}
-La página también enumera dónde aparece la entrada en otros registros. Estas listas se rellenan desde esos registros (''Artistas en la colección'' también puede rellenarse aquí): ''Relaciones con artistas'', ''Publicaciones (como editor)'', ''Publicaciones (como autor)'', ''Artistas en la colección'', ''Obras en propiedad'' (a partir de los historiales de propiedad), ''Partícipe'' y ''Mencionado en obras''.
+La página también enumera dónde aparece la entrada en otros registros. Estas listas se rellenan desde esos registros (''Artistas en la colección'' también puede rellenarse aquí): ''Relaciones con artistas'', ''Publicaciones (como editorial)'', ''Publicaciones (como autor)'' y una lista por cada otra función, como ''Publicaciones (como editor)'', ''Artistas en la colección'', ''Obras en propiedad'' (a partir de los historiales de propiedad), ''Partícipe'' y ''Mencionado en obras''.

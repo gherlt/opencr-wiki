@@ -1,0 +1,34 @@
+<!--T:Page display title-->
+Página principal
+
+<!--T:1-->
+'''openCR''' es una plataforma para elaborar, publicar y consultar '''catálogos razonados''': registros completos y rigurosos de la obra de un artista. De cada obra, un catálogo razonado documenta las imágenes, los materiales, las medidas, las inscripciones, el historial de propiedad, las exposiciones y la bibliografía que la menciona.
+
+<!--T:2-->
+Este wiki explica cómo funciona openCR. Está escrito para quienes elaboran catálogos en openCR, los '''administradores de artista''', y para los visitantes que los consultan. La página '''[[Features/es|Funciones]]''' resume lo que ofrece openCR.
+
+<!--T:3-->
+El wiki está en construcción. Las páginas marcadas como ''borrador'' aún pueden cambiar.
+
+<!--T:4-->
+== Para editores de catálogos ==
+* '''[[How openCR is structured/es|Cómo está estructurado openCR]]''': los elementos de un catálogo y cómo encajan entre sí
+* '''[[Building a catalogue raisonné/es|Elaborar un catálogo razonado]]''': un orden de trabajo recomendado, desde la planificación hasta la publicación
+* '''Las entidades:''' [[Artists/es|Artistas]] · [[Objects/es|Obras]] · [[Publications/es|Publicaciones]] · [[Events/es|Eventos]] · [[Directory/es|Directorio]] · [[Dealers and offers/es|Marchantes y ofertas]]
+* '''[[Relations/es|Relaciones]]''': cómo se enlazan los registros, dentro de un mismo tipo y entre tipos distintos
+* '''[[Sources and citations/es|Fuentes y citas]]''': registrar de dónde procede cada dato
+* '''[[Field reference|Referencia de campos]]''': todos los campos de todos los formularios, explicados (en inglés)
+
+<!--T:5-->
+== Para visitantes ==
+* '''[[Visiting openCR/es|Visitar openCR]]''': un breve recorrido por el sitio, sus idiomas y la búsqueda
+* '''[[Browsing a catalogue/es|Explorar un catálogo]]''': encontrar, filtrar y ordenar las obras de un artista
+* '''[[Reading an artwork page/es|Leer la página de una obra]]''': lo que le dice cada sección de la página de una obra
+* '''[[Search by photo/es|Buscar por foto]]''': encontrar una obra a partir de una foto
+* '''[[Biography, bibliography and exhibitions/es|Biografía, bibliografía y exposiciones]]''': la cronología del artista, la bibliografía, las exposiciones y los premios
+* '''[[Your account/es|Su cuenta]]''': registrarse, los favoritos, seguir a artistas y el carrito
+* '''[[Glossary/es|Glosario]]''' y '''[[FAQ/es|Preguntas frecuentes]]'''
+
+<!--T:6-->
+== Acerca de este wiki ==
+Las páginas en inglés son la versión de referencia. La guía para visitantes y la guía para editores también están disponibles en español, alemán, francés e italiano; véase el [[OpenCR Wiki:Translations|estado de las traducciones]]. Véase [[OpenCR Wiki:Copyrights/es|derechos de autor y licencia]] para saber cómo puede reutilizarse el contenido.

@@ -19,6 +19,7 @@ El menú de la parte superior lleva a:
 * '''Contacto''': cómo escribir por correo electrónico al equipo de openCR;
 * '''Iniciar sesión''' y '''Registrarse''': véase [[Your account/es|Su cuenta]];
 * el '''idioma''' del sitio.
+La línea al pie de cada página lleva a la política de privacidad, las condiciones de uso, el aviso legal y este wiki.
 
 <!--T:5-->
 == Idiomas ==
@@ -53,7 +54,7 @@ La página de cada artista se abre con un menú que guía por su catálogo:
 Una entrada del menú en '''gris''' significa que el catálogo aún no tiene registros de ese tipo.
 
 <!--T:9-->
-Debajo del menú, la página del artista muestra los datos básicos y, bajo '''Sobre el artista''', el comienzo de un texto sobre el artista (''Seguir leyendo'' lo abre entero), y ofrece accesos rápidos a las obras: '''Descubre por tipo de objeto''', '''Descubre por año''' y '''Descubre por marcador''', así como la sección '''Últimos objetos añadidos'''. '''Más detalles del artista''' lleva a una página más completa con los datos de contacto, otros nombres y las relaciones del artista, en la medida en que estén publicados.
+Debajo del menú, la página del artista muestra los datos básicos y, bajo '''Sobre el artista''', el comienzo de un texto sobre el artista (''Seguir leyendo'' lo abre entero), y ofrece accesos rápidos a las obras: '''Descubre por tipo de objeto''', '''Descubre por año''' y '''Descubre por marcador''', las obras añadidas por última vez y la lista '''Modificados recientemente''' (véase [[Browsing a catalogue/es#Accesos directos desde la página del artista|Accesos directos desde la página del artista]]). '''Más detalles del artista''' lleva a una página más completa con los datos de contacto, otros nombres y las relaciones del artista, en la medida en que estén publicados.
 
 <!--T:10-->
 == Buscar ==

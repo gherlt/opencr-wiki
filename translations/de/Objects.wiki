@@ -14,10 +14,10 @@ Es gibt mehrere Wege, die alle zum gleichen Datensatz führen:
 * '''Objekterstellung – Schritt für Schritt''' im ''PRO-Menü'': dasselbe in einem Formular, das Schritt für Schritt durch die Daten des Werks führt.
 * '''Massen-Upload neuer Objekte''' unter ''Massen-Upload'': legt für einen ganzen Ordner auf einmal je hochgeladener Abbildung ein Werk an. Eine Seite mit Vorgabewerten gilt für den ganzen Stapel, darunter der Objekttyp, das Entstehungsjahr, der Titel, die Suite, eine Vorlage, Tags, die Maße, der Fotograf und die Bildeinstellungen, Attribute, bis zu zwei Beteiligte und eine Quelle, die bei jeder hochgeladenen Abbildung als Quellenangabe eingetragen wird; alles andere ergänzen Sie danach Werk für Werk.
 * '''Massen-Upload mit Dublettenprüfung''', ebenfalls unter ''Massen-Upload'', ist für einen Stapel verschiedener Werke gedacht. Er vergleicht die Fotos mit den Abbildungen im Werkverzeichnis des Künstlers und untereinander. Sobald Sie über die möglichen Dubletten entschieden haben, erfassen Sie jedes verbleibende Foto als eigenes Werk, mit der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular. Alle Bearbeiter des Künstlers sehen die offenen Stapel und können gemeinsam daran arbeiten.
-* '''Datensatzkopie erstellen''' oben auf der Seite eines Werks im ''Bearbeitungsmodus'' öffnet in einem neuen Tab eine Seite, auf der Sie anhaken, welche Abschnitte in ein neues Werk kopiert werden. Titel und Referenz der Kopie beginnen mit „copy of“.
+* '''Datensatzkopie erstellen''' oben auf der Seite eines Werks im ''Bearbeitungsmodus'' öffnet eine Seite in einem neuen Tab. Dort können Sie der Kopie einen Titel geben und anhaken, was kopiert wird: die Bestandteile, Auflagen und Zustände; die Daten des Werks und jedes dieser Teile, etwa Materialien, Maße, Attribute, Beteiligte, Daten und Notizen; und was nur zum Werk gehört, etwa sein Platz in einer Suite, weitere Titel, Tags, verknüpfte Werke, Referenzen und Provenienz. Geben Sie keinen Titel an, beginnt der Titel der Kopie mit „copy of“; ihre Referenz beginnt immer so. Zuschreibungen werden nicht kopiert.
 
 <!--T:4-->
-Ein neues Werk ist zunächst '''öffentlich''': In der ''Objekterstellung'' und im Schritt-für-Schritt-Formular ist ''Öffentlich'' angehakt, unter den Werten der beiden Massen-Uploads ''Objekt öffentlich''. Entfernen Sie den Haken, wenn das Werk ein Entwurf bleiben soll, bis Sie es veröffentlichen. Ein kopierter Datensatz behält die Einstellung ''Öffentlich'' des Originals.
+Ein neues Werk ist zunächst '''öffentlich''': In der ''Objekterstellung'' und im Schritt-für-Schritt-Formular ist ''Öffentlich'' angehakt, unter den Werten der beiden Massen-Uploads ''Objekt öffentlich''. Entfernen Sie den Haken, wenn das Werk ein Entwurf bleiben soll, bis Sie es veröffentlichen. ''Datensatzkopie erstellen'' ist die Ausnahme: Dort ist ''Öffentlich'' zunächst nicht angehakt, auch wenn das Original öffentlich ist.
 
 <!--T:5-->
 == Die Hauptdaten ==
@@ -41,7 +41,7 @@ Die Hauptdaten des Werks werden in einem Pop-up bearbeitet: Im ''Bearbeitungsmod
 === Datum und Ort der Entstehung ===
 * Erfassen Sie, was bekannt ist: '''Jahr''' und, soweit bekannt, '''Monat''' und '''Tag'''. Ein Monat braucht ein Jahr, und ein Tag braucht einen Monat.
 * Für einen Zeitraum von mehreren Jahren enthält '''Ab Jahr''' das erste und ''Jahr'' das letzte Jahr.
-* Versehen Sie unsichere Datierungen mit einem '''Zusatz''' (geschätzt, vor, nach, frühestens, spätestens usw.), statt sie leer zu lassen. Ein Zusatz kann auch ohne Jahr stehen, zum Beispiel wenn das Datum unbekannt ist.
+* Versehen Sie unsichere Datierungen mit einem '''Zusatz''' (ungefähr, vor, nach, frühestens, spätestens usw.), statt sie leer zu lassen. Ein Zusatz kann auch ohne Jahr stehen, zum Beispiel wenn das Datum unbekannt ist.
 * '''Ort''' und '''Land''' halten fest, wo das Werk entstanden ist.
 
 <!--T:9-->
@@ -54,11 +54,11 @@ Monotypien, Plakate, Papierarbeiten, Entwürfe, Farbzeichnungen und Texte haben 
 
 <!--T:10-->
 === Anmerkungen ===
-Notizen werden nicht in den Hauptdaten erfasst. Auf der Seite des Werks hat der Block '''Anmerkungen''' im Bearbeitungsmodus ein Symbol zum Hinzufügen, das das Notiz-Pop-up öffnet; Stift und Papierkorb neben einer Notiz ändern oder löschen sie. ''Notiz hinzufügen'' hinter einem einzelnen Wert fügt eine Notiz zu diesem Wert hinzu. Eine Notiz hat eine '''Art''', ist '''Öffentlich''' oder nicht und enthält einen Text je Sprache, jeweils mit optionalem Titel. Nicht öffentliche Notizen sehen nur die Bearbeiter des Werkverzeichnisses. Öffentliche Notizen erscheinen auf der Werkseite in der Sprache des Besuchers; fehlt einer Notiz der Text in dieser Sprache, wird eine automatische Übersetzung angezeigt. Im Bearbeitungsmodus zeigt jede Notiz alle ihre Texte und nennt einen fehlenden deutschen, englischen oder spanischen Text, mit einer Schaltfläche, die die Übersetzung zur Prüfung vorbereitet. Jede Grafikauflage und jeder Eintrag unter ''Exemplare'' hat einen eigenen Block '''Anmerkungen'''.
+Notizen werden nicht in den Hauptdaten erfasst. Auf der Seite des Werks hat der Block '''Anmerkungen''' im Bearbeitungsmodus ein Symbol zum Hinzufügen, das das Notiz-Pop-up öffnet; Stift und Papierkorb neben einer Notiz ändern oder löschen sie. ''Notiz hinzufügen'' hinter einem einzelnen Wert fügt eine Notiz zu diesem Wert hinzu. Eine Notiz hat eine '''Art''', ist '''Öffentlich''' oder nicht und enthält einen Text je Sprache, jeweils mit optionalem Titel. Nicht öffentliche Notizen sehen nur die Bearbeiter des Werkverzeichnisses. Öffentliche Notizen erscheinen auf der Werkseite in der Sprache des Besuchers; fehlt einer Notiz der Text in dieser Sprache, wird eine automatische Übersetzung angezeigt, mit einer Zeile, die die Originalsprache nennt, oder der Originaltext, wenn gerade keine Übersetzung verfügbar ist. Im Bearbeitungsmodus zeigt jede Notiz alle ihre Texte und nennt einen fehlenden deutschen, englischen oder spanischen Text; bei einer öffentlichen Notiz bereitet eine Schaltfläche die Übersetzung zur Prüfung vor. Nicht öffentliche Notizen werden nie an den Übersetzungsdienst geschickt. Jede Grafikauflage und jeder Eintrag unter ''Exemplare'' hat einen eigenen Block '''Anmerkungen'''.
 
 <!--T:25-->
 == Abschnitte der Werkseite ==
-Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Abschnitts ein Pop-up für einen neuen Eintrag, der Stift vor einem Eintrag öffnet diesen, und der Papierkorb dahinter löscht ihn. In einem Pop-up speichert Strg+Eingabe. Nach dem Speichern wird die Seite neu geladen. Mit einem Eintrag werden auch seine Anmerkungen und Quellenangaben gelöscht; die Rückfrage vor dem Löschen nennt sie. Neben seiner ID zeigt das Werk seinen Bearbeitern, wann und von wem der Datensatz angelegt und zuletzt geändert wurde. Ausnahmen sind die Tags (farbige Schaltflächen, siehe [[#Tags|unten]]), die Einzelexemplare (eine eigene Seite) und die Abbildungen (''Bildermanagement'').
+Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Abschnitts ein Pop-up für einen neuen Eintrag, der Stift vor einem Eintrag öffnet diesen, und der Papierkorb dahinter löscht ihn. In einem Pop-up speichert Strg+Eingabe. Nach dem Speichern wird die Seite neu geladen. Mit einem Eintrag werden auch seine Anmerkungen und Quellenangaben gelöscht; die Rückfrage vor dem Löschen nennt sie. Solche Fragen lassen sich mit der Tastatur beantworten: ''J'' oder Eingabe für Ja, ''N'' oder Escape für Nein. Neben seiner ID zeigt das Werk seinen Bearbeitern, wann und von wem der Datensatz angelegt und zuletzt geändert wurde. Ausnahmen sind die Tags (farbige Schaltflächen, siehe [[#Tags|unten]]), die Einzelexemplare (eine eigene Seite) und die Abbildungen (''Bildermanagement'').
 
 <!--T:11-->
 == Das Werk beschreiben ==
@@ -89,12 +89,37 @@ Mehrere Strukturen beschreiben Werke, die aus mehr als einem Stück bestehen ode
 <!--T:14-->
 == Personen und Geschichte ==
 * '''Beteiligte''': die Personen und Institutionen, die mit dem Werk zu tun haben: Drucker, Verleger, Gießerei, Fotograf, Mitautor und andere. Eine Person kann mehrere Rollen haben, jede davon einmal.
-* '''Provenienz''': die Geschichte der Eigentümer, ein Eintrag je Eigentümer mit dem Besitzzeitraum. Nutzen Sie ''Position'', um die Abfolge richtig zu halten, wenn Datierungen unvollständig sind.
+* '''Zuschreibung''': die Meinungen darüber, ob das Werk vom Künstler stammt (siehe [[#Zuschreibung|unten]]).
+* '''Provenienz''': die Geschichte der Eigentümer, ein Eintrag je Eigentümer mit dem Besitzzeitraum (siehe [[#Provenienz|unten]]).
 * '''Transaktionen''': Verkäufe und Auktionen, mit der Art des Verkaufs, Datum, Preis und Währung, Verkäufer, Käufer und Vermittler sowie dem Ereignis, bei dem der Verkauf stattfand, etwa einer Kunstmesse; bei Auktionen auch mit Losnummer, Startpreis und Schätzwerten. Die verfügbaren Arten sind Atelierverkauf, Ausstellungs- oder Messeverkauf, Privatverkauf, klassische oder Internet-Auktion, Galerieverkauf und Verkauf durch den Verleger.
 * '''Daten/Dauer''': datierte Ereignisse im Leben des Werks: fertiggestellt, gedruckt, signiert, ausgestellt, restauriert, zerstört und vieles mehr, jeweils mit Datum oder Zeitraum, dem Handelnden und dem Ort.
 
 <!--T:15-->
 War der Künstler selbst Eigentümer oder Handelnder, wählen Sie den Künstler statt eines Adressbucheintrags: Haken Sie ''Künstler selbst'' in ''Beteiligte'' oder ''Sammlung des Künstlers selbst'' in ''Provenienz'' an, oder wählen Sie ''Künstler selbst'' unter ''Wer'' in ''Daten/Dauer''. Die Suche nach einem Adressbucheintrag verschwindet dann. Ein Verkauf bietet diese Wahl nicht.
+
+<!--T:27-->
+=== Zuschreibung ===
+Die meisten Werke brauchen hier keinen Eintrag. Der Abschnitt ist für Werke gedacht, deren Urheberschaft untersucht wurde oder umstritten ist. Jeder Eintrag ist eine Meinung:
+* '''Entscheidung''' (Pflichtfeld): ''anerkannt'', ''unsicher'', ''abgelehnt'' oder ''in Prüfung''.
+* '''Verhältnis zum Künstler''': ''Vom Künstler selbst'' oder einer der üblichen Begriffe der Kunstgeschichte: Zuschreibung an, wahrscheinlich von, möglicherweise von, Werkstatt von, Atelier von, Gehilfe von, Schüler von, Umkreis von, Schule von, Nachfolger von, Stil von, nach, Kopist von. Das Pop-up erklärt die gewählte Entscheidung und das gewählte Verhältnis; Besucher finden dieselbe Erklärung hinter einem Fragezeichen.
+* '''Datum der Meinung''': Das Jahr allein genügt.
+* '''Aktuelle Meinung''': Entfernen Sie den Haken, wenn die Meinung nicht mehr gilt. Die Seite ergänzt dann ''frühere Meinung''.
+* '''Auf öffentlichen Seiten zeigen''' ist zunächst nicht angehakt. Solange Sie es nicht anhaken, sehen nur die Bearbeiter den Eintrag mit seinen Quellen und Notizen.
+Wessen Meinung es ist und wo sie steht, wird als Quelle des gespeicherten Eintrags erfasst (siehe [[Sources and citations/de#Quellenangaben hinzufügen|Quellenangaben hinzufügen]]).
+
+<!--T:28-->
+=== Provenienz ===
+Jeder Eintrag der Provenienz hat eine '''Art''':
+* '''Eigentum''': jemand, dem das Werk gehörte. Wählen Sie den Eigentümer aus dem Adressbuch oder haken Sie ''Sammlung des Künstlers selbst'' an. Ist von einem Eigentümer nur das Land bekannt, etwa „Privatsammlung, Schweiz“ in einem Auktionskatalog, haken Sie '''Privatsammlung ohne Namen''' an und wählen das Land.
+* '''Leihgabe''': jemand, der das Werk eine Zeit lang hatte, ohne sein Eigentümer zu sein. Eine Leihgabe für eine einzelne Ausstellung wird stattdessen bei der Ausstellung erfasst.
+* '''Lücke''': Hier fehlt jemand, und niemand weiß, wer oder wie viele. Die Seite zeigt ''[...]'', mit den Daten, wenn Sie welche angeben. Kennzeichnen Sie Lücken durchgehend oder gar nicht: Wo einige gekennzeichnet sind, halten Leser den Rest der Geschichte für vollständig.
+
+<!--T:29-->
+Weitere Felder, alle freiwillig:
+* '''Sicherheit''': ''wahrscheinlich'' oder ''möglicherweise'', wenn nicht sicher ist, dass es die richtige Person ist. Der Grund gehört in die Quellen oder Notizen des Eintrags. Unsichere Datierungen haben ihre eigene Klassifikation.
+* '''Erwerbsart''': Kauf, Auktion, Tausch, Geschenk, Schenkung, Erbschaft, Vermächtnis, Auftrag, Übertragung, Beschlagnahme, Raub, Diebstahl oder Restitution. Preis und Losnummer gehören zu ''Transaktionen''.
+* '''Ort''' und '''Land''': wo das Werk in dieser Zeit war. Ein Ort braucht sein Land. Bleiben die Felder leer, zeigt die Seite die Adresse aus dem Adressbuch. Bei einer Privatsammlung sehen Besucher nur das Land.
+* '''Position''': hält die Abfolge richtig, wenn Datierungen unvollständig sind. Einträge mit Position stehen zuerst, in dieser Reihenfolge; die ohne Position folgen, nach Datum geordnet.
 
 <!--T:16-->
 Provenienzen und Verkäufe sind heikel. Bei einem neuen Eigentümer ist ''Auf öffentlichen Seiten zeigen'' angehakt, bei einem neuen Verkauf ''Öffentlich'': Entfernen Sie die Haken, und veröffentlichen Sie die Einträge nur mit Zustimmung der Eigentümer. Ein Adressbucheintrag kann auch insgesamt aus Provenienzen oder Verkäufen ausgeblendet werden (siehe [[Directory/de|Adressbuch]]).
@@ -105,7 +130,7 @@ Provenienzen und Verkäufe sind heikel. Bei einem neuen Eigentümer ist ''Auf ö
 * '''Ausstellungen''': die Ausstellungen, in denen das Werk gezeigt wurde. Jede Ausstellung ist ein [[Events/de|Ereignis]]; wählbar sind nur Ereignisse, deren Art Werke zeigt. Der Eintrag kann auch die Referenz festhalten, etwa die Nummer im Ausstellungskatalog, den Titel, unter dem das Werk gezeigt wurde, und den Leihgeber.
 
 <!--T:18-->
-Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publications/de|Publikation]] aus (''Referenzierte Werke'', auch für viele Werke auf einmal) oder vom [[Events/de|Ereignis]] aus (''In Beziehung stehende Werke'').
+Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publications/de|Publikation]] aus (''Referenzierte Werke'', auch für viele Werke auf einmal) oder vom [[Events/de|Ereignis]] aus (''Verknüpfte Werke'').
 
 <!--T:19-->
 == Abbildungen ==
@@ -113,15 +138,24 @@ Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Be
 * '''Als Hauptbild Web festlegen''' (nur bei öffentlichen Abbildungen) macht sie zum einzigen Hauptbild des Werks, zum Vorschaubild in Listen und Galerien, und stellt sie an den Anfang. Jedes Werk sollte '''genau eines''' haben. Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''Datenpflege'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
 * '''Für Web benutzen''' und '''Für WVZ benutzen''' kennzeichnen die Abbildungen, die für die Website und für das gedruckte Werkverzeichnis bestimmt sind. Vorschaubilder in Suchergebnissen stammen nur von Abbildungen mit Haken bei ''Für Web benutzen''; die Seite des Werks selbst zeigt alle seine öffentlichen Abbildungen.
 * Wählen Sie den Fotografen unter '''Fotograf (Adressbuch)''' und haken Sie ''Fotografen unter dem Bild nennen'' an, um den Bildnachweis anzuzeigen. Beschreiben Sie, was die Abbildung zeigt (Vorderseite, Rückseite, Detail, Signatur), und verwenden Sie den eigenen Haken ''Öffentlich'' der Abbildung.
-* '''Beziehung zum Werk''' gibt an, wenn eine Abbildung kein gewöhnliches Bild des Werks ist: ''Historische Ansicht'' (ein früherer Zustand), ''Vergleichsabbildung'', ''Rekonstruktion'', ''Restaurierungsaufnahme'' und andere. Sie steht in der Bildunterschrift. Bei einem gewöhnlichen Bild bleibt das Feld leer.
-* Abbildungen werden für das Werk als Ganzes hochgeladen und verwaltet; ein Einzelexemplar kann auf seiner Seite auch eigene Abbildungen haben.
+* '''Beziehung des Bildes zum Werk''' gibt an, wenn eine Abbildung kein gewöhnliches Bild des Werks ist: ''Historische Ansicht'' (ein früherer Zustand), ''Vergleichsabbildung'', ''Rekonstruktion'', ''Restaurierungsaufnahme'' und andere. Sie steht in der Bildunterschrift. Für ein Bild des Werks, wie es heute ist, lassen Sie ''gewöhnliche Aufnahme'' stehen.
+* Abbildungen werden für das Werk als Ganzes hochgeladen und verwaltet; ein Einzelexemplar kann auch eigene Abbildungen haben. Die Seite ''Einzelexemplare'' zeigt sie unter jedem Exemplar; ein Klick vergrößert sie.
+* Die Pfeile ▲ und ▼ im ''Bildermanagement'' ändern die Reihenfolge der Abbildungen.
 * Benennen Sie eine Bilddatei nie von Hand um, und entfernen Sie Abbildungen nur über die Bildwerkzeuge. Sonst laufen Werkverzeichnis und gespeicherte Dateien auseinander.
 
 <!--T:26-->
 == Dubletten finden und zusammenführen ==
 Wenn Sie in der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular ein Foto auswählen, vergleicht openCR es mit den Abbildungen im Werkverzeichnis des Künstlers und zeigt mögliche Dubletten, bevor etwas gespeichert wird. Um ein ganzes Werkverzeichnis zu prüfen, verwenden Sie '''Bilddubletten prüfen''' in der ''Datenpflege'' unter ''Bilder''. Die Prüfung findet dieselbe Datei oder Bilder desselben Werks in zwei Datensätzen. Für jedes Paar von Werken gilt:
 * '''Kein Duplikat''', wenn es zwei verschiedene Werke sind, die sich ähneln, oder '''Zwei Werke, gleiches Bild''', wenn dieselbe Datei zu Recht zu beiden gehört. Das Paar erscheint nicht mehr unter den Dubletten, und Sie können die beiden Werke dabei gleich verknüpfen.
-* '''Datensätze zusammenführen''', wenn ein Werk zweimal erfasst wurde. Eine neue Seite zeigt die beiden Datensätze, A und B, nebeneinander, mit den Unterschieden in Gelb. Wählen Sie, welche Hauptdaten bleiben, und Abschnitt für Abschnitt ''A verwenden'', ''B verwenden'' oder ''Kombinieren''; ''Fortfahren'' führt sie dann nach einer letzten Rückfrage zusammen. Verweise anderer Datensätze gehen auf das verbleibende Werk über. Der andere Datensatz wird gelöscht; das lässt sich nicht rückgängig machen.
+* '''Datensätze zusammenführen''', wenn ein Werk zweimal erfasst wurde. Eine neue Seite zeigt die beiden Datensätze, A und B, nebeneinander, mit den Unterschieden in Gelb. Wählen Sie, welche Hauptdaten bleiben, und Abschnitt für Abschnitt ''A verwenden'', ''B verwenden'' oder ''Kombinieren''; ''Fortfahren'' führt sie dann nach einer letzten Rückfrage zusammen. Verweise anderer Datensätze gehen auf das verbleibende Werk über. Haben beide Werke eine [[Glossary/de#ArtObjectID|Art Object ID]], wählen Sie auch, welche Nummer bleibt. Der andere Datensatz wird gelöscht; das lässt sich nicht rückgängig machen. Eine nicht öffentliche Notiz beim verbleibenden Werk hält die Zusammenführung fest, mit Titel, Datierung und Referenz des anderen Werks, soweit sie abwichen.
+
+<!--T:30-->
+== Ein Werk löschen ==
+Der Papierkorb bei den Hauptdaten eines Werks öffnet die Seite '''Ganzen Datensatz löschen'''. Sie zeigt das Werk, führt alles auf, was mit ihm gelöscht wird, etwa Titel, Maße, Provenienz und Abbildungen, und nennt die Verknüpfungen, die verschwinden, während der andere Datensatz bleibt, etwa eine Ausstellung.
+* '''Zum Löschen''' tippen Sie ''LÖSCHEN'' und die ID des Werks ein, wie es die Seite zeigt, und geben Ihr Passwort ein. Die Bestätigung muss getippt werden; sie lässt sich nicht einfügen.
+* '''Was vorher zu klären ist:''' Ein Werk lässt sich nicht löschen, solange es Kopf einer Gruppe mit Mitgliedern ist oder Korrektur- oder Ergänzungsdatensätze, Einzelexemplare oder Angebote hat. Auch Uploads, die noch in seine Gruppe aufgenommen werden sollen, müssen vorher abgeschlossen sein. Die Seite nennt, was im Weg steht. Ein Werk mit einer Art Object ID kann nur der Plattform-Administrator löschen.
+* '''Wenn es ein Versehen war:''' Eine Kopie des Werks und seiner Abbildungen bleibt 60 Tage in einem Papierkorb. Bitten Sie den Plattform-Administrator, das Werk zurückzuholen; es kommt mit seiner alten ID und allem, was dazugehört, wieder.
+* '''Wenn das Werk doppelt erfasst wurde''', führen Sie die beiden Datensätze zusammen: Die Seite bringt Sie dorthin. Die Verweise anderer Datensätze gehen dann auf das verbleibende Werk über.
 
 <!--T:20-->
 == Tags ==
@@ -145,7 +179,7 @@ Das ''PRO-Menü'' führt zur '''Datenpflege''' mit Listen, die Lücken im ganzen
 * '''Zu spät angelegte Bestandteile.''' Einträge lassen sich nachträglich nicht zu einem Bestandteil verschieben. Werden die Bestandteile erst nach den Maßen und Attributen angelegt, müssen diese Einträge unter jedem Bestandteil neu erfasst und beim Werk gelöscht werden.
 * '''Gespiegelte Beziehungen.''' Eine Beziehung zwischen zwei Werken wird einmal erfasst, bei einem der beiden; die Gegenrichtung lehnt das Pop-up ab.
 * '''Umnummerieren.''' Werkverzeichnisnummern und Positionen in einer Suite werden von anderen zitiert. Legen Sie das Schema früh fest und vermeiden Sie spätere Umnummerierungen.
-* '''Löschen statt verbergen.''' Ein Werk zu löschen ist endgültig. Verweist etwas darauf, entfernen Sie stattdessen den Haken bei ''Öffentlich''.
+* '''Löschen statt verbergen.''' Um ein Werk von open.cr zu nehmen, entfernen Sie den Haken bei ''Öffentlich''; löschen Sie es nicht. Ein gelöschtes Werk lässt sich nur 60 Tage lang zurückholen (siehe [[#Ein Werk löschen|oben]]).
 
 <!--T:24-->
 == Siehe auch ==

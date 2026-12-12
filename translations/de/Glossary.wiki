@@ -8,6 +8,10 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 ; Beteiligter (''agent'')
 : Eine Person oder Institution, die an der Herstellung oder Veröffentlichung eines Werks beteiligt ist: Drucker, Verleger, Gießerei, Fotograf, Mitarbeiter. In openCR sind Beteiligte Einträge im [[#Directory|Adressbuch]].
 
+<!--T:32-->
+; <span id="ArtObjectID"></span>Art Object ID
+: Eine Nummer, die nur zu einem einzigen Werk, einer Auflage oder einem Teil gehört. Sie steht auf der Seite des Werks, und der dauerhafte Link des Werks (''open.cr permalink'') enthält sie.
+
 <!--T:3-->
 ; Künstlerexemplar (''artist's proof'')
 : Abzüge einer Grafik, die außerhalb der nummerierten Auflage für den Künstler bestimmt sind. Gekennzeichnet mit ''E.A.'' (épreuve d'artiste), ''A.P.'' (artist's proof) oder ''P.A.'' (prueba de artista).
@@ -15,6 +19,10 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 <!--T:4-->
 ; Attribut (''attribute'')
 : In openCR jedes Zeichen auf einem Werk: Signatur, Monogramm, Datum, Nummer, Stempel, Trockenstempel, Wasserzeichen, Inschrift. Erfasst mit seiner Position auf dem Werk und, wo möglich, einer Transkription.
+
+<!--T:33-->
+; Zuschreibung (''attribution'')
+: Die Meinung darüber, ob ein Werk vom Künstler stammt. Auf openCR hat sie zwei Teile: eine Entscheidung (''anerkannt'', ''unsicher'', ''abgelehnt'' oder ''in Prüfung'') und, wenn das Werk nicht einfach vom Künstler ist, sein Verhältnis zum Künstler, etwa ''Zuschreibung an'', ''Werkstatt von'', ''Umkreis von'' oder ''nach''.
 
 <!--T:5-->
 ; Bon à tirer (BAT)
@@ -90,11 +98,11 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:22-->
 ; Provenienz (''provenance'')
-: Die Geschichte der Eigentümer eines Werks, vom Künstler bis zum heutigen Eigentümer.
+: Die Geschichte der Eigentümer eines Werks, vom Künstler bis zum heutigen Eigentümer. Eine Lücke, bei der niemand weiß, wer das Werk hatte, erscheint als ''[...]''.
 
 <!--T:23-->
 ; Klassifikation (''qualifier'')
-: Ein Wort, das angibt, wie sicher oder genau ein Wert ist: ''geschätzt'', ''vor'', ''nach'', ''frühestens'', ''spätestens'' bei Datumsangaben; ''auf Sicht'', ''maximal'', ''gerahmt'' und andere bei Maßen.
+: Ein Wort, das angibt, wie sicher oder genau ein Wert ist: ''ungefähr'', ''vor'', ''nach'', ''frühestens'', ''spätestens'' bei Datumsangaben; ''Lichtmaß'', ''Maximum'', ''gerahmt'' und andere bei Maßen; ''wahrscheinlich'' und ''möglicherweise'' bei Eigentümern.
 
 <!--T:24-->
 ; Recto, Verso

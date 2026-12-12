@@ -8,6 +8,10 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 ; Partícipe (''agent'')
 : Una persona o institución que interviene en la realización o la publicación de una obra: imprenta, editorial, fundición, fotógrafo, colaborador. En openCR, los partícipes son entradas del [[#Directory|directorio]].
 
+<!--T:32-->
+; <span id="ArtObjectID"></span>Art Object ID
+: Un número que pertenece a una sola obra, edición o parte. Aparece en la página de la obra, y el enlace permanente de la obra (''open.cr permalink'') lo contiene.
+
 <!--T:3-->
 ; Prueba de artista (''artist's proof'')
 : Ejemplares de una estampa reservados para el artista, fuera de la tirada numerada. Se marcan ''P.A.'' (prueba de artista), ''E.A.'' (épreuve d'artiste) o ''A.P.'' (artist's proof).
@@ -15,6 +19,10 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 <!--T:4-->
 ; Atributo (''attribute'')
 : En openCR, cualquier marca de una obra: firma, monograma, fecha, número, sello, sello seco, filigrana, inscripción. Se registra con su posición en la obra y, cuando es posible, una transcripción.
+
+<!--T:33-->
+; Atribución (''attribution'')
+: La opinión sobre si una obra es del artista. En openCR consta de dos partes: una decisión (''aceptado'', ''incierto'', ''rechazado'' o ''en revisión'') y, cuando la obra no es simplemente del artista, su relación con él, como ''atribuido a'', ''taller de'', ''círculo de'' o ''según''.
 
 <!--T:5-->
 ; Bon à tirer (BAT)
@@ -90,11 +98,11 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 
 <!--T:22-->
 ; Proveniencia, procedencia (''provenance'')
-: La historia de la propiedad de una obra, desde el artista hasta el propietario actual.
+: La historia de la propiedad de una obra, desde el artista hasta el propietario actual. Una laguna, cuando nadie sabe quién tuvo la obra, se muestra como ''[...]''.
 
 <!--T:23-->
 ; Clasificación (''qualifier'')
-: Una palabra que indica lo seguro o lo exacto que es un valor: ''aproximado'', ''antes de'', ''después de'', ''como muy pronto'', ''lo más tarde'' en las fechas; ''vista'', ''máximo'', ''enmarcado'' y otras en las medidas.
+: Una palabra que indica lo seguro o lo exacto que es un valor: ''aproximado'', ''antes de'', ''después de'', ''como muy pronto'', ''como muy tarde'' en las fechas; ''a la vista'', ''máximo'', ''enmarcado'' y otras en las medidas; ''probablemente'' y ''posiblemente'' en los propietarios.
 
 <!--T:24-->
 ; Recto, verso

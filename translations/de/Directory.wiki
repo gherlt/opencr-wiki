@@ -37,7 +37,7 @@ Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Ab
 <!--T:7-->
 Die Seite zeigt auch, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden in jenen Datensätzen geändert, nicht hier:
 * ''Beziehungen zum Künstler'': die Beziehungen der Künstler zum Eintrag, erfasst auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]];
-* ''Publikationen (als Verleger)'' und ''Publikationen (als Autor)'': die Publikationen, die der Eintrag verlegt oder geschrieben hat, erfasst unter ''Beteiligte'' der Publikation;
+* ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'' und je eine Liste für jede andere Rolle, etwa ''Publikationen (als Herausgeber)'' oder ''Publikationen (als Sponsor)'': die Publikationen, an denen der Eintrag mitgewirkt hat, erfasst unter ''Beteiligte'' der Publikation;
 * ''Künstler in der Sammlung'': die Künstler, deren Werke der Eintrag als Sammlung besitzt (dieselben Verknüpfungen wie ''Werke in Sammlungen'' bei den Künstlern; im ''Bearbeitungsmodus'' können Sie die Künstler hinzufügen, die Sie bearbeiten);
 * ''Werke in Besitz'': die Werke, die der Eintrag besitzt oder besaß, aus ihren Provenienzen;
 * ''Beteiligter'': die Werke, an denen der Eintrag beteiligt war, nach Rolle, aus ihren Abschnitten ''Beteiligte'';
@@ -67,7 +67,7 @@ Das Adressbuch enthält heikle Informationen: wer was besitzt, wer was gekauft h
 |-
 | '''Sammlung: privat''' || Die öffentliche Seite des Eintrags zeigt die Liste ''Künstler in der Sammlung'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
 |-
-| '''Provenienz: privat''' || Wo der Eintrag ein Werk besitzt oder besaß, zeigt die Provenienz statt seines Namens ''Privatsammlung''. Seine öffentliche Seite zeigt seine ''Werke in Besitz'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
+| '''Provenienz: privat''' || Wo der Eintrag ein Werk besitzt oder besaß, zeigt die Provenienz statt seines Namens ''Privatsammlung'' und das Land und verbirgt die Quellen dieses Eintrags. Seine öffentliche Seite zeigt seine ''Werke in Besitz'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
 |-
 | '''Transaktionen: privat''' || Wo der Eintrag ein Werk verkauft oder gekauft oder als Vermittler gehandelt hat, zeigt der Verkauf statt seines Namens ''Transaktionen sind privat''.
 |-
@@ -100,6 +100,7 @@ Haken Sie dann im Hauptdatensatz ''Öffentlich (auf open.cr sichtbar)'' an.
 == Häufige Fehler ==
 * '''Duplikate.''' Suchen Sie, bevor Sie anlegen; der Eintrag existiert vielleicht für einen anderen Künstler.
 * '''Eigentümer als Privatsammlung angezeigt.''' Erscheint ein Eigentümer unerwartet als ''Privatsammlung'' oder ein Verkäufer als ''Transaktionen sind privat'', prüfen Sie ''Öffentlich (auf open.cr sichtbar)'' und die Datenschutz-Haken im Hauptdatensatz des Eintrags.
+* '''Ein Eintrag für einen unbekannten Sammler.''' Steht in einer Quelle nur „Privatsammlung, Schweiz“, legen Sie keinen Adressbucheintrag an: Haken Sie in der ''Provenienz'' des Werks ''Privatsammlung ohne Namen'' an (siehe [[Objects/de#Provenienz|Provenienz]]).
 * '''Verknüpfung mit dem Werkverzeichnis als Beziehung verwendet.''' Galerist, Verleger oder Sammler eines Künstlers werden in den Beziehungen des Künstlers zum Adressbuch erfasst; den Eintrag mit dem Werkverzeichnis des Künstlers zu verknüpfen, erlaubt den Bearbeitern des Künstlers nur, ihn zu bearbeiten und zu verwenden, und sagt nichts über ihre Beziehung aus.
 * '''Gespiegelte Beziehungen.''' Eine Beziehung zwischen zwei Adressbucheinträgen wird einmal erfasst.
 * '''Der Künstler als Adressbucheintrag.''' Hat der Künstler selbst ein Werk besessen oder eine Handlung vorgenommen, verwenden Sie den Haken für den Künstler in diesem Eintrag (siehe [[Objects/de#Personen und Geschichte|Werke]]), statt einen Adressbucheintrag für den Künstler anzulegen.

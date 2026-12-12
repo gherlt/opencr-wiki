@@ -45,7 +45,7 @@ Dentro de una obra, este orden funciona bien:
 # '''Datos principales:''' título (o desmarque ''La obra tiene título'' en las obras sin título), ''Tipo de obra'', fecha de creación, ''Referencia''. Desmarque ''Público'' en el formulario de creación, donde está marcado al principio, para que la obra siga siendo de momento un borrador.
 # '''Partes del objeto''', si la obra consta de varias partes. Otras secciones pueden referirse a una parte concreta, así que las partes deben existir primero.
 # '''Descripción física:''' ''Materiales & Técnicas'', ''Dimensiones'', ''Atributos'' (firmas e inscripciones).
-# '''Personas e historia:''' ''Partícipes'', ''Proveniencia'', ''Transacciones'', ''Fechas''.
+# '''Personas e historia:''' ''Partícipes'', ''Atribución'', ''Proveniencia'', ''Transacciones'', ''Fechas''.
 # '''Bibliografía y exposiciones:''' ''Referencias'', ''Exposiciones''.
 # '''Imágenes''', con una imagen fijada como imagen principal web.
 # '''Ediciones''' para la obra gráfica, '''Ejemplares''' para las esculturas y los múltiples.
@@ -70,7 +70,7 @@ La mayoría de los proyectos combinan ambas: empiezan por las imágenes para ten
 
 <!--T:13-->
 == Del borrador a la publicación ==
-Un registro es un borrador mientras ''Público'' no esté marcado. Los borradores solo los ven los editores. Las obras nuevas empiezan con ''Público'' marcado: desmárquelo en el formulario de creación si la obra debe seguir siendo un borrador.
+Un registro es un borrador mientras ''Público'' no esté marcado. Los borradores solo los ven los editores y los lectores del artista. Las obras nuevas empiezan con ''Público'' marcado: desmárquelo en el formulario de creación si la obra debe seguir siendo un borrador. Una copia hecha con ''Duplicar registro'' empieza como borrador.
 
 <!--T:14-->
 # '''Introduzca''' el registro con ''Público'' sin marcar y complete sus secciones.
@@ -81,13 +81,24 @@ Un registro es un borrador mientras ''Público'' no esté marcado. Los borradore
 
 <!--T:15-->
 == Corregir y borrar ==
-* '''Mejor ocultar que borrar.''' Borrar es definitivo, y los registros que remiten a un registro borrado no se limpian automáticamente. En todo aquello a lo que remiten otros registros, desmarque ''Público'' en su lugar.
+* '''Mejor ocultar que borrar.''' Para retirar un registro de open.cr, desmarque ''Público''; no se pierde nada, y los enlaces con él se conservan.
+* Las '''obras completas''' se eliminan en una página propia, que enumera lo que desaparece con la obra y pide una confirmación escrita y su contraseña. Durante 60 días, el administrador de la plataforma puede recuperar la obra (véase [[Objects/es#Eliminar una obra|Eliminar una obra]]). Todo lo demás que usted borre, como una entrada, una imagen o un evento, desaparece definitivamente.
+* Las '''obras introducidas dos veces''' se fusionan, no se eliminan (véase [[Objects/es#Encontrar y fusionar duplicados|Encontrar y fusionar duplicados]]).
 * '''Registros compartidos''': una publicación, un evento o una entrada del directorio que usan los catálogos de varios artistas solo puede borrarlos alguien con derechos de edición en todos ellos. En la práctica, pídaselo al administrador de la plataforma.
 * Las '''imágenes''' se eliminan con las herramientas de imágenes, para que los archivos y el catálogo sigan en concordancia.
 
+<!--T:18-->
+== Seguir los cambios ==
+* '''En el registro:''' en el ''Modo de edición'', la página de una obra, un artista, una entrada del directorio, un evento, una publicación o una fuente indica cuándo y por quién se creó y se modificó por última vez el registro.
+* '''Por artista:''' ''Lista de registros modificados recientemente'', en la página de inicio del ''Menú PRO'', enumera las obras, los eventos y las publicaciones modificados por última vez, los más recientes primero, con la hora (en UTC) y la persona. Puede limitarla a un tipo de registro y a un periodo.
+* '''Por correo electrónico:''' en ''Correos sobre cambios'', en su ''Configuración'' en el sitio de los editores, artist.open.cr, elija ''Diarios'' para recibir por la mañana un mensaje si algo ha cambiado en los catálogos de sus artistas. Usted decide sobre qué tipos de registros y si cuentan también sus propios cambios.
+
 <!--T:16-->
 == Quién puede hacer qué ==
-Cada editor está asignado a uno o varios artistas. Dentro de esos catálogos, los '''administradores de artista''' y los '''redactores de artista''' tienen los mismos derechos, salvo que solo los administradores de artista pueden [[Dealers and offers/es|ofrecer obras en venta]] en nombre del artista.
+El administrador de la plataforma asigna personas a un artista, cada una con un rol:
+* Los '''administradores de artista''' y los '''redactores de artista''' tienen los mismos derechos dentro del catálogo, salvo que solo los administradores de artista pueden [[Dealers and offers/es|ofrecer obras en venta]] en nombre del artista.
+* Los '''lectores de artista''' ven el catálogo completo del artista en el sitio de los editores, con las obras, los eventos y las publicaciones que aún no están publicados, pero no pueden cambiar nada. No ven los nombres privados, las notas no públicas ni las imágenes que no son públicas. Este rol es adecuado para un comisario o un heredero que quiera consultar el catálogo antes de que se publique.
+Una misma persona puede editar el catálogo de un artista y leer el de otro.
 
 <!--T:17-->
 == Véase también ==

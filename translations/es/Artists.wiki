@@ -9,7 +9,7 @@ Esta página explica qué contiene el registro del artista y cómo configurarlo.
 
 <!--T:3-->
 == Quién trabaja en un artista ==
-Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''redactor de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Para añadir o quitar editores de un artista, póngase en contacto con el administrador de la plataforma.
+Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''redactor de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Un '''lector de artista''' ve el catálogo completo, también lo que aún no está publicado, pero no puede cambiar nada (véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]]). Para añadir o quitar a alguien de un artista, póngase en contacto con el administrador de la plataforma.
 
 <!--T:4-->
 Los artistas nuevos los da de alta el administrador de la plataforma. En ese momento se fija también el nombre de la carpeta para los archivos de imagen del artista. Se gestiona en segundo plano y nunca se renombra, para que las imágenes existentes sigan funcionando; los datos principales la muestran como ''Carpeta de imágenes'', que no puede modificarse.
@@ -38,6 +38,10 @@ Los datos principales de un artista se editan en una ventana emergente: en la p�
 <!--T:26-->
 === Estado de publicación ===
 * '''Catálogo web''' y '''Catálogo impreso''', bajo ''Estado de publicación del catálogo'', son notas para el equipo sobre lo avanzado que está el catálogo. No ocultan nada ni cambian nada en las páginas.
+
+<!--T:28-->
+=== Catalogadores ===
+* '''Catalogadores''' nombra a las personas que elaboran el catálogo, también a las de épocas anteriores, separadas por comas. Los visitantes ven los nombres en la página de cada obra, detrás del copyright, con la palabra ''Catalogación''. Deje el campo vacío si no debe nombrarse a nadie.
 
 <!--T:7-->
 === Ajustes del catálogo ===

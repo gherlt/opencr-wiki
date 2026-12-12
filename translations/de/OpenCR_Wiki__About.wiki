@@ -1,0 +1,22 @@
+<!--T:Page display title-->
+Über das openCR-Wiki
+
+<!--T:1-->
+Das '''openCR-Wiki''' erklärt [https://open.cr/deu/index openCR], die Plattform für Werkverzeichnisse. Es hat zwei Teile:
+* den '''Leitfaden für Bearbeiter''' für alle, die auf openCR Werkverzeichnisse aufbauen, beginnend mit [[How openCR is structured/de|Wie openCR aufgebaut ist]], und die [[Field reference|Feldreferenz]] (auf Englisch);
+* den '''Leitfaden für Besucher''' für alle, die die Werkverzeichnisse nutzen, beginnend mit [[Visiting openCR/de|openCR besuchen]].
+
+<!--T:2-->
+== Wie das Wiki entsteht ==
+Das openCR-Team pflegt das Wiki. Nur berechtigte Bearbeiter können Seiten ändern. Die englischen Seiten sind die maßgebliche Fassung; zu den Übersetzungen ins Spanische, Deutsche, Französische und Italienische siehe [[OpenCR Wiki:Translations|Übersetzungen]].
+
+<!--T:3-->
+Die Beschreibungen werden an der Software von openCR und ihren Formularen geprüft. Die [[Field reference|Feldreferenz]] wird aus den Formularen und den Feldnotizen der Software erzeugt, damit sie mit ihnen Schritt hält. Seiten, die als ''Entwurf'' gekennzeichnet sind, werden noch durchgesehen.
+
+<!--T:4-->
+== Rückmeldungen ==
+Fragen, Korrekturen und Vorschläge sind per E-Mail an info @ open.cr willkommen.
+
+<!--T:5-->
+== Weiterverwendung ==
+Wie die Texte dieses Wikis weiterverwendet werden dürfen, steht unter [[OpenCR Wiki:Copyrights/de|Urheberrecht]].

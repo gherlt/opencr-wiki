@@ -126,7 +126,7 @@ Una cita conecta un registro, o uno de sus campos, con una fuente. Tiene:
 |}
 
 <!--T:13-->
-Quien puede editar un registro puede añadir, modificar y quitar sus citas. Las citas de una medida se rigen por su obra; las de una dirección, por su entrada del directorio; las de una relación, por cualquiera de las dos entradas que une, y las de un nombre alternativo, por su artista. Las citas de una fuente pueden modificarlas quienes pueden modificar la fuente.
+Quien puede editar un registro puede añadir, modificar y quitar sus citas. Las citas de una medida, o de cualquier otra entrada de la página de una obra, se rigen por la obra; las de una imagen, por el registro al que pertenece; las de una dirección, por su entrada del directorio; las de una relación, por cualquiera de las dos entradas que une, y las de un nombre alternativo, por su artista. Las citas de una fuente pueden modificarlas quienes pueden modificar la fuente.
 
 <!--T:14-->
 === Lugar en la fuente ===
@@ -156,7 +156,7 @@ Quien puede editar un registro puede añadir, modificar y quitar sus citas. Las 
 <!--T:15-->
 === Añadir citas ===
 Las citas se añaden en la página del propio registro, en la vista de los editores (''Modo de edición''): la página de una obra, de un artista, de una entrada del directorio, de un evento, de una publicación o de una fuente. Los botones se muestran a quienes pueden editar el registro.
-* ''Añadir fuente'', un pequeño libro con un signo más detrás de un valor, cita ese valor. Las medidas, direcciones, relaciones y nombres alternativos que se muestran en la página tienen su propio botón. Las direcciones de una entrada del directorio se citan en su ventana emergente, en la página ''Direcciones'' de la entrada (véase [[Directory/es#Direcciones|Direcciones]]).
+* ''Añadir fuente'', un pequeño libro con un signo más detrás de un valor, cita ese valor. Las medidas, direcciones, relaciones y nombres alternativos que se muestran en la página tienen su propio botón. También lo tienen, en la página de una obra, cada título adicional, partícipe, atribución, entrada de la proveniencia, venta, parte, edición, ejemplar y ejemplar individual, y cada imagen de una obra, un evento o una publicación. Las direcciones de una entrada del directorio se citan en su ventana emergente, en la página ''Direcciones'' de la entrada (véase [[Directory/es#Direcciones|Direcciones]]).
 * ''Añadir fuente para el registro completo'', bajo '''Fuentes''' al pie de la página, cita el registro en su conjunto.
 * ''Editar'' y ''Quitar'' están en el recuadro que enumera las fuentes de un valor y en la lista ''Fuentes'' al pie de la página. ''Quitar'' pide confirmación.
 Cada botón abre la '''ventana emergente de citas'''. ''Guardar'' almacena la cita en el acto, por sí sola, y la página se recarga para mostrarla; ''Cancelar'' cierra la ventana sin guardar.
@@ -183,7 +183,7 @@ Hay otros dos lugares que asignan fuentes:
 
 <!--T:18-->
 === Quién ve qué ===
-Los visitantes solo ven una cita cuando tanto la cita como su fuente son ''Público''. En la vista de los editores se muestran todas las citas, y las que están ocultas para los visitantes llevan la marca ''(no público)''.
+Los visitantes solo ven una cita cuando tanto la cita como su fuente son ''Público''. En la vista de los editores se muestran todas las citas, y las que están ocultas para los visitantes llevan la marca ''(no público)''. Cuando una entrada oculta el nombre de una persona, por ejemplo como ''Colección privada'' en un historial de propiedad, los visitantes tampoco ven sus fuentes, porque podrían revelar el nombre.
 
 <!--T:19-->
 == El antiguo campo de fuente de datos ==

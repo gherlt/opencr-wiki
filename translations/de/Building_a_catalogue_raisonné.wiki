@@ -15,7 +15,7 @@ Einige Entscheidungen lassen sich kaum noch ändern, wenn Hunderte von Datensät
 * '''Nummerierung.''' Jedes Werk hat ein Feld ''Referenz'', das meist für die Werkverzeichnisnummer verwendet wird. Es ist durchsuchbar und wird gut sichtbar angezeigt. Wählen Sie ein stabiles Nummerierungsschema, bevor Sie das erste Werk erfassen.
 * '''Kurznamen.''' Künstler, Publikationen, Ereignisse und Adressbucheinträge haben jeweils einen ''Alias'': einen Kurznamen, der überall in den Auswahllisten erscheint. Einigen Sie sich auf ein einheitliches Muster (zum Beispiel ''Nachname, Vorname'' für Personen und ''Autor Jahr'' für Publikationen), denn eine spätere Umbenennung ändert jede Liste, in der der Datensatz erscheint.
 * '''Sprachen.''' Legen Sie fest, in welchen Sprachen das Werkverzeichnis veröffentlicht wird und wer die Texte in jeder Sprache schreibt. Halten Sie die Entscheidung beim Künstler in ''Künstler - ausgewählte Sprachen'' fest.
-* '''Unsichere Datierungen.''' Erfassen Sie, was bekannt ist, und klassifizieren Sie es (''geschätzt'', ''vor'', ''nach'' und Ähnliches), statt ein Datum leer zu lassen. Besucher sehen die Klassifikation; ein leeres Feld sagt ihnen nichts.
+* '''Unsichere Datierungen.''' Erfassen Sie, was bekannt ist, und klassifizieren Sie es (''ungefähr'', ''vor'', ''nach'' und Ähnliches), statt ein Datum leer zu lassen. Besucher sehen die Klassifikation; ein leeres Feld sagt ihnen nichts.
 * '''Was öffentlich wird.''' Vereinbaren Sie mit dem Künstler oder dem Nachlass, welche Arten von Informationen veröffentlicht werden dürfen, besonders Provenienzen und Verkäufe.
 
 <!--T:5-->
@@ -45,7 +45,7 @@ Innerhalb eines Werks hat sich diese Reihenfolge bewährt:
 # '''Hauptdaten:''' Titel (oder bei Werken ohne Titel den Haken bei ''Das Werk hat einen Titel'' entfernen), ''Objekttyp'', Entstehungsdatum, ''Referenz''. Entfernen Sie im Erstellungsformular den zunächst gesetzten Haken bei ''Öffentlich'', damit das Werk vorerst ein Entwurf bleibt.
 # '''Bestandteile des Objektes''', wenn das Werk aus mehreren Teilen besteht. Andere Abschnitte können sich auf einen einzelnen Teil beziehen, daher müssen die Teile zuerst existieren.
 # '''Physische Beschreibung:''' ''Materialien & Techniken'', ''Maße'', ''Attribute'' (Signaturen und Inschriften).
-# '''Personen und Geschichte:''' ''Beteiligte'', ''Provenienz'', ''Transaktionen'', ''Daten/Dauer''.
+# '''Personen und Geschichte:''' ''Beteiligte'', ''Zuschreibung'', ''Provenienz'', ''Transaktionen'', ''Daten/Dauer''.
 # '''Literatur und Ausstellungen:''' ''Referenzen'', ''Ausstellungen''.
 # '''Abbildungen''', davon eine als Hauptbild für das Web festgelegt.
 # '''Auflagen''' bei Grafiken, '''Exemplare''' bei Skulpturen und Multiples.
@@ -70,7 +70,7 @@ Die meisten Projekte verbinden beides: Sie beginnen mit den Abbildungen, um eine
 
 <!--T:13-->
 == Vom Entwurf zur Veröffentlichung ==
-Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter. Bei neuen Werken ist ''Öffentlich'' zunächst angehakt: Entfernen Sie den Haken im Erstellungsformular, wenn das Werk ein Entwurf bleiben soll.
+Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter und die Leser des Künstlers. Bei neuen Werken ist ''Öffentlich'' zunächst angehakt: Entfernen Sie den Haken im Erstellungsformular, wenn das Werk ein Entwurf bleiben soll. Eine Kopie, die Sie mit ''Datensatzkopie erstellen'' anlegen, ist zunächst ein Entwurf.
 
 <!--T:14-->
 # '''Erfassen''' Sie den Datensatz, ohne ''Öffentlich'' anzuhaken, und vervollständigen Sie seine Abschnitte.
@@ -81,13 +81,24 @@ Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entw�
 
 <!--T:15-->
 == Korrigieren und löschen ==
-* '''Lieber verbergen als löschen.''' Löschen ist endgültig, und Datensätze, die auf einen gelöschten Datensatz verweisen, werden nicht automatisch bereinigt. Bei allem, worauf andere Datensätze verweisen, entfernen Sie stattdessen den Haken bei ''Öffentlich''.
+* '''Lieber verbergen als löschen.''' Um einen Datensatz von open.cr zu nehmen, entfernen Sie den Haken bei ''Öffentlich''; es geht nichts verloren, und die Verknüpfungen mit ihm bleiben bestehen.
+* '''Ganze Werke''' werden auf einer eigenen Seite gelöscht. Sie führt auf, was mit dem Werk verschwindet, und verlangt eine eingetippte Bestätigung und Ihr Passwort. 60 Tage lang kann der Plattform-Administrator das Werk zurückholen (siehe [[Objects/de#Ein Werk löschen|Ein Werk löschen]]). Alles andere, was Sie löschen, etwa ein einzelner Eintrag, eine Abbildung oder ein Ereignis, ist endgültig weg.
+* '''Doppelt erfasste Werke''' werden zusammengeführt, nicht gelöscht (siehe [[Objects/de#Dubletten finden und zusammenführen|Dubletten finden und zusammenführen]]).
 * '''Gemeinsame Datensätze''': Eine Publikation, ein Ereignis oder ein Adressbucheintrag, den die Werkverzeichnisse mehrerer Künstler verwenden, kann nur löschen, wer Bearbeitungsrechte für alle diese Werkverzeichnisse hat. In der Praxis wenden Sie sich an den Plattform-Administrator.
 * '''Abbildungen''' werden über die Bildwerkzeuge entfernt, damit Dateien und Werkverzeichnis übereinstimmen.
 
+<!--T:18-->
+== Änderungen verfolgen ==
+* '''Am Datensatz:''' Im ''Bearbeitungsmodus'' steht auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle, wann und von wem der Datensatz angelegt und zuletzt geändert wurde.
+* '''Für einen Künstler:''' ''Liste der zuletzt geänderten Datensätze'' auf der Startseite des ''PRO-Menüs'' zeigt die zuletzt geänderten Werke, Ereignisse und Publikationen, die neuesten zuerst, mit der Uhrzeit (in UTC) und der Person. Sie lässt sich auf eine Art von Datensatz und auf einen Zeitraum beschränken.
+* '''Per E-Mail:''' Wählen Sie unter ''E-Mails über Änderungen'' in Ihren ''Einstellungen'' auf der Website der Bearbeiter, artist.open.cr, die Option ''Täglich'', um morgens eine Nachricht zu erhalten, wenn sich in den Werkverzeichnissen Ihrer Künstler etwas geändert hat. Sie legen fest, um welche Arten von Datensätzen es geht und ob auch Ihre eigenen Änderungen zählen.
+
 <!--T:16-->
 == Wer was darf ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet. Innerhalb dieser Werkverzeichnisse haben '''Künstler-Admins''' und '''Künstler-Bearbeiter''' die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
+Der Plattform-Administrator ordnet einem Künstler Personen zu, jede mit einer Rolle:
+* '''Künstler-Admins''' und '''Künstler-Bearbeiter''' haben im Werkverzeichnis die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
+* '''Künstler-Leser''' sehen auf der Website der Bearbeiter das ganze Werkverzeichnis des Künstlers, mit den noch nicht veröffentlichten Werken, Ereignissen und Publikationen, können aber nichts ändern. Private Namen, nicht öffentliche Notizen und nicht öffentliche Abbildungen bleiben ihnen verborgen. Diese Rolle eignet sich für Kuratoren oder Erben, die das Werkverzeichnis vor der Veröffentlichung ansehen möchten.
+Dieselbe Person kann das Werkverzeichnis eines Künstlers bearbeiten und das eines anderen lesen.
 
 <!--T:17-->
 == Siehe auch ==

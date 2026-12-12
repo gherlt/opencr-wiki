@@ -37,7 +37,7 @@ En el ''Modo de edición'', el icono de más junto al encabezado de una sección
 <!--T:7-->
 La página también muestra dónde aparece la entrada en otros registros. Estas listas se modifican en esos registros, no aquí:
 * ''Relaciones con artistas'': las relaciones de los artistas con la entrada, introducidas en la [[Artists/es#Contactos, relaciones y colecciones|página del artista]];
-* ''Publicaciones (como editor)'' y ''Publicaciones (como autor)'': las publicaciones que la entrada publicó o escribió, introducidas en los ''Partícipes'' de la publicación;
+* ''Publicaciones (como editorial)'', ''Publicaciones (como autor)'' y una lista por cada otra función, como ''Publicaciones (como editor)'' o ''Publicaciones (como patrocinador)'': las publicaciones en las que intervino la entrada, introducidas en los ''Partícipes'' de la publicación;
 * ''Artistas en la colección'': los artistas cuyas obras posee la entrada como colección (los mismos enlaces que las ''Obras en colecciones'' de los artistas; en el ''Modo de edición'' puede añadir los artistas que usted edita);
 * ''Obras en propiedad'': las obras que la entrada posee o poseyó, a partir de sus historiales de propiedad;
 * ''Partícipe'': las obras en las que intervino la entrada, por función, a partir de sus ''Partícipes'';
@@ -67,7 +67,7 @@ El directorio contiene información delicada: quién posee qué, quién compró 
 |-
 | '''Colección: privada''' || La página pública de la entrada no muestra la lista ''Artistas en la colección'', y la entrada no se nombra como destinataria de una dedicatoria.
 |-
-| '''Proveniencia: privada''' || Donde la entrada posee o poseyó una obra, el historial de propiedad muestra ''Colección privada'' en lugar de su nombre. Su página pública no muestra sus ''Obras en propiedad'', y la entrada no se nombra como destinataria de una dedicatoria.
+| '''Proveniencia: privada''' || Donde la entrada posee o poseyó una obra, el historial de propiedad muestra ''Colección privada'' y el país en lugar de su nombre, y oculta las fuentes de esa entrada. Su página pública no muestra sus ''Obras en propiedad'', y la entrada no se nombra como destinataria de una dedicatoria.
 |-
 | '''Transacciones: privadas''' || Donde la entrada vendió o compró una obra, o actuó como intermediaria, la venta muestra ''Transacciones privadas'' en lugar de su nombre.
 |-
@@ -100,6 +100,7 @@ Después marque ''Público (se muestra en open.cr)'' en el registro principal.
 == Errores frecuentes ==
 * '''Duplicados.''' Busque antes de crear; puede que la entrada exista para otro artista.
 * '''Propietario mostrado como colección privada.''' Cuando un propietario aparece inesperadamente como ''Colección privada'', o un vendedor como ''Transacciones privadas'', compruebe ''Público (se muestra en open.cr)'' y las casillas de privacidad en el registro principal de la entrada.
+* '''Una entrada para un coleccionista desconocido.''' Cuando una fuente solo dice «Colección privada, Suiza», no cree una entrada del directorio: marque ''Colección privada sin nombre'' en la ''Proveniencia'' de la obra (véase [[Objects/es#Proveniencia|Proveniencia]]).
 * '''Vínculo con el catálogo usado como relación.''' El galerista, el editor o el coleccionista de un artista se registran en las relaciones del artista con el directorio; vincular la entrada al catálogo del artista solo permite a los editores del artista editarla y usarla, y no dice nada sobre su relación.
 * '''Relaciones en espejo.''' Una relación entre dos entradas del directorio se introduce una sola vez.
 * '''El artista como entrada del directorio.''' Cuando el propio artista poseyó una obra o realizó una acción, use la casilla del artista en esa entrada (véase [[Objects/es#Personas e historia|Obras]]) en lugar de crear una entrada del directorio para el artista.

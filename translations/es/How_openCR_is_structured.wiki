@@ -73,11 +73,12 @@ Las publicaciones, los eventos y las entradas del directorio se enlazan entre s�
 Los editores deciden qué se publica. Varios ajustes deciden lo que ve un visitante:
 
 <!--T:16-->
-* '''Público''' en los datos principales de cada registro: mientras no esté marcado, solo los editores ven el registro. Es el interruptor habitual entre borrador y publicado.
+* '''Público''' en los datos principales de cada registro: mientras no esté marcado, solo los editores y los lectores del artista ven el registro (véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]]). Es el interruptor habitual entre borrador y publicado.
 * '''Público''' en muchas secciones: entradas concretas pueden quedar ocultas aunque el registro esté publicado. Una obra puede ser pública mientras una entrada de su historial de propiedad sigue siendo privada.
-* '''Ajustes de privacidad en el directorio''': tres ajustes separados de una entrada del directorio. ''Proveniencia: privada'' la muestra como «Colección privada» en los historiales de propiedad; ''Transacciones: privadas'' oculta su nombre en las ventas; ''Colección: privada'' oculta la lista de artistas que colecciona. Así un coleccionista puede aparecer en el catálogo sin que sus compras se hagan públicas.
+* '''Ajustes de privacidad en el directorio''': tres ajustes separados de una entrada del directorio. ''Proveniencia: privada'' la muestra como «Colección privada», solo con el país, en los historiales de propiedad; ''Transacciones: privadas'' oculta su nombre en las ventas; ''Colección: privada'' oculta la lista de artistas que colecciona. Así un coleccionista puede aparecer en el catálogo sin que sus compras se hagan públicas.
 * '''Tipo de registro''' en las obras: los ''datos principales'' son las obras mismas. Los ''datos de corrección'' y los ''datos suplementarios'' son registros adicionales vinculados a un registro principal y mostrados debajo de él; nunca aparecen como obras propias en listas e informes.
 * '''Notas no públicas''': cada nota tiene su propia casilla '''Público'''. Una nota no pública solo la ven los editores del catálogo, aunque el registro sea público.
+* '''Mostrar en las páginas públicas''' empieza sin marcar en una atribución, para que una opinión como ''rechazado'' o ''en revisión'' nunca se publique por descuido.
 
 <!--T:17-->
 == Idiomas ==

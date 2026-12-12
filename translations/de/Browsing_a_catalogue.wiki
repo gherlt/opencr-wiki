@@ -37,7 +37,8 @@ Die Künstlerseite bietet direkte Links zu den Werken, ohne dass Sie das Formula
 * '''Entdecken über Objekttyp''': alle Werke eines Typs, mit der Zahl der Werke je Typ;
 * '''Entdecken über Jahre''': alle Werke eines Jahres;
 * '''Entdecken über Inhaltsmarkierung''': alle Werke mit einem der Schlagwörter des Künstlers;
-* '''Zuletzt hinzugefügte Objekte''': die zuletzt in das Werkverzeichnis aufgenommenen Werke.
+* '''Die letzten 5 hinzugefügten Objekte''': die zuletzt in das Werkverzeichnis aufgenommenen Werke; ''Die letzten 50 hinzugefügten Objekte anzeigen'' öffnet eine längere Liste;
+* '''Zuletzt geändert''': die zuletzt geänderten Werke, Ereignisse und Publikationen des Künstlers, die neuesten zuerst, mit dem Datum der Änderung. Die Liste lässt sich auf eine Art von Datensatz und auf einen Zeitraum beschränken, von den letzten 7 Tagen bis zum letzten Jahr. Sie umfasst die Änderungen seit dem 7. Dezember 2026, und nur solche, die Besucher sehen können.
 
 <!--T:7-->
 == In der Liste ==

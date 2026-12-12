@@ -28,7 +28,7 @@ La página de una publicación (''Detalles publicación'') muestra sus datos bib
 
 <!--T:8-->
 == Páginas de exposiciones y otros eventos ==
-La página de un evento (''Detalle evento'') muestra su nombre y su tipo, los '''Artistas relacionados''' con su función (por ejemplo ''Artista que expone''), los '''Lugares y fechas''' y los '''Objetos relacionados''': en una exposición, las obras expuestas.
+La página de un evento (''Detalle evento'') muestra su nombre y su tipo, los '''Artistas relacionados''' con su función (por ejemplo ''Artista que expone''), los '''Lugares y fechas''' y las '''Obras relacionadas''': en una exposición, las obras expuestas.
 
 <!--T:9-->
 == Páginas de personas e instituciones ==

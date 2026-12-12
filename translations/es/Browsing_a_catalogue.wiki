@@ -37,7 +37,8 @@ La página del artista ofrece enlaces directos a las obras, sin rellenar el form
 * '''Descubre por tipo de objeto''': todas las obras de un tipo, con el número de obras de cada tipo;
 * '''Descubre por año''': todas las obras de un año;
 * '''Descubre por marcador''': todas las obras con una de las palabras clave del artista;
-* '''Últimos objetos añadidos''': las obras añadidas más recientemente al catálogo.
+* '''Últimos 5 objetos añadidos''': las obras añadidas más recientemente al catálogo; ''Mostrar los últimos 50 objetos añadidos'' abre una lista más larga;
+* '''Modificados recientemente''': las obras, los eventos y las publicaciones del artista que se modificaron por última vez, los más recientes primero, con la fecha del cambio. La lista puede limitarse a un tipo de registro y a un periodo, desde los últimos 7 días hasta el último año. Abarca los cambios desde el 7 de diciembre de 2026, y solo los que pueden ver los visitantes.
 
 <!--T:7-->
 == En la lista ==
