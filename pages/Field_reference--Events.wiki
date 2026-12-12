@@ -1,102 +1,100 @@
 {{Draft}}
-Every field of the [[Events]] forms, in the order of the form. Field names are given as they appear in the forms; where a field appears under another name in some forms, that name is given in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.
+<small>Other languages: [[Field reference/Events/es|Español]] · [[Field reference/Events/de|Deutsch]] · [[Field reference/Events/fr|Français]] · [[Field reference/Events/it|Italiano]]</small>
 
-'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+Every field of the [[Events]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-== Main form ==
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+== Main data ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Artist'''<br /><small>(not in the forms)</small> || The artist the event was created for. Set automatically from the artist's catalogue. || link to an artist || 
+| '''Kind of event''' || The kind of event: solo or group exhibition, fair, award, lecture, birth, move and so on. Decides which sections make sense. || list<br />'''required''' || 63 entries, see [[Field reference/Base tables#Event types|Event types]]
 |-
-| '''DirectoryID'''<br /><small>(not in the forms)</small> || The directory entry whose birth, death, founding or dissolution the event records. Not shown in the event forms; record participants in Events Agents. || link to a directory entry || 
-|-
-| '''Event type'''<br /><small>(Event Type ID)</small> || The kind of event: solo or group exhibition, fair, award, lecture, birth, move and so on. Decides which sections make sense. || list<br />'''required''' || 63 entries, see [[Field reference/Base tables#Event types|Event types]]
-|-
-| '''Public''' || Tick to publish the event. || tick box || 
-|-
-| '''Event name'''<br /><small>(Event Name)</small> || Name of the event, shown in every language. || text || 
+| '''Name of the event''' || Name of the event, shown in every language. || text || 
 |-
 | '''Alias''' || Short name shown in every list where the event can be picked. Use a consistent pattern, such as place and year. || text<br />'''required''' || 
 |-
 | '''Reference''' || A citation key or reference code. || text || 
+|-
+| '''Public (shown on open.cr)''' || Tick to publish the event. || tick box || 
 |}
 
-== Event description ==
+== Description ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || The language of this text. Each language once. || one text per language<br />'''required''' || German, English, French, Italian, Spanish
+| '''Language''' || The language of this text. Each language once. || one text per language<br />'''required''' || German, English, Spanish, French, Italian
 |-
 | '''Description''' || A description of the record in this language. Always public: it shows wherever the record shows. || long text<br />'''required''' || 
 |}
 
-== Locations ==
+== Places and dates ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Location''' || The venue, for example a museum or gallery. || text || 
+| '''Venue''' || The venue, for example a museum or gallery. || text || 
 |-
 | '''City''' || City of the venue. || text || 
 |-
-| '''Country''' || Country of the venue. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Country''' || Country of the venue. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''From (day)''' || Day the event at this venue began, if known. || number || 
+| '''From: Qualifier''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''From (month)''' || Month the event at this venue began, if known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''From: Day''' || Day the event at this venue began, if known. || number || 
 |-
-| '''From (year)''' || Year the event at this venue began. || number || 
+| '''From: Month''' || Month the event at this venue began, if known. || month (1 to 12) || 
 |-
-| '''Qualifier for start date''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''From: Year''' || Year the event at this venue began. || number || 
 |-
-| '''Until date (day)''' || Day the event at this venue ended, if known. || number || 
+| '''To: Qualifier''' || How certain the end date is, for example approximate, before or at latest. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Until date (month)''' || Month the event at this venue ended, if known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''To: Day''' || Day the event at this venue ended, if known. || number || 
 |-
-| '''Until date (year)''' || Year the event at this venue ended. || number || 
+| '''To: Month''' || Month the event at this venue ended, if known. || month (1 to 12) || 
 |-
-| '''Qualifier for end date''' || How certain the end date is, for example approximate, before or at latest. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''To: Year''' || Year the event at this venue ended. || number || 
 |-
 | '''Duration''' || For events measured in time rather than dates: how long the event lasted. || number || 
 |-
-| '''Time unit''' || Unit of the duration, such as min. or h. || list || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
+| '''Unit''' || Unit of the duration, such as min. or h. || list || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
 |}
 
-== Events Artists ==
+== Related artists ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''ArtistID'''<br /><small>(Artist)</small> || An artist who took part. || link to an artist<br />'''required''' || 
+| '''Artist''' || An artist who took part. || link to an artist<br />'''required''' || 
 |-
-| '''RelationID'''<br /><small>(Relation type)</small> || The artist's role, for example exhibiting artist, invited artist, author or recipient of an award. || list || Relation, Exhibiting artist, Inspired, Guest, Organizer, Sponsor, Promoter, Doer, Author, Co-Author, Helper, Receives award, Participant, Invited artist, Curator, Moderator, Is honored, Lender
+| '''Relation''' || The artist's role, for example exhibiting artist, invited artist, author or recipient of an award. || list || Relation, Exhibiting artist, Inspired, Guest, Organizer, Sponsor, Promoter, Doer, Author, Co-Author, Helper, Receives award, Participant, Invited artist, Curator, Moderator, Is honored, Lender
 |}
 
-== Events Agents ==
+== Related agents ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''DirectoryID'''<br /><small>(Contact)</small> || A person or institution involved, as a directory entry. || link to a directory entry<br />'''required''' || 
+| '''Person or institution (address book)''' || A person or institution involved, as a directory entry. || link to a directory entry<br />'''required''' || 
 |-
-| '''RelationID'''<br /><small>(Relation type)</small> || Their role, for example organiser, curator, exhibiting gallery, sponsor or lender. || list<br />'''required''' || Relation, Inspired, Guest, Organizer, Sponsor, Promoter, Doer, Participant, Curator, Moderator, Exhibiting gallery, Lender
+| '''Role''' || Their role, for example organiser, curator, exhibiting gallery, sponsor or lender. || list<br />'''required''' || Relation, Inspired, Guest, Organizer, Sponsor, Promoter, Doer, Participant, Curator, Moderator, Exhibiting gallery, Lender
 |-
-| '''EventLocationID'''<br /><small>(not in the forms)</small> || For a touring exhibition: the one venue the role applies to. Leave empty for the whole event. || link to a location of the event || 
+| '''Venue''' || For a touring exhibition: the one venue the role applies to. Leave empty for the whole event. || link to a location of the event || 
 |}
 
-== Exhibited objects ==
+== Related objects ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Object''' || The artwork shown. || link to an artwork<br />'''required''' || 
+| '''Work''' || The artwork shown. || link to an artwork<br />'''required''' || 
 |-
 | '''Reference''' || Catalogue or lot number, or the label used at the exhibition. || text || 
 |-
-| '''Lender''' || Who lent the work. || link to a directory entry || 
+| '''Title used in the exhibition''' || Title under which the work was shown, if different from its main title. || text || 
 |-
-| '''used title''' || Title under which the work was shown, if different from its main title. || text || 
+| '''Lender''' || Who lent the work. || link to a directory entry || 
 |}
 
 == See also ==
-* [[Events]]: how the events forms are used
+* [[Events]]: how these forms are used
 * [[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns
 * [[Field reference]]
 

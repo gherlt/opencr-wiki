@@ -1,499 +1,525 @@
 {{Draft}}
-Every field of the [[Objects]] forms, in the order of the form. Field names are given as they appear in the forms; where a field appears under another name in some forms, that name is given in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.
+<small>Other languages: [[Field reference/Objects/es|Español]] · [[Field reference/Objects/de|Deutsch]] · [[Field reference/Objects/fr|Français]] · [[Field reference/Objects/it|Italiano]]</small>
 
-'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+Every field of the [[Objects]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-== Main form ==
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+== Main data ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Artist'''<br /><small>(not in the forms)</small> || The artist whose catalogue the artwork belongs to. Set automatically when the artwork is created in the artist's catalogue. || link to an artist<br />'''required''' || 
+| '''Reference''' || The artwork's number in the catalogue raisonné, or another stable reference. Searchable and shown prominently; use one consistent scheme. || text || 
 |-
-| '''Record type''' || "main data" for the artwork itself. "correction data" or "supplementary data" for an additional record that corrects or supplements another artwork's data; such records never appear as artworks of their own. Not for drafts: a draft is a main record with Public unticked. || list || main data, correction data, supplementary data
+| '''Title''' || The main title of the work, in the catalogue's main language. Further titles go into Other Titles. || text || 
 |-
-| '''Parent object''' || For correction or supplementary data: the artwork (main data) this record belongs to. Leave empty for normal artworks. Not used for suites. || link to an artwork || 
+| '''The work has a title''' || Tick if the work has a title. Untick for untitled works: the catalogue then shows "Untitled". || tick box || 
 |-
-| '''Internal reference''' || The artwork's number in the catalogue raisonné, or another stable reference. Searchable and shown prominently; use one consistent scheme. || text || 
+| '''Type of work''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
 |-
-| '''Has title ?''' || Tick if the work has a title. Untick for untitled works: the catalogue then shows "No title", and Title should stay empty. || tick box || 
+| '''Public (shown on open.cr)''' || Tick to publish the artwork. As long as it is unticked, only the artist's editors and readers see it. || tick box || 
 |-
-| '''Title''' || The main title of the work, in the catalogue's main language. Further titles go into the Titles section. || text || 
+| '''Date of creation: Qualifier''' || How certain the creation date is, for example approximate, before or after. Use it instead of leaving the date empty. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Object type''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
+| '''Date of creation: Day''' || Day of creation (1 to 31), if known. || number || 
 |-
-| '''StatusWeb''' || Editorial note on the artwork's status for the website, for teams that track review steps. It hides nothing and triggers nothing; only Public shows or hides. || list || Not ready for publication, Ready for publication, Approved for publication, NOT approved for publication, Requires verification
+| '''Date of creation: Month''' || Month of creation, if known. || month (1 to 12) || 
 |-
-| '''StatusPrint''' || Editorial note on the artwork's status for the printed catalogue raisonné, for teams that track review steps. It hides nothing and triggers nothing. || list || Not ready for publication, Ready for publication, Approved for publication, NOT approved for publication, Requires verification
+| '''Date of creation: From year''' || For a period of several years: the first year. Leave empty for a single year. || number || 
 |-
-| '''Public''' || Tick to publish the artwork. As long as it is unticked, only editors see it. || tick box || 
+| '''Date of creation: Year''' || Year of creation. For a period of several years: the last year. || number || 
 |-
-| '''Is it a Suite ?''' || Tick if this record takes part in a suite (a series of separately catalogued works, such as a portfolio of prints): both on the suite's own record and on every member. Without a "suite parent" the record is the suite itself; with one, it is a member. || tick box || 
+| '''Place of creation''' || Place where the work was made. || text || 
 |-
-| '''All Grouping ID'''<br /><small>(Type of grouping)</small> || On the suite's own record: what kind of group it is — suite, folder, installation, group, book or series. Members don't need it. || list || Suite, Folder, Installation, Group, Book, Series
+| '''Country of creation''' || Country where the work was made. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''ID parent suite''' || For a member of a suite: the suite it belongs to. || link to an artwork || 
+| '''Head of a group''' || Choose it if this record stands for the whole group, for example a suite or a portfolio. The works of the group are members and name this record as the head of their group. || tick box || 
 |-
-| '''Secuential number in suite''' || For a member of a suite: its position in the series, for example 3 for the third of twelve sheets. || number || 
+| '''Kind of group''' || For the head of a group only: what kind of group it is. The pages show it. || list || Suite, Portfolio, Installation, Group of works, Book, Series
 |-
-| '''Creation date (day)''' || Day of creation (1 to 31), if known. || number || 
+| '''Head of the group''' || For a member of a group: the record that stands for the whole group. || link to an artwork || 
 |-
-| '''Creation month''' || Month of creation, if known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''Position''' || For a member of a group: its position in it, for example 3 for the third of twelve sheets. || number || 
 |-
-| '''Year creation''' || Year of creation. For a period of several years: the last year. || number || 
-|-
-| '''All Creation Year From''' || For a period of several years: the first year. Leave empty for a single year. || number || 
-|-
-| '''All CreationDateQualifierID'''<br /><small>(Qualifier of creation date)</small> || How certain the creation date is, for example approximate, before or after. Use it instead of leaving the date empty. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
-|-
-| '''Location of creation''' || Place where the work was made. || text || 
-|-
-| '''All Creation Country'''<br /><small>(Country of creation)</small> || Country where the work was made. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
-|-
-| '''Print PaperID'''<br /><small>(Used print paper)</small> || For prints: the paper. An edition can record a different paper. || list || 116 entries, see [[Field reference/Base tables#Print papers|Print papers]]
+| '''Paper''' || For prints: the paper. An edition can record a different paper. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
 | '''Watermark''' || For prints: the watermark of the paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
 |-
-| '''Paper weight''' || For prints: weight of the paper in grams per square metre. || number || 
+| '''Paper weight (g/m²)''' || For prints: weight of the paper in grams per square metre. || number || 
 |-
-| '''No. o fused plates''' || For prints: how many plates, stones or blocks were used. || number || 
+| '''Number of plates''' || For prints: how many plates, stones or blocks were used. || number || 
 |-
-| '''No of used colours''' || For prints: how many colours were printed. || number || 
+| '''Number of colours''' || For prints: how many colours were printed. || number || 
 |-
-| '''Print Tirage'''<br /><small>(Total number of prints)</small> || For prints: the total print run as known. Text, so it can include remarks. || text || 
+| '''Tirage: Qualifier''' || How certain the number is, for example approximate or minimum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
-| '''Print TirageQualifierID'''<br /><small>(Qualifier for total number of prints)</small> || How certain the print run is: approximate, estimate, minimum, maximum, exact and so on. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''Tirage''' || The total number of impressions or copies, as far as it is known. || number || 
 |-
-| '''Sculpture: Material''' || Intended for the material of a sculpture, but the field accepts only the number of a component (materials and techniques); the artwork page then shows that component's name. Record the material in the Components section. || number || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''Several copies''' || Tick if there are several copies of the sculpture or multiple. || tick box || 
 |-
-| '''Sculpture: Material of model''' || Intended for the material of the sculpture's model, but the field accepts only the number of a component (materials and techniques); the artwork page then shows that component's name. Record it in the Components section or the notes. || number || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''Model exists''' || For sculptures: tick if the model still exists. || tick box || 
 |-
-| '''Sculpture: Model exists''' || For sculptures: tick if the model still exists. || tick box || 
+| '''Location''' || For unique works: where the work is now (city or institution). || text || 
 |-
-| '''Sculpture: is multiple (Y/N)''' || For sculptures: tick if the work is a multiple rather than a unique piece. || tick box || 
+| '''Location: Country''' || For unique works: the country where the work is now. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Present location''' || For unique works: where the work is now (city or institution). || text || 
+| '''Condition''' || For unique works: the state of conservation, such as condition and restorations. || text || 
 |-
-| '''Unique PresentLocationCountryID'''<br /><small>(Current Location of object)</small> || For unique works: the country where the work is now. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Status web''' || Editorial note on the artwork's status for the website, for teams that track review steps. It hides nothing and triggers nothing; only Public shows or hides. || list || Not ready for publication, Ready for publication, Approved for publication, NOT approved for publication, Requires verification
 |-
-| '''Conservation State''' || For unique works: the state of conservation, such as condition and restorations. || text || 
-|-
-| '''Lido Record Id'''<br /><small>(ID of the LIDO record)</small> || Identifier of the record in the LIDO file the artwork was imported from (LIDO is a data exchange format for museum objects). Filled by imports. || text || 
-|-
-| '''Lido Source'''<br /><small>(Source of the LIDO record)</small> || Source of the LIDO record the artwork was imported from. Filled by imports. || text || 
+| '''Status print''' || Editorial note on the artwork's status for the printed catalogue raisonné, for teams that track review steps. It hides nothing and triggers nothing. || list || Not ready for publication, Ready for publication, Approved for publication, NOT approved for publication, Requires verification
 |}
 
-== Titles ==
+== Corrections and supplements ==
+The pop-up ''Corrections and supplements'' creates a record that belongs to the work. It also asks for the source that justifies it, an explanatory comment and the sections to copy from the work.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || Language of this title. || list || German, English, French, Italian, Spanish
+| '''Kind''' || ''Correction data'': what a source corrects. ''Supplementary data'': what a source adds. Such a record is shown below the work it belongs to and never appears as a work of its own. || list<br />'''required''' || correction data, supplementary data
+|}
+
+== Other Titles ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
 | '''Title''' || The further title. || text<br />'''required''' || 
 |-
-| '''Qualifier measure 1'''<br /><small>(Qualifier)</small> || How this title relates to the main title, for example preferred, alternate or translated. || list || preferred, alternate, translated, from owner, by artist, inscription on work, historical, descriptive, obsolete, erroneous
+| '''Language''' || Language of this title. || list || German, English, Spanish, French, Italian
 |-
-| '''Comments''' || Note on the source or context of this title. || text || 
+| '''Kind of title''' || How this title relates to the main title, for example preferred, alternate or translated. || list || preferred, alternate, translated, from owner, by artist, inscription on work, historical, descriptive, obsolete, erroneous
 |-
 | '''Publication''' || The publication in which this title is used, if any. || link to a publication || 
 |-
-| '''Directory ID''' || The person or institution that uses this title, if any. || link to a directory entry || 
+| '''Title given by (directory)''' || The person or institution that uses this title, if any. || link to a directory entry || 
+|-
+| '''Comment''' || Note on the source or context of this title. || text || 
 |-
 | '''Public''' || Tick to publish this title. || tick box || 
 |}
 
-== Components ==
+== Materials & Techniques ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Print edition'''<br /><small>(not in the forms)</small> || The print edition whose own technique line the entry belongs to. Set automatically by the edition's (+) in the pop-up; the edition's line is complete, the work's line stays for the work and its other editions. || link to a print edition || 
+| '''Position''' || Order of the entries in the list. || number || 
 |-
-| '''Part'''<br /><small>(not in the forms)</small> || The part whose own technique line the entry belongs to. Set automatically by the part's (+) in the pop-up. || link to a part of the artwork || 
+| '''Component''' || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
 |-
-| '''Sculpture edition'''<br /><small>(not in the forms)</small> || The sculpture edition whose own technique line the entry belongs to. Set automatically by the edition's (+) in the pop-up; "Copy the work's line" starts it from the work's. || link to a sculpture edition || 
-|-
-| '''Position'''<br /><small>(Sort Order)</small> || Order of the entries in the list. || number<br />'''required''' || 
-|-
-| '''Component'''<br /><small>(Component ID)</small> || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''Qualifier of the quantity''' || How certain the quantity is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
 | '''Quantity''' || How many, for example 2 for two panels. || number || 
 |-
-| '''OPENCR_QuantityQualifier'''<br /><small>(Quantity Qualifier)</small> || How certain the quantity is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''Unit'''<br /><small>(Unit ID)</small> || Unit of the quantity. || list || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
+| '''Unit''' || Unit of the quantity. || list || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
 |-
 | '''Brand''' || Manufacturer or brand, if known. || text || 
 |-
-| '''Country of origin'''<br /><small>(Country Of Origin ID)</small> || Country where the material was made. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Paper from the list''' || If the component is paper: its type. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
-| '''Comments'''<br /><small>(Comment)</small> || Further detail on this component. Not shown on the page. || text || 
+| '''Paper model''' || If the component is paper: its model or variety. || text || 
 |-
-| '''Type paper'''<br /><small>(Component Paper Type ID)</small> || If the component is paper: its type. || list || 116 entries, see [[Field reference/Base tables#Print papers|Print papers]]
+| '''Paper weight (gr/m²)''' || If the component is paper: its weight in grams per square metre. || number || 
 |-
-| '''Model'''<br /><small>(Component Paper Model)</small> || If the component is paper: its model or variety. || text || 
+| '''Country of origin''' || Country where the material was made. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Paper weight'''<br /><small>(Component Paper Weight)</small> || If the component is paper: its weight in grams per square metre. || number || 
+| '''Comment''' || Further detail on this component. Not shown on the page. || text || 
 |}
 
-== Object Measurements ==
+== Colours ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''EditionID''' || Limits the entry to one print edition. Leave empty when it applies to the whole work. || link to a print edition || 
+| '''Colour''' || A colour of the work, of a part, of an edition or of one entry of Materials & Techniques, from the Getty Art & Architecture Thesaurus. || list<br />'''required''' || 524 entries, see [[Field reference/Base tables#Colours|Colours]]
 |-
-| '''Sculpture Edition ID''' || Limits the entry to one sculpture edition. Leave empty when it applies to the whole work. || link to a sculpture edition || 
-|-
-| '''PartID''' || Limits the entry to one part of the work. Leave empty when it applies to the whole work. || link to a part of the artwork || 
-|-
-| '''Position'''<br /><small>(Sort Order)</small> || Order of the entries in the list. || number || 
-|-
-| '''Measurement 1'''<br /><small>(Value 1)</small> || The first measured value, typically height, width or depth. || text<br />'''required''' || 
-|-
-| '''unit'''<br /><small>(Type ID 1)</small> || What the first value measures, for example height, width or diameter. (Some forms label this field "unit".) || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
-|-
-| '''Clasific. measure 1'''<br /><small>(Qualifier ID 1; QualifierID 1)</small> || How exact the first value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''Measurement 2'''<br /><small>(Value 2)</small> || The second measured value, typically height, width or depth. || text || 
-|-
-| '''unit'''<br /><small>(Type ID 2)</small> || What the second value measures, for example height, width or diameter. (Some forms label this field "unit".) || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
-|-
-| '''Qualifier measure 2'''<br /><small>(Qualifier ID 2; QualifierID 2)</small> || How exact the second value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''Measurement 3'''<br /><small>(Value 3)</small> || The third measured value, typically height, width or depth. || text || 
-|-
-| '''unit'''<br /><small>(Type ID 3)</small> || What the third value measures, for example height, width or diameter. (Some forms label this field "unit".) || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
-|-
-| '''Qualifier measure 3'''<br /><small>(Qualifier ID 3; QualifierID 3)</small> || How exact the third value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''Unit'''<br /><small>(OPENCR_UnitID1; Unit ID)</small> || Unit of all values in this entry, for example cm. || list<br />'''required''' || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
-|-
-| '''Meas. extent'''<br /><small>(Extend ID)</small> || What was measured: image, sheet, plate, frame and so on. || list || 45 entries, see [[Field reference/Base tables#Measurement extents|Measurement extents]]
-|-
-| '''Qualifier global meas.'''<br /><small>(Qualifier measure 1; Qualifier ID)</small> || A qualifier for the measurement as a whole, for example sight size or framed. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''By user''' || The editor who recorded the measurement. || link to a user || 
+| '''Comment''' || Further detail, for example a Pantone number. || text || 
 |}
 
-== Object attributes ==
+== Attributes ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Edition'''<br /><small>(not in the forms)</small> || Limits the entry to one print edition. Leave empty when it applies to the whole work. || link to a print edition || 
+| '''Attribute''' || The kind of mark: signed, dated, numbered, stamped, monogrammed, watermark and many more. || list<br />'''required''' || 47 entries, see [[Field reference/Base tables#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]]
 |-
-| '''Sculpture edition'''<br /><small>(not in the forms)</small> || Limits the entry to one sculpture edition. Leave empty when it applies to the whole work. || link to a sculpture edition || 
+| '''Text on the work''' || The transcription of the mark, or a description of it. || text || 
 |-
-| '''Part'''<br /><small>(not in the forms)</small> || Limits the entry to one part of the work. Leave empty when it applies to the whole work. || link to a part of the artwork || 
+| '''Location''' || Where on the work the mark is: front or back, in a grid of positions, corners and borders. || list || 35 entries, see [[Field reference/Base tables#Positions on the work|Positions on the work]]
 |-
-| '''Copy'''<br /><small>(not in the forms)</small> || Limits the entry to one recorded copy of an edition, such as a particular impression. Leave empty otherwise. || link to a repository record || 
-|-
-| '''Attribute'''<br /><small>(Attribute ID)</small> || The kind of mark: signed, dated, numbered, stamped, monogrammed, watermark and many more. || list<br />'''required''' || 47 entries, see [[Field reference/Base tables#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]]
-|-
-| '''Location'''<br /><small>(Location ID)</small> || Where on the work the mark is: front or back, in a grid of positions, corners and borders. || list || 35 entries, see [[Field reference/Base tables#Positions on the work|Positions on the work]]
-|-
-| '''OPENCR_AttributeText'''<br /><small>(Attribute Text)</small> || The transcription of the mark, or a description of it. || text || 
-|-
-| '''Person or institution (directory)''' || The address-book entry the mark names: who co-signed, whose stamp it is, to whom it is dedicated. Leave empty for the artist himself. || link to a directory entry || 
+| '''Person or institution (directory)''' || The directory entry the mark names: who co-signed, whose stamp it is, to whom it is dedicated. Leave it empty for the artist. || link to a directory entry || 
 |}
 
-== Parts ==
+== Dimensions ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Sort Order''' || Order of the parts. || number || 
+| '''Measured part''' || What was measured: image, sheet, plate, frame and so on. || list || 45 entries, see [[Field reference/Base tables#Measurement extents|Measurement extents]]
 |-
-| '''Part name''' || Name of the part, for example "Left panel" or "Pedestal". || text<br />'''required''' || 
+| '''Qualifier of the whole row''' || A qualifier for the measurement as a whole, for example sight size or framed. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+|-
+| '''Dimension 1''' || What the first value measures, for example height, width or diameter. || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
+|-
+| '''Qualifier 1''' || How exact the first value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+|-
+| '''Value 1''' || The first measured value, typically height, width or depth. || text<br />'''required''' || 
+|-
+| '''Dimension 2''' || What the second value measures, for example height, width or diameter. || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
+|-
+| '''Qualifier 2''' || How exact the second value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+|-
+| '''Value 2''' || The second measured value, typically height, width or depth. || text || 
+|-
+| '''Dimension 3''' || What the third value measures, for example height, width or diameter. || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
+|-
+| '''Qualifier 3''' || How exact the third value is, for example approximate or maximum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+|-
+| '''Value 3''' || The third measured value, typically height, width or depth. || text || 
+|-
+| '''Unit''' || Unit of all values in this entry, for example cm. || list<br />'''required''' || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
 |}
 
-== Images ==
+== Parts of the object ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Edition ID''' || The print edition the image shows, if not the whole work. || link to a print edition || 
+| '''Position''' || Order of the parts. || number || 
 |-
-| '''Sculpture Edition ID''' || The sculpture edition the image shows, if not the whole work. || link to a sculpture edition || 
-|-
-| '''Part ID''' || The part of the work the image shows, if not the whole work. || link to a part of the artwork || 
-|-
-| '''Repository ID''' || The recorded copy (for example a particular impression) the image shows, if any. || link to a repository record || 
-|-
-| '''Sort Order''' || Order in the image gallery; lower numbers come first. || number || 
-|-
-| '''Use For Web''' || Tick to show the image on the website. || tick box || 
-|-
-| '''Is Main Image Web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
-|-
-| '''Use For CR''' || Tick to use the image in the printed catalogue raisonné. || tick box || 
-|-
-| '''File Description''' || What the image shows: front, back, detail, signature and so on. || text || 
-|-
-| '''Identification''' || Inventory or identification number of the photograph itself. || text || 
-|-
-| '''Photographer ID''' || Who took the photograph. || link to a directory entry || 
-|-
-| '''Show Photographer''' || Tick to credit the photographer in the published caption. || tick box || 
-|-
-| '''File Name''' || The stored file name, set automatically on upload. Never change it by hand. || text<br />'''required''' || 
-|-
-| '''Original Filename''' || The name of the file when it was uploaded. For reference only. || text || 
-|-
-| '''Public''' || Tick to publish the image. || tick box || 
-|-
-| '''Occasion''' || The occasion on which the photograph was taken, for example an exhibition. || text || 
-|-
-| '''Date Year''' || Year the photograph was taken (not the date of the work). || number || 
-|-
-| '''Date Month''' || Month the photograph was taken. || list || January, February, March, April, May, June, July, August, September, October, November, December
-|-
-| '''Date Day''' || Day the photograph was taken. || number || 
-|-
-| '''Owner ID''' || Who owns the photograph, for example an archive. || link to a directory entry || 
+| '''Name (English)''' || Name of the part, for example "Left panel" or "Pedestal". || text<br />'''required''' || 
 |}
 
 == Editions ==
+One entry for each edition of a print. Each edition has its own materials and techniques, attributes, dimensions, agents, dates and notes.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
+|-
+| '''Position''' || Order of the editions. || number || 
 |-
 | '''Edition name''' || Name of the edition as published, for example "Regular edition of 75". || text<br />'''required''' || 
 |-
 | '''Internal name''' || Short internal name for editors. Not published. || text || 
 |-
-| '''Position''' || Order of the editions. || number || 
+| '''Proof type''' || The kind of edition or proof: regular edition, artist's proof (A.P., E.A.), hors commerce (H.C.), printer's proof (P.P.), bon à tirer and so on, in the spelling used on the prints. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
 |-
-| '''Editin type''' || The kind of edition or proof: regular edition, artist's proof (A.P., E.A.), hors commerce (H.C.), printer's proof (P.P.), bon à tirer and so on, in the spelling used on the prints. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
+| '''Qualifier of the number''' || How certain the number of impressions is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
-| '''Number impressions''' || Number of impressions in this edition. || number || 
+| '''Number of proofs''' || Number of impressions in this edition. || number || 
 |-
-| '''OPENCR_NumberImpressionsValueIs''' || How certain the number of impressions is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
-|-
-| '''Nunbered ?''' || Tick if the impressions are numbered individually. || tick box || 
+| '''Numbered''' || Tick if the impressions are numbered individually. || tick box || 
 |-
 | '''Numbering''' || How the impressions are numbered, for example "1/75 to 75/75". || text || 
 |-
-| '''Destinatation''' || For whom the edition was intended, for example a publisher or a gallery. || link to a directory entry || 
-|-
-| '''Is Posthumous Edition''' || Tick if the edition was printed after the artist's death. || tick box || 
-|-
-| '''Autorized by'''<br /><small>(OPENCR_AuthorizedBy ID)</small> || Who authorised the edition, especially for posthumous editions. || link to a directory entry || 
-|-
-| '''Paper''' || The paper of this edition, if different from the artwork's. || list || 116 entries, see [[Field reference/Base tables#Print papers|Print papers]]
+| '''Paper''' || The paper of this edition, if different from the artwork's. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
 | '''Watermark''' || The watermark of this edition's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+|-
+| '''Posthumous edition''' || Tick if the edition was printed after the artist's death. || tick box || 
+|-
+| '''Authorized by''' || Who authorised the edition, especially for posthumous editions. || link to a directory entry || 
+|-
+| '''Receiver''' || For whom the edition was intended, for example a publisher or a gallery. || link to a directory entry || 
 |}
 
-== Sculpture editions ==
+== Copies ==
+The casts or copies of a sculpture or multiple, with the same sections as an edition.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Edition name''' || Name of the edition as published. || text || 
+| '''Edition name''' || Name of this group of casts or copies, for example ''Edition of 8''. || text<br />'''required''' || 
 |-
-| '''Internal name'''<br /><small>(EditionNameInternal)</small> || Short internal name for editors. Not published. || text || 
+| '''Internal edition name''' || Short internal name for editors. Not published. || text || 
 |-
-| '''Edition order''' || Order label of this edition among the casts. || text || 
+| '''Kind of copies''' || What kind of copies they are, for example the regular edition or artist's copies. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
 |-
-| '''Edition Proof Type ID''' || The kind of edition or proof, for example artist's proof. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
+| '''Qualifier''' || How certain the number is. With ''unknown'', the page says that the quantity is unknown instead of showing the number. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
-| '''Edition mark''' || Marks or stamps that identify this edition. || text || 
+| '''Number of copies''' || Number of casts or copies. || number || 
 |-
-| '''Number Casts''' || Number of casts in this edition. || number || 
+| '''Numbered''' || Tick if the copies are numbered individually. || tick box || 
 |-
-| '''Number Casts Value Is''' || How certain the number of casts is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''Numbering''' || How the copies are numbered, for example ''1/8 to 8/8''. || text || 
 |-
-| '''Is Numbered''' || Tick if the casts are numbered individually. || tick box || 
+| '''Posthumous edition''' || Tick if the copies were made after the artist's death. || tick box || 
 |-
-| '''Numbering''' || How the casts are numbered. || text || 
+| '''Authorized by (address book)''' || Who authorised the copies, especially posthumous ones. || link to a directory entry || 
+|}
+
+== Individual copies ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Is Posthumous Edition''' || Tick if the edition was cast after the artist's death. || tick box || 
+| '''Identification''' || What identifies this copy, for example its number in the edition. || text || 
 |-
-| '''Autorized by'''<br /><small>(OPENCR_Authorized By; Authorized By)</small> || Who authorised the edition. || link to a directory entry || 
+| '''Inscription''' || What is written on this copy. || text || 
+|-
+| '''Holder''' || Who has the copy, as a directory entry. || link to a directory entry || 
+|-
+| '''Site''' || Where the copy stands, for example a square, a park or a building. || text || 
+|-
+| '''Country''' || The country where the copy is. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
+|-
+| '''Inventory number''' || The holder's inventory number for the copy. || text || 
+|-
+| '''Paper''' || The paper of this copy. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
+|-
+| '''watermark''' || The watermark of this copy's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+|-
+| '''Publicly viewable''' || Whether the public can see the copy. || yes, no or unknown || 
+|-
+| '''Show this copy on the public pages''' || Tick to show the copy to visitors. || tick box || 
 |}
 
 == Agents ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Edition'''<br /><small>(not in the forms)</small> || Limits the entry to one print edition. Leave empty when it applies to the whole work. || link to a print edition || 
+| '''Person or institution (directory)''' || The person or institution. || link to a directory entry || 
 |-
-| '''Sculpture edition'''<br /><small>(not in the forms)</small> || Limits the entry to one sculpture edition. Leave empty when it applies to the whole work. || link to a sculpture edition || 
+| '''The artist (“by the author”)''' || Tick if the artist themselves had this role; the artwork page then says "by the author" instead of naming the person. || tick box || 
 |-
-| '''Part'''<br /><small>(not in the forms)</small> || Limits the entry to one part of the work. Leave empty when it applies to the whole work. || link to a part of the artwork || 
+| '''Role''' || Their role: printer, publisher, foundry, photographer, co-author and so on. || list<br />'''required''' || 92 entries, see [[Field reference/Base tables#Activities|Activities]]
 |-
-| '''DirectoryID'''<br /><small>(Contact; Directory ID)</small> || The person or institution. || link to a directory entry || 
-|-
-| '''ActivityID'''<br /><small>(Activity ID)</small> || Their role: printer, publisher, foundry, photographer, co-author and so on. || list<br />'''required''' || 92 entries, see [[Field reference/Base tables#Activities|Activities]]
-|-
-| '''AuthorItself'''<br /><small>(By the author himself; Author Itself)</small> || Tick if the artist themselves had this role; the artwork page then says "by the author" instead of naming the person. || tick box || 
-|-
-| '''Comment'''<br /><small>(Comments)</small> || Further detail, such as dates or the exact role. || text || 
+| '''Comment''' || Further detail, such as dates or the exact role. || text || 
 |}
 
-== Reference ==
+== Attribution ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Position''' || Order of the references. || number || 
+| '''Decision''' || Whether the artwork is accepted as the artist's. || list<br />'''required''' || accepted, uncertain, rejected, in review
 |-
-| '''Reference''' || A citation as free text, only when the publication cannot be picked from the list. || text || 
+| '''Relation to the artist''' || How the artwork relates to the artist, if it is not simply by the artist: attributed to, workshop of, circle of, after ... || list || attributed to, probably by, possibly by, workshop of, studio of, assistant to, pupil of, circle of, school of, follower of, style of, after, copyist of
 |-
-| '''Contact''' || The author or institution, when the source is not a publication. || link to a directory entry || 
+| '''Day''' || Date of the opinion, as much as is known: the year alone, month and year, or the full date. || number || 
 |-
-| '''Publication''' || The publication in which the work appears. || link to a publication || 
+| '''Month''' || Date of the opinion, as much as is known: the year alone, month and year, or the full date. || month (1 to 12) || 
 |-
-| '''Volume''' || The volume, if the publication has several. || text || 
+| '''Year''' || Date of the opinion, as much as is known: the year alone, month and year, or the full date. || number || 
 |-
-| '''Page''' || Page or pages where the work is mentioned, for example 12–14. || text || 
+| '''Current opinion''' || Tick if the opinion is currently held. || tick box || 
 |-
-| '''Illustr. reference''' || Number of the figure or plate. || text || 
-|-
-| '''Illustr. page''' || Page of the illustration, if different from the text. || text || 
-|-
-| '''Ilustr. colour''' || Tick if the illustration is in colour. || tick box || 
-|-
-| '''Comments''' || Further detail. || text || 
-|-
-| '''Public''' || Tick to publish this reference. || tick box || 
+| '''Show on public pages''' || Tick to show the opinion, with its sources and notes, to visitors. || tick box || 
 |}
 
-== Objects provenance ==
+== Dates ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Position''' || Order of the owners; keeps the sequence right when dates are incomplete. || number || 
+| '''Event''' || The kind of event: finished, printed, signed, exhibited, restored and so on. || list || Finished, Bon à tirer (BAT), Printed, Plate created, Drafted, Created, Issued, Happened, Realized, Produced, Shown, Exhibited, Published, Met, Destroyed, Put on sale, Signed, Altered, Broadcast, Commissioned, Discovered, Performed, Restored, Designed, Viewed, Other, Plate destroyed
 |-
-| '''Author Itself''' || Tick if the artist owned the work during this period; the artwork page then says "Artist's collection" instead of naming the owner. || tick box || 
+| '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Contact''' || The owner. || link to a directory entry || 
+| '''From: Day''' || Start date, as far as known. || number || 
 |-
-| '''From day''' || Start of the ownership, as far as known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''From: Month''' || Start date, as far as known. || month (1 to 12) || 
 |-
-| '''From MOnth''' || Start of the ownership, as far as known. || number || 
+| '''From: Year''' || Start date, as far as known. || number || 
 |-
-| '''From year''' || Start of the ownership, as far as known. || number || 
+| '''Date: Qualifier''' || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''From Date Qualifier'''<br /><small>(Qualifier for start date)</small> || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date: Day''' || End date; the same as the start date for a single day. || number || 
 |-
-| '''Until (day)''' || End of the ownership, as far as known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''Date: Month''' || End date; the same as the start date for a single day. || month (1 to 12) || 
 |-
-| '''Until (month)''' || End of the ownership, as far as known. || number || 
+| '''Date: Year''' || End date; the same as the start date for a single day. || number || 
 |-
-| '''Until (year)''' || End of the ownership, as far as known. || number || 
+| '''A person or institution (directory)''' || Who performed the action. || link to a directory entry || 
 |-
-| '''To Date Qualifier'''<br /><small>(Qualifier for end date)</small> || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''The artist (“by the author”)''' || Tick if the artist themselves performed it; the artwork page then says "by the author" instead of naming the agent. || choice || 
 |-
-| '''Public''' || Tick to publish this entry. Publish ownership only with the owner's consent. || tick box || 
-|}
-
-== Objects transactions ==
-{| class="wikitable" style="width:100%"
-! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
+| '''City''' || City where it took place. || text || 
 |-
-| '''Public''' || Tick to publish this sale. Publish sales only with the consent of those involved. || tick box || 
-|-
-| '''Transaction Type ID''' || The kind of sale. || list || sale by artist, sale at exhibition/art fair, private sale, auction (floor), auction (internet), gallery sale, sale by publisher
-|-
-| '''Day''' || Date of the sale. || list || January, February, March, April, May, June, July, August, September, October, November, December
-|-
-| '''Month''' || Date of the sale. || list || January, February, March, April, May, June, July, August, September, October, November, December
-|-
-| '''Year''' || Date of the sale. || number || 
-|-
-| '''Value''' || The price. || number || 
-|-
-| '''Currency ID''' || Currency of the price. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
-|-
-| '''Event ID''' || The auction or fair, if it is recorded as an event. || link to an event || 
-|-
-| '''Event Name''' || Name of the auction or fair, if it is not recorded as an event. || text || 
-|-
-| '''Venue''' || Auction house, gallery or place. || text || 
-|-
-| '''City''' || City of the sale. || text || 
-|-
-| '''Country ID''' || Country of the sale. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
-|-
-| '''Lot Number''' || Lot number at auction. || text || 
-|-
-| '''Intermediary ID''' || Agent or broker involved. || link to a directory entry || 
-|-
-| '''Seller ID''' || The seller. || link to a directory entry || 
-|-
-| '''Buyer ID''' || The buyer. || link to a directory entry || 
-|-
-| '''Low Estim''' || Low estimate before the sale. || number || 
-|-
-| '''High Estim''' || High estimate before the sale. || number || 
-|-
-| '''Starting Bid''' || Starting bid at auction. || number || 
+| '''Country''' || Country where it took place. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |}
 
 == Exhibitions ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Event''' || The exhibition or fair. || link to an event<br />'''required''' || 
+| '''Exhibition (event)''' || The exhibition or fair. || link to an event<br />'''required''' || 
 |-
 | '''Reference''' || Catalogue or lot number, or the label used at the exhibition. || text || 
 |-
+| '''Title used in the exhibition''' || Title under which the work was shown, if different from its main title. || text || 
+|-
 | '''Lender''' || Who lent the work. || link to a directory entry || 
-|-
-| '''used title''' || Title under which the work was shown, if different from its main title. || text || 
 |}
 
-== Object tags ==
+== Provenance ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Tag''' || One of the artist's own tags or a generic tag. || link to a tag of the artist || 
+| '''Position''' || Keeps the sequence right when dates are incomplete. Entries without a position come after the others, ordered by date. || number || 
 |-
-| '''Tag type''' || Not used: the type comes from the tag itself. || list || Art epoch, Style, Period, Topic, Location
+| '''Kind''' || Ownership, or loan when the person or institution only had the work. Periods may overlap: a collector's work can be on loan to a museum. Gap: somebody is missing here and nobody knows who; the page shows "[...]". || list || Ownership, Loan, Gap
+|-
+| '''Owner (address book)''' || The owner; for a loan, who had the work. || link to a directory entry || 
+|-
+| '''Artist's own collection''' || Tick if the artist owned the work during this period; the page then names the artist's own collection instead of an owner. || tick box || 
+|-
+| '''Certainty''' || How certain it is that this is the right person; empty says nothing about it. The reason goes into the sources. || list || probably, possibly
+|-
+| '''City''' || Where the work was during this period. Left empty, the page shows the address from the directory. || text || 
+|-
+| '''Country''' || The country of that place. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
+|-
+| '''How acquired''' || How the owner came by the work: purchase, gift, inheritance … || list || purchase, auction, exchange, gift, donation, inheritance, bequest, commission, transfer, confiscation, looting, theft, restitution
+|-
+| '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+|-
+| '''From: Day''' || Start of the ownership, as far as known. || number || 
+|-
+| '''From: Month''' || Start of the ownership, as far as known. || month (1 to 12) || 
+|-
+| '''From: Year''' || Start of the ownership, as far as known. || number || 
+|-
+| '''To: Qualifier''' || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+|-
+| '''To: Day''' || End of the ownership, as far as known. || number || 
+|-
+| '''To: Month''' || End of the ownership, as far as known. || month (1 to 12) || 
+|-
+| '''To: Year''' || End of the ownership, as far as known. || number || 
+|-
+| '''Show on public pages''' || Tick to publish this entry. Publish ownership only with the owner's consent. || tick box || 
 |}
 
-== Relation with other objects ==
+== Transactions ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Related object''' || The other artwork. || link to an artwork<br />'''required''' || 
+| '''Type of sale''' || The kind of sale. || list || sale by artist, sale at exhibition/art fair, private sale, auction (floor), auction (internet), gallery sale, sale by publisher
 |-
-| '''Relation type''' || How the two works are related, seen from this work: is preparatory study for, has version and so on. See the Relations page. || list<br />'''required''' || 43 entries, see [[Field reference/Base tables#Artwork relation types|Artwork relation types]]
+| '''Day''' || Date of the sale. || number || 
+|-
+| '''Month''' || Date of the sale. || month (1 to 12) || 
+|-
+| '''Year''' || Date of the sale. || number || 
+|-
+| '''Price''' || The price. || number || 
+|-
+| '''Currency''' || Currency of the price. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Starting bid''' || Starting bid at auction. || number || 
+|-
+| '''Low estimate''' || Low estimate before the sale. || number || 
+|-
+| '''High estimate''' || High estimate before the sale. || number || 
+|-
+| '''Seller''' || The seller. || link to a directory entry || 
+|-
+| '''Buyer''' || The buyer. || link to a directory entry || 
+|-
+| '''Intermediary''' || Agent or broker involved. || link to a directory entry || 
+|-
+| '''Event (e.g. an art fair)''' || The auction or fair, if it is recorded as an event. || link to an event || 
+|-
+| '''Event name''' || Name of the auction or fair, if it is not recorded as an event. || text || 
+|-
+| '''Venue''' || Auction house, gallery or place. || text || 
+|-
+| '''City''' || City of the sale. || text || 
+|-
+| '''Country''' || Country of the sale. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
+|-
+| '''Lot no.''' || Lot number at auction. || text || 
+|-
+| '''Public''' || Tick to publish this sale. Publish sales only with the consent of those involved. || tick box || 
 |}
 
-== Objects Actions ==
+== References ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''EditionID''' || Limits the entry to one print edition. Leave empty when it applies to the whole work. || link to a print edition || 
+| '''Publication''' || The publication in which the work appears. || link to a publication || 
 |-
-| '''Sculpture Edition ID''' || Limits the entry to one sculpture edition. Leave empty when it applies to the whole work. || link to a sculpture edition || 
+| '''Address book''' || The author or institution, when the source is not a publication. || link to a directory entry || 
 |-
-| '''Part ID''' || Limits the entry to one part of the work. Leave empty when it applies to the whole work. || link to a part of the artwork || 
+| '''Reference''' || A citation as free text, only when the publication cannot be picked from the list. || text || 
 |-
-| '''Date Eventype'''<br /><small>(Date Event Type ID; Event type)</small> || The kind of event: finished, printed, signed, exhibited, restored and so on. || list || Finished, Bon A Tire (BAT), Printed, Plate created, Drafted, Created, Issued, Happened, Realized, Produced, Shown, Exhibited, Published, Met, Destroyed, Put on sale, Signed, Altered, Broadcast, Commissioned, Discovered, Performed, Restored, Designed, Viewed, Other, Plate destroyed
+| '''Volume''' || The volume, if the publication has several. || text || 
 |-
-| '''Begin date (day)'''<br /><small>(From (day); Begin Date Day)</small> || Start date, as far as known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''page''' || Page or pages where the work is mentioned, for example 12–14. || text || 
 |-
-| '''Begin date (month)'''<br /><small>(From (month); Begin Date Month)</small> || Start date, as far as known. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''Illustration''' || Number of the figure or plate. || text || 
 |-
-| '''Begin date (year)'''<br /><small>(From (year); Begin Date Year)</small> || Start date, as far as known. || number || 
+| '''Page of the illustration''' || Page of the illustration, if different from the text. || text || 
 |-
-| '''Qualifier for start date'''<br /><small>(Begin Date Qualifier)</small> || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Coloured''' || Tick if the illustration is in colour. || tick box || 
 |-
-| '''End date (day)'''<br /><small>(Until date (day); End Date Day)</small> || End date; the same as the start date for a single day. || number || 
+| '''Comment''' || Further detail. || text || 
 |-
-| '''End date (month)'''<br /><small>(Until date (month); End Date Month)</small> || End date; the same as the start date for a single day. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''Public''' || Tick to publish this reference. || tick box || 
+|}
+
+== Tags ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''End date (year)'''<br /><small>(Until date (year); End Date Year)</small> || End date; the same as the start date for a single day. || number<br />'''required''' || 
+| '''Tag''' || One of the artist's own tags or a generic tag. || link to a tag of the artist<br />'''required''' || 
+|}
+
+== Related objects ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Qualifier for end date'''<br /><small>(End Date Qualifier)</small> || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Kind of relation''' || How the two works are related, seen from this work: is preparatory study for, has version and so on. See the Relations page. || list<br />'''required''' || 43 entries, see [[Field reference/Base tables#Artwork relation types|Artwork relation types]]
 |-
-| '''City''' || City where it took place. || text || 
+| '''Other work''' || The other artwork. || link to an artwork<br />'''required''' || 
+|}
+
+== Images ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Country'''<br /><small>(Country ID)</small> || Country where it took place. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Public''' || Tick to publish the image. || tick box || 
 |-
-| '''Agent'''<br /><small>(Agent ID)</small> || Who performed the action. || link to a directory entry || 
+| '''Use for web''' || Tick to show the image on the website. || tick box || 
 |-
-| '''By the author himself'''<br /><small>(Author Itself)</small> || Tick if the artist themselves performed it; the artwork page then says "by the author" instead of naming the agent. || tick box || 
+| '''Use for CR''' || Tick to use the image in the printed catalogue raisonné. || tick box || 
+|-
+| '''Set as main image for web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
+|-
+| '''Relationship of the image to the work''' || For an image that does not show the work as it is now, for example a historical view or a comparative image. The caption names it before the description. Leave it at "ordinary picture" otherwise. || list || Historical view, Comparative image, Reconstruction, Conservation image, Documentary image, Contextual image, Installation image
+|-
+| '''Description''' || What the image shows: front, back, detail, signature and so on. || text || 
+|-
+| '''File Title''' || Inventory or identification number of the photograph itself. || text || 
+|-
+| '''Photographer (directory)''' || Who took the photograph. || link to a directory entry || 
+|-
+| '''Name the photographer under the image''' || Tick to credit the photographer in the published caption. || tick box || 
+|-
+| '''Date of the image: Day''' || Day the photograph was taken. || number || 
+|-
+| '''Date of the image: Month''' || Month the photograph was taken. || month (1 to 12) || 
+|-
+| '''Date of the image: Year''' || Year the photograph was taken (not the date of the work). || number || 
+|}
+
+== Notes ==
+Notes can be added to works, artists, directory entries, events, publications and sources, and to single fields and entries. They always have these fields.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
+|-
+| '''Type''' || What kind of note it is. || list || Comment, Context, Reception history, Description
+|-
+| '''Field''' || The field the note belongs to, or the whole record. The button that opens the pop-up decides it; where it stands for several fields, choose one of them. || set by the button, or a list || 
+|-
+| '''Public''' || Tick to show the note to visitors. A private note is seen only by the catalogue's editors. || tick box || 
+|-
+| '''Author public''' || Tick to show visitors who wrote the note. Only possible when the note is public. || tick box || 
+|}
+
+== Texts of a note ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
+|-
+| '''Language''' || Language of the text; each language once. || one text per language<br />'''required''' || German, English, Spanish, French, Italian
+|-
+| '''Title''' || A heading, if the note needs one. || text || 
+|-
+| '''Text''' || The note in this language. Where a public note has no text in the visitor's language, openCR shows an automatic translation. || long text<br />'''required''' || 
 |}
 
 == See also ==
-* [[Objects]]: how the objects forms are used
+* [[Objects]]: how these forms are used
 * [[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns
 * [[Field reference]]
 

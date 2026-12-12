@@ -1,7 +1,9 @@
 {{Draft}}
-Every field of the [[Sources and citations]] forms, in the order of the form. Field names are given as they appear in the forms; where a field appears under another name in some forms, that name is given in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.
+<small>Other languages: [[Field reference/Sources/es|Español]] · [[Field reference/Sources/de|Deutsch]] · [[Field reference/Sources/fr|Français]] · [[Field reference/Sources/it|Italiano]]</small>
 
-'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+Every field of the [[Sources and citations]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
+
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
 
 == Source ==
 The form for one source. Which fields it shows depends on the ''Type''; see [[Sources and citations#Source types|Source types]]. A source of the type ''Publication'' has only ''Publication'', ''Label in lists'' and ''Public''. Types that cover a period show the date as ''Date (from)'' and ''Date (to)''. The form opens in the citation pop-up, with ''New source'' or, on the selected source, ''Edit source'', and from ''Source of these images'' in image uploads. The source is saved at once, independently of the record: ''Save source and use it'' in the pop-up, ''Save source'' in uploads; either way it becomes the chosen source.
@@ -12,31 +14,31 @@ The form for one source. Which fields it shows depends on the ''Type''; see [[So
 |-
 | '''Label in lists''' || The name under which editors find the source when they search for it. Left empty, it is made from the source's title in the editor's language. Visitors see the title, not this label. || text || 
 |-
-| '''Public''' || Tick to let visitors see the source. A citation is shown to visitors only when both the citation and its source are public; editors see everything, with non-public entries marked. || tick box || 
+| '''Original title''' || The source's own title, as written, if it has one: the title of a manuscript, a report, a file, a film or a web page. It is shown in quotation marks and never translated. || text || 
 |-
 | '''Publication''' || Only for the type Publication, and required there: the publication of the bibliography that is the source, found by its title. The source takes its title and year from the publication; all other details are in the bibliography. || link to a publication || 
 |-
-| '''Date: day''' || Day the source was written, issued or made, if known. Types that cover a period call this date "Date (from)". Publications have no date of their own. || number || 
+| '''Date (from): Qualifier''' || How certain the date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Date: month''' || Month of the date, as a number from 1 to 12, if known. || number || 
+| '''Date (from): Day''' || Day the source was written, issued or made, if known. Types that cover a period call this date "Date (from)". Publications have no date of their own. || number || 
 |-
-| '''Date: year''' || Year of the date. || number || 
+| '''Date (from): Month''' || Month of the date, as a number from 1 to 12, if known. || month (1 to 12) || 
 |-
-| '''Date: qualifier''' || How certain the date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date (from): Year''' || Year of the date. || number || 
 |-
-| '''Date (to): day''' || Last day of the period, only for types that cover one: letters and correspondence, manuscripts, notes and diaries, archive files, films and videos, and other documents. || number || 
+| '''Date (to): Qualifier''' || How certain the end of the period is, for example approximate or at latest. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Date (to): month''' || Month of the end of the period, as a number from 1 to 12. || number || 
+| '''Date (to): Day''' || Last day of the period, only for types that cover one: letters and correspondence, manuscripts, notes and diaries, archive files, films and videos, and other documents. || number || 
 |-
-| '''Date (to): year''' || Year of the end of the period. || number || 
+| '''Date (to): Month''' || Month of the end of the period, as a number from 1 to 12. || month (1 to 12) || 
 |-
-| '''Date (to): qualifier''' || How certain the end of the period is, for example approximate or at latest. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date (to): Year''' || Year of the end of the period. || number || 
 |-
 | '''Language''' || The language the source is written or spoken in; any language can be chosen. For letters, e-mails, manuscripts, expert reports, interviews, films and videos, websites and other documents. || list || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
 |-
 | '''City''' || Where the source was written, issued or kept, shown as entered. For letters, certificates, archive files, interviews, physical inspections, photographs and other documents. || text || 
 |-
-| '''Country''' || The country of that place, shown in the reader's language. Same types as the city. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Country''' || The country of that place, shown in the reader's language. Same types as the city. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
 | '''Reference number''' || A file, certificate or invoice number, or an archive's shelfmark. For letters, certificates, invoices and delivery notes, manuscripts, expert reports, archive files, films and videos, photographs and other documents. || text || 
 |-
@@ -44,7 +46,7 @@ The form for one source. Which fields it shows depends on the ''Type''; see [[So
 |-
 | '''Accessed on''' || For websites, and required there: the day the page was consulted. || date || 
 |-
-| '''Original title''' || The source's own title, as written, if it has one: the title of a manuscript, a report, a file, a film or a web page. It is shown in quotation marks and never translated. || text || 
+| '''Public''' || Tick to let visitors see the source. A citation is shown to visitors only when both the citation and its source are public; editors see everything, with non-public entries marked. || tick box || 
 |}
 
 == People ==
@@ -52,20 +54,20 @@ One line for each role of the type, for example ''Sender'' and ''Recipient'' of 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Role''' || The role of the person in the source, such as Sender and Recipient of a letter or Examiner of an expert report. It is not chosen: the form shows one line for each role of the type, labelled with the role. A role marked with an asterisk is required and must name a person or be set to Unknown. || set by the type || Sender, Recipient, Issuer, Author, Examiner, Holding archive, Interviewee, Interviewer, Informant, Director, Producer, Photographer, Publisher, Supplier
+| '''Role''' || The role of the person in the source, such as Sender and Recipient of a letter or Examiner of an expert report. It is not chosen: the form shows one line for each role of the type, labelled with the role. A role marked with an asterisk is required and must name a person or be set to Unknown. || set by the type || 
 |-
-| '''Search name (address book)''' || The person or institution, as a directory entry (the form says address book), found with Search name. || link to a directory entry || 
+| '''Search name''' || The person or institution, as a directory entry (the form says address book), found with Search name. || link to a directory entry || 
 |-
-| '''Search name (artist)''' || The person, as an artist of openCR, found with Search name. || link to an artist || 
+| '''Search name: artist''' || The person, as an artist of openCR, found with Search name. || link to an artist || 
 |-
 | '''Unknown''' || Choose Unknown when nobody can say who it was, for example an examiner whose name was not recorded. The source then names the role as unknown. || button || 
 |}
 
-== Source description ==
+== Description ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || The form has one Description box per system language, labelled with the language, for example Description (English). || one box per language || German, English, French, Italian, Spanish
+| '''Language''' || The form has one Description box per system language, labelled with the language, for example Description (English). || one box per language || German, English, Spanish, French, Italian
 |-
 | '''Description''' || A short description of the source in this language. Optional: an empty box is not saved. Publications have none; their details are in the bibliography. || long text || 
 |}
@@ -75,9 +77,9 @@ Citations are added in the citation pop-up, on the pages of artworks, artists, d
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Field''' || The field the citation supports. The button that opens the pop-up decides it: the button after a value cites that value, Add source for the whole record at the bottom of the page cites the record as a whole. Where one button stands for several fields, such as the date, place and country of creation, the pop-up asks which of them. || set by the button, or a list || 
-|-
 | '''Source''' || The source cited. Before anything is typed, the pop-up offers three of the sources already cited in the artist's catalogue (for a record without an artist, cited anywhere), as Recently used, Most used or Recently created; Recently created takes the newest sources of all. The list of types narrows it to one type, and the search finds any source by its label in lists. New source creates one on the spot. Each offered source shows its title, its type and how often it is cited, and under that a publication shows what its title cannot carry — the kind of publication, who wrote or published it and the place — while any other source shows its label in lists. The chosen source is shown with its type and how often it is cited; Change source goes back to the list. || link to a source<br />'''required''' || 
+|-
+| '''Field''' || The field the citation supports. The button that opens the pop-up decides it: the button after a value cites that value, Add source for the whole record at the bottom of the page cites the record as a whole. Where one button stands for several fields, such as the date, place and country of creation, the pop-up asks which of them. || set by the button, or a list || 
 |-
 | '''Quote''' || The passage that supports the value, word for word, in the language of the source. Quotes are never translated. || long text || 
 |-
@@ -87,7 +89,7 @@ Citations are added in the citation pop-up, on the pages of artworks, artists, d
 |}
 
 == Where in the source ==
-Any number of lines per citation, added with ''Add page, figure …'' and removed with ''Remove''. Each line is a list and a text box; their names below are what screen readers announce.
+Any number of lines per citation, added with ''Add page, figure …'' and removed with ''Remove''. Each line is a list and a text box.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -96,17 +98,17 @@ Any number of lines per citation, added with ''Add page, figure …'' and remove
 | '''Page, number …''' || The place in the source, as free text of up to 50 characters, such as 14, 12–14 or 00:03:20. A line left empty is not saved. || text || 
 |}
 
-== Citation comment ==
+== Comments of a citation ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || Chosen when a comment is added: one comment per language. The page's language is preselected; a language that already has a comment is not offered again. || one box per language || German, English, French, Italian, Spanish
+| '''Language''' || Chosen when a comment is added: one comment per language. The page's language is preselected; a language that already has a comment is not offered again. || one box per language || German, English, Spanish, French, Italian
 |-
 | '''Comment''' || A remark on the citation in this language, for example why the source is doubted or how a value was derived from it. Optional. "Apply" adds it to the pop-up's list, where it can be edited or removed; "Save" stores the citation with its comments. || long text || 
 |}
 
 == See also ==
-* [[Sources and citations]]: how the sources and citations forms are used
+* [[Sources and citations]]: how these forms are used
 * [[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns
 * [[Field reference]]
 

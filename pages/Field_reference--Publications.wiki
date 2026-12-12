@@ -1,17 +1,15 @@
 {{Draft}}
-Every field of the [[Publications]] forms, in the order of the form. Field names are given as they appear in the forms; where a field appears under another name in some forms, that name is given in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.
+<small>Other languages: [[Field reference/Publications/es|Español]] · [[Field reference/Publications/de|Deutsch]] · [[Field reference/Publications/fr|Français]] · [[Field reference/Publications/it|Italiano]]</small>
 
-'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+Every field of the [[Publications]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-== Main form ==
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+== Main data ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
 | '''Type of publication''' || The kind of publication: book, article, exhibition catalogue, catalogue raisonné and so on. In the PRO menu, the bibliography can be filtered and sorted by it. || list<br />'''required''' || Book, Article in magazine, Newspaper article, Internet (blog/review/etc), Video, Audio, Other media, Works Catalogue, Exhibition Catalogue, Brochure, Flyer, Article in book, Conference proceedings, Entry register, Inventory catalogue, Book series, Catalogue, Article in catalogue, Magazine, Supplement, Conference paper, Thesis, Press release
-|-
-| '''Authorized catalogue raisonné''' || Tick if this is an authorized catalogue raisonné. It is then highlighted in the bibliography and on its page. || tick box || 
-|-
-| '''Public (shown on open.cr)''' || Tick to publish the publication. || tick box || 
 |-
 | '''Title''' || Title of the publication; for an article, the title of the article. || text<br />'''required''' || 
 |-
@@ -25,25 +23,27 @@ Every field of the [[Publications]] forms, in the order of the form. Field names
 |-
 | '''Abbreviation''' || Short form for footnotes, if the catalogue uses one. || text || 
 |-
-| '''Day''' || Day of publication, if known. || number || 
+| '''Reference''' || A citation key or reference code. It is printed on the publication page, for visitors too. || text || 
 |-
-| '''Month''' || Month of publication, if known. Leave it empty when unknown; never use January as a placeholder. || list || January, February, March, April, May, June, July, August, September, October, November, December
+| '''Date and place of publication: Day''' || Day of publication, if known. || number || 
 |-
-| '''Year''' || Year of publication. || number || 
+| '''Date and place of publication: Month''' || Month of publication, if known. Leave it empty when unknown; never use January as a placeholder. || month (1 to 12) || 
 |-
-| '''City''' || Place of publication. || text || 
+| '''Date and place of publication: Year''' || Year of publication. || number || 
 |-
-| '''Country''' || Country of publication. || list || 265 entries, see [[Field reference/Base tables#Countries|Countries]]
+| '''Date and place of publication: City''' || Place of publication. || text || 
 |-
-| '''Number of copies''' || Print run, if known. || number || 
+| '''Date and place of publication: Country''' || Country of publication. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
+|-
+| '''Edition''' || Which edition of the book this is, written exactly as its title page writes it, for example "7. Auflage" or "2nd revised edition". Leave it empty for a book that has only one edition, and for a reprint that changed nothing. A later edition that really differs — other works, other numbers — is recorded as its own publication, linked to this one with "is a version of". This is not the edition of an artwork: a print run is on the work itself. || text || 
 |-
 | '''Volume''' || Volume number, for a work in several volumes. || number || 
 |-
 | '''Total number of volumes''' || Number of volumes of the whole work. || number || 
 |-
-| '''Edition''' || Which edition of the book this is, written exactly as its title page writes it, for example "7. Auflage" or "2nd revised edition". Leave it empty for a book that has only one edition, and for a reprint that changed nothing. A later edition that really differs — other works, other numbers — is recorded as its own publication, linked to this one with "is a version of". This is not the edition of an artwork: a print run is on the work itself. || text || 
-|-
 | '''Number of pages''' || Number of pages. || number || 
+|-
+| '''Number of copies''' || Print run, if known. || number || 
 |-
 | '''Page(s)''' || For an extract: its page or pages. || text || 
 |-
@@ -51,46 +51,46 @@ Every field of the [[Publications]] forms, in the order of the form. Field names
 |-
 | '''Coloured''' || For an extract: tick if the illustration is in colour. || tick box || 
 |-
-| '''Reference''' || A citation key or reference code. It is printed on the publication page, for visitors too. || text || 
-|-
 | '''ISBN''' || ISBN of a book. || text || 
 |-
 | '''ISSN''' || ISSN of a magazine or series. || text || 
 |-
 | '''Link''' || Web address of the publication or of its record, for example in a library. || text || 
+|-
+| '''Authorized catalogue raisonné''' || Tick if this is an authorized catalogue raisonné. It is then highlighted in the bibliography and on its page. || tick box || 
+|-
+| '''Public (shown on open.cr)''' || Tick to publish the publication. || tick box || 
 |}
 
-== Publications Agents ==
+== Agents ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Agent'''<br /><small>(Agent ID)</small> || The contributor, as a directory entry. || link to a directory entry || 
+| '''Person or institution (directory)''' || The contributor, as a directory entry. || link to a directory entry || 
 |-
-| '''Activity ID'''<br /><small>(Activity)</small> || The contributor's role. A person may have several roles here, each role once. The byline shows authors, co-authors, writers, journalists and editors. || list<br />'''required''' || 92 entries, see [[Field reference/Base tables#Activities|Activities]]
+| '''Role''' || The contributor's role. A person may have several roles here, each role once. The byline shows authors, co-authors, writers, journalists and editors. || list<br />'''required''' || 92 entries, see [[Field reference/Base tables#Activities|Activities]]
 |-
-| '''Publication Part ID'''<br /><small>(Part)</small> || The part the contributor wrote, such as an essay, the introduction or the preface. Leave empty when the role applies to the whole publication. || list || Essay, Introduction, Prologue, Epigraph, Text, Epilogue, Afterword, Conclusion, Preface
-|-
-| '''Publication Part Name''' || Name of the part, when it does not fit the list. || text || 
+| '''Part of the publication''' || The part the contributor wrote, such as an essay, the introduction or the preface. Leave empty when the role applies to the whole publication. || list || Essay, Introduction, Prologue, Epigraph, Text, Epilogue, Afterword, Conclusion, Preface
 |}
 
-== Featured artists ==
+== Related artists ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Artist ID'''<br /><small>(Artist)</small> || An artist the publication is about. Only artists listed here get the publication in their bibliography. || link to an artist || 
+| '''Artist''' || An artist the publication is about. Only artists listed here get the publication in their bibliography. || link to an artist<br />'''required''' || 
 |-
-| '''Use In Web'''<br /><small>(For use in web)</small> || Read by the "Usage" filter of the PRO lists and, with "Use in CR", by the artist page's "Publications used as reference". The artist's bibliography on open.cr shows the publication either way. || tick box || 
+| '''Use in web''' || Read by the "Usage" filter of the PRO lists and, with "Use in CR", by the artist page's "Publications used as reference". The artist's bibliography on open.cr shows the publication either way. || tick box || 
 |-
-| '''Use In CR'''<br /><small>(For use in CR)</small> || The CR drafts print a work's references only from publications with this ticked for the work's artist. || tick box || 
+| '''Use in CR''' || The CR drafts print a work's references only from publications with this ticked for the work's artist. || tick box || 
 |-
-| '''Use As Ref CR''' || Marks a reference publication for the catalogue; read by the "Usage" filter of the PRO lists. || tick box || 
+| '''Use as reference in CR''' || Marks a reference publication for the catalogue; read by the "Usage" filter of the PRO lists. || tick box || 
 |}
 
-== Publications Artist References ==
+== References to artists ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Artist ID''' || The artist discussed on these pages. || link to an artist<br />'''required''' || 
+| '''Artist''' || The artist discussed on these pages. || link to an artist<br />'''required''' || 
 |-
 | '''Page''' || Page or pages where the artist is discussed. || text || 
 |-
@@ -105,7 +105,7 @@ Every field of the [[Publications]] forms, in the order of the form. Field names
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Event'''<br /><small>(EventID)</small> || An event the publication documents, such as the exhibition of an exhibition catalogue. || link to an event || 
+| '''Event''' || An event the publication documents, such as the exhibition of an exhibition catalogue. || link to an event<br />'''required''' || 
 |-
 | '''Page''' || Page or pages about the event. || text || 
 |-
@@ -113,27 +113,27 @@ Every field of the [[Publications]] forms, in the order of the form. Field names
 |-
 | '''Reference''' || A citation key for this entry. || text || 
 |-
-| '''Comments'''<br /><small>(Comment)</small> || Further detail. || text || 
+| '''Comment''' || Further detail. || text || 
 |}
 
-== Used languages ==
+== Used Languages ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language'''<br /><small>(LanguageID)</small> || A language the publication is written in. || list<br />'''required''' || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
+| '''Language''' || A language the publication is written in. || list<br />'''required''' || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
 |}
 
-== Publications Relations ==
+== Related Publications ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Publication IDrelated'''<br /><small>(PublicationIDrelated)</small> || The other publication. || link to a publication<br />'''required''' || 
+| '''Other publication''' || The other publication. || link to a publication<br />'''required''' || 
 |-
-| '''Relation Type ID'''<br /><small>(RelationTypeID)</small> || How the two publications are related, seen from this publication. Enter each link only once. || list<br />'''required''' || is part of, is copy of, is related to, is a version of, is similar to, is based on, is preparatory for, derived from, facsimile of
+| '''Kind of relation''' || How the two publications are related, seen from this publication. Enter each link only once. || list<br />'''required''' || is part of, is copy of, is related to, is a version of, is similar to, is based on, is preparatory for, derived from, facsimile of
 |}
 
 == See also ==
-* [[Publications]]: how the publications forms are used
+* [[Publications]]: how these forms are used
 * [[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns
 * [[Field reference]]
 

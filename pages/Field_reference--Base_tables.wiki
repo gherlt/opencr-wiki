@@ -1,18 +1,16 @@
 {{Draft}}
-Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages; this page shows the English entries. Because a change affects every catalogue, new entries are best agreed with the platform administrator.
+<small>Other languages: [[Field reference/Base tables/es|Español]] · [[Field reference/Base tables/de|Deutsch]] · [[Field reference/Base tables/fr|Français]] · [[Field reference/Base tables/it|Italiano]]</small>
+
+Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages; this page shows the entries in English. Because a change affects every catalogue, new entries are best agreed with the platform administrator.
 
 Each list below names the fields that use it. Some fields offer only part of a list; the field reference of the form shows exactly which entries.
 
 == Changing and deleting entries ==
-The lists are edited under ''Dashboard'' → '''Lookup tables'''. Who may change a list depends on the list; a list you may not change opens read-only. Clicking an entry opens it with its fields and its translations.
+The lists are edited under ''Dashboard'' → '''Lookup tables''', by the platform administrator. Clicking an entry opens it with its fields and its translations.
 
-'''An entry that is still in use cannot be deleted.''' The button '''Delete record''' appears only when no record uses the entry any more. While it is in use, the page has no delete button. Instead, a yellow box at the bottom of the page, below ''Save'' and ''Cancel'', says why: '''Cannot delete — ''name'' is in use:''', followed by one line for each kind of record and field that still uses the entry, with the number of rows in brackets.
-* Under each line, up to ten of these records are listed as links, then ''… and n more''. A link opens, in a new tab, the page where the value can be changed: the artwork in edit mode, the directory entry, the event, the publication, the source, another list, and so on.
-* Records you may not open are only counted (''… and n you may not open''). Some uses have no page of their own, such as account settings and upload defaults; they show only their number.
+'''An entry that is still in use cannot be deleted.''' The button '''Delete record''' appears only when no record uses the entry any more. While it is in use, a yellow box at the bottom of the page names each kind of record and field that still uses the entry, with the number of rows and links to up to ten of these records.
 
-To delete the entry, change each of these records to another entry or clear the field, then reload the page: once nothing uses the entry, ''Delete record'' appears. It removes the entry together with all its translations, after two confirmations. When an entry is used by many records, as a unit used by thousands of measurements, it is usually better to keep it.
-
-''Delete record'' is not shown on narrow screens such as phones and small tablets; use a wider window. '''Delete all translations''' removes only the translations and keeps the entry.
+To delete the entry, change each of these records to another entry or clear the field, then reload the page. ''Delete record'' removes the entry together with all its translations, after two confirmations. When an entry is used by many records, it is usually better to keep it.
 
 == Overview ==
 * [[#Action types|Action types]] (27)
@@ -21,10 +19,13 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Artist relation types|Artist relation types]] (22)
 * [[#Artwork relation types|Artwork relation types]] (43)
 * [[#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]] (47)
+* [[#Attribution: decisions|Attribution: decisions]] (4)
+* [[#Attribution: relations to the artist|Attribution: relations to the artist]] (13)
 * [[#Biography types|Biography types]] (2)
+* [[#Colours|Colours]] (524)
 * [[#Communication types|Communication types]] (10)
 * [[#Components (materials and techniques)|Components (materials and techniques)]] (335)
-* [[#Countries|Countries]] (265)
+* [[#Countries|Countries]] (264)
 * [[#Currencies|Currencies]] (7)
 * [[#Directory relation types|Directory relation types]] (20)
 * [[#Directory types|Directory types]] (3)
@@ -34,38 +35,41 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Event types|Event types]] (63)
 * [[#Genders|Genders]] (9)
 * [[#Groupings|Groupings]] (6)
-* [[#Image check levels|Image check levels]] (2)
 * [[#Kinds of alternative names|Kinds of alternative names]] (4)
+* [[#Kinds of provenance entry|Kinds of provenance entry]] (3)
 * [[#Languages|Languages]] (109)
+* [[#Levels of the duplicate check|Levels of the duplicate check]] (2)
 * [[#Locators (where in the source)|Locators (where in the source)]] (9)
 * [[#Measurement extents|Measurement extents]] (45)
 * [[#Measurement types|Measurement types]] (20)
-* [[#Months|Months]] (12)
+* [[#Note types|Note types]] (4)
 * [[#Object categories|Object categories]] (20)
-* [[#Object conditions|Object conditions]] (7)
+* [[#Object conditions|Object conditions]] (8)
 * [[#Object types|Object types]] (25)
 * [[#Positions on the work|Positions on the work]] (35)
-* [[#Print papers|Print papers]] (116)
+* [[#Print papers|Print papers]] (115)
 * [[#Publication parts|Publication parts]] (9)
 * [[#Publication relation types|Publication relation types]] (9)
 * [[#Publication types|Publication types]] (23)
-* [[#Qualifiers|Qualifiers]] (29)
-* [[#Record kinds|Record kinds]] (22)
+* [[#Qualifiers|Qualifiers]] (31)
+* [[#Record kinds|Record kinds]] (57)
 * [[#Record types|Record types]] (3)
+* [[#Relationship of an image to the work|Relationship of an image to the work]] (7)
 * [[#Source types|Source types]] (16)
 * [[#Tag types|Tag types]] (5)
 * [[#Title qualifiers|Title qualifiers]] (10)
 * [[#Transaction types|Transaction types]] (7)
 * [[#Units|Units]] (21)
 * [[#Watermarks|Watermarks]] (46)
+* [[#Ways of acquiring a work|Ways of acquiring a work]] (13)
 
 == Action types ==
-'''Used in:''' [[Field reference/Objects#Objects Actions|Objects → Objects Actions]]: ''Date Eventype''.
+'''Used in:''' Objects ([[Field reference/Objects#Dates|Dates]]).
 
 27 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Finished
-* Bon A Tire (BAT)
+* Bon à tirer (BAT)
 * Printed
 * Plate created
 * Drafted
@@ -94,7 +98,7 @@ To delete the entry, change each of these records to another entry or clear the 
 </div>
 
 == Activities ==
-'''Used in:''' [[Field reference/Objects#Agents|Objects → Agents]]: ''ActivityID''; [[Field reference/Publications#Publications Agents|Publications → Publications Agents]]: ''Activity ID''; [[Field reference/Directory#Activities|Directory → Activities]]: ''Activity''; [[Field reference/Sources#People|Sources → People]]: ''Role''.
+'''Used in:''' Objects ([[Field reference/Objects#Agents|Agents]]); Publications ([[Field reference/Publications#Agents|Agents]]); Directory ([[Field reference/Directory#Activities|Activities]]); Sources ([[Field reference/Sources#People|People]]).
 
 92 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -193,7 +197,7 @@ To delete the entry, change each of these records to another entry or clear the 
 </div>
 
 == Address types ==
-'''Used in:''' [[Field reference/Directory#Directory Addresses|Directory → Directory Addresses]]: ''Address Type ID''.
+'''Used in:''' Directory ([[Field reference/Directory#Addresses|Addresses]]).
 
 8 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -208,7 +212,7 @@ To delete the entry, change each of these records to another entry or clear the 
 </div>
 
 == Artist relation types ==
-'''Used in:''' [[Field reference/Artists#Relations|Artists → Relations]]: ''Art Dir Rel Type ID''.
+'''Used in:''' Artists ([[Field reference/Artists#Artist - Relations with the directory|Artist - Relations with the directory]]).
 
 22 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -237,7 +241,7 @@ To delete the entry, change each of these records to another entry or clear the 
 </div>
 
 == Artwork relation types ==
-'''Used in:''' [[Field reference/Objects#Relation with other objects|Objects → Relation with other objects]]: ''Relation type''.
+'''Used in:''' Objects ([[Field reference/Objects#Related objects|Related objects]]).
 
 Each link has a reverse wording, which the other artwork shows. The list contains both wordings, so a link can be entered on either work. See [[Relations]].
 
@@ -289,7 +293,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Attributes (marks and inscriptions) ==
-'''Used in:''' [[Field reference/Objects#Object attributes|Objects → Object attributes]]: ''Attribute''.
+'''Used in:''' Objects ([[Field reference/Objects#Attributes|Attributes]]).
 
 47 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -342,8 +346,43 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 * copyright notice
 </div>
 
+== Attribution: decisions ==
+'''Used in:''' Objects ([[Field reference/Objects#Attribution|Attribution]]).
+
+The decision says what the catalogue, or the person whose opinion it is, holds. The pop-up and the page of the work explain each entry.
+
+4 entries:
+<div style="column-width:15em; column-gap:2em;">
+* accepted
+* uncertain
+* rejected
+* in review
+</div>
+
+== Attribution: relations to the artist ==
+'''Used in:''' Objects ([[Field reference/Objects#Attribution|Attribution]]).
+
+The terms follow the categories of the Getty for describing works of art. Without an entry, the work is by the artist.
+
+13 entries:
+<div style="column-width:15em; column-gap:2em;">
+* attributed to
+* probably by
+* possibly by
+* workshop of
+* studio of
+* assistant to
+* pupil of
+* circle of
+* school of
+* follower of
+* style of
+* after
+* copyist of
+</div>
+
 == Biography types ==
-'''Used in:''' [[Field reference/Artists#Biographies|Artists → Biographies]]: ''Biography type''.
+'''Used in:''' Artists ([[Field reference/Artists#About the artist|About the artist]]).
 
 2 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -351,8 +390,539 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 * Art
 </div>
 
+== Colours ==
+'''Used in:''' Objects ([[Field reference/Objects#Colours|Colours]]).
+
+524 entries:
+<div style="column-width:15em; column-gap:2em;">
+* black
+* white
+* red
+* green
+* blue
+* yellow
+* magenta
+* cyan
+* brown
+* orange
+* pink
+* aniline
+* bister
+* cadmium green
+* greige
+* brick red
+* baby pink
+* amethyst
+* alizarine
+* alabaster
+* beige
+* purple
+* yellow green
+* olive
+* burnt sienna
+* burnt umber
+* blue colors
+* dark grayish brown
+* light brownish gray
+* strong reddish brown
+* light grayish reddish brown
+* dark yellowish brown
+* dark grayish yellowish brown
+* light olive brown
+* dark grayish yellow
+* vivid orange yellow
+* vivid greenish yellow
+* light grayish olive
+* light olive gray
+* very light green
+* very dark green
+* very pale green
+* dark grayish green
+* light greenish gray
+* brilliant bluish green
+* very light bluish green
+* very dark bluish green
+* dark olive green
+* dark grayish olive green
+* vivid yellowish green
+* very deep yellowish green
+* very light yellowish green
+* very dark yellowish green
+* very light blue
+* very pale blue
+* dark grayish blue
+* light bluish gray
+* vivid greenish blue
+* very light greenish blue
+* very dark greenish blue
+* brilliant purplish blue
+* very light purplish blue
+* very pale purplish blue
+* very deep purple
+* very light purple
+* very dark purple
+* very pale purple
+* dark grayish purple
+* dark purplish gray
+* dark reddish purple
+* very deep reddish purple
+* very dark reddish purple
+* vivid violet
+* very light violet
+* brilliant purplish pink
+* dark yellowish pink
+* very deep red
+* very dark red
+* dark grayish red
+* dark reddish gray
+* vivid purplish red
+* very deep purplish red
+* very dark purplish red
+* light grayish purplish red
+* vivid reddish orange
+* achromatic colors
+* anthracene
+* bronze
+* celadon
+* khaki
+* burnt ocher
+* flesh pink
+* dawn
+* blood red
+* amber
+* charcoal
+* blackish blue
+* brilliant yellow
+* blackish red
+* blackish green
+* blackish purple
+* brilliant yellow green
+* dark olive
+* brownish black
+* brilliant orange
+* brownish pink
+* raw umber
+* raw sienna
+* light grayish brown
+* deep reddish brown
+* dark grayish reddish brown
+* deep yellowish brown
+* light grayish yellowish brown
+* moderate olive brown
+* brilliant orange yellow
+* brilliant greenish yellow
+* dark grayish olive
+* dark greenish gray
+* dark bluish green
+* deep olive green
+* brilliant yellowish green
+* dark bluish gray
+* brilliant greenish blue
+* dark purplish blue
+* light purplish gray
+* deep reddish purple
+* brilliant violet
+* brown colors
+* black-and-white
+* strong purplish pink
+* deep yellowish pink
+* light grayish red
+* strong purplish red
+* strong reddish orange
+* chromatic colors
+* buff
+* chrome green
+* cadmium orange
+* fuchsia
+* eggplant
+* cadmium red
+* aniline yellow
+* cream
+* bluish black
+* dark yellow
+* dark red
+* bluish green
+* brilliant purple
+* deep yellow green
+* grayish olive
+* brownish gray
+* brownish orange
+* dark pink
+* Antwerp blue
+* strong greenish yellow
+* deep bluish green
+* grayish olive green
+* strong yellowish green
+* strong greenish blue
+* deep purplish blue
+* grayish reddish purple
+* strong violet
+* green colors
+* gray
+* deep purplish pink
+* grayish yellowish pink
+* deep purplish red
+* deep reddish orange
+* light reddish brown
+* grayish yellowish brown
+* dark olive brown
+* strong orange yellow
+* indeterminate colors
+* variable neutral colors
+* light purplish pink
+* light yellowish pink
+* moderate purplish red
+* moderate reddish orange
+* moderate reddish brown
+* light yellowish brown
+* deep orange yellow
+* deep greenish yellow
+* light bluish green
+* moderate olive green
+* deep yellowish green
+* deep greenish blue
+* grayish purplish blue
+* light reddish purple
+* deep violet
+* olive colors
+* aqua
+* camel
+* chromium oxide
+* copper
+* orchid
+* granite
+* carmine
+* asphaltum
+* dark gray
+* bluish gray
+* deep yellow
+* deep red
+* brilliant green
+* dark purple
+* grayish yellow green
+* light olive
+* dark brown
+* deep orange
+* deep pink
+* neutrals
+* light greenish yellow
+* orange colors
+* moderate bluish green
+* strong olive green
+* light yellowish green
+* light greenish blue
+* light purplish blue
+* moderate reddish purple
+* light violet (violet)
+* moderate purplish pink
+* moderate yellowish pink
+* dark purplish red
+* dark reddish orange
+* dark reddish brown
+* moderate yellowish brown
+* light orange yellow
+* light yellow green
+* moderate olive
+* deep brown
+* light orange
+* grayish pink
+* bluish white
+* grayish yellow
+* grayish red
+* dark green
+* deep purple
+* rhodamine
+* litho purple
+* cerise
+* aureolin
+* ebony
+* earth
+* chrysocolla
+* Indian red
+* ash
+* pink colors
+* strong bluish green
+* moderate yellowish green
+* moderate greenish blue
+* moderate purplish blue
+* pale reddish purple
+* moderate violet
+* dark purplish pink
+* pale yellowish pink
+* grayish purplish red
+* grayish reddish orange
+* grayish reddish brown
+* strong yellowish brown
+* moderate orange yellow
+* moderate greenish yellow
+* moderate yellow green
+* olive black
+* grayish brown
+* moderate orange
+* light pink
+* brilliant blue
+* greenish yellow
+* moderate red
+* deep green
+* grayish purple
+* manganese violet
+* cochineal
+* barium yellow
+* ecru
+* maroon
+* cobalt green
+* lacquer red
+* azurite blue
+* purple colors
+* vivid bluish green
+* dark yellowish green
+* dark greenish blue
+* pale purplish blue
+* strong reddish purple
+* dark violet
+* pale purplish pink
+* strong yellowish pink
+* dark orange yellow
+* dark greenish yellow
+* pale yellow green
+* olive gray
+* light brown
+* reddish orange
+* moderate pink
+* dark blue
+* light yellow
+* purplish red
+* grayish green
+* light purple
+* Mars violet
+* crimson
+* bitumin
+* graphite
+* Mars brown
+* emerald
+* madder
+* baby blue
+* grayish purplish pink
+* vivid yellowish pink
+* pale orange yellow
+* pale greenish yellow
+* pale violet
+* red colors
+* strong purplish blue
+* vivid reddish purple
+* pale pink
+* deep blue
+* moderate yellow
+* reddish black
+* greenish black
+* moderate purple
+* naphthalene violet
+* dragon's blood
+* cadmium yellow
+* ink black
+* mummy
+* forest green
+* Mars orange
+* Berlin blue
+* strong yellow green
+* variable olive colors
+* moderate brown
+* strong orange
+* grayish violet
+* yellow colors
+* vivid purplish blue
+* grayish greenish yellow
+* vivid yellow green
+* olive brown
+* vivid orange
+* pinkish gray
+* grayish blue
+* orange yellow
+* reddish gray
+* greenish gray
+* pale purple
+* nigrosin
+* garnet
+* canary yellow
+* ivory
+* putty
+* green earth
+* minium
+* Bremen blue
+* yellow green colors
+* variable yellow green colors
+* reddish brown
+* variable orange colors
+* pinkish white
+* greenish blue
+* pale yellow
+* strong red
+* greenish white
+* purplish black
+* plum
+* geranium red
+* chartreuse
+* light gray
+* red oxide
+* hemlock green
+* peach
+* cerulean blue
+* hunter green
+* Pompeian red
+* cobalt blue
+* strong brown
+* purplish pink
+* light blue
+* strong yellow
+* vivid red
+* light green
+* purplish gray
+* hematite
+* chrome yellow
+* Mars black
+* roofer's red (primer color)
+* yellowish brown
+* strong pink
+* moderate blue
+* vivid yellow
+* variable red colors
+* moderate green
+* purplish white
+* incarnadine
+* gamboge
+* medium gray
+* sepia
+* ivy
+* quinacridone red
+* copen blue
+* variable brown colors
+* vivid pink
+* pale blue
+* yellowish gray
+* olive green
+* reddish purple
+* kermes
+* gold
+* oyster white
+* sienna
+* jade
+* red lead
+* cornflower
+* yellowish pink
+* pale drab gray
+* purplish blue
+* yellowish white
+* pale green
+* strong purple
+* lake
+* Indian yellow
+* silver
+* kelly green
+* salmon
+* variable pink colors
+* pearl
+* strong blue
+* variable yellow colors
+* strong green
+* vivid purple
+* lemon yellow
+* Spanish red
+* lime
+* sandarac
+* cyanine
+* slate
+* very pale violet
+* vivid green
+* Spanish brown
+* Mars red
+* Mars yellow
+* tan
+* malachite
+* Delft blue
+* variable purple colors
+* steel gray
+* violet
+* yellowish green
+* xanthine
+* mauve
+* massicot yellow
+* taupe
+* Ming green
+* della Robbia blue
+* vivid blue
+* variable green colors
+* para red
+* mustard
+* terracotta
+* mint green
+* diamin azo blue
+* variable blue colors
+* permanent red
+* Naples yellow
+* umber
+* Paris green
+* French blue
+* rose
+* ocher
+* Vandyke brown
+* peridot
+* French ultramarine
+* ruby
+* parchment
+* Venetian red
+* pistachio
+* gentian
+* scarlet (variable red)
+* quercitron
+* prasinous
+* haint blue
+* scarlet lake
+* strontium yellow
+* Prussian green
+* indigo
+* scarlet vermilion
+* sulfur yellow
+* Scheele's green
+* ink blue
+* spectrum red
+* topaz
+* teal
+* kingfisher
+* Tyrian purple
+* Turner's yellow
+* verdigris
+* lapis lazuli (color range)
+* vermilion
+* zinc yellow
+* viridian
+* lavender
+* lilac
+* logwood
+* methyl blue
+* midnight
+* monastral
+* navy blue
+* Payne's gray
+* peacock blue
+* periwinkle
+* permanent blue
+* pewter
+* phenyl blue
+* powder blue
+* Prussian blue
+* royal blue
+* sapphire
+* smalt
+* steel blue (color range)
+* Thalo blue
+* turquoise
+* ultramarine
+* verditer
+* Windsor blue
+</div>
+
 == Communication types ==
-'''Used in:''' [[Field reference/Artists#Communications|Artists → Communications]]: ''Communication types''; [[Field reference/Directory#Contact inform.|Directory → Contact inform.]]: ''Communication types''.
+'''Used in:''' Artists ([[Field reference/Artists#Contact details|Contact details]]); Directory ([[Field reference/Directory#Contact details|Contact details]]).
 
 10 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -369,7 +939,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Components (materials and techniques) ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''Sculpture: Material''; [[Field reference/Objects#Main form|Objects → Main form]]: ''Sculpture: Material of model''; [[Field reference/Objects#Components|Objects → Components]]: ''Component''; [[Field reference/Artists#Object Templates|Artists → Object Templates]]: ''Sculpture Material''; [[Field reference/Artists#Object Templates|Artists → Object Templates]]: ''Sculpture Modelmaterial''; [[Field reference/Artists#Components of a template|Artists → Components of a template]]: ''Component ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Materials & Techniques|Materials & Techniques]]); Artists ([[Field reference/Artists#Lines of a template|Lines of a template]]).
 
 335 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -711,9 +1281,9 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Countries ==
-'''Used in:''' '''Objects''' ([[Field reference/Objects#Main form|Main form]], [[Field reference/Objects#Components|Components]], [[Field reference/Objects#Objects transactions|Objects transactions]], [[Field reference/Objects#Objects Actions|Objects Actions]]); '''Artists''' ([[Field reference/Artists#Main form|Main form]], [[Field reference/Artists#Components of a template|Components of a template]]); '''Publications''' ([[Field reference/Publications#Main form|Main form]]); '''Events''' ([[Field reference/Events#Locations|Locations]]); '''Directory''' ([[Field reference/Directory#Directory Addresses|Directory Addresses]]); '''Sources''' ([[Field reference/Sources#Source|Source]]).
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Individual copies|Individual copies]], [[Field reference/Objects#Dates|Dates]], [[Field reference/Objects#Provenance|Provenance]], [[Field reference/Objects#Transactions|Transactions]]); Artists ([[Field reference/Artists#Main data|Main data]]); Publications ([[Field reference/Publications#Main data|Main data]]); Events ([[Field reference/Events#Places and dates|Places and dates]]); Directory ([[Field reference/Directory#Addresses|Addresses]]); Dealers and offers ([[Field reference/Dealers and offers#Prices|Prices]]); Sources ([[Field reference/Sources#Source|Source]]).
 
-265 entries:
+264 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Ascension Island
 * Andorra
@@ -960,7 +1530,6 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 * Tanzania, United Republic of
 * Ukraine
 * Uganda
-* United Kingdom
 * United States Minor Outlying Islands
 * United States
 * Uruguay
@@ -983,7 +1552,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Currencies ==
-'''Used in:''' [[Field reference/Objects#Objects transactions|Objects → Objects transactions]]: ''Currency ID''; [[Field reference/Dealers and offers#Dealers|Dealers and offers → Dealers]]: ''Budget currency''; [[Field reference/Dealers and offers#Offers|Dealers and offers → Offers]]: ''Currency''.
+'''Used in:''' Objects ([[Field reference/Objects#Transactions|Transactions]]); Dealers and offers ([[Field reference/Dealers and offers#Dealers|Dealers]], [[Field reference/Dealers and offers#Prices|Prices]]).
 
 7 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -997,7 +1566,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Directory relation types ==
-'''Used in:''' [[Field reference/Directory#Directory Relations|Directory → Directory Relations]]: ''Relation Type ID''.
+'''Used in:''' Directory ([[Field reference/Directory#Related persons and organizations|Related persons and organizations]]).
 
 20 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1024,7 +1593,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Directory types ==
-'''Used in:''' [[Field reference/Directory#Main form|Directory → Main form]]: ''TypeOfID''.
+'''Used in:''' Directory ([[Field reference/Directory#Main data|Main data]]).
 
 3 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1034,7 +1603,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Edition types ==
-'''Used in:''' [[Field reference/Objects#Editions|Objects → Editions]]: ''Editin type''; [[Field reference/Objects#Sculpture editions|Objects → Sculpture editions]]: ''Edition Proof Type ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Copies|Copies]]).
 
 53 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1094,7 +1663,7 @@ Each link has a reverse wording, which the other artwork shows. The list contain
 </div>
 
 == Editorial status ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''StatusWeb''; [[Field reference/Objects#Main form|Objects → Main form]]: ''StatusPrint''.
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]]); Artists ([[Field reference/Artists#Main data|Main data]]).
 
 Editorial status for teams that track review steps. It does not show or hide anything; only Public does.
 
@@ -1108,9 +1677,9 @@ Editorial status for teams that track review steps. It does not show or hide any
 </div>
 
 == Event roles ==
-'''Used in:''' [[Field reference/Events#Events Artists|Events → Events Artists]]: ''RelationID''; [[Field reference/Events#Events Agents|Events → Events Agents]]: ''RelationID''.
+'''Used in:''' Events ([[Field reference/Events#Related artists|Related artists]], [[Field reference/Events#Related agents|Related agents]]).
 
-The participating artists (Events Artists) and the participating directory entries (Events Agents) each offer only the roles that fit them; some roles are in both.
+The related artists and the related agents of an event each offer only the roles that fit them; some roles are in both lists.
 
 19 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1136,7 +1705,7 @@ The participating artists (Events Artists) and the participating directory entri
 </div>
 
 == Event types ==
-'''Used in:''' [[Field reference/Events#Main form|Events → Main form]]: ''Event type''.
+'''Used in:''' Events ([[Field reference/Events#Main data|Main data]]).
 
 63 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1206,45 +1775,36 @@ The participating artists (Events Artists) and the participating directory entri
 </div>
 
 == Genders ==
-'''Used in:''' [[Field reference/Artists#Main form|Artists → Main form]]: ''Gender''.
+'''Used in:''' Artists ([[Field reference/Artists#Main data|Main data]]).
 
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
 * female
 * male
-* other
-* trans to female
-* trans to male
-* hermaphrodite
-* undecided
-* not known
+* another gender
+* trans woman
+* trans man
+* intersex
+* non-binary
+* unknown
 * not applicable
 </div>
 
 == Groupings ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''All Grouping ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]]).
 
 6 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Suite
-* Folder
+* Portfolio
 * Installation
-* Group
+* Group of works
 * Book
 * Series
 </div>
 
-== Image check levels ==
-'''Used in:''' [[Field reference/Artists#Main form|Artists → Main form]]: ''Duplicate check of images''.
-
-2 entries:
-<div style="column-width:15em; column-gap:2em;">
-* Standard
-* Fine
-</div>
-
 == Kinds of alternative names ==
-'''Used in:''' [[Field reference/Artists#Alternative names|Artists → Alternative names]]: ''Alias Category ID''.
+'''Used in:''' Artists ([[Field reference/Artists#Alias of the artist|Alias of the artist]]).
 
 4 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1254,10 +1814,22 @@ The participating artists (Events Artists) and the participating directory entri
 * Alternative (by 3rd parties)
 </div>
 
-== Languages ==
-'''Used in:''' '''Objects''' ([[Field reference/Objects#Titles|Titles]]); '''Artists''' ([[Field reference/Artists#Main form|Main form]], [[Field reference/Artists#Biographies|Biographies]], [[Field reference/Artists#Tag labels|Tag labels]], [[Field reference/Artists#Selected Languages|Selected Languages]]); '''Publications''' ([[Field reference/Publications#Used languages|Used languages]]); '''Events''' ([[Field reference/Events#Event description|Event description]]); '''Dealers and offers''' ([[Field reference/Dealers and offers#Offer texts per language|Offer texts per language]]); '''Sources''' ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Source description|Source description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Citation comment|Citation comment]]).
+== Kinds of provenance entry ==
+'''Used in:''' Objects ([[Field reference/Objects#Provenance|Provenance]]).
 
-The list holds the languages of the world. Most language fields offer only the five system languages (German, English, French, Italian, Spanish); the languages a publication is written in, the language of a source and the language of a quote can be any language. The openCR interface itself is available in English, Spanish and German.
+''Gap'' stands for somebody who is missing in the ownership history; the page shows ''[...]''.
+
+3 entries:
+<div style="column-width:15em; column-gap:2em;">
+* Ownership
+* Loan
+* Gap
+</div>
+
+== Languages ==
+'''Used in:''' Objects ([[Field reference/Objects#Other Titles|Other Titles]], [[Field reference/Objects#Texts of a note|Texts of a note]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#About the artist|About the artist]], [[Field reference/Artists#Artist - selected languages|Artist - selected languages]], [[Field reference/Artists#Translations|Translations]]); Publications ([[Field reference/Publications#Used Languages|Used Languages]]); Events ([[Field reference/Events#Description|Description]]); Dealers and offers ([[Field reference/Dealers and offers#Other languages|Other languages]]); Sources ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Description|Description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Comments of a citation|Comments of a citation]]).
+
+The list holds the languages of the world. Most language fields offer only the five system languages (German, English, French, Italian, Spanish); the languages a publication is written in, the language of a source and the language of a quote can be any language.
 
 109 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1372,8 +1944,17 @@ The list holds the languages of the world. Most language fields offer only the f
 * Zulu
 </div>
 
+== Levels of the duplicate check ==
+'''Used in:''' Artists ([[Field reference/Artists#Main data|Main data]]).
+
+2 entries:
+<div style="column-width:15em; column-gap:2em;">
+* Standard
+* Fine
+</div>
+
 == Locators (where in the source) ==
-'''Used in:''' [[Field reference/Sources#Where in the source|Sources → Where in the source]]: ''Kind of locator''.
+'''Used in:''' Sources ([[Field reference/Sources#Where in the source|Where in the source]]).
 
 Each locator has an abbreviation per language, which is put in front of the value in the reader's language: ''p. 14'', ''S. 14'', ''pág. 14''. Timecode has none. See [[Sources and citations#Where in the source|Where in the source]].
 
@@ -1391,7 +1972,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Measurement extents ==
-'''Used in:''' [[Field reference/Objects#Object Measurements|Objects → Object Measurements]]: ''Meas. extent''.
+'''Used in:''' Objects ([[Field reference/Objects#Dimensions|Dimensions]]).
 
 45 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1443,7 +2024,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Measurement types ==
-'''Used in:''' [[Field reference/Objects#Object Measurements|Objects → Object Measurements]]: ''unit''.
+'''Used in:''' Objects ([[Field reference/Objects#Dimensions|Dimensions]]).
 
 20 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1469,27 +2050,19 @@ Each locator has an abbreviation per language, which is put in front of the valu
 * Material thickness
 </div>
 
-== Months ==
-'''Used in:''' '''Objects''' ([[Field reference/Objects#Main form|Main form]], [[Field reference/Objects#Images|Images]], [[Field reference/Objects#Objects provenance|Objects provenance]], [[Field reference/Objects#Objects transactions|Objects transactions]], [[Field reference/Objects#Objects Actions|Objects Actions]]); '''Artists''' ([[Field reference/Artists#Main form|Main form]]); '''Publications''' ([[Field reference/Publications#Main form|Main form]]); '''Events''' ([[Field reference/Events#Locations|Locations]]); '''Directory''' ([[Field reference/Directory#Directory Addresses|Directory Addresses]], [[Field reference/Directory#Directory Relations|Directory Relations]]); '''Sources''' ([[Field reference/Sources#Source|Source]]).
+== Note types ==
+'''Used in:''' Objects ([[Field reference/Objects#Notes|Notes]]).
 
-12 entries:
+4 entries:
 <div style="column-width:15em; column-gap:2em;">
-* January
-* February
-* March
-* April
-* May
-* June
-* July
-* August
-* September
-* October
-* November
-* December
+* Comment
+* Context
+* Reception history
+* Description
 </div>
 
 == Object categories ==
-'''Used in:''' [[Field reference/Artists#Definition of categories|Artists → Definition of categories]]: ''CategoryID''.
+'''Used in:''' Artists ([[Field reference/Artists#Definition of categories|Definition of categories]]).
 
 20 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1516,9 +2089,9 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Object conditions ==
-'''Used in:''' [[Field reference/Dealers and offers#Offers|Dealers and offers → Offers]]: ''Object condition''.
+'''Used in:''' Dealers and offers ([[Field reference/Dealers and offers#Offers|Offers]]).
 
-7 entries:
+8 entries:
 <div style="column-width:15em; column-gap:2em;">
 * pristine
 * near pristine
@@ -1527,10 +2100,11 @@ Each locator has an abbreviation per language, which is put in front of the valu
 * fair
 * poor
 * very poor
+* excellent
 </div>
 
 == Object types ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''Object type''; [[Field reference/Artists#Definition of categories|Artists → Definition of categories]]: ''ObjectTypeID''; [[Field reference/Artists#Object Templates|Artists → Object Templates]]: ''Object Type ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]]); Artists ([[Field reference/Artists#Definition of categories|Definition of categories]], [[Field reference/Artists#Template Management|Template Management]]).
 
 25 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1562,7 +2136,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Positions on the work ==
-'''Used in:''' [[Field reference/Objects#Object attributes|Objects → Object attributes]]: ''Location''.
+'''Used in:''' Objects ([[Field reference/Objects#Attributes|Attributes]]).
 
 35 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1604,9 +2178,9 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Print papers ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''Print PaperID''; [[Field reference/Objects#Components|Objects → Components]]: ''Type paper''; [[Field reference/Objects#Editions|Objects → Editions]]: ''Paper''; [[Field reference/Artists#Object Templates|Artists → Object Templates]]: ''Print Paper ID''; [[Field reference/Artists#Components of a template|Artists → Components of a template]]: ''Component Paper Type ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Individual copies|Individual copies]]).
 
-116 entries:
+115 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Arches
 * BFK Rives
@@ -1660,7 +2234,6 @@ Each locator has an abbreviation per language, which is put in front of the valu
 * Japan "Kozo"
 * Japan "Gampi"
 * Strathmore
-* Fabriano
 * Guarro-Casas
 * Auvergne
 * Moulin de Larroque
@@ -1727,7 +2300,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Publication parts ==
-'''Used in:''' [[Field reference/Publications#Publications Agents|Publications → Publications Agents]]: ''Publication Part ID''.
+'''Used in:''' Publications ([[Field reference/Publications#Agents|Agents]]).
 
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1743,7 +2316,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Publication relation types ==
-'''Used in:''' [[Field reference/Publications#Publications Relations|Publications → Publications Relations]]: ''Relation Type ID''.
+'''Used in:''' Publications ([[Field reference/Publications#Related Publications|Related Publications]]).
 
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1759,7 +2332,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Publication types ==
-'''Used in:''' [[Field reference/Publications#Main form|Publications → Main form]]: ''Type of publication''.
+'''Used in:''' Publications ([[Field reference/Publications#Main data|Main data]]).
 
 23 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1789,11 +2362,11 @@ Each locator has an abbreviation per language, which is put in front of the valu
 </div>
 
 == Qualifiers ==
-'''Used in:''' '''Objects''' ([[Field reference/Objects#Main form|Main form]], [[Field reference/Objects#Components|Components]], [[Field reference/Objects#Object Measurements|Object Measurements]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Sculpture editions|Sculpture editions]], [[Field reference/Objects#Objects provenance|Objects provenance]], [[Field reference/Objects#Objects Actions|Objects Actions]]); '''Artists''' ([[Field reference/Artists#Main form|Main form]], [[Field reference/Artists#Object Templates|Object Templates]], [[Field reference/Artists#Components of a template|Components of a template]]); '''Events''' ([[Field reference/Events#Locations|Locations]]); '''Directory''' ([[Field reference/Directory#Directory Addresses|Directory Addresses]], [[Field reference/Directory#Directory Relations|Directory Relations]]); '''Sources''' ([[Field reference/Sources#Source|Source]]).
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Dimensions|Dimensions]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Copies|Copies]], [[Field reference/Objects#Dates|Dates]], [[Field reference/Objects#Provenance|Provenance]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#Artist-specific tags|Artist-specific tags]]); Events ([[Field reference/Events#Places and dates|Places and dates]]); Directory ([[Field reference/Directory#Addresses|Addresses]], [[Field reference/Directory#Related persons and organizations|Related persons and organizations]]); Sources ([[Field reference/Sources#Source|Source]]).
 
-Date fields offer only the date qualifiers: approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part. Fields for quantities, measurements and print runs offer the others.
+Date fields offer only the date qualifiers, such as approximate, before, after and at latest. Fields for quantities, measurements and print runs offer the others. ''probably'' and ''possibly'' are offered for the certainty of an owner in the provenance only.
 
-29 entries:
+31 entries:
 <div style="column-width:15em; column-gap:2em;">
 * approximate
 * sight
@@ -1824,41 +2397,76 @@ Date fields offer only the date qualifiers: approximate, exact, estimate, minimu
 * unverified
 * unlimited
 * in part
+* probably
+* possibly
 </div>
 
 == Record kinds ==
-'''Used in:''' [[Field reference/Dealers and offers#Offers|Dealers and offers → Offers]]: ''Work type''.
+'''Used in:''' Dealers and offers ([[Field reference/Dealers and offers#Offers|Offers]]).
 
-The offer form offers four of these kinds: the artwork itself (Object), its print and sculpture editions, and its parts.
-
-22 entries:
+57 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Artist alias
+* Artist biography
+* Artist contact detail
+* Artist collection
+* Artist directory relation
 * Artist
+* Citation
+* Citation locator
+* Directory activity
 * Directory address
+* Directory artist
+* Directory contact detail
+* Description
 * Directory
 * Directory relation
+* Event agent
+* Event artist
+* Event location
 * Event exhibited object
 * Event
+* External file
 * Image
+* Note
+* Note text
+* Object date
+* Object attribute
 * Object agent
 * Object attribution
+* Object bibliography
 * Object
+* Object certificate
+* Object colour
+* Object component
+* Edition
 * Object measurement
 * Object part
 * Print Edition
 * Photo Edition
 * Object provenance
+* Object repository attribute
+* Object relation
 * Object repository
 * Sculpture Edition
+* Object state
+* Object tag
 * Object title
 * Object transaction
+* Publication agent
+* Artist bibliography
+* Publication featured artist
+* Publication featured event
+* Publication language
+* Publication relation
 * Publication
+* Source agent
 * Source
+* Tag
 </div>
 
 == Record types ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''Record type''.
+'''Used in:''' Objects ([[Field reference/Objects#Corrections and supplements|Corrections and supplements]]).
 
 Only main data appear as artworks; correction and supplementary data are attached to a main record.
 
@@ -1869,8 +2477,24 @@ Only main data appear as artworks; correction and supplementary data are attache
 * supplementary data
 </div>
 
+== Relationship of an image to the work ==
+'''Used in:''' Objects ([[Field reference/Objects#Images|Images]]).
+
+An image without an entry is an ordinary picture of the work as it is now.
+
+7 entries:
+<div style="column-width:15em; column-gap:2em;">
+* Historical view
+* Comparative image
+* Reconstruction
+* Conservation image
+* Documentary image
+* Contextual image
+* Installation image
+</div>
+
 == Source types ==
-'''Used in:''' [[Field reference/Sources#Source|Sources → Source]]: ''Type''.
+'''Used in:''' Sources ([[Field reference/Sources#Source|Source]]).
 
 Each type has its own roles and decides which fields the source form shows; see [[Sources and citations#Source types|Source types]].
 
@@ -1895,7 +2519,7 @@ Each type has its own roles and decides which fields the source form shows; see 
 </div>
 
 == Tag types ==
-'''Used in:''' [[Field reference/Objects#Object tags|Objects → Object tags]]: ''Tag type''; [[Field reference/Artists#Tags|Artists → Tags]]: ''Tag Type ID''.
+'''Used in:''' Artists ([[Field reference/Artists#Artist-specific tags|Artist-specific tags]]).
 
 5 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1907,7 +2531,7 @@ Each type has its own roles and decides which fields the source form shows; see 
 </div>
 
 == Title qualifiers ==
-'''Used in:''' [[Field reference/Objects#Titles|Objects → Titles]]: ''Qualifier measure 1''.
+'''Used in:''' Objects ([[Field reference/Objects#Other Titles|Other Titles]]).
 
 10 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1924,7 +2548,7 @@ Each type has its own roles and decides which fields the source form shows; see 
 </div>
 
 == Transaction types ==
-'''Used in:''' [[Field reference/Objects#Objects transactions|Objects → Objects transactions]]: ''Transaction Type ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Transactions|Transactions]]).
 
 7 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1938,7 +2562,7 @@ Each type has its own roles and decides which fields the source form shows; see 
 </div>
 
 == Units ==
-'''Used in:''' [[Field reference/Objects#Components|Objects → Components]]: ''Unit''; [[Field reference/Objects#Object Measurements|Objects → Object Measurements]]: ''Unit''; [[Field reference/Artists#Components of a template|Artists → Components of a template]]: ''Unit ID''; [[Field reference/Events#Locations|Events → Locations]]: ''Time unit''.
+'''Used in:''' Objects ([[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Dimensions|Dimensions]]); Artists ([[Field reference/Artists#Lines of a template|Lines of a template]]); Events ([[Field reference/Events#Places and dates|Places and dates]]).
 
 21 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1966,7 +2590,7 @@ Each type has its own roles and decides which fields the source form shows; see 
 </div>
 
 == Watermarks ==
-'''Used in:''' [[Field reference/Objects#Main form|Objects → Main form]]: ''Watermark''; [[Field reference/Objects#Editions|Objects → Editions]]: ''Watermark''; [[Field reference/Artists#Object Templates|Artists → Object Templates]]: ''Print Watermark ID''.
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Individual copies|Individual copies]]).
 
 46 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -2016,6 +2640,26 @@ Each type has its own roles and decides which fields the source form shows; see 
 * ME
 * Roca
 * Tricorne
+</div>
+
+== Ways of acquiring a work ==
+'''Used in:''' Objects ([[Field reference/Objects#Provenance|Provenance]]).
+
+13 entries:
+<div style="column-width:15em; column-gap:2em;">
+* purchase
+* auction
+* exchange
+* gift
+* donation
+* inheritance
+* bequest
+* commission
+* transfer
+* confiscation
+* looting
+* theft
+* restitution
 </div>
 
 == See also ==

@@ -1,34 +1,41 @@
+<languages/>
 {{Draft}}
+<translate>
+<!--T:1-->
 The field reference explains every field of every form in openCR: what it means, what to enter, and which values are allowed. It complements the guide pages, which explain how the forms are used.
 
+<!--T:2-->
 == Parts of the reference ==
 {| class="wikitable"
 ! Page !! Covers
 |-
-| '''[[Field reference/Objects|Objects]]''' || The artwork form and all its sections, from titles and measurements to provenance and exhibitions
+| '''[[Field reference/Objects|Objects]]''' || The forms of an artwork, from the main data, titles and materials to attribution, provenance, exhibitions, images and notes
 |-
-| '''[[Field reference/Artists|Artists]]''' || The artist form: names, life dates, address, catalogue settings, biographies, alternative names, contacts, relations, collections, tags, languages, categories and object templates
+| '''[[Field reference/Artists|Artists]]''' || The forms of an artist: names, life dates, address, catalogue settings, biographies, alternative names, contacts, relations, tags, languages, categories, templates and collections
 |-
-| '''[[Field reference/Publications|Publications]]''' || The publication form: bibliographic data, contributors, featured artists, related events, languages and related publications
+| '''[[Field reference/Publications|Publications]]''' || The forms of a publication: bibliographic data, contributors, related artists, references to artists, related events, languages and related publications
 |-
-| '''[[Field reference/Events|Events]]''' || The event form: names and descriptions, locations and dates, participating artists and directory entries, exhibited artworks
+| '''[[Field reference/Events|Events]]''' || The forms of an event: main data, descriptions, places and dates, participating artists and directory entries, artworks shown
 |-
-| '''[[Field reference/Directory|Directory]]''' || The directory form: names, privacy settings, activities, addresses, contacts, relations and catalogues
+| '''[[Field reference/Directory|Directory]]''' || The forms of a directory entry: names, privacy settings, activities, addresses, contacts and relations
 |-
-| '''[[Field reference/Dealers and offers|Dealers and offers]]''' || The dealer and offer pages: dealers, clearances, offers and their texts
+| '''[[Field reference/Dealers and offers|Dealers and offers]]''' || The forms for dealers and offers: account, cleared artists, offers, prices and texts
 |-
 | '''[[Field reference/Sources|Sources]]''' || The source form and the citations: type, people, date, place, language, reference number, web address and description of a source; the cited field, the place in the source, the quote and the comment of a citation
 |-
 | '''[[Field reference/Base tables|Base tables]]''' || The shared lists behind the dropdowns, such as object types, materials, qualifiers and countries, with all their entries
 |}
 
+<!--T:3-->
 == How to read it ==
-Each section of a form has a table with four columns:
-* '''Field''': the name as it appears in the form. Some forms show the same field under different names; the other names are given in brackets. A few names are known to be unclear or misspelt in the forms; the reference shows them as they are, and the meaning column explains them.
+Each section of a page has a table with four columns:
+* '''Field''': the name as it appears in the form. Where a date or an address has several fields, the name of the group comes first, for example ''Birth: Year''.
 * '''Meaning''': what the field is for and what to enter.
-* '''Input''': ''text'', ''long text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record, such as an artwork or a directory entry. '''Required''' fields must be filled in before saving.
+* '''Input''': ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record, such as an artwork or a directory entry. '''Required''' fields must be filled in before saving.
 * '''Values''': for lists, the possible values. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
 
-Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed. Fields marked ''(not in the forms)'' exist but are set automatically or by other tools.
+<!--T:4-->
+Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
+</translate>
 
 {{Editor guide}}

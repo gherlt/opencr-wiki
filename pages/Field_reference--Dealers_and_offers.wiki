@@ -1,13 +1,15 @@
 {{Draft}}
-Every field of the [[Dealers and offers]] forms, in the order of the form. Field names are given as they appear in the forms; where a field appears under another name in some forms, that name is given in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.
+<small>Other languages: [[Field reference/Dealers and offers/es|Español]] · [[Field reference/Dealers and offers/de|Deutsch]] · [[Field reference/Dealers and offers/fr|Français]] · [[Field reference/Dealers and offers/it|Italiano]]</small>
 
-'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+Every field of the [[Dealers and offers]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
+
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
 
 == Dealers ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Login user''' || The openCR login of the dealer; one dealer per login. Set the account's role to Advertiser or Advertiser unlimited on its profile page first. || link to a user<br />'''required''' || 
+| '''Login user''' || The openCR login of the dealer; one dealer per login. The role of the account is Advertiser or Advertiser unlimited. || link to a user<br />'''required''' || 
 |-
 | '''Directory record''' || The directory entry of the dealer, which is how visitors see the dealer; one dealer per directory entry. || link to a directory entry<br />'''required''' || 
 |-
@@ -15,14 +17,14 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 |-
 | '''Active from''' || Start of the agreement with the dealer; the dealer's offers are shown only from this day. Leave empty for no limit. || date || 
 |-
-| '''Active to''' || End of the agreement with the dealer; the dealer's offers are shown only up to this day. Leave empty for no limit. || date || 
+| '''Active: to''' || End of the agreement with the dealer; the dealer's offers are shown only up to this day. Leave empty for no limit. || date || 
 |-
 | '''Monthly budget''' || Monthly budget for the dealer's adverts, if any. || number || 
 |-
 | '''Currency''' || Currency of the monthly budget. || list || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
 |}
 
-== Clearance ==
+== Artists ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -33,17 +35,17 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Seller''' || The dealer who sells, or the artist selling their own work. || list || 
+| '''Seller''' || The dealer, or the artist selling their own work. It can be chosen only by those who may sell in more than one name. || the dealer or the artist || 
 |-
-| '''What is offered''' || The work itself, one of its editions or one of its parts. || list || 
+| '''What is offered''' || The work itself, one of its editions or one of its parts. A general advert for the artist has none. || the work, one of its editions or parts || 
 |-
-| '''Copy''' || Which copy you offer, for example 12/50 or A.P. 3/10. || text || 
+| '''Copy (for example 12/50 or A.P. 3/10)''' || Which copy you offer, for example 12/50 or A.P. 3/10. || text || 
 |-
-| '''Stock number''' || Your own stock number for this copy. Visitors see it, and it goes into the subject of their e-mail to you. || text || 
+| '''Stock number (your own, shown in public)''' || Your own stock number for this copy. Visitors see it, and it goes into the subject of their e-mail to you. || text || 
 |-
-| '''Condition''' || The condition of the offered copy. The form shows what the chosen grade means. || list || pristine, near pristine, excellent, very good, good, fair, poor, very poor
+| '''Condition''' || The condition of the offered copy. The form shows what the chosen grade means. || list || pristine, near pristine, very good, good, fair, poor, very poor, excellent
 |-
-| '''Condition note''' || In your own words, what the grade does not say, for example "faint toning in the lower margin". || text || 
+| '''Condition note (all languages)''' || In your own words, what the grade does not say, for example "faint toning in the lower margin". || text || 
 |-
 | '''Price on request''' || Tick to show "price on request" instead of the prices. || tick box || 
 |-
@@ -51,33 +53,33 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 |-
 | '''Shown until (optional)''' || Last day the offer is shown. Leave empty for no limit. || date || 
 |-
-| '''Text''' || Text of the offer, used in every language without a text of its own. || text || 
+| '''Text (all languages)''' || Text of the advert, used in every language without a text of its own. || text || 
 |-
-| '''Link to your page of this offer''' || Link to the seller's own page about the offer, used in every language without a link of its own. || text || 
+| '''Link to your page of this offer (all languages)''' || Link to the seller's own page about the offer, used in every language without a link of its own. || text || 
 |-
-| '''Public: visitors see this offer''' || Tick to show the offer to visitors. A new offer stays hidden until you tick it. A public offer of a work needs a price or "Price on request". || tick box || 
+| '''Public: visitors see this offer''' || Tick to show the offer to visitors. A new offer stays hidden until you tick it. || tick box || 
 |}
 
-== Offer prices ==
+== Prices ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Country''' || The country this price holds for. "European Union" = all EU countries; "All other countries" = every country without a line of its own. One line per country and currency. || list || 
+| '''Country''' || The country this price holds for. "European Union" = all EU countries; "All other countries" = every country without a line of its own. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
 | '''Currency''' || Currency of the amount. || list<br />'''required''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
 |-
 | '''Amount''' || The asking price. || number<br />'''required''' || 
 |-
-| '''The amount is''' || Net (VAT not included), incl. VAT, or incl. VAT under the margin scheme, where VAT is not shown separately. || list<br />'''required''' || net, incl. VAT, incl. VAT not shown separately (margin scheme)
+| '''The amount is''' || Net (VAT not included), incl. VAT, or incl. VAT under the margin scheme, where VAT is not shown separately. || list<br />'''required''' || 
 |}
 
-== Offer texts per language ==
+== Other languages ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || Language of this text. || list || German, English, French, Italian, Spanish
+| '''Language''' || Language of this text. || list || German, English, Spanish, French, Italian
 |-
-| '''Text in this language''' || Text of the offer in this language. || text || 
+| '''Text in this language''' || Text of the advert in this language. || text || 
 |-
 | '''Link in this language''' || Link for visitors reading in this language. || text || 
 |-
@@ -85,7 +87,7 @@ Every field of the [[Dealers and offers]] forms, in the order of the form. Field
 |}
 
 == See also ==
-* [[Dealers and offers]]: how the dealers and offers forms are used
+* [[Dealers and offers]]: how these forms are used
 * [[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns
 * [[Field reference]]
 

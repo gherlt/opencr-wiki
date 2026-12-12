@@ -71,32 +71,40 @@ The pages `Field reference/…` are generated, not written by hand. Their
 sources are deliberately **not** in this public repository, because they
 name database tables and columns:
 
-- the field descriptions and the page configuration live in the private
-  application repository (`docs/tooltips/*.md` and
-  `docs/tooltips/wiki-reference.json` in open.cr_reports);
+- the field descriptions, the page configuration and their translations live
+  in the private application repository (`docs/tooltips/*.md`,
+  `wiki-reference.json` and `translations/<lang>.tsv` in open.cr_reports);
+- the names of the fields and the headings come from the interface texts of
+  the application, so the pages name them as the pop-ups do, in five languages;
 - the live schema and the vocabularies are read from the database with
-  read-only queries;
-- the field captions come from the English admin forms.
+  read-only queries.
 
-Working files go to `data/`, which is ignored by Git. The steps:
+Working files go to `data/`, which is ignored by Git. The steps (`APP` = a
+checkout of open.cr_reports, `TOOLTIPS` = its `docs/tooltips`):
 
 ```bash
-python tools/extract_form_labels.py C:/xampp/open_ENG data/form_labels.tsv
-python tools/build_field_data.py data TOOLTIPS/wiki-reference.json
-python tools/vocab_sql.py data/columns.tsv data/fks.tsv TOOLTIPS/wiki-reference.json > data/vocab.sql
-python tools/gen_field_reference.py data TOOLTIPS Objects          # one entity page
-python tools/gen_field_reference.py data TOOLTIPS "Base tables"    # all vocabularies in use
+php tools/extract_field_labels.php APP > data/field_labels.tsv
+php tools/extract_field_labels.php APP texts > data/interface_texts.tsv
+python tools/vocab_sql.py data/columns.tsv data/fks.tsv TOOLTIPS/wiki-reference.json eng > data/vocab.sql   # also deu, spa, fra, ita
+python tools/gen_field_reference.py data TOOLTIPS all        # English
+python tools/gen_field_reference.py data TOOLTIPS all fr     # French: pages "Field reference/Objects/fr" …
+python tools/gen_field_reference.py data TOOLTIPS texts      # every English text that needs a translation
 ```
 
-(`TOOLTIPS` = the `docs/tooltips` folder of open.cr_reports. `columns.tsv`,
-`fks.tsv`, `vocab.tsv` and the small filter files `qualifier_flags.tsv`,
-`system_languages.tsv` and `event_relation_flags.tsv` come from read-only
-queries on the database. The filters reproduce what the forms offer: date
-fields only date qualifiers, language fields only the system languages,
-event roles per kind of participant.)
-`tools/apply_field_texts.py` writes new field descriptions into the field
-notes. `gen_field_reference.py` lists fields whose description is missing
-in `data/review_<page>.tsv`.
+`columns.tsv`, `fks.tsv`, `vocab_<lang>.tsv` and the small filter files
+`qualifier_flags.tsv`, `system_languages.tsv` and `event_relation_flags.tsv`
+come from read-only queries on the database. The filters reproduce what the
+forms offer: date fields only date qualifiers, language fields only the system
+languages, event roles per kind of participant. The generator names fields
+without a description, and texts whose translation is missing or whose English
+has changed since.
+
+The pages of the other languages are ordinary pages: after publishing new
+ones, set their language with `python tools/translations.py setlang fr TITLE…`.
+Only the overview page `Field reference` uses the Translate extension.
+
+`tools/check_translation.py LANG` checks the translations of the guides
+without the wiki: missing units, markup, links and headings.
 
 ## Conventions
 

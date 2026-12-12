@@ -1,25 +1,25 @@
-"""Generates the pages of the field reference.
+"""Generates the pages of the field reference, in English and in the languages of the wiki.
 
-    python tools/gen_field_reference.py DATA_DIR TOOLTIPS_DIR PAGE
-    python tools/gen_field_reference.py DATA_DIR TOOLTIPS_DIR "Base tables"
+    python tools/gen_field_reference.py DATA_DIR TOOLTIPS_DIR PAGE [LANG]
+    python tools/gen_field_reference.py DATA_DIR TOOLTIPS_DIR all [LANG]
+    python tools/gen_field_reference.py DATA_DIR TOOLTIPS_DIR texts > texts.tsv
 
-DATA_DIR      columns.tsv, fks.tsv, form_labels.tsv, vocab.tsv and the value
-              subset files (never committed)
-TOOLTIPS_DIR  docs/tooltips of the (private) application repository: the field
-              notes (*.md) and wiki-reference.json, which says which tables make
-              up each page, which columns are automatic, and how vocabularies
-              are titled; a section may fix a field's caption ("labels"), input
-              ("kinds") or offered entries ("values") where the form differs,
-              and mark fields the form does not require ("optional") or
-              requires although the database allows them empty ("required"); a page
-              may name its guide page ("guide") when that is not the page name
-PAGE          a page name from wiki-reference.json, e.g. "Objects"; or
-              "Base tables": every vocabulary used by a field of any page
+DATA_DIR      columns.tsv, fks.tsv, field_labels.tsv, interface_texts.tsv, vocab_<lang>.tsv and the
+              value subset files (never committed)
+TOOLTIPS_DIR  docs/tooltips of the (private) application repository: the field notes (*.md),
+              wiki-reference.json, which says which tables make up each page, and translations/<lang>.tsv
+PAGE          a page name from wiki-reference.json, e.g. "Objects", or "Base tables": every
+              vocabulary used by a field of any page; "all" writes all of them
+LANG          en (default), es, de, fr, it
+texts         prints every English text that has to be translated, with its key
 
-Writes pages/Field_reference--PAGE.wiki and, for entity pages,
-DATA_DIR/review_PAGE.tsv, the list of fields whose description is missing or
-still technical. The pages show only the labels editors see, never table or
-column names.
+A section of wiki-reference.json has a heading ("title", a text key of the interface), and may name
+fields ("labels": text keys), show only some ("only") or leave some out ("skip"), fix the input ("kinds"),
+the offered entries ("value_ids"), what is required or not ("required", "optional"), an introduction
+("intro") or, where one table is shown twice, other descriptions ("variant"). Fields without a name on
+the screen are left out. The pages show only the names editors see, never table or column names.
+
+Writes pages/Field_reference--PAGE.wiki, for a language pages/Field_reference--PAGE--LANG.wiki.
 """
 import csv
 import json
@@ -32,264 +32,358 @@ sys.path.insert(0, str(Path(__file__).parent))
 from build_field_data import parse_tooltips, read_tsv  # noqa: E402
 
 INLINE_VALUES = 30          # vocabularies up to this size are listed in full on entity pages
-FK_NOTE_RE = re.compile(r"FK\s*→\s*`([A-Za-z_]+)(?:\.[A-Za-z_]+)?`")
-BASE_PAGE = "Field reference/Base tables"
+BASE = "Base tables"
+APP_LANG = {"en": "eng", "es": "spa", "de": "deu", "fr": "fra", "it": "ita"}
+LANG_NAMES = {"en": "English", "es": "Español", "de": "Deutsch", "fr": "Français", "it": "Italiano"}
+NOTE_FK_RE = re.compile(r"FK\s*→\s*`([A-Za-z_]+)(?:\.[A-Za-z_]+)?`")
 
-
-def humanize(name):
-    name = re.sub(r"_text$", "", name)
-    name = re.sub(r"([a-z])([A-Z])", r"\1 \2", name).replace("_", " ").strip()
-    return name[:1].upper() + name[1:]
+# The texts of the pages themselves. {…} are filled in; [[…]] links are put into the page's language.
+UI = {
+    "ui.intro": "Every field of the [[{guide}]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.",
+    "ui.input": "'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.",
+    "ui.languages": "Other languages:",
+    "ui.field": "Field",
+    "ui.meaning": "Meaning",
+    "ui.kind": "Input",
+    "ui.values": "Values",
+    "ui.required": "required",
+    "ui.entries_see": "{n} entries, see {link}",
+    "ui.see_also": "See also",
+    "ui.see_guide": "[[{guide}]]: how these forms are used",
+    "ui.see_base": "[[Field reference/Base tables|Base tables]]: the shared lists behind the dropdowns",
+    "ui.see_reference": "[[Field reference]]",
+    "ui.see_structure": "[[How openCR is structured]]",
+    "ui.base_title": "Base tables",
+    "ui.base_intro": "Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages; this page shows the entries in English. Because a change affects every catalogue, new entries are best agreed with the platform administrator.",
+    "ui.base_intro2": "Each list below names the fields that use it. Some fields offer only part of a list; the field reference of the form shows exactly which entries.",
+    "ui.edit_heading": "Changing and deleting entries",
+    "ui.edit_1": "The lists are edited under ''Dashboard'' → '''Lookup tables''', by the platform administrator. Clicking an entry opens it with its fields and its translations.",
+    "ui.edit_2": "'''An entry that is still in use cannot be deleted.''' The button '''Delete record''' appears only when no record uses the entry any more. While it is in use, a yellow box at the bottom of the page names each kind of record and field that still uses the entry, with the number of rows and links to up to ten of these records.",
+    "ui.edit_3": "To delete the entry, change each of these records to another entry or clear the field, then reload the page. ''Delete record'' removes the entry together with all its translations, after two confirmations. When an entry is used by many records, it is usually better to keep it.",
+    "ui.overview": "Overview",
+    "ui.used_in": "Used in:",
+    "ui.entries": "{n} entries:",
+    "kind.text": "text",
+    "kind.long text": "long text",
+    "kind.number": "number",
+    "kind.date": "date",
+    "kind.month": "month (1 to 12)",
+    "kind.tick box": "tick box",
+    "kind.list": "list",
+    "kind.link": "link to {what}",
+}
 
 
 def base_of(table):
-    t = re.sub(r"_text$", "", table)
-    m = re.match(r"^v([A-Z]\w+?)Text$", t)
-    if m:
-        t = re.sub(r"(?<!^)([A-Z])", r"_\1", m.group(1)).lower()
-    return t
-
-
-# Section on changing and deleting entries, shown after the intro of the Base tables page.
-BASE_TABLES_EDITING = [
-    '',
-    '== Changing and deleting entries ==', "The lists are edited under ''Dashboard'' → '''Lookup tables'''. Who may change a list depends on the list; a list you may not change opens read-only. Clicking an entry opens it with its fields and its translations.", '', "'''An entry that is still in use cannot be deleted.''' The button '''Delete record''' appears only when no record uses the entry any more. While it is in use, the page has no delete button. Instead, a yellow box at the bottom of the page, below ''Save'' and ''Cancel'', says why: '''Cannot delete — ''name'' is in use:''', followed by one line for each kind of record and field that still uses the entry, with the number of rows in brackets.", "* Under each line, up to ten of these records are listed as links, then ''… and n more''. A link opens, in a new tab, the page where the value can be changed: the artwork in edit mode, the directory entry, the event, the publication, the source, another list, and so on.", "* Records you may not open are only counted (''… and n you may not open''). Some uses have no page of their own, such as account settings and upload defaults; they show only their number.", '', "To delete the entry, change each of these records to another entry or clear the field, then reload the page: once nothing uses the entry, ''Delete record'' appears. It removes the entry together with all its translations, after two confirmations. When an entry is used by many records, as a unit used by thousands of measurements, it is usually better to keep it.", '', "''Delete record'' is not shown on narrow screens such as phones and small tablets; use a wider window. '''Delete all translations''' removes only the translations and keeps the entry.",
-]
+    return re.sub(r"_text$", "", table)
 
 
 class Reference:
-    def __init__(self, data_dir, tooltips_dir):
-        self.data, tips_dir = Path(data_dir), Path(tooltips_dir)
+    def __init__(self, data_dir, tooltips_dir, lang="en"):
+        self.data, tips_dir, self.lang = Path(data_dir), Path(tooltips_dir), lang
+        self.app = APP_LANG[lang]
         self.config = json.load(open(tips_dir / "wiki-reference.json", encoding="utf-8"))
         self.automatic = {c.lower() for c in self.config["automatic_columns"]}
         self.entity = set(self.config["entity_tables"])
-        self.link_kinds = self.config["link_kinds"]
-        aliases = self.config.get("form_table_aliases", {})
-        self.cols = defaultdict(list)
+        self.cols = defaultdict(dict)
         for r in read_tsv(self.data / "columns.tsv"):
-            self.cols[r["TABLE_NAME"]].append(r)
-        self.fks = {(r["TABLE_NAME"], r["COLUMN_NAME"]): r["REFERENCED_TABLE_NAME"]
-                    for r in read_tsv(self.data / "fks.tsv")}
-        self.labels = {}
-        for r in read_tsv(self.data / "form_labels.tsv"):
-            self.labels[(aliases.get(r["table"], r["table"]), r["column"])] = \
-                [c for c in r["captions"].split(" | ") if c]
+            self.cols[r["TABLE_NAME"]][r["COLUMN_NAME"]] = r
+        self.fks = {(r["TABLE_NAME"], r["COLUMN_NAME"]): r["REFERENCED_TABLE_NAME"] for r in read_tsv(self.data / "fks.tsv")}
+        self.names = defaultdict(dict)
+        for r in read_tsv(self.data / "field_labels.tsv"):
+            self.names[r["table"]][r["column"]] = r
+        self.screen = {r["key"]: r for r in read_tsv(self.data / "interface_texts.tsv")}
         self.vocab = defaultdict(list)
-        vocab_ids = defaultdict(dict)
-        for r in read_tsv(self.data / "vocab.tsv"):
-            self.vocab[r["vocab"]].append(r["label"].strip())
-            vocab_ids[r["vocab"]][r["id"]] = r["label"].strip()
-        # Language lists in the forms offer only the system languages, except
-        # where the configuration says a field takes any language.
-        self.system_languages = []
-        langs = self.data / "system_languages.tsv"
-        lang_vocab = self.config.get("language_vocabulary")
-        if langs.exists() and lang_vocab:
-            self.system_languages = [vocab_ids[lang_vocab].get(r["id"], r["id"]) for r in read_tsv(langs)]
+        english = {(r["vocab"], r["id"]): r["label"].strip() for r in read_tsv(self.data / "vocab_eng.tsv")}
+        for r in read_tsv(self.data / f"vocab_{self.app}.tsv"):
+            self.vocab[r["vocab"]].append((r["id"], r["label"].strip() or english.get((r["vocab"], r["id"]), "")))
+        self.system = {r["id"] for r in read_tsv(self.data / "system_languages.tsv")}
+        self.qualifiers = read_tsv(self.data / "qualifier_flags.tsv")
         self.tips = parse_tooltips(tips_dir)
-        # Qualifier lists are filtered in the forms: date fields offer only the date
-        # qualifiers, number fields only the number qualifiers (flags in the vocabulary).
-        self.qualifier_sets = {}
-        flags = self.data / "qualifier_flags.tsv"
-        if flags.exists():
-            rows = read_tsv(flags)
-            self.qualifier_sets = {"date": [r["label"].strip() for r in rows if r["ForDates"] == "1"],
-                                   "number": [r["label"].strip() for r in rows if r["ForNumbers"] == "1"]}
+        self.translated, self.missing = {}, []
+        if lang != "en":
+            path = tips_dir / "translations" / f"{lang}.tsv"
+            self.translated = {r["key"]: (r["english"], r["text"]) for r in read_tsv(path)} if path.exists() else {}
+        self.titles = self.page_titles()
 
-    def title(self, vocab):
-        return self.config.get("vocab_titles", {}).get(vocab, humanize(vocab))
+    # ---- texts and names
+
+    def own(self, key, english):
+        """A text of the pages in the page's language; remembers the ones that are missing or whose English changed."""
+        if self.lang == "en" or not english:
+            return english
+        known, text = self.translated.get(key, ("", ""))
+        if not text or known != english:
+            self.missing.append(key)
+        return text or english
+
+    def ui(self, key, **values):
+        text = self.own(key, UI[key])
+        for k, v in values.items():
+            text = text.replace("{" + k + "}", str(v))
+        return self.localise(text)
+
+    def on_screen(self, key):
+        """A name on the screen: a text key, several joined, or plain text."""
+        if isinstance(key, list):
+            return ": ".join(self.on_screen(k) for k in key)
+        row = self.screen.get(key)
+        return (row[self.app] or row["eng"]).rstrip(": ") if row else key
+
+    def page_titles(self):
+        """English page title -> the translated one, from translations/LANG."""
+        if self.lang == "en":
+            return {}
+        found = {}
+        for path in (Path(__file__).resolve().parent.parent / "translations" / self.lang).glob("*.wiki"):
+            m = re.match(r"<!--T:Page display title-->\s*\n(.+)", path.read_text(encoding="utf-8"))
+            if m:
+                found[path.stem.replace("__", ":").replace("--", "/").replace("_", " ")] = m.group(1).strip()
+        return found
+
+    def localise(self, text):
+        """Links go to the page in the page's language."""
+        if self.lang == "en":
+            return text
+
+        def link(m):
+            target, shown = m.group(1), m.group(2)
+            page, _, anchor = target.partition("#")
+            if page.endswith("/" + self.lang):
+                return m.group(0)
+            generated = page.startswith("Field reference/")
+            if not page or (page not in self.titles and not generated):
+                return m.group(0)
+            if shown is None or shown == page:
+                shown = self.titles.get(page, shown or page)
+            # English headings stay valid as anchors on pages of the Translate extension
+            return f"[[{page}/{self.lang}{'#' + anchor if anchor else ''}|{shown}]]"
+
+        return re.sub(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", link, text)
+
+    def base_link(self, vocab, shown=None):
+        title = self.vocab_title(vocab)
+        suffix = "" if self.lang == "en" else "/" + self.lang
+        return f"[[Field reference/{BASE}{suffix}#{title}|{shown or title}]]"
+
+    def vocab_title(self, vocab):
+        key = "vocab." + vocab
+        english = self.config["texts"].get(key) or base_of(vocab).replace("_", " ").capitalize()
+        return self.own(key, english)
+
+    def section_title(self, section):
+        if "title_is" in section:
+            key = "title." + section["title_is"]
+            return self.own(key, self.config["texts"][key])
+        return self.on_screen(section["title"])
+
+    # ---- fields
 
     def fields(self, page):
-        """Yields (section, field) for every documented field of a page, in form order."""
+        """(section, field) for every field of a page that has a name on the screen, in the order of the form."""
         spec = self.config["pages"][page]
-        parent = spec.get("parent_key", "")
         for section in spec["sections"]:
-            table = section["table"]
+            table, own = section["table"], section.get("labels", {})
+            cols = self.cols.get(table, {})
+            lower = {c.lower(): c for c in cols}
+            names = {lower[c.lower()]: r[self.app] or r["eng"] for c, r in self.names.get(table, {}).items() if c.lower() in lower}
+            names.update({lower[c.lower()]: self.on_screen(k) for c, k in own.items() if c.lower() in lower})
+            listed = [lower[c.lower()] for c in self.names.get(table, {}) if c.lower() in lower]
+            first = [lower[c.lower()] for c in own if c.lower() in lower and lower[c.lower()] not in listed]
+            order = first + listed
+            if section.get("only"):
+                order = [lower[c.lower()] for c in section["only"]]
             skip = {x.lower() for x in section.get("skip", [])}
-            for c in self.cols.get(table, []):
-                name, ctype = c["COLUMN_NAME"], c["COLUMN_TYPE"]
-                if "auto_increment" in c["EXTRA"] or name.lower() in self.automatic or name.lower() in skip:
+            for name in order:
+                if name.lower() in self.automatic or name.lower() in skip:
                     continue
-                if parent and table != spec["sections"][0]["table"] and name.lower() == parent.lower():
-                    continue
-                yield section, self.field(section, table, c)
+                yield section, self.field(section, table, cols[name], names[name])
 
-    def field(self, section, table, c):
+    def field(self, section, table, c, label):
         name, ctype = c["COLUMN_NAME"], c["COLUMN_TYPE"]
-        fixed = section.get("labels", {}).get(name)
-        caps = [fixed] if fixed else self.labels.get((table, name), [])
-        label_tip, tooltip, notes = self.tips.get(table, {}).get(name, ("", "", ""))
+        _, tooltip, notes = self.tips.get(table, {}).get(name, ("", "", ""))
+        key = f"field.{table}.{name}"
+        if section.get("variant"):
+            alt = self.config["texts"].get(f"field.{section['variant']}.{name}")
+            if alt:
+                key, tooltip = f"field.{section['variant']}.{name}", alt
+        tooltip = tooltip.strip()
+        if not tooltip or "`" in tooltip:
+            self.missing.append(key + " (no description)")
+            tooltip = re.sub(r"`[^`]*`", "", tooltip)
         target = self.fks.get((table, name))
         if not target:
-            m = FK_NOTE_RE.search(notes)
+            m = NOTE_FK_RE.search(notes)
             target = m.group(1) if m else None
         target = base_of(target) if target else None
-        if caps:
-            label = caps[0]
-        elif "/" in label_tip and target in self.link_kinds:
-            # one documentation row for several scope columns: name each one
-            label = self.link_kinds[target].split(" ", 1)[1].capitalize()
-        else:
-            label = label_tip or humanize(name)
 
-        vocab, vals = None, []
-        if target and target in self.link_kinds:
-            kind = f"link to {self.link_kinds[target]}"
+        vocab, vals, links = None, [], self.config["link_kinds"]
+        if name.lower().endswith("month"):
+            kind = self.ui("kind.month")
+        elif name.lower().endswith("day"):
+            kind = self.ui("kind.number")
+        elif name.lower() == "public":
+            kind = self.ui("kind.tick box")
+        elif target in links:
+            kind = self.ui("kind.link", what=self.own("link." + target, links[target]))
         elif target and target not in self.entity and target in self.vocab:
-            kind, vocab = "list", target
-            vals = [v for v in self.vocab[target] if v]
+            kind, vocab = self.ui("kind.list"), target
+            entries = [(i, v) for i, v in self.vocab[target] if v]
             subset = self.config.get("value_subsets", {}).get(f"{table}.{name}")
-            if subset and (self.data / subset["file"]).exists():
-                vals = [r["label"].strip() for r in read_tsv(self.data / subset["file"]) if r[subset["flag"]] == "1"]
-            elif (target == self.config.get("language_vocabulary") and self.system_languages
-                  and f"{table}.{name}" not in self.config.get("all_languages_fields", [])):
-                vals = self.system_languages
-            elif target == self.config.get("qualifier_vocabulary") and self.qualifier_sets:
-                vals = self.qualifier_sets["date" if re.search(r"date|born|died", name, re.I) else "number"]
-            # where the form's code, not a flag in the data, limits the list
-            vals = section.get("values", {}).get(name, vals)
-        elif ctype.startswith("tinyint(1)") or (ctype.startswith("tinyint") and tooltip.lower().startswith("tick")):
-            kind = "tick box"
+            if subset:
+                ids = {r["id"] for r in read_tsv(self.data / subset["file"]) if r[subset["flag"]] == "1"}
+            elif target == self.config["language_vocabulary"] and f"{table}.{name}" not in self.config["all_languages_fields"]:
+                ids = self.system
+            elif target == self.config["qualifier_vocabulary"]:
+                flag = "ForDates" if re.search(r"date|born|died|year", name, re.I) else "ForNumbers"
+                ids = {r["qualifierID"] for r in self.qualifiers if r[flag] == "1"}
+            else:
+                ids = None
+            ids = section.get("value_ids", {}).get(name, ids)
+            vals = [v for i, v in entries if ids is None or i in ids]
+        elif ctype.startswith("tinyint(1)"):
+            kind = self.ui("kind.tick box")
         elif re.match(r"(tiny|small|medium|big)?int|decimal|float|double", ctype):
-            kind = "number"
+            kind = self.ui("kind.number")
         elif re.match(r"(long|medium)?text", ctype):
-            kind = "long text"
+            kind = self.ui("kind.long text")
         elif re.match(r"date|timestamp|datetime", ctype):
-            kind = "date"
+            kind = self.ui("kind.date")
         else:
-            kind = "text"
-        kind = section.get("kinds", {}).get(name, kind)
-        required = ((c["IS_NULLABLE"] == "NO" and c["COLUMN_DEFAULT"] in ("", "NULL")
-                     and kind != "tick box" and c["COLUMN_KEY"] != "PRI"
+            kind = self.ui("kind.text")
+        fixed = section.get("kinds", {}).get(name)
+        if fixed:
+            kind = self.ui("kind." + fixed) if "kind." + fixed in UI else self.own("kind." + fixed, fixed)
+            vocab, vals = (None, []) if fixed == "number" else (vocab, vals)
+        required = ((c["IS_NULLABLE"] == "NO" and c["COLUMN_DEFAULT"] in ("", "NULL") and not ctype.startswith("tinyint(1)")
+                     and c["COLUMN_KEY"] != "PRI" and name.lower() not in ("sortorder", "public")
                      and name not in section.get("optional", []))
                     or name in section.get("required", []))
-        return {"table": table, "name": name, "label": label, "caps": caps, "tooltip": tooltip.strip(),
-                "kind": kind, "required": required, "vocab": vocab, "values": vals}
+        return {"label": label, "meaning": self.localise(self.own(key, tooltip)), "kind": kind, "required": required,
+                "vocab": vocab, "values": vals, "key": key}
+
+    # ---- pages
+
+    def language_line(self, page):
+        links = []
+        for lang, name in LANG_NAMES.items():
+            if lang != self.lang:
+                links.append(f"[[Field reference/{page}{'' if lang == 'en' else '/' + lang}|{name}]]")
+        return f"<small>{self.ui('ui.languages')} {' · '.join(links)}</small>\n"
+
+    def guide_link(self, guide):
+        return guide if self.lang == "en" else self.titles.get(guide, guide)
 
     def entity_page(self, page):
-        out, review, count, current = [], [], 0, None
+        out, count, current = [], 0, None
         guide = self.config["pages"][page].get("guide", page)
-        out.append("{{Draft}}")
-        out.append(f"Every field of the [[{guide}]] forms, in the order of the form. Field names are given as they "
-                   "appear in the forms; where a field appears under another name in some forms, that name is given "
-                   "in brackets. Fields filled in automatically (who created or changed an entry, and when) are not listed.")
-        out.append("")
-        out.append("'''Input:''' ''text'', ''number'', ''tick box'', ''list'' (choose from a fixed list) or a link to "
-                   "another record. '''Required''' fields must be filled in before saving. Long lists are shown on "
-                   f"the [[{BASE_PAGE}|Base tables]] page.")
+        out += [self.language_line(page), self.ui("ui.intro", guide=guide), "", self.ui("ui.input")]
         for section, f in self.fields(page):
             if section is not current:
                 if current is not None:
                     out.append("|}")
                 current = section
-                out.append(f"\n== {section['title']} ==")
+                out.append(f"\n== {self.section_title(section)} ==")
                 if section.get("intro"):
-                    out.append(section["intro"])
+                    key = "intro." + section["intro"]
+                    out.append(self.localise(self.own(key, self.config["texts"][key])))
                 out.append('{| class="wikitable" style="width:100%"')
-                out.append('! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! '
-                           'style="width:28%" | Values')
-            shown = f"'''{f['label']}'''"
-            if len(f["caps"]) > 1:
-                shown += "<br /><small>(" + "; ".join(f["caps"][1:3]) + ")</small>"
-            if not f["caps"]:
-                shown += "<br /><small>(not in the forms)</small>"
-            kind = f["kind"] + ("<br />'''required'''" if f["required"] else "")
+                out.append(f'! style="width:18%" | {self.ui("ui.field")} !! {self.ui("ui.meaning")} !! style="width:14%" | '
+                           f'{self.ui("ui.kind")} !! style="width:28%" | {self.ui("ui.values")}')
+            kind = f["kind"] + (f"<br />'''{self.ui('ui.required')}'''" if f["required"] else "")
             values = ""
-            if f["vocab"]:
-                if len(f["values"]) <= INLINE_VALUES:
-                    values = ", ".join(f["values"])
-                else:
-                    t = self.title(f["vocab"])
-                    values = f"{len(f['values'])} entries, see [[{BASE_PAGE}#{t}|{t}]]"
-            meaning = f["tooltip"]
-            if not meaning or "`" in meaning or "FK" in meaning:
-                review.append([f["table"], f["name"], f["label"], meaning or "(missing)"])
-                meaning = re.sub(r"`[^`]*`", "", meaning).strip() if meaning else ""
-            out.append("|-")
-            out.append(f"| {shown} || {meaning} || {kind} || {values}")
+            if f["vocab"] and f["values"]:
+                values = (", ".join(f["values"]) if len(f["values"]) <= INLINE_VALUES
+                          else self.ui("ui.entries_see", n=len(f["values"]), link=self.base_link(f["vocab"])))
+            out += ["|-", f"| '''{f['label']}''' || {f['meaning']} || {kind} || {values}"]
             count += 1
-        if current is not None:
-            out.append("|}")
-        out.append("\n== See also ==")
-        out.append(f"* [[{guide}]]: how the {guide.lower()} forms are used")
-        out.append(f"* [[{BASE_PAGE}|Base tables]]: the shared lists behind the dropdowns")
-        out.append("* [[Field reference]]")
-        out.append("\n{{Editor guide}}")
+        out.append("|}")
+        out += [f"\n== {self.ui('ui.see_also')} ==", "* " + self.ui("ui.see_guide", guide=guide), "* " + self.ui("ui.see_base"),
+                "* " + self.ui("ui.see_reference"), "\n{{Editor guide}}"]
         self.write(page, out)
-        with open(self.data / f"review_{page}.tsv", "w", encoding="utf-8", newline="") as fh:
-            w = csv.writer(fh, delimiter="\t", lineterminator="\n")
-            w.writerow(["table", "column", "label", "current_tooltip"])
-            w.writerows(review)
-        print(f"pages/Field_reference--{page.replace(' ', '_')}.wiki: {count} fields; {len(review)} to review")
+        print(f"Field reference/{page} [{self.lang}]: {count} fields")
 
     def base_tables_page(self):
         usage = defaultdict(list)
         for page in self.config["pages"]:
             for section, f in self.fields(page):
                 if f["vocab"]:
-                    usage[f["vocab"]].append((page, section["title"], f["label"]))
-        out = ["{{Draft}}",
-               "Base tables are the shared lists behind the dropdowns of the forms: object types, materials, "
-               "qualifiers, countries, languages, types of relations and many more. They are shared by all "
-               "catalogues and translated into the interface languages; this page shows the English entries. "
-               "Because a change affects every catalogue, new entries are best agreed with the platform "
-               "administrator.",
-               "",
-               "Each list below names the fields that use it. Some fields offer only part of a list; "
-               "the field reference of the form shows exactly which entries."]
-        out.extend(BASE_TABLES_EDITING)
-        out.append("\n== Overview ==")
-        for vocab in sorted(usage, key=lambda v: self.title(v).lower()):
-            out.append(f"* [[#{self.title(vocab)}|{self.title(vocab)}]] ({len([v for v in self.vocab[vocab] if v])})")
-        for vocab in sorted(usage, key=lambda v: self.title(v).lower()):
-            t = self.title(vocab)
-            entries = [v for v in self.vocab[vocab] if v]
-            out.append(f"\n== {t} ==")
+                    usage[f["vocab"]].append((page, self.section_title(section), f["label"]))
+        order = sorted(usage, key=lambda v: self.vocab_title(v).lower())
+        out = [self.language_line(BASE), self.ui("ui.base_intro"), "", self.ui("ui.base_intro2"),
+               f"\n== {self.ui('ui.edit_heading')} ==", self.ui("ui.edit_1"), "", self.ui("ui.edit_2"), "", self.ui("ui.edit_3"),
+               f"\n== {self.ui('ui.overview')} =="]
+        for vocab in order:
+            title = self.vocab_title(vocab)
+            out.append(f"* [[#{title}|{title}]] ({len([1 for _, v in self.vocab[vocab] if v])})")
+        suffix = "" if self.lang == "en" else "/" + self.lang
+        for vocab in order:
+            entries = [v for _, v in self.vocab[vocab] if v]
+            out.append(f"\n== {self.vocab_title(vocab)} ==")
+            by_page = {}
+            for page, sec, _ in usage[vocab]:
+                if sec not in by_page.setdefault(page, []):
+                    by_page[page].append(sec)
             uses = []
-            if len(usage[vocab]) <= 6:  # few uses: name each field
-                for page, sec, label in usage[vocab]:
-                    link = f"[[Field reference/{page}#{sec}|{page} → {sec}]]: ''{label}''"
-                    if link not in uses:
-                        uses.append(link)
-            else:  # many uses: name the sections, grouped by page
-                by_page = {}
-                for page, sec, _label in usage[vocab]:
-                    by_page.setdefault(page, [])
-                    if sec not in by_page[page]:
-                        by_page[page].append(sec)
-                for page, secs in by_page.items():
-                    links = ", ".join(f"[[Field reference/{page}#{sec}|{sec}]]" for sec in secs)
-                    uses.append(f"'''{page}''' ({links})")
-            out.append("'''Used in:''' " + "; ".join(uses) + ".")
-            note = self.config.get("vocab_notes", {}).get(vocab)
+            for page, secs in by_page.items():
+                links = ", ".join(f"[[Field reference/{page}{suffix}#{sec}|{sec}]]" for sec in secs)
+                uses.append(f"{self.guide_link(page)} ({links})")
+            out.append(f"'''{self.ui('ui.used_in')}''' " + "; ".join(uses) + ".")
+            note = self.config["texts"].get("note." + vocab)
             if note:
-                out.append("")
-                out.append(note)
-            out.append("")
-            out.append(f"{len(entries)} entries:")
-            out.append('<div style="column-width:15em; column-gap:2em;">')
-            out.extend(f"* {v}" for v in entries)
+                out += ["", self.localise(self.own("note." + vocab, note))]
+            out += ["", self.ui("ui.entries", n=len(entries)), '<div style="column-width:15em; column-gap:2em;">']
+            out += [f"* {v}" for v in entries]
             out.append("</div>")
-        out.append("\n== See also ==")
-        out.append("* [[Field reference]]")
-        out.append("* [[How openCR is structured]]")
-        out.append("\n{{Editor guide}}")
-        self.write("Base tables", out)
-        print(f"pages/Field_reference--Base_tables.wiki: {len(usage)} vocabularies")
+        out += [f"\n== {self.ui('ui.see_also')} ==", "* " + self.ui("ui.see_reference"), "* " + self.ui("ui.see_structure"),
+                "\n{{Editor guide}}"]
+        self.write(BASE, out)
+        print(f"Field reference/{BASE} [{self.lang}]: {len(usage)} lists")
 
-    @staticmethod
-    def write(page, out):
-        name = "Field_reference--" + page.replace(" ", "_") + ".wiki"
-        Path("pages", name).write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+    def write(self, page, out):
+        draft = "{{Draft}}" if self.lang == "en" else "{{Draft/" + self.lang + "}}"
+        guide = "{{Editor guide}}" if self.lang == "en" else "{{Editor guide/" + self.lang + "}}"
+        text = draft + "\n" + "\n".join(out).replace("{{Editor guide}}", guide) + "\n"
+        name = "Field_reference--" + page.replace(" ", "_") + ("" if self.lang == "en" else "--" + self.lang) + ".wiki"
+        Path("pages", name).write_text(text, encoding="utf-8", newline="\n")
+
+    def all_texts(self):
+        """Every English text that needs a translation: key -> text."""
+        found = dict(UI)
+        for page in self.config["pages"]:
+            for section, f in self.fields(page):
+                if f["meaning"]:
+                    found[f["key"]] = f["meaning"]
+                for kind in section.get("kinds", {}).values():
+                    if "kind." + kind not in UI:
+                        found["kind." + kind] = kind
+                if section.get("intro"):
+                    found["intro." + section["intro"]] = self.config["texts"]["intro." + section["intro"]]
+                if "title_is" in section:
+                    found["title." + section["title_is"]] = self.config["texts"]["title." + section["title_is"]]
+                if f["vocab"]:
+                    found["vocab." + f["vocab"]] = self.vocab_title(f["vocab"])
+                    note = self.config["texts"].get("note." + f["vocab"])
+                    if note:
+                        found["note." + f["vocab"]] = note
+        for k, v in self.config["link_kinds"].items():
+            found["link." + k] = v
+        return found
 
 
-def main(data_dir, tooltips_dir, page):
-    ref = Reference(data_dir, tooltips_dir)
-    if page == "Base tables":
-        ref.base_tables_page()
-    else:
-        ref.entity_page(page)
+def main(data_dir, tooltips_dir, page, lang="en"):
+    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+    ref = Reference(data_dir, tooltips_dir, lang)
+    if page == "texts":
+        w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
+        w.writerow(["key", "english"])
+        w.writerows(ref.all_texts().items())
+        return
+    for p in (list(ref.config["pages"]) + [BASE] if page == "all" else [page]):
+        ref.base_tables_page() if p == BASE else ref.entity_page(p)
+    if ref.missing:
+        print(f"{len(set(ref.missing))} texts missing or outdated: " + ", ".join(sorted(set(ref.missing))[:60]))
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
