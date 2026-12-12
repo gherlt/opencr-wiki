@@ -164,7 +164,7 @@ Cada botón abre la '''ventana emergente de citas'''. ''Guardar'' almacena la ci
 <!--T:21-->
 En la ventana:
 * '''Campo''' solo aparece cuando el botón representa varios campos, como la fecha, el lugar y el país de creación: elija aquel que respalda la fuente.
-* '''Fuente''': bajo la lista de tipos, el cuadro de búsqueda y ''Nueva fuente'', la ventana ofrece tres de las fuentes ya citadas en el catálogo del artista (para un registro sin artista, citadas en cualquier lugar), como ''Usadas recientemente'', ''Más usadas'' o ''Creadas recientemente''; ''Creadas recientemente'' toma las fuentes más recientes de todas. Elegir un tipo en lugar de ''Todos los tipos'' limita la oferta a ese tipo; al escribir se buscan todas las fuentes por su etiqueta en listas. Haga clic en una fuente para elegirla; ''Cambiar'' vuelve a la lista.
+* '''Fuente''': bajo la lista de tipos, el cuadro de búsqueda y ''Nueva fuente'', la ventana ofrece tres de las fuentes ya citadas en el catálogo del artista (para un registro sin artista, citadas en cualquier lugar), como ''Usadas recientemente'', ''Más usadas'' o ''Creadas recientemente''; ''Creadas recientemente'' toma las fuentes más recientes de todas. Elegir un tipo en lugar de ''Todos los tipos'' limita la oferta a ese tipo; al escribir se buscan todas las fuentes por su etiqueta en listas. Haga clic en una fuente para elegirla; ''Cambiar fuente'' vuelve a la lista.
 * '''Nueva fuente''' convierte la ventana en el formulario de la fuente. ''Guardar fuente y usarla'' guarda la fuente y vuelve a la cita con la fuente elegida; ''Volver'' regresa sin ella. Una fuente elegida que usted puede modificar tiene ''Editar fuente''.
 * Los demás campos, de ''Lugar en la fuente'' a ''Público'', se describen en [[#Citas|Citas]].
 

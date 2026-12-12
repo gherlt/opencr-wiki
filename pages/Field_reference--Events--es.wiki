@@ -1,0 +1,101 @@
+{{Draft/es}}
+<small>Otros idiomas: [[Field reference/Events|English]] · [[Field reference/Events/de|Deutsch]] · [[Field reference/Events/fr|Français]] · [[Field reference/Events/it|Italiano]]</small>
+
+Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
+
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+== Datos principales ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo de evento''' || La clase de evento: exposición individual o colectiva, feria, premio, ponencia, nacimiento, mudanza, etc. Decide qué secciones tienen sentido. || lista<br />'''obligatorio''' || 63 entradas, véase [[Field reference/Base tables/es#Tipos de evento|Tipos de evento]]
+|-
+| '''Nombre del evento''' || Nombre del evento, que se muestra en todos los idiomas. || texto || 
+|-
+| '''Alias''' || Nombre corto que se muestra en todas las listas en las que puede elegirse el evento. Use un patrón coherente, como lugar y año. || texto<br />'''obligatorio''' || 
+|-
+| '''Referencia''' || Una clave de cita o un código de referencia. || texto || 
+|-
+| '''Público (se muestra en open.cr)''' || Marque para publicar el evento. || casilla || 
+|}
+
+== Descripción ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Idioma''' || El idioma de este texto. Cada idioma una sola vez. || un texto por idioma<br />'''obligatorio''' || Alemán, Inglés, Español, Francés, Italiano
+|-
+| '''Descripción''' || Una descripción del registro en este idioma. Siempre es pública: se muestra allí donde se muestra el registro. || texto largo<br />'''obligatorio''' || 
+|}
+
+== Lugares y fechas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Sede''' || La sede, por ejemplo un museo o una galería. || texto || 
+|-
+| '''Ciudad''' || Ciudad de la sede. || texto || 
+|-
+| '''País''' || País de la sede. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
+|-
+| '''Desde: Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Desde: Día''' || Día en que empezó el evento en esta sede, si se conoce. || número || 
+|-
+| '''Desde: Mes''' || Mes en que empezó el evento en esta sede, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Desde: Año''' || Año en que empezó el evento en esta sede. || número || 
+|-
+| '''Hasta: Calificador''' || Grado de certeza de la fecha final, por ejemplo aproximado, antes de o como muy tarde. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Hasta: Día''' || Día en que terminó el evento en esta sede, si se conoce. || número || 
+|-
+| '''Hasta: Mes''' || Mes en que terminó el evento en esta sede, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Hasta: Año''' || Año en que terminó el evento en esta sede. || número || 
+|-
+| '''Duración''' || Para eventos que se miden en tiempo y no en fechas: cuánto duró el evento. || número || 
+|-
+| '''Unidad''' || Unidad de la duración, como min. o h. || lista || unidad, kg, g, cm, pulgadas, m, pies, cm², m², pulgadas cuadradas, pies cuadrados, seg., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
+|}
+
+== Artistas relacionados ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Artista''' || Un artista que participó. || enlace a un artista<br />'''obligatorio''' || 
+|-
+| '''Relación''' || La función del artista, por ejemplo artista que expone, artista invitado, autor o receptor de un premio. || lista || Relación, Artista que expone, Inspirado, Invitado, Organizador, Patrocinador, Promotor, Hacedor, Autor, Coautor, Ayudante, Recibe premio, Partícipe, Artista invitado, Comisario, Moderador, Recibe homenaje, Prestador
+|}
+
+== Partícipes relacionados ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Persona o institución (directorio)''' || Una persona o institución que participa, como entrada del directorio. || enlace a una entrada del directorio<br />'''obligatorio''' || 
+|-
+| '''Rol''' || Su función, por ejemplo organizador, comisario, galería que expone, patrocinador o prestador. || lista<br />'''obligatorio''' || Relación, Inspirado, Invitado, Organizador, Patrocinador, Promotor, Hacedor, Partícipe, Comisario, Moderador, Galería que expone, Prestador
+|-
+| '''Lugar''' || En una exposición itinerante: el único lugar al que se aplica la función. Déjelo vacío para todo el evento. || enlace a un lugar del evento || 
+|}
+
+== Obras relacionadas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Obra''' || La obra mostrada. || enlace a una obra<br />'''obligatorio''' || 
+|-
+| '''Referencia''' || Número de catálogo o de lote, o la etiqueta usada en la exposición. || texto || 
+|-
+| '''Título usado en la exposición''' || Título con el que se mostró la obra, si es distinto de su título principal. || texto || 
+|-
+| '''Prestador''' || Quién prestó la obra. || enlace a una entrada del directorio || 
+|}
+
+== Véase también ==
+* [[Events/es|Eventos]]: cómo se usan estos formularios
+* [[Field reference/Base tables/es|Tablas base]]: las listas compartidas que hay detrás de los desplegables
+* [[Field reference/es|Referencia de campos]]
+
+{{Editor guide/es}}

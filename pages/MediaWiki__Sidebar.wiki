@@ -1,27 +1,27 @@
-
 * navigation
-** mainpage|mainpage-description
-** Features|Features
+** Special:MyLanguage/Main Page|mainpage-description
+** Special:MyLanguage/Features|Features
 ** recentchanges-url|recentchanges
 * Visitor guide
-** Visiting openCR|Visiting openCR
-** Browsing a catalogue|Browsing a catalogue
-** Reading an artwork page|Reading an artwork page
-** Search by photo|Search by photo
-** Glossary|Glossary
-** FAQ|FAQ
+** Special:MyLanguage/Visiting openCR|Visiting openCR
+** Special:MyLanguage/Browsing a catalogue|Browsing a catalogue
+** Special:MyLanguage/Reading an artwork page|Reading an artwork page
+** Special:MyLanguage/Search by photo|Search by photo
+** Special:MyLanguage/Glossary|Glossary
+** Special:MyLanguage/FAQ|FAQ
 * Editor guide
-** How openCR is structured|Structure of openCR
-** Building a catalogue raisonné|Building a catalogue
-** Relations|Relations
-** Field reference|Field reference
+** Special:MyLanguage/How openCR is structured|Structure of openCR
+** Special:MyLanguage/Building a catalogue raisonné|Building a catalogue
+** Special:MyLanguage/Relations|Relations
+** Special:MyLanguage/Sources and citations|Sources and citations
+** Special:MyLanguage/Field reference|Field reference
 * Entities
-** Artists|Artists
-** Objects|Objects (artworks)
-** Publications|Publications
-** Events|Events
-** Directory|Directory
-** Dealers and offers|Dealers and offers
+** Special:MyLanguage/Artists|Artists
+** Special:MyLanguage/Objects|Objects (artworks)
+** Special:MyLanguage/Publications|Publications
+** Special:MyLanguage/Events|Events
+** Special:MyLanguage/Directory|Directory
+** Special:MyLanguage/Dealers and offers|Dealers and offers
 * SEARCH
 * TOOLBOX
 * LANGUAGES

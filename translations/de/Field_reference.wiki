@@ -23,7 +23,7 @@ Die Feldreferenz erklärt jedes Feld jedes Formulars in openCR: was es bedeutet,
 |-
 | '''[[Field reference/Sources/de|Quellen]]''' || Das Formular der Quellen und die Quellenangaben: Art, Personen, Datum, Ort, Sprache, Referenznummer, Webadresse und Beschreibung einer Quelle; das belegte Feld, die Fundstelle, das Zitat und der Kommentar einer Quellenangabe
 |-
-| '''[[Field reference/Base tables/de|Basistabellen]]''' || Die gemeinsamen Listen hinter den Auswahlfeldern, etwa Objekttypen, Materialien, Klassifikationen und Länder, mit allen Einträgen
+| '''[[Field reference/Base tables/de|Basis-Tabellen]]''' || Die gemeinsamen Listen hinter den Auswahlfeldern, etwa Objekttypen, Materialien, Zusätze und Länder, mit allen Einträgen
 |}
 
 <!--T:3-->
@@ -32,7 +32,7 @@ Jeder Abschnitt einer Seite hat eine Tabelle mit vier Spalten:
 * '''Feld''': der Name, wie er im Formular steht. Hat ein Datum oder eine Adresse mehrere Felder, steht der Name der Gruppe voran, zum Beispiel ''Geburt: Jahr''.
 * '''Bedeutung''': wozu das Feld dient und was einzutragen ist.
 * '''Eingabe''': ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Kontrollkästchen'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz, etwa einem Werk oder einem Adressbucheintrag. '''Pflichtfelder''' müssen vor dem Speichern ausgefüllt sein.
-* '''Werte''': bei Listen die möglichen Werte. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basistabellen]].
+* '''Werte''': bei Listen die möglichen Werte. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
 
 <!--T:4-->
 Felder, die openCR selbst ausfüllt (wer einen Eintrag wann angelegt oder geändert hat), sind nicht aufgeführt.

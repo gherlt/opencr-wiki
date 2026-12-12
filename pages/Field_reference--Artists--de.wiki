@@ -1,0 +1,226 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Artists|English]] · [[Field reference/Artists/es|Español]] · [[Field reference/Artists/fr|Français]] · [[Field reference/Artists/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Artists/de|Künstler]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Hauptdaten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Nachname''' || Der Nachname des Künstlers, wie er im Werkverzeichnis verwendet wird. || Text || 
+|-
+| '''Vorname''' || Der Vorname oder die Vornamen des Künstlers, wie sie im Werkverzeichnis verwendet werden. || Text || 
+|-
+| '''Alias''' || Kurzname des Künstlers in Listen und Auswahlfeldern. Andere Namen des Künstlers gehören zu den alternativen Namen. || Text<br />'''Pflicht''' || 
+|-
+| '''Geschlecht''' || Das Geschlecht des Künstlers. || Liste<br />'''Pflicht''' || weiblich, männlich, divers, trans Frau, trans Mann, intergeschlechtlich, nichtbinär, unbekannt, nicht zutreffend
+|-
+| '''Staatsangehörigkeit''' || Die Staatsangehörigkeit des Künstlers. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Geburt: Zusatz''' || Wie sicher das Geburtsdatum ist, zum Beispiel „ungefähr“ oder „vor“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Geburt: Tag''' || Tag der Geburt, falls bekannt. || Zahl || 
+|-
+| '''Geburt: Monat''' || Monat der Geburt, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Geburt: Jahr''' || Geburtsjahr. || Zahl || 
+|-
+| '''Geburt: Stadt''' || Geburtsort. || Text || 
+|-
+| '''Geburt: Land''' || Geburtsland. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Tod: Zusatz''' || Wie sicher das Sterbedatum ist, zum Beispiel „ungefähr“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Tod: Tag''' || Tag des Todes, falls bekannt. || Zahl || 
+|-
+| '''Tod: Monat''' || Monat des Todes, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Tod: Jahr''' || Sterbejahr. || Zahl || 
+|-
+| '''Tod: Stadt''' || Sterbeort. Bei einem lebenden Künstler leer lassen. || Text || 
+|-
+| '''Tod: Land''' || Land, in dem der Künstler gestorben ist. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Adresszeile 1''' || Erste Zeile der Postadresse des Künstlers. Wird nur veröffentlicht, wenn „Adresse öffentlich“ angehakt ist. || Text || 
+|-
+| '''Adresszeile 2''' || Zweite Zeile der Postadresse. || Text || 
+|-
+| '''Adresse: Straße''' || Straße und Hausnummer. || Text || 
+|-
+| '''Adresse: PLZ''' || Postleitzahl. || Text || 
+|-
+| '''Adresse: Stadt''' || Stadt der Postadresse. || Text || 
+|-
+| '''Adresse: Bundesland / Provinz''' || Bundesland, Provinz oder Region. || Text || 
+|-
+| '''Adresse: Land''' || Land der Postadresse. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Adresse öffentlich''' || Anhaken, um die Postadresse zu veröffentlichen. Unabhängig von „Öffentlich“, sodass die Adresse eines veröffentlichten Künstlers privat bleiben kann. || Ankreuzfeld || 
+|-
+| '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um den Künstler zu veröffentlichen. Solange der Haken fehlt, zeigt open.cr weder die Seiten des Künstlers noch die Werke. Nur der Plattform-Administrator kann das ändern. || Ankreuzfeld || 
+|-
+| '''Werkverzeichnis im Web''' || Redaktionelle Notiz zum Stand des Werkverzeichnisses für das Web. Sie verbirgt nichts und löst nichts aus. Lassen Sie den Standardwert stehen, es sei denn, Ihr Team verfolgt den Stand. || Liste || Nicht bereit zur Veröffentlichung, Bereit zur Veröffentlichung, Veröffentlichung genehmigt, NICHT zur Veröffentlichung genehmigt, Erfordert Überprüfung
+|-
+| '''Gedrucktes Werkverzeichnis''' || Redaktionelle Notiz zum Stand des gedruckten Werkverzeichnisses. Sie verbirgt nichts und löst nichts aus. Lassen Sie den Standardwert stehen, es sei denn, Ihr Team verfolgt den Stand. || Liste || Nicht bereit zur Veröffentlichung, Bereit zur Veröffentlichung, Veröffentlichung genehmigt, NICHT zur Veröffentlichung genehmigt, Erfordert Überprüfung
+|-
+| '''Katalogisierer''' || Die Personen, die das Werkverzeichnis erarbeiten, auch frühere, durch Kommas getrennt. Besucher sehen sie auf der Seite jedes Werks hinter dem Copyright. || Text || 
+|-
+| '''Standardsprache''' || Die Hauptsprache des Werkverzeichnisses des Künstlers. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Duplikatprüfung der Bilder''' || Wie genau eine neue Abbildung in der Dublettenprüfung mit den Abbildungen dieses Künstlers verglichen wird: „Standard“ oder, bei abstrakten Werken, die sich nur in feinen Einzelheiten unterscheiden, „Fein“. Nur der Plattform-Administrator kann das ändern. || Liste || Standard, Fein
+|-
+| '''Mitglied einer Verwertungsgesellschaft''' || Anhaken, wenn eine Verwertungsgesellschaft wie VG Bild-Kunst oder SIAE die Rechte des Künstlers wahrnimmt. Abbildungen der Werke des Künstlers werden dann auf open.cr nicht gezeigt. || Ankreuzfeld || 
+|-
+| '''Verwertungsgesellschaft''' || Die Verwertungsgesellschaft, als Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Eigener Adressbuch-Eintrag''' || Der Adressbucheintrag, der dieser Künstler ist, damit der Künstler wie jede andere Person als Beteiligter genannt werden kann. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Bildordner''' || Der Ordner für die Bilddateien des Künstlers. Wird nie umbenannt. || Text<br />'''Pflicht''' || 
+|}
+
+== Über den Künstler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art des Textes''' || „Leben“ für den Lebenslauf (Vita), „Kunst“ für die kunsthistorische Biographie. || Liste<br />'''Pflicht''' || Leben, Kunst
+|-
+| '''Sprache''' || Sprache der Biographie; ein Eintrag je Sprache und Art. || ein Text je Sprache<br />'''Pflicht''' || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Text''' || Reiner Text; die Zeilenumbrüche bleiben erhalten. Die Hauptseite des Künstlers zeigt seinen Anfang. || langer Text || 
+|}
+
+== Alias des Künstlers ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Alias''' || Der alternative Name. || Text<br />'''Pflicht''' || 
+|-
+| '''Art des Namens''' || Die Art des Namens: übersetzt, Pseudonym, eine Schreibweise, die der Künstler verwendet hat, oder eine, die andere verwendet haben. || Liste<br />'''Pflicht''' || Übersetzt, Pseudonym, Alternative (vom Künstler), Alternative (von Dritten)
+|-
+| '''Öffentlich''' || Anhaken, um diesen Namen zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Kontaktinformation ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art''' || Die Art des Kontakts: Telefon, E-Mail, Website, soziale Medien usw. || Liste<br />'''Pflicht''' || Telefon, Fax, E-Mail, Webseite, Handy, Skype, IM, Twitter, Andere, Facebook
+|-
+| '''Wert''' || Die Telefonnummer, die E-Mail-Adresse, die Webadresse oder der Kontoname. || Text<br />'''Pflicht''' || 
+|-
+| '''Öffentlich''' || Anhaken, um diesen Kontakt zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Künstler - Beziehungen Adressbuch ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Adressbucheintrag''' || Die Person oder Institution. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
+|-
+| '''Beziehung''' || In welcher Beziehung die Person oder Institution zum Künstler steht: Galerist, Verleger, Sammler, Freund, Mentor, Familie, Erbe und andere. || Liste<br />'''Pflicht''' || Verleger, Galerist, Familie, Nachkomme, Sammler, Freund, Mentor, Schüler, Eigentümer, Mitarbeiter, Elternteil, Familie (eng), Liebhaber, Kunde, Auftraggeber, Ehepartner/Lebensgefährte, Repräsentant, Mäzen/Förderer, Galerist (koop.), Erbe, hat eine öffentliche Sammlung, Katalogisierer
+|-
+| '''Ereignis''' || Ein Ereignis, das mit der Beziehung zusammenhängt, falls es eines gibt. || Verknüpfung mit einem Ereignis || 
+|-
+| '''Öffentlich''' || Anhaken, um diese Beziehung zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Als Referenz benutzte Publikationen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Publikation''' || Die Publikation, die zitiert wird. || Verknüpfung mit einer Publikation<br />'''Pflicht''' || 
+|-
+| '''Seite''' || Seite oder Seiten, auf denen der Künstler besprochen wird. || Text || 
+|-
+| '''Abbildung''' || Nummer der Abbildung oder Tafel, falls es sich um eine Abbildung handelt. || Text || 
+|-
+| '''Referenz''' || Ein Zitierschlüssel für diese Stelle. || Text || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || Text || 
+|}
+
+== Künstler - ausgewählte Sprachen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Eine Sprache, in der das Werkverzeichnis des Künstlers veröffentlicht werden soll. Hält den Plan fest; die Texte in jeder Sprache müssen noch geschrieben werden. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|}
+
+== Kategoriendefinition ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Objekttyp''' || Ein Objekttyp, den der Künstler verwendet. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+|-
+| '''Kategorie''' || Eine Kategorie, nach der sich die Werke des Künstlers mit diesem Objekttyp filtern lassen. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Grafik (Lithographie), Grafik (Radierung), Grafik (Serigraphie), Grafik (Linolschnitt), Grafik (Holzschnitt), Multiple
+|}
+
+== Künstlerspezifische Tags/Inhaltsmarkierungen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Tag''' || Interner Name des Tags, für die Bearbeiter. Die Bezeichnung, die Besucher sehen, wird je Sprache unter „Übersetzungen“ eingegeben. || Text || 
+|-
+| '''Tag-Typ''' || Die Art des Tags: Kunstepoche, Stil, Periode, Thema oder Ort. || Liste<br />'''Pflicht''' || Kunstepoche, Stil, Periode, Thema, Ort
+|-
+| '''Jahr von: Zusatz''' || Wie sicher das erste Jahr ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. Der Zusatz kann ohne Jahr stehen: „unbekannt“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Jahr von''' || Erstes Jahr, für das der Tag gilt, bei Perioden und Epochen. Sonst leer lassen. || Zahl || 
+|-
+| '''Jahr bis: Zusatz''' || Wie sicher das letzte Jahr ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. Der Zusatz kann ohne Jahr stehen: „unbekannt“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Jahr bis''' || Letztes Jahr, für das der Tag gilt. || Zahl || 
+|}
+
+== Übersetzungen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Sprache der Bezeichnung. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Tag''' || Die Bezeichnung des Tags, wie Besucher sie in dieser Sprache sehen. || Text || 
+|}
+
+== Vorlagenverwaltung ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Vorlagenname''' || Name der Vorlage, zum Beispiel „Radierung auf Arches 300 g“. || Text<br />'''Pflicht''' || 
+|-
+| '''Objekttypen''' || Der Objekttyp, für den die Vorlage bestimmt ist. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+|}
+
+== Zeilen einer Vorlage ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Komponente''' || Ein Material, ein Bildträger oder eine Technik, die die Vorlage neuen Werken hinzufügt. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
+|-
+| '''Reihenfolge''' || Reihenfolge der Komponenten. || Zahl || 
+|-
+| '''Menge''' || Wie viele. || Zahl || 
+|-
+| '''Einheit''' || Einheit der Menge. || Liste || Einheit, kg, g, cm, Zoll, m, Fuß, cm², m², Quadratzoll, Quadratfuß, Sek., min., h., m:s, h:m:s, Liter, cm³, mm³, m³, mm
+|-
+| '''Marke''' || Hersteller oder Marke. || Text || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || Text || 
+|}
+
+== Werke in Sammlungen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sammlung (Adressbucheintrag)''' || Das Museum, die Institution oder der Sammler mit Werken des Künstlers: jeder öffentliche Adressbucheintrag und die eigenen nicht öffentlichen Einträge des Künstlers. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
+|-
+| '''Öffentlich''' || Anhaken, um diesen Eintrag zu veröffentlichen. Besucher sehen ihn nur, wenn auch der Adressbucheintrag öffentlich ist und seine Sammlung nicht privat hält. || Ankreuzfeld || 
+|}
+
+== Siehe auch ==
+* [[Artists/de|Künstler]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

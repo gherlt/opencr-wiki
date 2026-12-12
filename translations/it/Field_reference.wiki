@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Guida ai campi
+
+<!--T:1-->
+La guida ai campi spiega ogni campo di ogni modulo di openCR: che cosa significa, che cosa va inserito e quali valori sono ammessi. Completa le pagine della guida, che spiegano come si usano i moduli.
+
+<!--T:2-->
+== Parti della guida ai campi ==
+{| class="wikitable"
+! Pagina !! Contenuto
+|-
+| '''[[Field reference/Objects/it|Opere]]''' || I moduli di un’opera, dai dati principali, titoli e materiali fino ad attribuzione, provenienza, mostre, immagini e note
+|-
+| '''[[Field reference/Artists/it|Artisti]]''' || I moduli di un artista: nomi, date di nascita e di morte, indirizzo, impostazioni del catalogo, biografie, nomi alternativi, recapiti, relazioni, tag, lingue, categorie, modelli e collezioni
+|-
+| '''[[Field reference/Publications/it|Pubblicazioni]]''' || I moduli di una pubblicazione: dati bibliografici, persone ed enti, artisti correlati, riferimenti ad artisti, eventi correlati, lingue e pubblicazioni correlate
+|-
+| '''[[Field reference/Events/it|Eventi]]''' || I moduli di un evento: dati principali, descrizioni, luoghi e date, artisti e voci della rubrica partecipanti, opere esposte
+|-
+| '''[[Field reference/Directory/it|Rubrica]]''' || I moduli di una voce della rubrica: nomi, impostazioni di privacy, attività, indirizzi, recapiti e relazioni
+|-
+| '''[[Field reference/Dealers and offers/it|Mercanti d’arte e offerte]]''' || I moduli per mercanti d’arte e offerte: account, artisti autorizzati, offerte, prezzi e testi
+|-
+| '''[[Field reference/Sources/it|Fonti]]''' || Il modulo delle fonti e le citazioni: tipo, persone, data, luogo, lingua, numero di riferimento, indirizzo web e descrizione di una fonte; il campo citato, il punto della fonte, la citazione testuale e il commento di una citazione
+|-
+| '''[[Field reference/Base tables/it|Tabelle di base]]''' || Gli elenchi comuni dei menu a discesa, come tipi di opera, materiali, precisazioni e paesi, con tutte le loro voci
+|}
+
+<!--T:3-->
+== Come si legge ==
+Ogni sezione di una pagina ha una tabella con quattro colonne:
+* '''Campo''': il nome così come appare nel modulo. Quando una data o un indirizzo ha più campi, viene prima il nome del gruppo, per esempio ''Nascita: Anno''.
+* '''Significato''': a che cosa serve il campo e che cosa va inserito.
+* '''Inserimento''': ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda, per esempio un’opera o una voce della rubrica. I campi '''obbligatori''' vanno compilati prima di salvare.
+* '''Valori''': per gli elenchi, i valori possibili. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+<!--T:4-->
+I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.

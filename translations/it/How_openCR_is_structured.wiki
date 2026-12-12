@@ -1,0 +1,95 @@
+<!--T:Page display title-->
+Com’è strutturato openCR
+
+<!--T:1-->
+openCR non conserva un catalogo ragionato come un unico lungo documento. Lo conserva come un insieme di '''schede''' collegate tra loro: una scheda per ogni opera, per ogni pubblicazione, per ogni mostra, per ogni persona o istituzione e così via. Le schede rimandano l’una all’altra, e il catalogo pubblicato si compone a partire da esse.
+
+<!--T:2-->
+Questa pagina spiega quali tipi di schede esistono, che cosa contiene ciascuno e come si collegano. Saperlo rende più rapido il lavoro quotidiano: ogni dato si inserisce una sola volta, al posto giusto, e vi si rimanda da ogni altra parte.
+
+<!--T:3-->
+== Una piattaforma, molti cataloghi ==
+openCR ospita i cataloghi di più artisti, uno accanto all’altro. Alcune informazioni appartengono al catalogo di un solo artista; altre sono comuni, così da esistere una volta sola:
+
+<!--T:4-->
+* '''Appartengono a un solo artista:''' le opere, i tag dell’artista e le impostazioni del suo catalogo.
+* '''Sono comuni:''' le persone e le istituzioni, le pubblicazioni e i vocabolari alla base degli elenchi a discesa. Un museo che possiede opere di tre artisti è una voce della rubrica, non tre. Un libro su più artisti è una sola pubblicazione, collegata a ciascuno di loro.
+
+<!--T:5-->
+Le schede comuni sono un punto di forza, ma richiedono attenzione: la modifica di una scheda comune compare in tutti i cataloghi che la usano.
+
+<!--T:6-->
+== Gli elementi di base ==
+openCR chiama '''entità''' i tipi principali di schede. Ciascuna ha il proprio modulo e la propria pagina in questa guida.
+
+<!--T:7-->
+{| class="wikitable"
+! Entità !! Che cosa registra !! Ambito
+|-
+| '''[[Artists/it|Artisti]]''' || L’artista di cui si catalogano le opere: nomi, date di nascita e di morte, biografie, recapiti e impostazioni del catalogo. || Il punto di partenza di ogni catalogo
+|-
+| '''[[Objects/it|Opere]]''' || Le opere d’arte: titolo, tipo, date, materiali, misure, iscrizioni, immagini, edizioni, storia della proprietà, mostre e bibliografia. Nei moduli si chiamano ''Opere''. || Il catalogo di un solo artista
+|-
+| '''[[Publications/it|Pubblicazioni]]''' || Libri, articoli, cataloghi di mostre, cataloghi ragionati e altri documenti che trattano dell’artista o delle opere. || Comuni; collegate a uno o più artisti
+|-
+| '''[[Events/it|Eventi]]''' || Tutto ciò che ha una data: mostre, fiere, premi, commissioni, conferenze e avvenimenti della vita dell’artista. || Creati per un artista; altri artisti possono parteciparvi
+|-
+| '''[[Directory/it|Rubrica]]''' || Ogni persona, organizzazione e istituzione che compare da qualche parte: proprietari e collezionisti, gallerie, musei, stampatori, editori, fotografi, autori, curatori di mostre. || Comune a tutti i cataloghi
+|-
+| '''[[Dealers and offers/it|Mercanti d’arte e offerte]]''' || Le gallerie e i mercanti d’arte che mettono in vendita opere, e le loro offerte. || Un’area separata per i venditori
+|}
+
+<!--T:8-->
+Due tipi di schede di supporto completano il quadro:
+* I '''vocabolari''' sono gli elenchi alla base dei menu a discesa: tipi di opere, materiali (''componenti''), precisazioni delle date come ''approssimativo'' o ''prima'', paesi, lingue, tipi di relazioni e molti altri. Sono comuni a tutti i cataloghi e tradotti nelle lingue dell’interfaccia. Poiché una modifica riguarda tutti, è bene concordare le nuove voci con l’amministratore della piattaforma.
+* I '''tag''' sono le parole chiave proprie di ogni artista, come epoche, stili, periodi, temi e luoghi, usate per raggruppare e filtrare le opere di un catalogo.
+
+<!--T:9-->
+== Le schede e le loro sezioni ==
+Ogni scheda ha dei '''dati principali''', con le informazioni di base, e delle '''sezioni''' per le informazioni che possono ripetersi. Un’opera, per esempio, può avere più titoli, più misure (immagine, foglio, cornice) e una lunga storia della proprietà; ciascuno di questi gruppi di dati è un elenco di voci in una sezione propria.
+
+<!--T:10-->
+Le opere sono le schede con più sezioni, da ''Materiali e tecniche'' e ''Dimensioni'' fino a ''Provenienza'', ''Mostre'' e ''Opere correlate''. Artisti, pubblicazioni, eventi e voci della rubrica hanno ciascuno le proprie.
+
+<!--T:11-->
+'''→ [[How openCR is structured/Records and their sections/it|Tutte le sezioni di ogni entità]]'''
+
+<!--T:12-->
+== Come si collegano gli elementi ==
+Le entità sono collegate tramite queste sezioni. Dal punto di vista dell’opera, i collegamenti più importanti sono:
+
+<!--T:13-->
+* '''Opera → artista:''' ogni opera appartiene al catalogo di un solo artista.
+* '''Opera → rubrica:''' i proprietari nella storia della proprietà, gli acquirenti e i venditori nelle transazioni, gli stampatori e i fotografi tra le persone e gli enti.
+* '''Opera → pubblicazioni:''' la bibliografia in cui compare l’opera.
+* '''Opera → eventi:''' le mostre in cui l’opera è stata esposta.
+* '''Opera → altre opere:''' studi, versioni e copie, i membri di una suite, le parti di un’opera in più parti, le edizioni di una stampa o di una scultura.
+
+<!--T:14-->
+Pubblicazioni, eventi e voci della rubrica sono collegati tra loro nello stesso modo: una pubblicazione ha autori che provengono dalla rubrica e può documentare un evento; un evento ha partecipanti che provengono dalla rubrica e presenta opere. La pagina [[Relations/it|Relazioni]] descrive nei dettagli ogni tipo di collegamento.
+
+<!--T:15-->
+== Che cosa vede il pubblico ==
+Sono i curatori a decidere che cosa viene pubblicato. Diverse impostazioni determinano ciò che vede un visitatore:
+
+<!--T:16-->
+* '''Pubblica''' (o ''Pubblico'') nei dati principali di ogni scheda: finché la casella non è selezionata, solo i curatori e i lettori dell’artista vedono la scheda (si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]]). È l’interruttore di uso quotidiano tra bozza e pubblicato.
+* '''Pubblica''' (o ''Pubblico'') in molte sezioni: singole voci possono restare nascoste mentre la scheda è pubblicata. Un’opera può essere pubblica mentre una voce della sua storia della proprietà resta privata.
+* '''Impostazioni di privacy nella rubrica''': tre impostazioni separate di una voce della rubrica. ''Provenienza privata'' la mostra come «Collezione privata», con il solo paese, nella storia della proprietà delle opere; ''Transazioni private'' ne nasconde il nome nelle vendite; ''Collezione privata'' nasconde l’elenco degli artisti che colleziona. Così un collezionista può comparire nel catalogo senza che i suoi acquisti diventino pubblici.
+* '''Tipo di scheda''' nelle opere: i ''dati principali'' sono le opere vere e proprie. I ''dati di correzione'' e i ''dati supplementari'' sono schede aggiuntive collegate a una scheda principale e mostrate sotto di essa; negli elenchi e nei report non compaiono mai come opere a sé.
+* '''Note private''': ogni nota ha il proprio interruttore '''Pubblica'''. Una nota privata è visibile solo ai curatori del catalogo, anche in una scheda pubblica.
+* '''Mostra nelle pagine pubbliche''' in un’attribuzione all’inizio non è selezionato, perché un’opinione come ''respinto'' o ''in revisione'' non venga mai pubblicata per errore.
+
+<!--T:17-->
+== Lingue ==
+L’interfaccia di openCR è disponibile in '''inglese''', '''spagnolo''' e '''tedesco'''. I contenuti dei cataloghi vengono tradotti in due modi diversi:
+
+<!--T:18-->
+* I '''vocabolari''' vengono tradotti una sola volta, in modo centralizzato. Se manca una traduzione, i visitatori vedono il termine inglese invece di uno spazio vuoto.
+* I '''testi scritti dai curatori''', come biografie, descrizioni di eventi, altri titoli e note pubblicate, si inseriscono separatamente per ogni lingua. Se una biografia non è stata scritta nella lingua del visitatore, viene mostrato il testo inglese o, in mancanza, quello in un’altra lingua; conviene quindi decidere presto in quali lingue uscirà ogni catalogo. La sezione ''Artista - lingue scelte'' dell’artista registra questa decisione.
+
+<!--T:19-->
+== Si veda anche ==
+* [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]]: in quale ordine inserire tutto questo
+* [[Relations/it|Relazioni]]: ogni tipo di collegamento tra schede
+* [[Field reference/it|Guida ai campi]]: che cosa significa ogni campo

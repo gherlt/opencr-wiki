@@ -41,7 +41,7 @@ openCR llama '''entidades''' a los tipos principales de registros. Cada una tien
 
 <!--T:8-->
 Dos tipos de registros auxiliares completan el cuadro:
-* Los '''vocabularios''' son las listas de los desplegables: tipos de obra, materiales (''componentes''), clasificaciones de fecha como ''aproximado'' o ''antes de'', países, idiomas, tipos de relaciones y muchas más. Los comparten todos los catálogos y están traducidos a los idiomas de la interfaz. Como un cambio afecta a todos, conviene acordar las entradas nuevas con el administrador de la plataforma.
+* Los '''vocabularios''' son las listas de los desplegables: tipos de obra, materiales (''componentes''), calificadores de fecha como ''aproximado'' o ''antes de'', países, idiomas, tipos de relaciones y muchas más. Los comparten todos los catálogos y están traducidos a los idiomas de la interfaz. Como un cambio afecta a todos, conviene acordar las entradas nuevas con el administrador de la plataforma.
 * Los '''marcadores de contenido''' son las palabras clave propias de cada artista, como épocas, estilos, periodos, temas y lugares, que sirven para agrupar y filtrar las obras de un catálogo.
 
 <!--T:9-->

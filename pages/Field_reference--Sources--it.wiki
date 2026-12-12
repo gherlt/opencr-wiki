@@ -1,0 +1,115 @@
+{{Draft/it}}
+<small>Altre lingue: [[Field reference/Sources|English]] · [[Field reference/Sources/es|Español]] · [[Field reference/Sources/de|Deutsch]] · [[Field reference/Sources/fr|Français]]</small>
+
+Tutti i campi dei moduli «[[Sources and citations/it|Fonti e citazioni]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
+
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+== Fonte ==
+Il modulo per una singola fonte. I campi che mostra dipendono dal ''Tipo''; si veda [[Sources and citations/it#Tipi di fonti|Tipi di fonti]]. Una fonte del tipo ''Pubblicazione'' ha solo ''Pubblicazione'', ''Nome negli elenchi'' e ''Pubblica''. I tipi che comprendono un periodo mostrano la data come ''Data (inizio)'' e ''Data (fine)''. Il modulo si apre nella finestra delle citazioni, con ''Nuova fonte'' o, sulla fonte scelta, con ''Modifica la fonte'', e da ''Fonte di queste immagini'' nei caricamenti di immagini. La fonte viene salvata subito, indipendentemente dalla scheda: con ''Salva la fonte e usala'' nella finestra, con ''Salva la fonte'' nei caricamenti; in entrambi i casi diventa la fonte scelta.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || Di che tipo di fonte si tratta: una pubblicazione, una lettera, un’e-mail, una perizia, un’intervista, un sito web e così via. Il tipo determina quali altri campi mostra il modulo e quali persone richiede. || elenco<br />'''obbligatorio''' || Pubblicazione, Lettera / corrispondenza, E-mail, Certificato, Fattura / bolla di consegna, Manoscritto / appunti / diario, Perizia, Fascicolo d'archivio, Intervista, Comunicazione personale, Esame diretto dell'opera, Film / video, Fotografia (come prova), Sito web, Materiale fornito, Altro documento
+|-
+| '''Nome negli elenchi''' || Il nome con cui i curatori trovano la fonte quando la cercano. Se lasciato vuoto, viene formato dal titolo della fonte nella lingua del curatore. I visitatori vedono il titolo, non questo nome. || testo || 
+|-
+| '''Titolo originale''' || Il titolo proprio della fonte, così com’è scritto, se ne ha uno: il titolo di un manoscritto, di una perizia, di un fascicolo, di un film o di una pagina web. Compare tra virgolette e non viene mai tradotto. || testo || 
+|-
+| '''Pubblicazione''' || Solo per il tipo «Pubblicazione», per il quale è obbligatorio: la pubblicazione della bibliografia che costituisce la fonte, da trovare tramite il titolo. La fonte riprende titolo e anno dalla pubblicazione; tutti gli altri dati si trovano nella bibliografia. || collegamento a una pubblicazione || 
+|-
+| '''Data (inizio): Precisazione''' || Quanto è certa la data, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data (inizio): Giorno''' || Giorno in cui la fonte è stata scritta, rilasciata o realizzata, se noto. Nei tipi che comprendono un periodo questa data si chiama «Data (inizio)». Le pubblicazioni non hanno una data propria. || numero || 
+|-
+| '''Data (inizio): Mese''' || Mese della data, come numero da 1 a 12, se noto. || mese (da 1 a 12) || 
+|-
+| '''Data (inizio): Anno''' || Anno della data. || numero || 
+|-
+| '''Data (fine): Precisazione''' || Quanto è certa la fine del periodo, per esempio «approssimativo» o «al più tardi». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data (fine): Giorno''' || Ultimo giorno del periodo, solo per i tipi che ne comprendono uno: lettere e corrispondenza, manoscritti, appunti e diari, fascicoli d’archivio, film e video e altri documenti. || numero || 
+|-
+| '''Data (fine): Mese''' || Mese della fine del periodo, come numero da 1 a 12. || mese (da 1 a 12) || 
+|-
+| '''Data (fine): Anno''' || Anno della fine del periodo. || numero || 
+|-
+| '''Lingua''' || La lingua in cui la fonte è scritta o parlata; si può scegliere qualsiasi lingua. Per lettere, e-mail, manoscritti, perizie, interviste, film e video, siti web e altri documenti. || elenco || 109 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+|-
+| '''Città''' || Dove la fonte è stata scritta o rilasciata, o dove è conservata; il luogo compare così come è stato inserito. Per lettere, certificati, fascicoli d’archivio, interviste, esami diretti dell’opera, fotografie e altri documenti. || testo || 
+|-
+| '''Paese''' || Il paese di quel luogo, mostrato nella lingua di chi legge. Per gli stessi tipi della città. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Numero di riferimento''' || Il numero di un fascicolo, di un certificato o di una fattura, oppure la segnatura di un archivio. Per lettere, certificati, fatture e bolle di consegna, manoscritti, perizie, fascicoli d’archivio, film e video, fotografie e altri documenti. || testo || 
+|-
+| '''Indirizzo web''' || Per i siti web, per i quali è obbligatorio: l’indirizzo della pagina utilizzata. || testo || 
+|-
+| '''Consultato il''' || Per i siti web, per i quali è obbligatorio: il giorno in cui è stata consultata la pagina. || data || 
+|-
+| '''Pubblica''' || Selezionare perché i visitatori vedano la fonte. Una citazione viene mostrata ai visitatori solo se sono pubbliche sia la citazione sia la sua fonte; i curatori vedono tutto, con le voci non pubbliche contrassegnate. || casella di spunta || 
+|}
+
+== Persone ==
+Una riga per ogni ruolo del tipo, per esempio ''Mittente'' e ''Destinatario'' di una lettera; i ruoli di ogni tipo sono elencati in [[Sources and citations/it#Tipi di fonti|Tipi di fonti]]. Ogni riga indica una voce della rubrica o un artista, da trovare con ''Cerca un nome'', oppure è impostata su ''Sconosciuto''. Un ruolo obbligatorio è contrassegnato da un asterisco.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Ruolo''' || Il ruolo della persona nella fonte, come «Mittente» e «Destinatario» di una lettera o «Esaminatore» di una perizia. Non si sceglie: il modulo mostra una riga per ogni ruolo del tipo, con il nome del ruolo. Un ruolo contrassegnato da un asterisco è obbligatorio e deve indicare una persona o essere impostato su «Sconosciuto». || stabilito dal tipo || 
+|-
+| '''Cerca un nome''' || La persona o l’istituzione, come voce della rubrica, da trovare con «Cerca un nome». || collegamento a una voce della rubrica || 
+|-
+| '''Cerca un nome: artista''' || La persona, come artista di openCR, da trovare con «Cerca un nome». || collegamento a un artista || 
+|-
+| '''Sconosciuto''' || Scegliere «Sconosciuto» se nessuno sa dire chi fosse, per esempio un esaminatore di cui non è stato registrato il nome. La fonte indica allora il ruolo come sconosciuto. || pulsante || 
+|}
+
+== Descrizione ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Lingua del testo; ogni lingua una sola volta. || un testo per lingua || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Descrizione''' || Una breve descrizione della fonte in questa lingua, se serve. Le pubblicazioni non ne hanno; i loro dati sono nella bibliografia. || testo lungo || 
+|}
+
+== Citazioni ==
+Le citazioni si aggiungono nella finestra delle citazioni, nelle pagine di opere, artisti, voci della rubrica, eventi, pubblicazioni e fonti, nella vista dei curatori: ''Aggiungi una fonte'' dopo un valore aggiunge una citazione a quel valore, ''Aggiungi una fonte per l’intera scheda'' sotto ''Fonti'' in fondo alla pagina aggiunge una citazione alla scheda nel suo insieme. Ogni citazione viene salvata da sola con ''Salva'', e la pagina si ricarica per mostrarla; ''Modifica'' e ''Rimuovi'' si trovano nel riquadro che elenca le fonti di un valore e nell’elenco ''Fonti'' in fondo. Nei caricamenti di immagini, la fonte facoltativa ''Fonte di queste immagini'' viene citata in ogni immagine caricata, come citazione dell’immagine nel suo insieme. Si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Fonte''' || La fonte citata. Prima che si scriva qualcosa, la finestra pop-up propone tre delle fonti già citate nel catalogo dell’artista (per una scheda senza artista, citate ovunque), come «Usate di recente», «Le più usate» o «Create di recente»; «Create di recente» prende le fonti più nuove in assoluto. L’elenco dei tipi limita la proposta a un solo tipo, e la ricerca trova qualsiasi fonte in base al suo nome negli elenchi. «Nuova fonte» ne crea una sul momento. Ogni fonte proposta mostra il titolo, il tipo e quante volte è citata; sotto, una pubblicazione mostra ciò che il titolo non può contenere – il tipo di pubblicazione, chi l’ha scritta o pubblicata e il luogo –, mentre ogni altra fonte mostra il suo nome negli elenchi. La fonte scelta compare con il tipo e con quante volte è citata; «Cambia fonte» riporta all’elenco. || collegamento a una fonte<br />'''obbligatorio''' || 
+|-
+| '''Campo''' || Il campo che la citazione documenta. Lo determina il pulsante che apre la finestra pop-up: il pulsante dopo un valore aggiunge una citazione a quel valore, «Aggiungi una fonte per l’intera scheda» in fondo alla pagina aggiunge una citazione alla scheda nel suo insieme. Se un pulsante vale per più campi, come la data, il luogo e il paese di creazione, la finestra chiede quale. || stabilito dal pulsante, oppure un elenco || 
+|-
+| '''Citazione testuale''' || Il passo che documenta il valore, parola per parola, nella lingua della fonte. Le citazioni testuali non vengono mai tradotte. || testo lungo || 
+|-
+| '''Lingua della citazione testuale''' || La lingua della citazione testuale; si può scegliere qualsiasi lingua. || elenco || 109 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+|-
+| '''Pubblica''' || Selezionare per mostrare questa citazione nella vista pubblica. I visitatori la vedono solo se anche la sua fonte è pubblica. Se la scheda stessa non è pubblica, la finestra pop-up lo segnala. || casella di spunta || 
+|}
+
+== Punto della fonte ==
+Un numero qualsiasi di righe per citazione, aggiunte con ''Aggiungi pagina, figura …'' e rimosse con ''Rimuovi''. Ogni riga è composta da un elenco e da un campo di testo.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di punto della fonte''' || A che cosa si riferisce l’indicazione accanto: una pagina, un volume, una figura, una tavola, un numero di catalogo, una carta, un foglio, un timecode o una voce. La sua abbreviazione, come «p.», «fig.» o «n.», viene anteposta all’indicazione nella lingua di chi legge. || elenco<br />'''obbligatorio''' || Pagina, Volume, Figura, Tavola, Numero di catalogo, Carta, Foglio, Timecode, Voce
+|-
+| '''Pagina, numero …''' || Il punto della fonte, come testo libero di 50 caratteri al massimo, per esempio 14, 12–14 o 00:03:20. Una riga lasciata vuota non viene salvata. || testo || 
+|}
+
+== Commenti di una citazione ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Si sceglie quando si aggiunge un commento: un commento per lingua. La lingua della pagina è già scelta; una lingua che ha già un commento non viene più proposta. || un testo per lingua || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Commento''' || Un’osservazione sulla citazione in questa lingua, per esempio perché la fonte è dubbia o come se ne è ricavato un valore. Facoltativo. «Applica» lo aggiunge all’elenco della finestra pop-up, dove si può modificare o rimuovere; «Salva» salva la citazione con i suoi commenti. || testo lungo || 
+|}
+
+== Si veda anche ==
+* [[Sources and citations/it|Fonti e citazioni]]: come si usano questi moduli
+* [[Field reference/Base tables/it|Tabelle di base]]: gli elenchi comuni alla base dei menu a discesa
+* [[Field reference/it|Guida ai campi]]
+
+{{Editor guide/it}}

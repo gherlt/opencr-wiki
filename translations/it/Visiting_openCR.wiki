@@ -1,0 +1,68 @@
+<!--T:Page display title-->
+Visitare openCR
+
+<!--T:1-->
+[https://open.cr openCR] pubblica i cataloghi ragionati di diversi artisti: repertori completi e documentati delle loro opere, con immagini, materiali, misure, storia della proprietà, mostre e bibliografia. Tutto ciò che si vede sul sito si può consultare gratuitamente; non occorre un account.
+
+<!--T:2-->
+Questa pagina offre un breve giro del sito. Le pagine seguenti entrano nei dettagli: [[Browsing a catalogue/it|Sfogliare un catalogo]], [[Reading an artwork page/it|Leggere la pagina di un’opera]] e [[Biography, bibliography and exhibitions/it|Biografia, bibliografia e mostre]].
+
+<!--T:3-->
+== La pagina iniziale ==
+La pagina iniziale elenca tutti gli artisti il cui catalogo è pubblicato, con gli anni di nascita e di morte, e indica quante opere contiene il sito in tutto. Faccia clic su un artista per aprirne il catalogo.
+
+<!--T:4-->
+Il menu in alto porta a:
+* '''Home''': la pagina iniziale;
+* '''Il progetto''': che cos’è openCR e a chi si rivolge;
+* '''Artisti''': l’elenco di tutti gli artisti;
+* '''Contatti''': come raggiungere il team di openCR per e-mail;
+* '''Accesso''' e '''Registrazione''': si veda [[Your account/it|Il suo account]];
+* la '''lingua''' del sito.
+La riga in fondo a ogni pagina porta all’informativa sulla privacy, alle condizioni d’uso, alle note legali e a questo wiki.
+
+<!--T:5-->
+== Lingue ==
+Il sito può essere visualizzato in '''inglese''', '''spagnolo''' o '''tedesco'''; la lingua si cambia con la voce corrispondente del menu. L’interfaccia, i nomi dei tipi di opera e dei materiali e la maggior parte degli altri termini standard cambiano con la lingua. I testi scritti dagli autori del catalogo, come titoli, biografie e descrizioni, compaiono nelle lingue in cui sono stati scritti. Se un testo sull’artista non è stato scritto nella sua lingua, viene mostrato in inglese o, in mancanza, in un’altra lingua.
+
+<!--T:6-->
+== Il catalogo di un artista ==
+La pagina di ogni artista si apre con un menu che guida attraverso il catalogo:
+
+<!--T:7-->
+{| class="wikitable"
+! Voce del menu !! Che cosa mostra
+|-
+| '''Biografia''' || La cronologia dell’artista: avvenimenti datati della vita e della carriera, come borse di studio, commissioni, conferenze e fondazioni
+|-
+| '''Opere''' || Le opere, con un modulo di ricerca per filtrarle e ordinarle (si veda [[Browsing a catalogue/it|Sfogliare un catalogo]])
+|-
+| '''Bibliografia''' || Le pubblicazioni sull’artista e sulle opere
+|-
+| '''Mostre''' || Le mostre a cui l’artista ha partecipato
+|-
+| '''Premi''' || Premi e riconoscimenti
+|-
+| '''Ricerca per foto''' || Trova un’opera a partire da una sua foto (si veda [[Search by photo/it|Ricerca per foto]])
+|-
+| '''Opere in vendita''' || Le opere dell’artista messe in vendita da gallerie, da mercanti d’arte o dall’artista (si veda [[Reading an artwork page/it#Opere in vendita|Opere in vendita]])
+|-
+| '''Menu PRO''' || Altri elenchi e filtri per gli utenti che hanno effettuato l’accesso; per i curatori del catalogo, la loro area di lavoro. Compare solo dopo l’accesso.
+|}
+
+<!--T:8-->
+Una voce del menu in '''grigio''' significa che il catalogo non contiene ancora voci di quel tipo.
+
+<!--T:9-->
+Sotto il menu, la pagina dell’artista mostra i dati essenziali e, in '''Sull’artista''', l’inizio di un testo che lo riguarda (''Continua a leggere'' lo apre per intero). Offre inoltre accessi rapidi alle opere: '''Scoprire per tipo di opera''', '''Scoprire per anno''' e '''Scoprire per tag''', le ultime opere aggiunte e l’elenco '''Modificate di recente''' (si veda [[Browsing a catalogue/it#Accessi rapidi dalla pagina dell’artista|Accessi rapidi dalla pagina dell’artista]]). '''Altri dettagli dell’artista''' porta a una pagina più completa con i recapiti, gli altri nomi e le relazioni dell’artista, nella misura in cui sono pubblicati.
+
+<!--T:10-->
+== Cercare ==
+Il campo di '''ricerca''' in alto nella pagina (una lente d’ingrandimento nella pagina iniziale) cerca contemporaneamente in tutti i cataloghi pubblicati. Scriva una parola, per esempio parte di un titolo, un nome o un luogo. I risultati sono raggruppati per tipo (artisti, opere, eventi, pubblicazioni e voci della rubrica, come gallerie o collezionisti), con il numero di risultati per ciascuno; apra un gruppo per vederne le voci.
+
+<!--T:11-->
+Per cercare tra le opere di un solo artista, con filtri per tipo, anno e parole chiave, usi invece la pagina '''Opere''' dell’artista (si veda [[Browsing a catalogue/it|Sfogliare un catalogo]]).
+
+<!--T:12-->
+== Che cosa si vede e che cosa no ==
+Un catalogo cresce nel tempo e sono i suoi autori a decidere che cosa viene pubblicato. Alcune informazioni sono omesse di proposito, per esempio i proprietari privati che desiderano restare anonimi o i prezzi delle vendite. Un’opera che non si trova sul sito potrebbe semplicemente non essere ancora pubblicata. Se ha informazioni su un’opera, può scrivere all’artista o agli autori del catalogo (si vedano le [[FAQ/it|Domande frequenti]]).

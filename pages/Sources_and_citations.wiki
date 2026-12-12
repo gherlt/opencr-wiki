@@ -164,7 +164,7 @@ Each button opens the '''citation pop-up'''. ''Save'' stores the citation straig
 <!--T:21-->
 In the pop-up:
 * '''Field''' appears only when the button stands for several fields, such as the date, place and country of creation: choose the one the source supports.
-* '''Source''': under the list of types, the search box and ''New source'', the pop-up offers three of the sources already cited in the artist's catalogue (for a record without an artist, cited anywhere), as ''Recently used'', ''Most used'' or ''Recently created''; ''Recently created'' takes the newest sources of all. Choosing a type in place of ''All types'' narrows the offer to that type; typing searches all sources by their label in lists. Click a source to choose it; ''Change'' goes back to the list.
+* '''Source''': under the list of types, the search box and ''New source'', the pop-up offers three of the sources already cited in the artist's catalogue (for a record without an artist, cited anywhere), as ''Recently used'', ''Most used'' or ''Recently created''; ''Recently created'' takes the newest sources of all. Choosing a type in place of ''All types'' narrows the offer to that type; typing searches all sources by their label in lists. Click a source to choose it; ''Change source'' goes back to the list.
 * '''New source''' turns the pop-up into the source form. ''Save source and use it'' saves the source and returns to the citation with the source chosen; ''Back'' returns without it. A chosen source that you may change has ''Edit source''.
 * The other fields, from ''Where in the source'' to ''Public'', are described under [[#Citations|Citations]].
 

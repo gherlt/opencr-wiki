@@ -1,0 +1,54 @@
+<!--T:Page display title-->
+Sfogliare un catalogo
+
+<!--T:1-->
+Alle opere di un artista si arriva dalla voce '''Opere''' nel menu della pagina dell’artista. Si apre la pagina '''Ricerca di opere''', in cui si sceglie quali opere mostrare e in che modo.
+
+<!--T:2-->
+== Scegliere le opere ==
+{| class="wikitable"
+! Opzione !! Che cosa fa
+|-
+| '''Tipo di opera''' / '''Categoria di opera''' || Mostra solo determinati tipi di opere, per esempio solo i quadri o solo le opere grafiche. ''Tipo di opera'' usa i tipi generali; ''Categoria di opera'' usa il raggruppamento proprio dell’artista, se il catalogo ne definisce uno. Ogni voce indica quante opere contiene.
+|-
+| '''Anno di creazione''' (''Da'', ''A'') || Limita le opere a un periodo. ''con Data sconosciuta'' include le opere di cui non si conosce l’anno.
+|-
+| '''Tag''' || Mostra le opere a cui è assegnata una delle parole chiave dell’artista, come un periodo, uno stile o un tema.
+|-
+| '''Il titolo contiene''' || Mostra le opere il cui titolo contiene le parole inserite.
+|}
+
+<!--T:3-->
+Se non tocca un’opzione, viene incluso tutto. Poi faccia clic su '''Usi dei criteri per selezionare le opere'''.
+
+<!--T:4-->
+== Scegliere la presentazione ==
+'''Presentazione''' determina l’aspetto dell’elenco:
+* '''Elenco dei titoli (senza immagini)''' ed '''Elenco breve (senza immagini)''': elenchi di testo compatti, adatti a una panoramica su molte opere;
+* '''Elenco con miniature''', '''Elenco compatto con immagini''', '''Elenco con immagini medie''' ed '''Elenco con immagini grandi''': elenchi con i dati principali di ogni opera e un’immagine di dimensioni crescenti;
+* '''Galleria di immagini''': solo le immagini, disposte a griglia.
+
+<!--T:5-->
+'''Ordine''' ordina l’elenco: '''per data''', '''per riferimento interno''' (il numero di catalogo, in ordine alfabetico o numerico), '''per tipo di opera, titolo e data''', '''per titolo''' o '''per ID'''.
+
+<!--T:6-->
+== Accessi rapidi dalla pagina dell’artista ==
+La pagina dell’artista offre link diretti alle opere, senza compilare il modulo:
+* '''Scoprire per tipo di opera''': tutte le opere di un tipo, con il numero di opere per tipo;
+* '''Scoprire per anno''': tutte le opere di un anno;
+* '''Scoprire per tag''': tutte le opere con una delle parole chiave dell’artista;
+* '''Ultime 5 opere aggiunte''': le opere aggiunte più di recente al catalogo; ''Mostra le ultime 50 opere aggiunte'' apre un elenco più lungo;
+* '''Modificate di recente''': le opere, gli eventi e le pubblicazioni dell’artista modificati per ultimi, a partire dai più recenti, con la data della modifica. L’elenco si può limitare a un tipo di scheda e a un periodo, dagli ultimi 7 giorni all’ultimo anno. Comprende le modifiche dal 7 dicembre 2026, e solo quelle visibili ai visitatori.
+
+<!--T:7-->
+== Nell’elenco ==
+Ogni voce mostra i dati principali dell’opera: titolo, tipo e data e, a seconda della presentazione, il numero di catalogo, i materiali e un’immagine. Per le opere che appartengono a una serie (una ''suite''), la voce indica di quale suite si tratta e in quale posizione si trovano.
+
+<!--T:8-->
+'''► + info''' apre la pagina completa dell’opera; si veda [[Reading an artwork page/it|Leggere la pagina di un’opera]]. Facendo clic su un’immagine, questa si apre ingrandita.
+
+<!--T:9-->
+== Consigli ==
+* '''Manca un’opera.''' Controlli il filtro degli anni: le opere di cui non si conosce l’anno compaiono solo con ''con Data sconosciuta''. Altrimenti è possibile che l’opera non sia ancora pubblicata.
+* '''Troppi risultati.''' Combini i filtri, per esempio un tipo di opera e un periodo.
+* '''Le opere senza titolo''' compaiono come «Senza titolo»; il modo più semplice per trovarle è cercarle per anno o per tipo.

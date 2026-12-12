@@ -19,7 +19,7 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |-
 | '''Atributos''' || Firmas, fechas, números, sellos y otras marcas de la obra, con lo que dicen y dónde están, por ejemplo ''firmado y fechado, frente abajo derecha''
 |-
-| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Las clasificaciones entre paréntesis, como ''a la vista'' (medida dentro del marco) o ''aproximado'', indican cómo se tomaron.
+| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Los calificadores entre paréntesis, como ''a la vista'' (medida dentro del marco) o ''aproximado'', indican cómo se tomaron.
 |-
 | '''Partes del objeto''' || En obras compuestas de varias piezas, como un tríptico: cada parte con sus propios datos
 |-

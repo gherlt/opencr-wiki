@@ -1,0 +1,114 @@
+<!--T:Page display title-->
+Carnet d’adresses
+
+<!--T:1-->
+Le '''carnet d’adresses''' est le registre unique de toutes les personnes, organisations et institutions qui apparaissent dans openCR : collectionneurs et propriétaires, galeries et marchands, musées et fondations, maisons de vente aux enchères, imprimeurs et fonderies, éditeurs, photographes, auteurs, commissaires d’exposition, sponsors et prêteurs. Toutes les autres entités y renvoient : les propriétaires et les intervenants d’une œuvre, les auteurs d’une publication, les organisateurs d’un événement, le galeriste d’un artiste.
+
+<!--T:2-->
+Le carnet d’adresses est commun à tous les catalogues. Un musée qui possède des œuvres de plusieurs artistes n’y figure qu’une seule fois. Cette page explique comment s’enregistrent les entrées du carnet d’adresses et comment décider de ce que le public en voit. Pour la liste des sections, voir [[How openCR is structured/Records and their sections/fr#Carnet d’adresses|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
+
+<!--T:3-->
+== Avant de créer une entrée ==
+* '''Cherchez d’abord.''' La personne ou l’institution existe peut-être déjà, saisie pour un autre artiste. Les doublons répartissent sur deux fiches les informations sur un même propriétaire ou une même galerie.
+* '''Choisissez le nom court avec soin.''' L’''Alias'' est ce qui apparaît dans toutes les listes où l’on peut choisir une entrée du carnet d’adresses, et on en choisit partout. Donnez-lui une forme unique et reconnaissable. Un alias renommé change dans toutes les listes à la fois, ce qui est normal mais peut surprendre les autres personnes qui travaillent avec cette entrée.
+
+<!--T:4-->
+== La fiche principale ==
+Les données principales d’une entrée du carnet d’adresses se modifient dans une fenêtre contextuelle : en ''Mode édition'', le crayon au début de l’entrée ouvre ''Fiche principale de l’entrée''. ''Type'', ''Nom 1'' et ''Alias'' sont obligatoires.
+* '''Type''' : ''Personne'', ''Organisation privée'' ou ''Organisation publique''.
+* '''Publique (affichée sur open.cr)''' : publie l’entrée. Ne cochez pas la case avant que l’entrée soit complète.
+* '''Nom 1''' et '''Nom 2''' : pour une personne, en général le prénom et le nom de famille ; pour une organisation, le nom complet sous ''Nom 1'', en laissant ''Nom 2'' vide.
+* '''Alias''' : le nom court (voir ci-dessus). Si une autre entrée a déjà le même alias, la fenêtre contextuelle le refuse, et nomme l’autre entrée si vous avez le droit de la voir.
+* Les trois cases de confidentialité décrites [[#Ce que voit le public|plus bas]].
+Les remarques internes ont leur place dans des notes privées, dans le bloc ''Notes'' de l’entrée (voir [[Objects/fr#Notes|Notes]]). La corbeille derrière la fiche principale supprime l’entrée (voir [[#Partage entre les catalogues|plus bas]]).
+
+<!--T:5-->
+Les nouvelles entrées se créent avec '''Création simple d’une entrée du carnet d’adresses''' dans le ''Menu PRO'' ou, en ''Mode édition'', avec l’icône « + » en haut de la page d’une entrée, qui ouvre le même formulaire dans un nouvel onglet. Le formulaire demande le type, les noms et l’alias, une première adresse, les cases de confidentialité, jusqu’à deux activités, ainsi qu’un numéro de téléphone, un numéro de portable, un site web et une adresse e-mail ; le type, ''Nom 1'', l’alias et la première activité sont obligatoires. Lorsque vous choisissez le type, le formulaire règle les cases : pour une personne, ''Publique'' n’est pas coché et les trois cases de confidentialité le sont, de sorte que les provenances et les ventes gardent le nom de la personne caché même une fois que ''Publique'' est coché ; pour une organisation, ''Publique'' est coché et les trois cases de confidentialité ne le sont pas. Vérifiez-les avant d’enregistrer. La première adresse est publique si l’entrée l’est. Comme la fenêtre contextuelle, le formulaire refuse un alias qu’une autre entrée a déjà, et nomme l’autre entrée si vous avez le droit de la voir. La nouvelle entrée est associée au catalogue de l’artiste (voir [[#Partage entre les catalogues|plus bas]]).
+
+<!--T:6-->
+== Sections ==
+En ''Mode édition'', l’icône « + » à côté du titre d’une section ouvre une fenêtre contextuelle pour une nouvelle entrée, le crayon devant une entrée l’ouvre et la corbeille derrière elle la supprime.
+* '''Coordonnées''' : téléphone, portable, fax, e-mail, site web, réseaux sociaux, etc. Chaque contact a sa propre case ''Public'' ; un site web public et un numéro de téléphone privé peuvent donc se côtoyer. Au départ, la case n’est pas cochée pour un nouveau contact d’une personne, et elle l’est pour celui d’une organisation. Les adresses e-mail et web sont vérifiées, et le même contact ne peut pas être saisi deux fois.
+* '''Activités''' : ce que fait l’entrée. La liste mêle des rôles de personnes et des types d’institutions : Galerie, Éditeur, Photographe, Commissaire d’exposition, Imprimeur, Écrivain, Musée, Société de vente aux enchères, Fonderie, Fondation, Université et beaucoup d’autres. Une entrée peut avoir plusieurs activités, par exemple à la fois ''Galerie'' et ''Éditeur'', chacune une seule fois. Un commentaire facultatif ne s’affiche qu’en ''Mode édition''. Les activités n’ont pas de case ''Public'' ; elles sont toujours affichées.
+* '''Personnes et organisations liées''' : les liens vers d’autres entrées du carnet d’adresses : travaille pour, est membre de, est le fondateur de, est propriétaire de, est le sponsor de, est professeur de, est collègue de, est le successeur de, a repris, a absorbé, est apparenté (famille), connaît, etc. La fenêtre contextuelle recherche l’autre entrée par nom ou par alias et montre comment les deux pages liront le lien. Une relation peut porter la période pendant laquelle elle a existé, du début à la fin, chacun avec jour, mois, année et une précision ; les années avant Jésus-Christ sont possibles. ''Publique'' publie la relation ; la case se coche d’elle-même lorsque les deux entrées sont publiques. Saisissez chaque relation une seule fois ; le sens inverse (comme ''est élève de'' pour ''est professeur de'') s’affiche automatiquement, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. La même relation pour une autre période est permise.
+* '''Événements liés''' : les événements auxquels l’entrée participe, chacun avec son rôle, comme organisateur, commissaire d’exposition ou galerie exposante. La fenêtre contextuelle ''Ajouter à un événement'' recherche parmi les événements que vous pouvez modifier ; un rôle peut être limité à un seul lieu d’une exposition itinérante. C’est la même liste que ''Intervenants liés'' sur l’[[Events/fr|événement]]. La vue publique ne montre que les événements publics.
+* '''Description''', '''Sources''' et '''Notes''' : un texte sur l’entrée, l’origine des informations et des remarques (voir [[Sources and citations/fr|Sources et citations]]).
+
+<!--T:7-->
+La page montre aussi où l’entrée apparaît dans d’autres fiches. Ces listes se modifient dans ces fiches, pas ici :
+* ''Relations avec l’artiste'' : les relations des artistes avec l’entrée, saisies sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]] ;
+* ''Publications (comme éditeur)'', ''Publications (comme auteur)'' et une liste pour chaque autre rôle, comme ''Publications (comme coauteur)'' ou ''Publications (comme sponsor)'' : les publications auxquelles l’entrée a contribué, saisies sous ''Intervenants'' dans la publication ;
+* ''Artistes de la collection'' : les artistes dont l’entrée possède des œuvres dans sa collection (les mêmes liens que ''Œuvres dans des collections'' chez les artistes ; en ''Mode édition'', vous pouvez ajouter les artistes dont vous êtes rédacteur) ;
+* ''Œuvres possédées'' : les œuvres que l’entrée possède ou a possédées, d’après leurs provenances ;
+* ''Intervenant'' : les œuvres auxquelles l’entrée a participé, par rôle, d’après leurs ''Intervenants'' ;
+* ''Mentions sur des œuvres'' : les œuvres dont les marques et les inscriptions nomment l’entrée, par exemple dans une dédicace.
+
+<!--T:8-->
+== Adresses ==
+Une entrée peut avoir plusieurs adresses, et elles changent avec le temps ; elles ont donc leur propre page, '''Adresses'''. Sur la page de l’entrée, en ''Mode édition'', ''Adresse'' y mène : avec une icône « + » tant que l’entrée n’a pas d’adresse, avec un crayon dès qu’elle en a une. La page énumère les adresses : l’icône « + » après ''Adresses'' en ajoute une, le crayon devant une adresse l’ouvre dans une fenêtre contextuelle et la corbeille derrière elle la supprime. Chaque adresse a :
+* un type : Siège social, Adresse postale / Correspondance, Domicile, Atelier d’artiste, Bureau / Administration, Espace d’exposition / Showroom, Atelier de production ou Entrepôt / Dépôt ;
+* les lignes d’adresse, la rue, le code postal, la ville, la province et le pays. Au moins l’un de ces champs doit être rempli ; aucun n’est obligatoire à lui seul ;
+* une période de validité (début et fin, chacun avec une précision) et une note sur la période ;
+* un commentaire ;
+* '''Adresse principale (affichée par défaut)''' : l’adresse principale de l’entrée, celle que montre sa page. Les listes d’entrées du carnet d’adresses en affichent la ville et le pays. La première adresse d’une entrée est son adresse principale, et elle le reste jusqu’à ce qu’une autre adresse soit cochée comme principale. Si l’adresse principale est supprimée, la première adresse actuelle prend sa place ;
+* '''Valable actuellement''' : si l’adresse est encore valable. La liste signale les autres par la mention ''Plus actuelle'' ;
+* sa propre case '''Publique''', de sorte qu’une adresse peut être enregistrée sans être publiée ;
+* ses sources et ses notes (voir [[Sources and citations/fr|Sources et citations]]). Une fois l’adresse enregistrée, sa fenêtre contextuelle a des boutons ''Ajouter une source'' pour la rue, le code postal, la ville et le pays, et un autre pour l’adresse entière ; les notes s’ajoutent de la même façon. L’adresse principale peut aussi recevoir des citations sur la page de l’entrée.
+
+<!--T:9-->
+== Ce que voit le public ==
+Le carnet d’adresses contient des informations sensibles : qui possède quoi, qui a acheté quoi et à quel prix. Plusieurs réglages se complètent :
+
+<!--T:10-->
+{| class="wikitable"
+! Réglage !! Effet
+|-
+| '''Publique (affichée sur open.cr)''' || Non coché : open.cr n’affiche pas la page de l’entrée, et les pages publiques montrent ''Collection privée'', ''Les transactions sont privées'' ou ''données privées'' au lieu de son nom. Dans la vue des rédacteurs, les rédacteurs des catalogues auxquels elle est associée la voient.
+|-
+| '''Collection privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+|-
+| '''Provenance privée''' || Là où l’entrée possède ou a possédé une œuvre, la provenance affiche ''Collection privée'' et le pays au lieu de son nom, et cache les sources de cette entrée. Sa page publique n’affiche pas ses ''Œuvres possédées'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+|-
+| '''Transactions privées''' || Là où l’entrée a vendu ou acheté une œuvre, ou est intervenue comme intermédiaire, la vente affiche ''Les transactions sont privées'' au lieu de son nom.
+|-
+| ''Public'' ou ''Publique'' dans les entrées || Les coordonnées, les adresses et les relations peuvent être cachées une par une ; de même pour une entrée de la provenance d’une œuvre.
+|}
+
+<!--T:11-->
+Ces réglages se combinent librement. Un cas typique : un collectionneur accepte d’être nommé comme propriétaire d’œuvres, mais pas que ses achats soient publiés. L’entrée est alors publique, tandis que ''Transactions privées'' est coché.
+
+<!--T:12-->
+Les cases de confidentialité agissent sur toutes les œuvres à la fois. Pour ne cacher qu’une seule entrée de la provenance d’une œuvre, décochez plutôt ''Afficher sur les pages publiques'' dans cette entrée.
+
+<!--T:13-->
+== Partage entre les catalogues ==
+Comme le carnet d’adresses est commun, une entrée peut servir dans les catalogues de plusieurs artistes : tout catalogue peut utiliser une entrée publique. Une entrée peut aussi être associée à des catalogues d’artistes. Les rédacteurs d’un catalogue associé peuvent modifier l’entrée, et la voir et l’utiliser même tant qu’elle n’est pas publique ; pour toute autre entrée, adressez-vous à l’administrateur de la plateforme. ''Création simple d’une entrée du carnet d’adresses'' associe la nouvelle entrée à l’artiste pour lequel elle est créée. Sur la page ''Carnet d’adresses'' du ''Menu PRO'', une entrée publique d’une organisation privée ou publique dont l’adresse principale indique un pays peut être associée au catalogue de l’artiste avec ''Associer'', ou en être séparée avec ''Dissocier'' ; les personnes et les entrées qui ne sont pas publiques n’y figurent pas.
+* Ce lien n’est pas une relation. Pour enregistrer qu’une galerie représente un artiste, ajoutez plutôt une relation sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]].
+
+<!--T:14-->
+Les modifications d’une entrée commune se répercutent dans tous les catalogues qui l’utilisent. Les entrées utilisées par les catalogues de plusieurs artistes ne peuvent être supprimées que par une personne qui a des droits de modification pour tous ces artistes ; dans la pratique, adressez-vous à l’administrateur de la plateforme. Une entrée ne peut pas être supprimée tant que d’autres fiches y renvoient, par exemple une provenance, un événement ou une publication ; retirez d’abord ces liens.
+
+<!--T:15-->
+== Avant de publier ==
+* Le type, les noms et l’alias sont complets.
+* Les activités sont enregistrées.
+* Les cases de confidentialité correspondent à ce que la personne ou l’institution a accepté.
+* ''Public'' ou ''Publique'' n’est coché que pour les coordonnées, les adresses et les relations qui peuvent être publiques.
+Cochez ensuite ''Publique (affichée sur open.cr)'' dans la fiche principale.
+
+<!--T:16-->
+== Pièges fréquents ==
+* '''Les doublons.''' Cherchez avant de créer ; l’entrée existe peut-être déjà pour un autre artiste.
+* '''Un propriétaire affiché comme collection privée.''' Si un propriétaire apparaît contre toute attente comme ''Collection privée'', ou un vendeur avec ''Les transactions sont privées'', vérifiez ''Publique (affichée sur open.cr)'' et les cases de confidentialité dans la fiche principale de l’entrée.
+* '''Une entrée pour un collectionneur inconnu.''' Si une source dit seulement « Collection privée, Suisse », ne créez pas d’entrée dans le carnet d’adresses : cochez ''Collection privée sans nom'' dans la ''Provenance'' de l’œuvre (voir [[Objects/fr#Provenance|Provenance]]).
+* '''Un lien avec le catalogue pris pour une relation.''' Un galeriste, un éditeur ou un collectionneur d’un artiste s’enregistre dans les relations de l’artiste avec le carnet d’adresses ; associer l’entrée au catalogue de l’artiste permet seulement aux rédacteurs de l’artiste de la modifier et de l’utiliser, et ne dit rien de leur relation.
+* '''Les relations en double sens.''' Une relation entre deux entrées du carnet d’adresses se saisit une seule fois.
+* '''L’artiste comme entrée du carnet d’adresses.''' Si l’artiste a lui-même possédé une œuvre ou accompli une action, utilisez la case prévue pour l’artiste dans cette entrée (voir [[Objects/fr#Personnes et histoire|Œuvres]]) au lieu de créer une entrée du carnet d’adresses pour l’artiste.
+
+<!--T:17-->
+== Voir aussi ==
+* [[Objects/fr#Personnes et histoire|Personnes et histoire d’une œuvre]]
+* [[Artists/fr#Contacts, relations et collections|Relations d’un artiste]]
+* [[Publications/fr|Publications]]
+* [[Events/fr|Événements]]
+* [[Field reference/fr|Référence des champs]]

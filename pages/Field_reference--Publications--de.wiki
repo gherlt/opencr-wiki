@@ -1,0 +1,140 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Publications|English]] · [[Field reference/Publications/es|Español]] · [[Field reference/Publications/fr|Français]] · [[Field reference/Publications/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Hauptdaten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Publikationsform''' || Die Art der Publikation: Buch, Artikel, Ausstellungskatalog, Werkverzeichnis usw. Im PRO-Menü lässt sich die Bibliographie danach filtern und sortieren. || Liste<br />'''Pflicht''' || Buch, Artikel in Zeitschrift, Zeitungsartikel, Internet (Blog, Rezension usw.), Video, Audio, Sonstige Medien, Werkverzeichnis, Ausstellungskatalog, Broschüre, Faltblatt, Artikel in Buch, Tagungsband, Eingangsbuch, Bestandskatalog, Buchreihe, Katalog, Artikel in Katalog, Zeitschrift, Supplement, Tagungsbeitrag, Hochschulschrift, Pressemitteilung
+|-
+| '''Titel''' || Titel der Publikation; bei einem Artikel der Titel des Artikels. || Text<br />'''Pflicht''' || 
+|-
+| '''Untertitel''' || Untertitel. || Text || 
+|-
+| '''Veröffentlichung''' || Bei einem Artikel oder Beitrag: die Zeitschrift, die Zeitung oder das Buch, worin er erscheint. Bei einem eigenständigen Buch leer. || Text || 
+|-
+| '''Reihe''' || Die Reihe, zu der die Publikation gehört. || Text || 
+|-
+| '''Alias''' || Der Kurzname der Publikation. Die Listen, in denen eine Publikation gewählt wird, finden sie über ihren Alias ebenso wie über ihren Titel. Verwenden Sie ein einheitliches Muster, etwa Autor und Jahr. || Text<br />'''Pflicht''' || 
+|-
+| '''Abkürzung''' || Kurzform für Fußnoten, falls das Werkverzeichnis eine verwendet. || Text || 
+|-
+| '''Referenz''' || Ein Zitierschlüssel oder Referenzcode. Er steht auf der Seite der Publikation, auch für Besucher. || Text || 
+|-
+| '''Erscheinungsdatum und -ort: Tag''' || Tag des Erscheinens, falls bekannt. || Zahl || 
+|-
+| '''Erscheinungsdatum und -ort: Monat''' || Monat des Erscheinens, falls bekannt. Leer lassen, wenn er nicht bekannt ist; nie den Januar als Platzhalter verwenden. || Monat (1 bis 12) || 
+|-
+| '''Erscheinungsdatum und -ort: Jahr''' || Erscheinungsjahr. || Zahl || 
+|-
+| '''Erscheinungsdatum und -ort: Ort''' || Erscheinungsort. || Text || 
+|-
+| '''Erscheinungsdatum und -ort: Land''' || Erscheinungsland. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Auflage''' || Um welche Auflage des Buchs es sich handelt, genau so geschrieben wie auf dem Titelblatt, zum Beispiel „7. Auflage“ oder „2nd revised edition“. Leer lassen bei einem Buch mit nur einer Auflage und bei einem unveränderten Nachdruck. Eine spätere Auflage, die sich wirklich unterscheidet – andere Werke, andere Nummern –, wird als eigene Publikation erfasst und mit dieser durch „ist Version von“ verknüpft. Gemeint ist nicht die Auflage eines Kunstwerks: Diese steht beim Werk selbst. || Text || 
+|-
+| '''Band''' || Bandnummer, bei einem Werk in mehreren Bänden. || Zahl || 
+|-
+| '''Anzahl Bände''' || Zahl der Bände des ganzen Werks. || Zahl || 
+|-
+| '''Anzahl Seiten''' || Zahl der Seiten. || Zahl || 
+|-
+| '''Anzahl Exemplare''' || Auflagenhöhe, falls bekannt. || Zahl || 
+|-
+| '''Seite(n)''' || Bei einem Auszug: seine Seite oder Seiten. || Text || 
+|-
+| '''Abbildung''' || Bei einem Auszug: die Nummer der Abbildung oder Tafel. || Text || 
+|-
+| '''Farbig''' || Bei einem Auszug: anhaken, wenn die Abbildung farbig ist. || Ankreuzfeld || 
+|-
+| '''ISBN''' || ISBN eines Buchs. || Text || 
+|-
+| '''ISSN''' || ISSN einer Zeitschrift oder Reihe. || Text || 
+|-
+| '''Link''' || Webadresse der Publikation oder ihres Katalogeintrags, zum Beispiel in einer Bibliothek. || Text || 
+|-
+| '''Autorisiertes Werkverzeichnis''' || Anhaken, wenn es sich um ein autorisiertes Werkverzeichnis handelt. Es wird dann in der Bibliographie und auf seiner Seite hervorgehoben. || Ankreuzfeld || 
+|-
+| '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um die Publikation zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Beteiligte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Person oder Institution (Adressbuch)''' || Der Mitwirkende, als Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Rolle''' || Die Rolle des Mitwirkenden. Eine Person kann hier mehrere Rollen haben, jede Rolle einmal. Die Verfasserangabe zeigt Autoren, Co-Autoren, Schriftsteller, Journalisten und Herausgeber. || Liste<br />'''Pflicht''' || 92 Einträge, siehe [[Field reference/Base tables/de#Aktivitäten|Aktivitäten]]
+|-
+| '''Teil der Publikation''' || Der Teil, den der Mitwirkende geschrieben hat, etwa ein Essay, die Einleitung oder das Vorwort. Leer lassen, wenn die Rolle für die ganze Publikation gilt. || Liste || Essay, Einleitung, Prolog, Motto, Text, Epilog, Nachwort, Schlusswort, Vorwort
+|}
+
+== In Beziehung stehende Künstler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Künstler''' || Ein Künstler, von dem die Publikation handelt. Nur bei den hier aufgeführten Künstlern erscheint die Publikation in der Bibliographie. || Verknüpfung mit einem Künstler<br />'''Pflicht''' || 
+|-
+| '''Verwendung im Web''' || Wird vom Filter „Verwendung“ der PRO-Listen gelesen und, zusammen mit „Verwendung in WVZ“, von „Als Referenz benutzte Publikationen“ auf der Seite des Künstlers. Die Bibliographie des Künstlers auf open.cr zeigt die Publikation in jedem Fall. || Ankreuzfeld || 
+|-
+| '''Verwendung in WVZ''' || Die Werkverzeichnis-Entwürfe drucken die Referenzen eines Werks nur aus Publikationen, bei denen dies für den Künstler des Werks angehakt ist. || Ankreuzfeld || 
+|-
+| '''Verwendung als Referenz in WVZ''' || Kennzeichnet eine Referenzpublikation für das Werkverzeichnis; wird vom Filter „Verwendung“ der PRO-Listen gelesen. || Ankreuzfeld || 
+|}
+
+== Referenzen auf Künstler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Künstler''' || Der Künstler, der auf diesen Seiten besprochen wird. || Verknüpfung mit einem Künstler<br />'''Pflicht''' || 
+|-
+| '''Seite''' || Seite oder Seiten, auf denen der Künstler besprochen wird. || Text || 
+|-
+| '''Abbildung''' || Nummer der Abbildung oder Tafel, falls es sich um eine Abbildung handelt. || Text || 
+|-
+| '''Referenz''' || Ein Zitierschlüssel für diese Stelle. || Text || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || Text || 
+|}
+
+== In Beziehung stehende Ereignisse ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Ereignis''' || Ein Ereignis, das die Publikation dokumentiert, etwa die Ausstellung, zu der ein Ausstellungskatalog gehört. || Verknüpfung mit einem Ereignis<br />'''Pflicht''' || 
+|-
+| '''Seite''' || Seite oder Seiten über das Ereignis. || Text || 
+|-
+| '''Abbildung''' || Nummer der Abbildung oder Tafel, die das Ereignis zeigt. || Text || 
+|-
+| '''Referenz''' || Ein Zitierschlüssel für diesen Eintrag. || Text || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || Text || 
+|}
+
+== Verwendete Sprachen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Eine Sprache, in der die Publikation geschrieben ist. || Liste<br />'''Pflicht''' || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+|}
+
+== In Beziehung stehende Publikationen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Andere Publikation''' || Die andere Publikation. || Verknüpfung mit einer Publikation<br />'''Pflicht''' || 
+|-
+| '''Art der Beziehung''' || Wie die beiden Publikationen zusammenhängen, von dieser Publikation aus gesehen. Erfassen Sie jede Verknüpfung nur einmal. || Liste<br />'''Pflicht''' || ist Teil von, ist Kopie von, steht in Beziehung mit, ist Version von, ist ähnlich wie, basiert auf, ist die Vorbereitung für, abgeleitet von, Faksimile von
+|}
+
+== Siehe auch ==
+* [[Publications/de|Publikationen]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

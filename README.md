@@ -27,8 +27,13 @@ bot does not have. The script skips them; they are published on the server
 with MediaWiki's `edit` maintenance script:
 
 ```bash
-ssh opencr-wiki -p 222 'cd ~/public_html/opencr_com/w && php84 maintenance/run.php edit --user "OpenCR Claude" --bot --summary "Update sidebar" "MediaWiki:Sidebar"' < pages/MediaWiki__Sidebar.wiki
+ssh opencr-wiki -p 222 'cd ~/public_html/opencr_com/w && php85 maintenance/run.php edit --user "OpenCR Claude" --bot --summary "Update sidebar" "MediaWiki:Sidebar"' < pages/MediaWiki__Sidebar.wiki
 ```
+
+The side menu links to `Special:MyLanguage/…`, so it leads to the pages in the
+reader's interface language. Its labels are messages of their own, such as
+`MediaWiki:Glossary/fr`; `translations/sidebar.tsv` has them all. They are saved
+in the same way as the menu, one `edit` per message.
 
 ## Translations
 

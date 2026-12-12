@@ -1,0 +1,79 @@
+<!--T:Page display title-->
+Mercanti d’arte e offerte
+
+<!--T:1-->
+L’area '''Mercanti d’arte e offerte''' permette di mettere in vendita opere di un catalogo. Un’'''offerta''' è l’annuncio di un’opera, mostrato ai visitatori nella pagina di quell’opera, oppure un annuncio generale sull’opera di un artista. Il venditore è un '''mercante d’arte''' (una galleria o un mercante d’arte) oppure l’'''artista''' che vende le proprie opere.
+
+<!--T:2-->
+Quest’area è separata dal catalogo vero e proprio: le offerte non modificano mai i dati di catalogo di un’opera, e un’opera può trovarsi nel catalogo senza essere mai messa in vendita.
+
+<!--T:3-->
+== Mercanti d’arte ==
+Un mercante d’arte è un venditore con un proprio accesso a openCR, collegato a una sola voce della [[Directory/it|rubrica]], con la quale appare ai visitatori. I mercanti d’arte vengono creati e gestiti dall’'''amministratore della piattaforma''', che stabilisce:
+* il ruolo dell’account del mercante d’arte, ''Inserzionista'' o ''Inserzionista senza limiti'';
+* l’'''Account utente''' e la '''Voce della rubrica''' del mercante d’arte (un solo accesso e una sola voce della rubrica per mercante d’arte);
+* se il mercante d’arte è '''Attivo''' e, facoltativamente, il periodo dell’accordo (''Attivo dal'', ''Attivo fino al'');
+* facoltativamente un '''Budget mensile''' e la sua valuta;
+* gli '''Artisti autorizzati''', di cui il mercante d’arte può offrire le opere.
+
+<!--T:4-->
+Un ''Inserzionista'' può offrire solo opere pubbliche degli artisti pubblici presenti in quell’elenco. Un ''Inserzionista senza limiti'' può offrire opere pubbliche di qualsiasi artista pubblico; ogni offerta aggiunge il suo artista all’elenco. La presenza nell’elenco non crea nessuna offerta. Se un artista viene tolto dall’elenco, le offerte del mercante d’arte per quell’artista vengono eliminate, dopo un avviso. I mercanti d’arte vedono i cataloghi come li vedono i visitatori e non possono modificarli.
+
+<!--T:5-->
+== Offerte ==
+Le offerte si creano sul sito dei curatori, artist.open.cr.
+* '''Una sola opera:''' nella pagina dell’opera, l’icona (+) accanto a '''Le mie offerte''' (''Aggiungi alle mie offerte'') crea un’offerta e la apre in una finestra pop-up; ''Annulla'' la rimuove finché non vi è stato salvato nulla. Lì sono elencate le offerte dell’opera, delle sue edizioni e delle sue parti, ciascuna con una matita per modificarla, un’icona per copiarla e un cestino per eliminarla. ''Copia questa offerta'' serve per un secondo esemplare della stessa opera: i prezzi e i testi vengono copiati, il numero dell’esemplare e il numero di magazzino no.
+* '''Più opere:''' le metta nel [[Your account/it#Carrello|carrello]], le selezioni lì e faccia clic su ''Aggiungi alle mie offerte''. Ogni opera diventa un’offerta ed esce dal carrello.
+* '''L’opera di un artista in generale:''' ''Le mie opere in vendita'' nel pannello personale apre la pagina '''My offerings''' (solo in inglese), che elenca tutte le sue offerte. Lì ''New general advert (whole artist)'' crea un annuncio per l’artista.
+Una nuova offerta '''non è pubblica''': i visitatori la vedono solo dopo che è stato selezionato ''Pubblica: i visitatori vedono questa offerta''. Chi può creare e gestire quali offerte:
+* un '''mercante d’arte''': le proprie;
+* un '''amministratore dell’artista''': quelle con cui i suoi artisti vendono le proprie opere. Un '''curatore dell’artista''' non può vendere;
+* l’'''amministratore della piattaforma''': tutte.
+
+<!--T:6-->
+La finestra di un’offerta contiene questi campi:
+{| class="wikitable"
+! Campo !! Significato
+|-
+| ''Venditore'' || Il mercante d’arte, oppure l’artista che vende le proprie opere. Può sceglierlo solo chi ha il diritto di vendere a nome di più venditori.
+|-
+| ''Che cosa si offre'' || L’opera stessa, una delle sue edizioni o una delle sue parti.
+|-
+| ''Esemplare'' || Quale esemplare viene offerto, per esempio 12/50. Un venditore con più esemplari crea un’offerta per ciascuno.
+|-
+| ''Numero di magazzino'' || Il numero che il venditore stesso assegna all’oggetto. I visitatori lo vedono.
+|-
+| ''Stato di conservazione'' e ''Nota sullo stato'' || Uno di otto gradi, da ''immacolato'' a ''pessimo'' (la finestra spiega il grado scelto), e una descrizione dello stato con le parole del venditore.
+|-
+| ''Prezzi'' || Una riga per paese e valuta. Un prezzo può valere per un solo paese, per l’Unione europea o per tutti gli altri paesi, ed è indicato come IVA esclusa, IVA inclusa o IVA inclusa secondo il regime del margine.
+|-
+| ''Prezzo su richiesta'' || Mostra ''Prezzo su richiesta'' al posto dei prezzi.
+|-
+| ''Visibile dal'' e ''Visibile fino al'' || Il periodo in cui l’offerta viene mostrata. Li lasci vuoti per non porre limiti.
+|-
+| ''Testo'' e ''Link alla sua pagina di questa offerta'' || Il testo dell’offerta e il link alla pagina del venditore dedicata all’offerta, per tutte le lingue.
+|-
+| ''Altre lingue'' || Un testo, un link e una nota sullo stato specifici per una lingua. Se mancano, vengono mostrati quelli validi per tutte le lingue.
+|-
+| ''Pubblica: i visitatori vedono questa offerta'' || Pubblica l’offerta. L’offerta pubblica di un’opera ha bisogno di un prezzo o di ''Prezzo su richiesta''.
+|}
+
+<!--T:7-->
+== Che cosa vedono i visitatori ==
+Nella pagina di un’opera, le offerte pubbliche compaiono sotto '''In vendita''' finché la data di oggi rientra nel periodo dell’offerta: prima le offerte per l’opera stessa, poi quelle per le sue edizioni, con i dettagli dell’edizione, e per le sue parti. Le offerte di un mercante d’arte vengono mostrate solo finché il mercante è ''Attivo'' e la data di oggi rientra nel suo periodo (''Attivo dal'', ''Attivo fino al''). Ogni offerta mostra il venditore (''Disponibile presso'': la voce della rubrica del mercante d’arte, oppure l’artista), l’esemplare, lo stato di conservazione, i prezzi o ''Prezzo su richiesta'', il numero di magazzino e il testo. Il suo link, '''Vai alla pagina del venditore''', porta alla pagina del venditore dedicata all’offerta; un’offerta senza link mostra invece '''Contattare il venditore''', che apre una pagina in cui sono indicati l’opera e i recapiti pubblicati del venditore. Sotto ogni offerta openCR aggiunge che l’offerta proviene dal venditore e che open.cr non ha esaminato l’oggetto offerto; se è un artista a vendere le proprie opere, precisa anche che il venditore è curatore di questo catalogo.
+
+<!--T:8-->
+'''Opere in vendita''' nel menu dell’artista riunisce tutte le opere pubbliche dell’artista in vendita, con filtri per il tipo di opera, il venditore e il prezzo (si veda [[Reading an artwork page/it#Opere in vendita|Opere in vendita]]). Gli annunci generali compaiono sotto '''Opere di questo artista in vendita''' nella pagina dell’artista e nelle pagine delle sue opere.
+
+<!--T:9-->
+== Errori frequenti ==
+* '''L’offerta non compare.''' Controlli che ''Pubblica: i visitatori vedono questa offerta'' sia selezionato, che la data di oggi rientri nel periodo dell’offerta e, per l’offerta di un mercante d’arte, che il mercante sia ''Attivo''.
+* '''Non è possibile offrire opere di un artista.''' A un mercante d’arte con un account ''Inserzionista'' serve che l’artista sia nell’elenco. Chieda all’amministratore della piattaforma di aggiungerlo.
+* '''Terminare un’offerta.''' Per non mostrare più un’offerta, deselezioni ''Pubblica'' o imposti ''Visibile fino al'' sull’ultimo giorno in cui deve comparire. Per fermare tutte le offerte di un mercante d’arte, l’amministratore della piattaforma deseleziona ''Attivo''.
+* '''L’eliminazione è definitiva.''' Un’offerta eliminata è persa, con i suoi prezzi e i suoi testi; se si elimina un mercante d’arte, si eliminano anche tutte le sue offerte.
+* '''Le opere in vendita non si possono eliminare.''' Un’opera, un’edizione o una parte con un’offerta si può eliminare solo dopo l’offerta.
+
+<!--T:10-->
+== Si veda anche ==
+* [[Directory/it|Rubrica]]
+* [[Objects/it|Opere]]

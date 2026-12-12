@@ -1,0 +1,3 @@
+<!--T:1-->
+'''Guida per i curatori:''' [[How openCR is structured/it|Com’è strutturato openCR]] · [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]] · [[Relations/it|Relazioni]] · [[Sources and citations/it|Fonti e citazioni]] · [[Field reference/it|Guida ai campi]]<br />
+'''Entità:''' [[Artists/it|Artisti]] · [[Objects/it|Opere]] · [[Publications/it|Pubblicazioni]] · [[Events/it|Eventi]] · [[Directory/it|Rubrica]] · [[Dealers and offers/it|Mercanti d’arte e offerte]]

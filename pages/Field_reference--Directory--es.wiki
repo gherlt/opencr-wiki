@@ -1,0 +1,128 @@
+{{Draft/es}}
+<small>Otros idiomas: [[Field reference/Directory|English]] · [[Field reference/Directory/de|Deutsch]] · [[Field reference/Directory/fr|Français]] · [[Field reference/Directory/it|Italiano]]</small>
+
+Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
+
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+== Datos principales ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo''' || Particular, organización privada u organización pública. || lista<br />'''obligatorio''' || Particular, Organización privada, Organización pública
+|-
+| '''Nombre 1''' || En una persona: el nombre. En una organización: el nombre completo. || texto<br />'''obligatorio''' || 
+|-
+| '''Nombre 2''' || En una persona: los apellidos. Vacío en una organización. || texto || 
+|-
+| '''Alias''' || Nombre corto que se muestra en todas las listas en las que puede elegirse la entrada, y el directorio se elige en todas partes. Hágalo único y reconocible. || texto<br />'''obligatorio''' || 
+|-
+| '''Público (se muestra en open.cr)''' || Marque para publicar la entrada. || casilla || 
+|-
+| '''Colección: privada''' || Marque para ocultar de qué artistas colecciona obras la entrada. || casilla || 
+|-
+| '''Proveniencia: privada''' || Marque para ocultar el nombre en los historiales de propiedad de todas las obras: los visitantes leen «Colección privada» y el país. || casilla || 
+|-
+| '''Transacciones: privadas''' || Marque para ocultar el nombre en las ventas de todas las obras. || casilla || 
+|}
+
+== Actividades ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Actividad''' || A qué se dedica la persona o institución: galería, editorial, fotógrafo, comisario, etc. Son posibles varias actividades. || lista<br />'''obligatorio''' || 92 entradas, véase [[Field reference/Base tables/es#Actividades|Actividades]]
+|-
+| '''Comentario''' || Más detalles, como un periodo o la función exacta. || texto || 
+|}
+
+== Direcciones ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo''' || La clase de dirección: domicilio fiscal, correspondencia, domicilio, estudio, oficina, sala de exposición, taller o almacén. || lista || Domicilio fiscal, Correspondencia, Domicilio, Estudio (atelier), Oficina / Administración, Sala de exposición, Taller / Producción, Almacén / Depósito
+|-
+| '''Línea de dirección 1''' || Primera línea de la dirección. || texto || 
+|-
+| '''Línea de dirección 2''' || Segunda línea de la dirección. || texto || 
+|-
+| '''Calle''' || Calle y número. || texto || 
+|-
+| '''Código postal''' || Código postal. || texto || 
+|-
+| '''Ciudad''' || Ciudad. || texto || 
+|-
+| '''Estado / Provincia''' || Estado, provincia o región. || texto || 
+|-
+| '''País''' || País. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
+|-
+| '''Fecha (desde): Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Fecha (desde): Día''' || Día desde el que la dirección fue válida, si se conoce. || número || 
+|-
+| '''Fecha (desde): Mes''' || Mes desde el que la dirección fue válida, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Fecha (desde): Año''' || Año desde el que la dirección fue válida. || número || 
+|-
+| '''Fecha (hasta): Calificador''' || Grado de certeza de la fecha final, por ejemplo aproximado, antes de o como muy tarde. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Fecha (hasta): Día''' || Día hasta el que la dirección fue válida, si se conoce. || número || 
+|-
+| '''Fecha (hasta): Mes''' || Mes hasta el que la dirección fue válida, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Fecha (hasta): Año''' || Año hasta el que la dirección fue válida. || número || 
+|-
+| '''Nota sobre el período''' || Una nota sobre las fechas, cuando son demasiado vagas para introducirlas, por ejemplo «en los años cincuenta». || texto || 
+|-
+| '''Dirección principal (mostrada por defecto)''' || Marque esta casilla en la dirección principal. Las listas de entradas del directorio muestran la ciudad y el país de esta dirección. || casilla || 
+|-
+| '''Actualmente válida''' || Marque si la dirección sigue vigente. || casilla || 
+|-
+| '''Público''' || Marque para publicar esta dirección. || casilla || 
+|-
+| '''Comentario''' || Más detalles. || texto largo || 
+|}
+
+== Información de contacto ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo de contacto''' || La clase de contacto: teléfono, correo electrónico, sitio web, redes sociales, etc. || lista || Teléfono, Fax, Correo electrónico, Página web, Móvil, Skype, IM, Twitter, Otros, Facebook
+|-
+| '''Valor''' || El número de teléfono, la dirección de correo electrónico, la dirección web o el nombre de la cuenta. || texto<br />'''obligatorio''' || 
+|-
+| '''Público''' || Marque para publicar este dato de contacto. || casilla || 
+|}
+
+== Personas y organizaciones relacionadas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Otra entrada (directorio)''' || La otra entrada del directorio. || enlace a una entrada del directorio<br />'''obligatorio''' || 
+|-
+| '''Relación''' || Cómo se relacionan las dos, vistas desde esta entrada: trabaja para, es miembro de, es profesor de, etc. Introduzca cada relación una sola vez. || lista<br />'''obligatorio''' || ha conocido, es profesor de, es alumno de, es pariente (familia), está relacionado (abstracto), está relacionado (emocional), es el sucesor de, es el predecesor de, ha adquirido, ha absorbido, es hermano de, es patrocinador de, es dueño de, es miembro de, es hijo de, trabaja para, es fundador de, es financiador de, conoce, es colega de
+|-
+| '''Desde: Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Desde: Día''' || Día en que empezó la relación, si se conoce. || número || 
+|-
+| '''Desde: Mes''' || Mes en que empezó la relación, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Desde: Año''' || Año en que empezó la relación. || número || 
+|-
+| '''Hasta: Calificador''' || Grado de certeza de la fecha final, por ejemplo aproximado, antes de o como muy tarde. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Hasta: Día''' || Día en que terminó la relación, si se conoce. || número || 
+|-
+| '''Hasta: Mes''' || Mes en que terminó la relación, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Hasta: Año''' || Año en que terminó la relación. || número || 
+|-
+| '''Mostrar en las páginas públicas''' || Marque para publicar esta relación. || casilla || 
+|}
+
+== Véase también ==
+* [[Directory/es|Directorio]]: cómo se usan estos formularios
+* [[Field reference/Base tables/es|Tablas base]]: las listas compartidas que hay detrás de los desplegables
+* [[Field reference/es|Referencia de campos]]
+
+{{Editor guide/es}}

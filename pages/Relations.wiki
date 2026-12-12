@@ -14,7 +14,7 @@ For the building blocks themselves, see [[How openCR is structured]].
 
 <!--T:4-->
 == Two rules for all links ==
-'''Enter each link once.''' A link between two records is stored once, and openCR shows it from both sides. Where a link has a direction, the other side shows the reverse wording automatically: if a drawing ''is preparatory study for'' a painting, the painting shows the reverse wording, ''has preparatory study''. Entering the reverse link as well makes it appear twice.
+'''Enter each link once.''' A link between two records is stored once, and openCR shows it from both sides. Where a link has a direction, the other side shows the reverse wording automatically: if a drawing ''is preparatory study for'' a painting, the painting shows the reverse wording, ''has preparatory study''. The pop-ups refuse the same link a second time, from either side.
 
 <!--T:5-->
 '''Mind the direction.''' "A ''is preparatory study for'' B" means that A is the study. Entered the wrong way round, every displayed phrase is reversed. For symmetric links, such as ''is similar to'', the direction does not matter, but they are still entered only once.
@@ -151,7 +151,7 @@ Artists are not linked to other artists directly, and events not to other events
 
 <!--T:17-->
 == Links between different kinds of records ==
-The table lists, for each kind of record, the links it holds to other kinds and the section in which they are entered.
+The tables list, for each kind of record, the links it holds to other kinds and the section in which they are entered.
 
 <!--T:18-->
 === From an artwork ===

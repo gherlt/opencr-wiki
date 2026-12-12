@@ -1,0 +1,115 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Sources|English]] · [[Field reference/Sources/es|Español]] · [[Field reference/Sources/fr|Français]] · [[Field reference/Sources/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Sources and citations/de|Quellen und Quellenangaben]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Quelle ==
+Das Formular für eine einzelne Quelle. Welche Felder es zeigt, hängt von der ''Art'' ab; siehe [[Sources and citations/de#Arten von Quellen|Arten von Quellen]]. Eine Quelle der Art ''Publikation'' hat nur ''Publikation'', ''Bezeichnung in Listen'' und ''Öffentlich''. Arten, die einen Zeitraum umfassen, zeigen das Datum als ''Datum (von)'' und ''Datum (bis)''. Das Formular öffnet sich im Quellenangaben-Fenster, mit ''Neue Quelle'' oder, bei der gewählten Quelle, mit ''Quelle bearbeiten'', und beim Hochladen von Abbildungen über ''Quelle dieser Bilder''. Die Quelle wird sofort gespeichert, unabhängig vom Datensatz: mit ''Quelle speichern und verwenden'' im Fenster, mit ''Quelle speichern'' beim Hochladen; in beiden Fällen wird sie zur gewählten Quelle.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art''' || Um welche Art von Quelle es sich handelt: eine Publikation, ein Brief, eine E-Mail, ein Gutachten, ein Interview, eine Website usw. Die Art entscheidet, welche anderen Felder das Formular zeigt und nach welchen Personen es fragt. || Liste<br />'''Pflicht''' || Publikation, Brief / Korrespondenz, E-Mail, Zertifikat, Rechnung / Lieferschein, Manuskript / Notizen / Tagebuch, Gutachten, Archivakte, Interview, Persönliche Mitteilung, Physische Untersuchung des Objekts, Film / Video, Fotografie (als Beleg), Website, Überlassenes Material, Sonstiges Dokument
+|-
+| '''Bezeichnung in Listen''' || Der Name, unter dem Bearbeiter die Quelle bei der Suche finden. Bleibt das Feld leer, wird er aus dem Titel der Quelle in der Sprache des Bearbeiters gebildet. Besucher sehen den Titel, nicht diese Bezeichnung. || Text || 
+|-
+| '''Originaltitel''' || Der eigene Titel der Quelle, so wie er geschrieben ist, falls sie einen hat: der Titel eines Manuskripts, eines Gutachtens, einer Akte, eines Films oder einer Webseite. Er wird in Anführungszeichen angezeigt und nie übersetzt. || Text || 
+|-
+| '''Publikation''' || Nur für die Art „Publikation“ und dort Pflicht: die Publikation der Bibliographie, die die Quelle ist, gefunden über ihren Titel. Die Quelle übernimmt Titel und Jahr von der Publikation; alle weiteren Angaben stehen in der Bibliographie. || Verknüpfung mit einer Publikation || 
+|-
+| '''Datum (von): Zusatz''' || Wie sicher das Datum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Datum (von): Tag''' || Tag, an dem die Quelle geschrieben, ausgestellt oder angefertigt wurde, falls bekannt. Bei Arten, die einen Zeitraum umfassen, heißt dieses Datum „Datum (von)“. Publikationen haben kein eigenes Datum. || Zahl || 
+|-
+| '''Datum (von): Monat''' || Monat des Datums, als Zahl von 1 bis 12, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Datum (von): Jahr''' || Jahr des Datums. || Zahl || 
+|-
+| '''Datum (bis): Zusatz''' || Wie sicher das Ende des Zeitraums ist, zum Beispiel „ungefähr“ oder „spätestens“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Datum (bis): Tag''' || Letzter Tag des Zeitraums, nur für Arten, die einen umfassen: Briefe und Korrespondenz, Manuskripte, Notizen und Tagebücher, Archivakten, Filme und Videos sowie sonstige Dokumente. || Zahl || 
+|-
+| '''Datum (bis): Monat''' || Monat, in dem der Zeitraum endet, als Zahl von 1 bis 12. || Monat (1 bis 12) || 
+|-
+| '''Datum (bis): Jahr''' || Jahr, in dem der Zeitraum endet. || Zahl || 
+|-
+| '''Sprache''' || Die Sprache, in der die Quelle geschrieben oder gesprochen ist; jede Sprache kann gewählt werden. Für Briefe, E-Mails, Manuskripte, Gutachten, Interviews, Filme und Videos, Websites und sonstige Dokumente. || Liste || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+|-
+| '''Stadt''' || Wo die Quelle geschrieben, ausgestellt oder aufbewahrt wurde, angezeigt wie eingegeben. Für Briefe, Zertifikate, Archivakten, Interviews, physische Untersuchungen, Fotografien und sonstige Dokumente. || Text || 
+|-
+| '''Land''' || Das Land dieses Orts, angezeigt in der Sprache des Lesers. Für dieselben Arten wie die Stadt. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Referenznummer''' || Eine Akten-, Zertifikats- oder Rechnungsnummer oder die Signatur eines Archivs. Für Briefe, Zertifikate, Rechnungen und Lieferscheine, Manuskripte, Gutachten, Archivakten, Filme und Videos, Fotografien und sonstige Dokumente. || Text || 
+|-
+| '''Webadresse''' || Für Websites und dort Pflicht: die Adresse der verwendeten Seite. || Text || 
+|-
+| '''Abgerufen am''' || Für Websites und dort Pflicht: der Tag, an dem die Seite aufgerufen wurde. || Datum || 
+|-
+| '''Öffentlich''' || Anhaken, damit Besucher die Quelle sehen. Eine Quellenangabe wird Besuchern nur gezeigt, wenn sowohl die Quellenangabe als auch ihre Quelle öffentlich sind; Bearbeiter sehen alles, nicht öffentliche Einträge mit einer Kennzeichnung. || Ankreuzfeld || 
+|}
+
+== Personen ==
+Eine Zeile je Rolle der Art, zum Beispiel ''Absender'' und ''Empfänger'' eines Briefs; die Rollen jeder Art stehen unter [[Sources and citations/de#Arten von Quellen|Arten von Quellen]]. Jede Zeile nennt einen Adressbucheintrag oder einen Künstler, gefunden mit ''Name suchen'', oder ist auf ''Unbekannt'' gesetzt. Eine Pflichtrolle ist mit einem Sternchen gekennzeichnet.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Rolle''' || Die Rolle der Person in der Quelle, etwa „Absender“ und „Empfänger“ eines Briefs oder „Prüfer“ eines Gutachtens. Sie wird nicht gewählt: Das Formular zeigt eine Zeile je Rolle der Art, mit der Rolle beschriftet. Eine Rolle mit Sternchen ist Pflicht und muss eine Person nennen oder auf „Unbekannt“ gesetzt werden. || durch die Art festgelegt || 
+|-
+| '''Name suchen''' || Die Person oder Institution, als Adressbucheintrag, gefunden mit „Name suchen“. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Name suchen: Künstler''' || Die Person, als Künstler auf openCR, gefunden mit „Name suchen“. || Verknüpfung mit einem Künstler || 
+|-
+| '''Unbekannt''' || Wählen Sie „Unbekannt“, wenn niemand sagen kann, wer es war, zum Beispiel ein Prüfer, dessen Name nicht festgehalten wurde. Die Quelle nennt die Rolle dann als unbekannt. || Schaltfläche || 
+|}
+
+== Beschreibung ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Sprache des Textes; jede Sprache einmal. || ein Text je Sprache || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Beschreibung''' || Eine kurze Beschreibung der Quelle in dieser Sprache, wenn sie eine braucht. Publikationen haben keine; ihre Angaben stehen in der Bibliographie. || langer Text || 
+|}
+
+== Quellenangaben ==
+Quellenangaben werden im Quellenangaben-Fenster hinzugefügt, auf den Seiten von Werken, Künstlern, Adressbucheinträgen, Ereignissen, Publikationen und Quellen, in der Ansicht der Bearbeiter: ''Quelle hinzufügen'' hinter einem Wert belegt diesen Wert, ''Quelle für den ganzen Datensatz hinzufügen'' unter ''Quellen'' am Ende der Seite belegt den Datensatz als Ganzes. Jede Quellenangabe wird für sich allein mit ''Speichern'' gespeichert, und die Seite wird neu geladen, um sie zu zeigen; ''Bearbeiten'' und ''Entfernen'' stehen im Kasten, der die Quellen eines Werts auflistet, und in der Liste ''Quellen'' am Ende der Seite. Beim Hochladen von Abbildungen wird die optionale ''Quelle dieser Bilder'' bei jedem hochgeladenen Bild angeführt, als Quellenangabe für das ganze Bild. Siehe [[Sources and citations/de#Quellenangaben hinzufügen|Quellenangaben hinzufügen]].
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Quelle''' || Die angeführte Quelle. Bevor etwas eingegeben wird, bietet das Fenster drei der Quellen an, die im Werkverzeichnis des Künstlers bereits angeführt sind (bei einem Datensatz ohne Künstler: irgendwo angeführt), als „Zuletzt verwendet“, „Am häufigsten verwendet“ oder „Zuletzt angelegt“; „Zuletzt angelegt“ nimmt die neuesten aller Quellen. Die Liste der Arten beschränkt das Angebot auf eine Art, und die Suche findet jede Quelle über ihre Bezeichnung in Listen. „Neue Quelle“ legt an Ort und Stelle eine an. Jede angebotene Quelle zeigt ihren Titel, ihre Art und wie oft sie angeführt ist; darunter zeigt eine Publikation, was ihr Titel nicht enthalten kann – die Art der Publikation, wer sie geschrieben oder verlegt hat, und den Ort –, jede andere Quelle dagegen ihre Bezeichnung in Listen. Die gewählte Quelle wird mit ihrer Art angezeigt und damit, wie oft sie angeführt ist; „Quelle ändern“ führt zurück zur Liste. || Verknüpfung mit einer Quelle<br />'''Pflicht''' || 
+|-
+| '''Feld''' || Das Feld, das die Quellenangabe belegt. Darüber entscheidet die Schaltfläche, die das Fenster öffnet: Die Schaltfläche hinter einem Wert belegt diesen Wert, „Quelle für den ganzen Datensatz hinzufügen“ am Ende der Seite belegt den Datensatz als Ganzes. Steht eine Schaltfläche für mehrere Felder, etwa für Datum, Ort und Land der Entstehung, fragt das Fenster, welches davon gemeint ist. || durch die Schaltfläche festgelegt oder eine Liste || 
+|-
+| '''Zitat''' || Die Passage, die den Wert belegt, wörtlich und in der Sprache der Quelle. Zitate werden nie übersetzt. || langer Text || 
+|-
+| '''Sprache des Zitats''' || Die Sprache des Zitats; jede Sprache kann gewählt werden. || Liste || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+|-
+| '''Öffentlich''' || Anhaken, um diese Quellenangabe in der öffentlichen Ansicht zu zeigen. Besucher sehen sie nur, wenn auch ihre Quelle öffentlich ist. Ist der Datensatz selbst nicht öffentlich, weist das Fenster darauf hin. || Ankreuzfeld || 
+|}
+
+== Fundstelle ==
+Beliebig viele Zeilen je Quellenangabe, hinzugefügt mit ''Seite, Abbildung … hinzufügen'' und entfernt mit ''Entfernen''. Jede Zeile besteht aus einer Liste und einem Textfeld.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art der Fundstelle''' || Worauf sich die Stelle daneben bezieht: Seite, Band, Abbildung, Tafel, Katalognummer, Folio, Blatt, Zeitmarke oder Position. Die zugehörige Abkürzung, etwa S., Abb. oder Nr., wird in der Sprache des Lesers vor die Stelle gesetzt. || Liste<br />'''Pflicht''' || Seite, Band, Abbildung, Tafel, Katalognummer, Folio, Blatt, Zeitmarke, Position
+|-
+| '''Seite, Nummer …''' || Die Stelle in der Quelle, als freier Text mit bis zu 50 Zeichen, etwa 14, 12–14 oder 00:03:20. Eine leer gelassene Zeile wird nicht gespeichert. || Text || 
+|}
+
+== Kommentare zu einer Quellenangabe ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Wird gewählt, wenn ein Kommentar hinzugefügt wird: ein Kommentar je Sprache. Die Sprache der Seite ist vorausgewählt; eine Sprache, die schon einen Kommentar hat, wird nicht noch einmal angeboten. || ein Text je Sprache || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Kommentar''' || Eine Bemerkung zur Quellenangabe in dieser Sprache, zum Beispiel, warum die Quelle angezweifelt wird oder wie ein Wert aus ihr abgeleitet wurde. Freiwillig. „Übernehmen“ fügt sie der Liste im Fenster hinzu, wo sie sich bearbeiten oder entfernen lässt; „Speichern“ speichert die Quellenangabe mit ihren Kommentaren. || langer Text || 
+|}
+
+== Siehe auch ==
+* [[Sources and citations/de|Quellen und Quellenangaben]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

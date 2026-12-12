@@ -23,7 +23,7 @@ La referencia de campos explica todos los campos de todos los formularios de ope
 |-
 | '''[[Field reference/Sources/es|Fuentes]]''' || El formulario de las fuentes y las citas: tipo, personas, fecha, lugar, idioma, número de referencia, dirección web y descripción de una fuente; el campo citado, el lugar en la fuente, la cita textual y el comentario de una cita
 |-
-| '''[[Field reference/Base tables/es|Tablas base]]''' || Las listas comunes de los menús desplegables, como tipos de obra, materiales, clasificaciones y países, con todas sus entradas
+| '''[[Field reference/Base tables/es|Tablas base]]''' || Las listas comunes de los menús desplegables, como tipos de obra, materiales, calificadores y países, con todas sus entradas
 |}
 
 <!--T:3-->

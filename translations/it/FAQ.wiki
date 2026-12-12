@@ -1,0 +1,70 @@
+<!--T:Page display title-->
+Domande frequenti
+
+<!--T:1-->
+== Informazioni su openCR ==
+; Che cos’è openCR?
+: Una piattaforma su cui gli artisti, i loro eredi e i curatori dei cataloghi redigono e pubblicano cataloghi ragionati. Si vedano [[Features/it|Funzionalità]] per sapere che cosa offre, [[Visiting openCR/it|Visitare openCR]] per un giro del sito e ''Il progetto'' su [https://open.cr open.cr].
+
+<!--T:2-->
+; È gratuito?
+: La consultazione dei cataloghi è gratuita e non richiede un account.
+
+<!--T:3-->
+; Mi serve un account?
+: Solo per gli strumenti personali, come salvare opere tra i preferiti, e per lavorare a un catalogo. Si veda [[Your account/it|Il suo account]].
+
+<!--T:4-->
+; openCR è un negozio?
+: No. openCR documenta le opere, non le vende. Le gallerie, i mercanti d’arte o l’artista possono presentare opere in vendita, che compaiono allora nella pagina dell’opera, nella pagina ''Opere in vendita'' dell’artista o nella sua pagina principale, con un link al venditore. Le offerte provengono dal venditore; openCR non esamina gli oggetti offerti.
+
+<!--T:5-->
+== Usare i cataloghi ==
+; In quali lingue si può usare openCR?
+: Il sito può essere visualizzato in inglese, spagnolo e tedesco. I termini standard, come i tipi di opere e i materiali, seguono la lingua scelta; i testi scritti dagli autori del catalogo compaiono nelle lingue in cui sono stati scritti.
+
+<!--T:6-->
+; Perché alcune voci del menu di un artista sono grigie?
+: Il catalogo non contiene ancora voci di quel tipo, per esempio nessuna mostra.
+
+<!--T:7-->
+; Perché non riesco a trovare una determinata opera?
+: Controlli i filtri nella pagina ''Opere'' dell’artista; le opere di cui non si conosce l’anno compaiono solo con ''con Data sconosciuta''. I cataloghi crescono nel tempo, perciò l’opera potrebbe non essere ancora pubblicata. Si veda [[Browsing a catalogue/it|Sfogliare un catalogo]].
+; Perché un’opera non mostra nessuna immagine?
+: L’immagine potrebbe non essere ancora pubblicata. ''Non mostrata per motivi di diritto d’autore'' significa che i diritti dell’artista sono gestiti da una società di gestione collettiva; le immagini di questi artisti non vengono mostrate su open.cr.
+
+<!--T:8-->
+; Da dove provengono le informazioni e quanto sono affidabili?
+: Dall’artista, dagli eredi o dai curatori del catalogo, che decidono che cosa viene pubblicato. Una piccola icona a forma di libro segnala i dati di cui sono registrate le fonti. In fondo alla pagina di un’opera si trovano i catalogatori, se il catalogo li nomina, e il giorno dell’ultimo aggiornamento. Le informazioni incerte sono segnalate come tali, per esempio con ''approssimativo'', ''prima'' o ''probabilmente''.
+
+<!--T:9-->
+; Perché nella storia di un’opera non compaiono i nomi dei proprietari?
+: I proprietari vengono nominati solo con il loro consenso. Molti collezionisti preferiscono restare anonimi; in tal caso la pagina indica ''Collezione privata''. ''[...]'' ha un altro significato: nella storia manca qualcuno, e nessuno sa chi.
+; Come vengo a sapere delle nuove opere di un artista?
+: Crei un account e faccia clic sul cuore dopo il nome dell’artista: openCR le invierà un’e-mail quando c’è qualcosa di nuovo. Si veda [[Your account/it#Seguire artisti e opere|Seguire artisti e opere]]. Senza account, l’elenco ''Modificate di recente'' nella pagina dell’artista mostra le ultime modifiche.
+
+<!--T:10-->
+; Posso usare le immagini?
+: No. Le immagini delle opere sono protette dal diritto d’autore, che appartiene agli artisti o ai loro eredi. I testi di questo wiki sono soggetti a una [[OpenCR Wiki:Copyrights/it|licenza a parte]], che non comprende le immagini delle opere.
+
+<!--T:11-->
+== Fornire informazioni ==
+; Possiedo un’opera di un artista presente su openCR. Che cosa posso fare?
+: Usi '''Contattare l’artista''' in una pagina di un’opera dell’artista o scriva a info @ open.cr. Sono gli autori del catalogo a decidere se e in che modo includere la sua opera, e se pubblicare il suo nome.
+
+<!--T:12-->
+; Ho trovato un errore.
+: Scriva all’artista o agli autori del catalogo tramite '''Contattare l’artista''' nella pagina dell’opera, oppure a info @ open.cr.
+
+<!--T:13-->
+== Per artisti ed eredi ==
+; Posso avere il mio catalogo su openCR?
+: Sì, se è un artista o l’erede di un artista. Poiché le immagini delle opere possono essere pubblicate solo dai legittimi titolari, l’identità dei nuovi curatori viene verificata prima che possano inserire dati; i nuovi curatori accettano inoltre le condizioni d’uso. Scriva a info @ open.cr.
+
+<!--T:14-->
+; Ho già un elenco di opere in un foglio di calcolo o in una banca dati. È utile?
+: Sì. I dati strutturati si possono importare; descriva il suo caso in un’e-mail a info @ open.cr.
+
+<!--T:15-->
+; Dove posso imparare a realizzare un catalogo?
+: Nella guida per i curatori di questo wiki, a cominciare da [[How openCR is structured/it|Com’è strutturato openCR]] e [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]].

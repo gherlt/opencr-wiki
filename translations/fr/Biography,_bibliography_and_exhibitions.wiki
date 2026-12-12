@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Biographie, bibliographie et expositions
+
+<!--T:1-->
+Outre les œuvres, le catalogue d’un artiste documente sa vie et sa carrière, les publications et les expositions. On y accède par le menu de la page de l’artiste ; une entrée du menu affichée en gris est encore vide.
+
+<!--T:2-->
+== Biographie ==
+La page '''Biographie''' est la '''chronologie''' de l’artiste : les événements datés de sa vie et de sa carrière, année par année, comme les bourses, les commandes, les collaborations, les fondations, les conférences et les distinctions honorifiques. Chaque entrée indique son type et son lieu ; '''► + infos''' ouvre l’entrée complète.
+
+<!--T:3-->
+Les textes rédigés sur l’artiste ne figurent pas ici : la page principale de l’artiste montre le début de l’un d’eux sous '''À propos de l’artiste''', et ''Lire la suite'' ouvre la page avec les textes complets. Si un texte n’a pas été écrit dans votre langue, vous le voyez en anglais ou, à défaut, dans une autre langue.
+
+<!--T:4-->
+== Bibliographie ==
+La '''Bibliographie''' énumère les publications sur l’artiste : livres, catalogues d’exposition, catalogues raisonnés, articles de magazines et de journaux, entretiens, etc., classés par date.
+
+<!--T:5-->
+La page d’une publication (''Détails de la publication'') montre ses données bibliographiques, les '''Intervenants''' (auteurs, éditeurs scientifiques, maison d’édition), les '''Langues utilisées''', les '''Artistes liés''' et les '''Œuvres référencées''' : les œuvres du catalogue que la publication mentionne ou reproduit, avec la page et le numéro de l’illustration.
+
+<!--T:6-->
+== Expositions ==
+'''Expositions''' énumère, année par année, les expositions auxquelles l’artiste a participé : expositions individuelles et collectives et expositions à des foires d’art, chacune avec son lieu et sa ville. '''► + infos''' ouvre la page de l’exposition.
+
+<!--T:7-->
+== Prix et distinctions ==
+'''Prix et distinctions''' énumère les prix, les médailles et les distinctions que l’artiste a reçus, avec l’année, le lieu et l’institution qui les a décernés.
+
+<!--T:8-->
+== Pages des expositions et des autres événements ==
+La page d’un événement (''Détails de l’événement'') montre son nom et son type, les '''Artistes liés''' avec leur rôle (par exemple ''Artiste exposant''), les '''lieux et dates''' et les '''Œuvres liées''' : pour une exposition, les œuvres présentées.
+
+<!--T:9-->
+== Pages des personnes et des institutions ==
+Les galeries, les collectionneurs, les musées, les imprimeurs, les éditeurs et les autres personnes et institutions ont une page à eux (''Détails de l’entrée du carnet d’adresses''). Elle montre leur type, leur adresse dans la mesure où elle est publiée, et leur lien avec les œuvres des catalogues : par exemple les œuvres qu’ils ont possédées ('''Œuvres possédées''') ou celles qu’ils ont imprimées ou éditées. Comme ces pages couvrent tous les catalogues d’openCR, la page d’un imprimeur peut énumérer des œuvres de plusieurs artistes.
+
+<!--T:10-->
+Les informations sur les propriétaires ne sont publiées qu’avec leur accord ; les collectionneurs privés apparaissent souvent sans nom, ou pas du tout.

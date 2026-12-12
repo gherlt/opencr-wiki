@@ -1,0 +1,267 @@
+<!--T:Page display title-->
+Relations
+
+<!--T:1-->
+Un catalogue raisonné est un réseau de liens : une œuvre est une étude pour une autre, a appartenu à un collectionneur, a été présentée dans une exposition et reproduite dans un livre. openCR enregistre chacun de ces liens une seule fois, à un endroit défini, et le montre des deux côtés.
+
+<!--T:2-->
+Cette page énumère tous les types de liens. Il y en a deux familles :
+* les '''liens entre des fiches du même type''', par exemple d’une œuvre à une autre ;
+* les '''liens entre des fiches de types différents''', par exemple d’une œuvre à une publication.
+
+<!--T:3-->
+Pour les éléments de base eux-mêmes, voir [[How openCR is structured/fr|La structure d’openCR]].
+
+<!--T:4-->
+== Deux règles pour tous les liens ==
+'''Saisissez chaque lien une seule fois.''' Un lien entre deux fiches est enregistré une seule fois, et openCR le montre des deux côtés. Si un lien a un sens, l’autre côté affiche automatiquement la formulation inverse : si un dessin ''est une étude préparatoire pour'' un tableau, le tableau affiche la formulation inverse, ''a pour étude préparatoire''. Les fenêtres contextuelles refusent le même lien une seconde fois, d’un côté comme de l’autre.
+
+<!--T:5-->
+'''Faites attention au sens.''' « A ''est une étude préparatoire pour'' B » signifie que A est l’étude. Si le lien est saisi à l’envers, toutes les phrases affichées sont inversées. Pour les liens symétriques, comme ''est similaire à'', le sens n’a pas d’importance, mais on ne les saisit tout de même qu’une fois.
+
+<!--T:6-->
+== Liens entre les œuvres ==
+C’est entre les œuvres que les liens sont les plus variés. Chaque type a sa propre place, et ils ne sont pas interchangeables.
+
+<!--T:7-->
+{| class="wikitable"
+! Type de lien !! Où !! À utiliser pour
+|-
+| '''Parties''' || Section ''Parties de l’œuvre'' || Une seule œuvre composée de plusieurs éléments, comme un triptyque ou un assemblage
+|-
+| '''Suite''' || ''Groupe (suite)'' dans les données principales : ''Tête d’un groupe'' pour la suite ; ''Membre d’un groupe'', avec la ''Tête du groupe'' et la ''Position'', pour chaque membre. ''Type de groupe'' (suite, portfolio, installation, groupe d’œuvres, livre ou série) ne s’indique que pour la tête. || Des œuvres cataloguées séparément qui forment une série, comme un portfolio d’estampes
+|-
+| '''Éditions d’estampes''' || Section ''Éditions'' || Les épreuves d’une estampe : édition courante, épreuves d’artiste, épreuves d’essai, etc.
+|-
+| '''Exemplaires''' || Section ''Exemplaires'' || Les fontes ou les exemplaires d’une sculpture ou d’un multiple
+|-
+| '''Relations dans le catalogue''' || ''Œuvres liées'' || Les liens du point de vue de l’histoire de l’art : étude, version, copie, modèle, etc.
+|-
+| '''Fiches de correction et supplémentaires''' || Section ''Corrections et compléments'' ; affichées sous la fiche principale || Des fiches additionnelles qui corrigent ou complètent une fiche principale
+|}
+
+<!--T:8-->
+=== Parties ou suite ? ===
+{| class="wikitable"
+! Question !! Utilisez alors
+|-
+| S’agit-il d’une seule œuvre en plusieurs éléments, avec un seul titre et une seule date ? || '''Parties'''
+|-
+| S’agit-il d’œuvres distinctes, chacune avec son titre et sa date, qui forment une série ? || '''Suite'''
+|}
+
+<!--T:9-->
+=== Relations dans le catalogue ===
+La section ''Œuvres liées'' propose ces liens. La fenêtre contextuelle montre chaque paire avec ses deux formulations, et ''Lecture'' écrit la phrase complète avec les titres des deux œuvres ; un lien peut donc être saisi sur l’une ou l’autre : sur le dessin, choisissez le tableau et la lecture où le dessin est l’étude ; ou sur le tableau, choisissez le dessin et la lecture où le tableau a l’étude. Dans les deux cas, ne le saisissez qu’une fois ; l’autre œuvre affiche automatiquement la formulation inverse, et la fenêtre contextuelle refuse une deuxième fois le même lien. On ne peut lier que des œuvres du même artiste.
+{| class="wikitable"
+! Lien !! Affiché sur l’autre œuvre comme
+|-
+| est une étude préparatoire pour || a pour étude préparatoire
+|-
+| est une étude d’après || a pour étude
+|-
+| est une visualisation de || a pour visualisation
+|-
+| est un modèle pour || a pour modèle
+|-
+| est le plan de || a pour plan
+|-
+| est le carton pour || a pour carton
+|-
+| est une surface d’impression pour || est imprimé à partir de la surface d’impression
+|-
+| est une version de || a pour version
+|-
+| est une variante de couleur de || a pour variante de couleur
+|-
+| est une copie d’après || a pour copie
+|-
+| est une réplique de || a pour réplique
+|-
+| est un fac-similé de || a pour fac-similé
+|-
+| est dérivé de || est la source de
+|-
+| est basé sur une œuvre préparatoire || est préparatoire à
+|-
+| est basée sur || est la base de
+|-
+| est un remaniement de || a été remaniée en
+|-
+| fait partie de || a pour partie
+|-
+| faisait partie de || avait pour partie
+|-
+| a pour contexte || est le contexte de
+|-
+| représente || est représenté dans
+|-
+| est similaire à || est similaire à
+|-
+| est le pendant de || est le pendant de
+|-
+| est lié à || est lié à
+|}
+
+<!--T:27-->
+'''Variantes de couleur.''' Utilisez ''est une variante de couleur de'' lorsque deux œuvres proviennent de la même surface d’impression, par exemple de la même planche, et que seule la couleur diffère : elles sont encrées différemment, l’une est imprimée en noir seulement, ou l’une est coloriée à la main. La surface d’impression elle-même n’a pas été modifiée ; ce n’est donc ni un nouvel état de l’estampe ni une version : n’utilisez pas ''est une version de'' dans ce cas. Le lien réunit deux œuvres cataloguées séparément. Exemple : la [https://open.cr/eng/object_viewdetail?objectID=11924 ''Salomé'' coloriée à la main] de Fernando Bellver ''est une variante de couleur de'' la [https://open.cr/eng/object_viewdetail?objectID=11923 ''Salomé'' non coloriée], dont la page affiche ''a pour variante de couleur''.
+
+<!--T:10-->
+Une étude pour un tableau est une relation dans le catalogue, pas un membre d’une suite. La planche 3 d’un portfolio qui en compte douze est un membre d’une suite, pas une relation dans le catalogue.
+
+<!--T:11-->
+=== Entrées pour une seule partie ou édition ===
+De nombreuses sections d’une œuvre peuvent se rapporter soit à l’œuvre entière, soit à l’une de ses parties, de ses éditions d’estampes ou de ses exemplaires. Chaque partie, chaque édition et chaque entrée sous ''Exemplaires'' a ses propres sous-sections, avec leur propre icône « + » : ajoutez une entrée à cet endroit pour la limiter, ou dans la section de l’œuvre si elle vaut pour l’œuvre entière. Une entrée ne peut pas être déplacée plus tard vers une autre partie ou une autre édition.
+
+<!--T:12-->
+{| class="wikitable"
+! Section !! Partie !! Édition d’estampes !! Exemplaires
+|-
+| Matériaux et techniques || ✓ || ✓ || ✓
+|-
+| Attributs || ✓ || ✓ || ✓
+|-
+| Dimensions || ✓ || ✓ || ✓
+|-
+| Intervenants || ✓ || ✓ || ✓
+|-
+| Dates || – || ✓ || ✓
+|-
+| Notes || – || ✓ || ✓
+|-
+| Exemplaires individuels || ✓ || ✓ || ✓
+|-
+| Images, Provenance, Transactions, Références || – || – || –
+|}
+
+<!--T:13-->
+Les images (sauf celles d’un exemplaire individuel), les propriétaires, les ventes et les références bibliographiques se rapportent toujours à l’œuvre dans son ensemble. Créez les parties et les éditions '''avant''' les entrées qui s’y rapportent.
+
+<!--T:14-->
+== Liens entre les publications ==
+''Publications liées'' relie une publication à une autre : fait partie de, est une version de, est copie de, fac-similé de, est basé sur, est préparatoire à, dérivé de, est similaire à, est liée à. Les mêmes règles s’appliquent : une seule entrée par lien, la formulation inverse s’affiche automatiquement, et le même lien est refusé une deuxième fois. Voir [[Publications/fr#Événements, langues et publications liées|Publications]].
+
+<!--T:15-->
+== Liens entre les entrées du carnet d’adresses ==
+''Personnes et organisations liées'' relie des personnes et des institutions entre elles : travaille pour, est membre de, est collègue de, est le fondateur de, est le bailleur de fonds de, est propriétaire de, est le sponsor de, est professeur de / est élève de, est l’enfant de, est frère ou sœur de, est apparenté (famille) ou lié (émotionnel ou abstrait), est le successeur de / est le prédécesseur de, a repris, a absorbé, a rencontré, connaît. Une relation peut porter la période pendant laquelle elle a existé, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. Voir [[Directory/fr#Sections|Carnet d’adresses]].
+
+<!--T:16-->
+== Artistes et événements ==
+Les artistes ne sont pas reliés directement à d’autres artistes, ni les événements à d’autres événements. Les artistes se rencontrent dans des fiches communes : une exposition collective énumère tous les artistes participants, une publication tous les artistes dont elle traite.
+
+<!--T:17-->
+== Liens entre des fiches de types différents ==
+Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres types et la section où ils se saisissent.
+
+<!--T:18-->
+=== À partir d’une œuvre ===
+{| class="wikitable"
+! Vers !! Section !! Signification
+|-
+| Artiste || (fixé à la création de l’œuvre ; ne peut pas être modifié) || Le catalogue auquel appartient l’œuvre
+|-
+| [[Directory/fr|Carnet d’adresses]] || ''Intervenants'' || L’imprimeur, l’éditeur, la fonderie, le photographe, le coauteur et les autres personnes qui ont participé
+|-
+| Carnet d’adresses || ''Provenance'' || Les propriétaires et ceux qui ont eu l’œuvre en prêt
+|-
+| Carnet d’adresses || ''Transactions'' || Le vendeur, l’acheteur et l’intermédiaire d’une vente
+|-
+| Carnet d’adresses || ''Dates'' || La personne qui a accompli une action datée, comme une restauration
+|-
+| Carnet d’adresses || ''Attributs'' || Une personne ou une institution nommée dans une marque, comme une dédicace
+|-
+| Carnet d’adresses || Images || Le photographe d’une photographie
+|-
+| [[Publications/fr|Publications]] || ''Références'' || Les publications qui mentionnent ou reproduisent l’œuvre
+|-
+| Carnet d’adresses || ''Références'' || Une personne ou une institution qui répertorie l’œuvre, par exemple dans un inventaire
+|-
+| Carnet d’adresses || ''Éditions'', ''Exemplaires'' || La personne qui a autorisé une édition posthume, et celle qui a reçu une édition
+|-
+| Carnet d’adresses || ''Exemplaires individuels'' || Le détenteur d’un exemplaire
+|-
+| Publications ou carnet d’adresses || ''Autres titres'' || La publication qui utilise un autre titre, ou la personne qui l’a donné
+|-
+| [[Events/fr|Événements]] || ''Expositions'' || Les expositions où l’œuvre a été présentée, avec le prêteur (une entrée du carnet d’adresses)
+|-
+| Événements || ''Transactions'' || La vente aux enchères ou la foire lors de laquelle une vente a eu lieu
+|-
+| Mots-clés || ''Mots-clés'' || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à l’œuvre
+|}
+
+<!--T:19-->
+=== À partir d’une publication ===
+{| class="wikitable"
+! Vers !! Section !! Signification
+|-
+| [[Artists/fr|Artistes]] || ''Artistes liés'' || Les artistes dont traite la publication ; c’est ce qui la place dans leur bibliographie
+|-
+| Artistes || ''Références à des artistes'' || Les pages par artiste
+|-
+| [[Directory/fr|Carnet d’adresses]] || ''Intervenants'' || Les auteurs, les éditeurs scientifiques, les maisons d’édition et les autres contributeurs
+|-
+| [[Events/fr|Événements]] || ''Événements liés'' || Les événements que documente la publication
+|-
+| [[Objects/fr|Œuvres]] || ''Œuvres référencées'' || Les œuvres qu’elle mentionne ou reproduit (le même lien que ''Références'' sur l’œuvre)
+|}
+
+<!--T:20-->
+=== À partir d’un événement ===
+{| class="wikitable"
+! Vers !! Section !! Signification
+|-
+| [[Artists/fr|Artistes]] || ''Artistes liés'' || Les artistes participants et leur relation avec l’événement
+|-
+| [[Directory/fr|Carnet d’adresses]] || ''Intervenants liés'' || Les organisateurs, les commissaires d’exposition, les galeries, les sponsors, etc.
+|-
+| [[Objects/fr|Œuvres]] || ''Œuvres liées'' || Les œuvres présentées (le même lien que ''Expositions'' sur l’œuvre)
+|-
+| [[Publications/fr|Publications]] || ''Publications liées'' || Les publications sur l’événement (le même lien que ''Événements liés'' sur la publication)
+|}
+
+<!--T:21-->
+=== À partir d’un artiste ===
+{| class="wikitable"
+! Vers !! Section !! Signification
+|-
+| [[Directory/fr|Carnet d’adresses]] || ''Artiste - Relations avec le carnet d’adresses'' || Le galeriste, l’éditeur, le collectionneur, le mentor, la famille, l’héritier, etc.
+|-
+| Carnet d’adresses || ''Œuvres dans des collections'' (le même lien que ''Artistes de la collection'' sur l’entrée du carnet d’adresses) || Les institutions qui possèdent des œuvres de l’artiste
+|-
+| Carnet d’adresses || ''Société de gestion collective'' (données principales) || La société qui gère les droits de l’artiste
+|-
+| Carnet d’adresses || ''Entrée propre du carnet d’adresses'' (données principales) || La personne du carnet d’adresses qui est l’artiste
+|-
+| [[Publications/fr|Publications]] || ''Publications utilisées comme référence'' || Les pages où des publications traitent de l’artiste (le même lien que ''Références à des artistes'' sur la publication)
+|}
+
+<!--T:22-->
+=== À partir d’une entrée du carnet d’adresses ===
+{| class="wikitable"
+! Vers !! Section !! Signification
+|-
+| Carnet d’adresses || ''Personnes et organisations liées'' || D’autres personnes et institutions (voir [[#Liens entre les entrées du carnet d’adresses|plus haut]])
+|-
+| [[Events/fr|Événements]] || ''Événements liés'' || Les événements auxquels l’entrée a participé, avec son rôle (le même lien que ''Intervenants liés'' sur l’événement)
+|-
+| [[Artists/fr|Artistes]] || (lien avec le catalogue) || Permet aux rédacteurs de ces artistes de modifier l’entrée, et de la voir et de l’utiliser même tant qu’elle n’est pas publique ; s’établit avec ''Création simple d’une entrée du carnet d’adresses'' ou sur la page ''Carnet d’adresses''. Ce n’est pas une relation.
+|}
+La page de l’entrée énumère aussi les liens que d’autres fiches ont avec elle : les relations des artistes (''Relations avec l’artiste''), ses publications, sa collection, les œuvres qu’elle possède ou a possédées, celles où elle a été intervenant et celles dont les marques la nomment.
+
+<!--T:23-->
+=== Marchands et offres ===
+Un marchand est relié à une entrée du carnet d’adresses et aux artistes pour lesquels il est autorisé ; une offre renvoie à un artiste et à l’œuvre proposée. Voir [[Dealers and offers/fr|Marchands et offres]].
+
+<!--T:24-->
+== Pièges fréquents ==
+* '''Les liens en double sens.''' Chaque lien se saisit une seule fois ; l’autre côté s’affiche automatiquement.
+* '''Le mauvais sens.''' Vérifiez quelle fiche est l’étude, la copie ou le modèle avant de choisir le lien.
+* '''Suites et relations confondues.''' L’appartenance à une série se saisit sous ''Groupe (suite)'' dans les données principales, les liens du point de vue de l’histoire de l’art sous ''Œuvres liées''.
+* '''Relation et lien avec le catalogue.''' Pour relier une galerie à un artiste, utilisez ''Artiste - Relations avec le carnet d’adresses'' sur l’artiste ; associer l’entrée au catalogue de l’artiste n’est pas une relation.
+* '''L’artiste comme entrée du carnet d’adresses.''' Si l’artiste a lui-même possédé une œuvre ou accompli une action, choisissez l’artiste dans cette entrée (''L’artiste (« par l’artiste »)'' ou ''Collection de l’artiste lui-même'') au lieu de renvoyer à une entrée du carnet d’adresses.
+
+<!--T:25-->
+== Voir aussi ==
+* [[How openCR is structured/fr|La structure d’openCR]]
+* [[Objects/fr|Œuvres]] · [[Publications/fr|Publications]] · [[Events/fr|Événements]] · [[Directory/fr|Carnet d’adresses]] · [[Artists/fr|Artistes]]
+* [[Sources and citations/fr|Sources et citations]] : d’où viennent les informations

@@ -1,0 +1,267 @@
+<!--T:Page display title-->
+Relazioni
+
+<!--T:1-->
+Un catalogo ragionato è una rete di collegamenti: un’opera è lo studio per un’altra, è appartenuta a un collezionista, è stata esposta in una mostra e riprodotta in un libro. openCR registra ciascuno di questi collegamenti una sola volta, in un punto definito, e lo mostra da entrambi i lati.
+
+<!--T:2-->
+Questa pagina elenca tutti i tipi di collegamento. Si dividono in due famiglie:
+* '''collegamenti tra schede dello stesso tipo''', per esempio da opera a opera;
+* '''collegamenti tra schede di tipo diverso''', per esempio da opera a pubblicazione.
+
+<!--T:3-->
+Per gli elementi di base veri e propri si veda [[How openCR is structured/it|Com’è strutturato openCR]].
+
+<!--T:4-->
+== Due regole per tutti i collegamenti ==
+'''Inserisca ogni collegamento una sola volta.''' Un collegamento tra due schede viene salvato una volta sola, e openCR lo mostra da entrambi i lati. Se un collegamento ha una direzione, l’altro lato mostra automaticamente la formula inversa: se un disegno ''è studio preparatorio per'' un dipinto, il dipinto mostra la formula inversa, ''ha come studio preparatorio''. Le finestre rifiutano lo stesso collegamento una seconda volta, da entrambi i lati.
+
+<!--T:5-->
+'''Faccia attenzione alla direzione.''' «A ''è studio preparatorio per'' B» significa che lo studio è A. Se lo si inserisce al contrario, ogni frase mostrata risulta invertita. Per i collegamenti simmetrici, come ''è simile a'', la direzione non conta, ma anche questi si inseriscono una sola volta.
+
+<!--T:6-->
+== Collegamenti tra opere ==
+Le opere hanno tra loro la gamma più ricca di collegamenti. Ogni tipo ha il proprio posto, e i tipi non sono intercambiabili.
+
+<!--T:7-->
+{| class="wikitable"
+! Tipo di collegamento !! Dove !! A che cosa serve
+|-
+| '''Parti''' || Sezione ''Parti dell’opera'' || Una sola opera composta da più elementi, come un trittico o un assemblaggio
+|-
+| '''Suite''' || ''Gruppo (suite)'' nei dati principali: ''Testa di un gruppo'' nella suite; ''Membro di un gruppo'', con la ''Testa del gruppo'' e la ''Posizione'', in ogni membro. ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie) si imposta solo nella testa. || Opere catalogate separatamente che formano una serie, come una cartella di stampe
+|-
+| '''Edizioni grafiche''' || Sezione ''Edizioni'' || Gli esemplari di una stampa: edizione regolare, prove d’artista, prove di stato e così via
+|-
+| '''Esemplari''' || Sezione ''Esemplari'' || Le fusioni o gli esemplari di una scultura o di un multiplo
+|-
+| '''Relazioni di catalogo''' || ''Opere correlate'' || Collegamenti storico-artistici: studio, versione, copia, modello e così via
+|-
+| '''Schede di correzione e integrazione''' || Sezione ''Correzioni e integrazioni''; mostrate sotto la scheda principale || Schede aggiuntive che correggono o completano una scheda principale
+|}
+
+<!--T:8-->
+=== Parti o suite? ===
+{| class="wikitable"
+! Domanda !! Allora usi
+|-
+| È una sola opera in più elementi, con un unico titolo e un’unica data? || '''Parti'''
+|-
+| Sono opere separate, ciascuna con il proprio titolo e la propria data, che formano una serie? || '''Suite'''
+|}
+
+<!--T:9-->
+=== Relazioni di catalogo ===
+La sezione ''Opere correlate'' offre questi collegamenti. La finestra pop-up mostra ogni coppia con entrambe le formule, e ''Lettura'' scrive la frase per esteso con i titoli delle due opere, così un collegamento si può inserire in ciascuna delle due: nel disegno, scelga il dipinto e la lettura in cui il disegno è lo studio; oppure nel dipinto, scelga il disegno e la lettura in cui il dipinto ha lo studio. In entrambi i casi lo inserisca una sola volta; l’altra opera mostra automaticamente la formula inversa, e la finestra rifiuta lo stesso collegamento una seconda volta. Si possono collegare solo opere dello stesso artista.
+{| class="wikitable"
+! Collegamento !! Nell’altra opera compare come
+|-
+| è studio preparatorio per || ha come studio preparatorio
+|-
+| è studio da || ha come studio
+|-
+| è visualizzazione di || ha come visualizzazione
+|-
+| è modello per || ha come modello
+|-
+| è il piano di || ha come piano
+|-
+| è cartone per || ha come cartone
+|-
+| è superficie di stampa per || è stampato dalla superficie di stampa
+|-
+| è una versione di || ha come versione
+|-
+| è una variante di colore di || ha come variante di colore
+|-
+| è copia da || ha come copia
+|-
+| è una replica di || ha come replica
+|-
+| è un facsimile di || ha come facsimile
+|-
+| deriva da || è fonte per
+|-
+| si basa su un’opera preparatoria || è preparatorio per
+|-
+| è basata su || è la base di
+|-
+| è una rielaborazione di || è stata rielaborata in
+|-
+| fa parte di || ha come parte
+|-
+| faceva parte di || aveva come parte
+|-
+| ha come contesto || è il contesto di
+|-
+| raffigura || è raffigurato in
+|-
+| è simile a || è simile a
+|-
+| è il pendant di || è il pendant di
+|-
+| è correlato a || è correlato a
+|}
+
+<!--T:27-->
+'''Varianti di colore.''' Usi ''è una variante di colore di'' quando due opere provengono dalla stessa superficie di stampa, per esempio dalla stessa lastra, e cambia solo il colore: sono inchiostrate in modo diverso, una è stampata solo in nero, oppure una è colorata a mano. La superficie di stampa in sé non è stata modificata, quindi non si tratta né di un nuovo stato della stampa né di una versione: in questo caso non usi ''è una versione di''. Il collegamento unisce due opere catalogate separatamente. Esempio: la [https://open.cr/eng/object_viewdetail?objectID=11924 ''Salomé'' colorata a mano] di Fernando Bellver ''è una variante di colore di'' [https://open.cr/eng/object_viewdetail?objectID=11923 ''Salomé'' senza colorazione a mano], la cui pagina mostra ''ha come variante di colore''.
+
+<!--T:10-->
+Uno studio per un dipinto è una relazione di catalogo, non un membro di una suite. La tavola 3 di una cartella di dodici è un membro di una suite, non una relazione di catalogo.
+
+<!--T:11-->
+=== Voci per una sola parte o edizione ===
+Molte sezioni di un’opera possono riferirsi all’opera intera oppure a una delle sue parti, edizioni grafiche o esemplari. Ogni parte, ogni edizione e ogni voce di ''Esemplari'' ha le proprie sottosezioni, con la propria icona (+): aggiunga lì una voce per limitarla a quell’elemento, oppure nella sezione dell’opera se vale per l’opera intera. In seguito una voce non si può spostare in un’altra parte o edizione.
+
+<!--T:12-->
+{| class="wikitable"
+! Sezione !! Parte !! Edizione grafica !! Esemplari
+|-
+| Materiali e tecniche || ✓ || ✓ || ✓
+|-
+| Attributi || ✓ || ✓ || ✓
+|-
+| Dimensioni || ✓ || ✓ || ✓
+|-
+| Persone ed enti || ✓ || ✓ || ✓
+|-
+| Date || – || ✓ || ✓
+|-
+| Note || – || ✓ || ✓
+|-
+| Singoli esemplari || ✓ || ✓ || ✓
+|-
+| Immagini, Provenienza, Transazioni, Riferimenti || – || – || –
+|}
+
+<!--T:13-->
+Le immagini (a parte quelle di un singolo esemplare), la proprietà, le vendite e la bibliografia si riferiscono sempre all’opera nel suo insieme. Crei le parti e le edizioni '''prima''' delle voci che vi si riferiscono.
+
+<!--T:14-->
+== Collegamenti tra pubblicazioni ==
+''Pubblicazioni correlate'' collega una pubblicazione a un’altra: è parte di, è una versione di, è copia di, facsimile di, è basato su, è preparatorio per, derivato da, è simile a, è correlato a. Valgono le stesse regole: una sola voce per collegamento, la formula inversa compare automaticamente, e lo stesso collegamento viene rifiutato una seconda volta. Si veda [[Publications/it#Eventi, lingue e pubblicazioni correlate|Pubblicazioni]].
+
+<!--T:15-->
+== Collegamenti tra voci della rubrica ==
+''Persone e organizzazioni correlate'' collega tra loro persone e istituzioni: lavora per, è membro di, è collega di, è fondatore di, è il finanziatore di, è proprietario di, è sponsor di, è insegnante di / è allievo di, è figlio di, è fratello o sorella di, è imparentato (famiglia) o correlato (emotivo o astratto), è il successore di / è il predecessore di, ha rilevato, ha assorbito, ha incontrato, conosce. Una relazione può riportare il periodo in cui è esistita, e la finestra pop-up rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. Si veda [[Directory/it#Sezioni|Rubrica]].
+
+<!--T:16-->
+== Artisti ed eventi ==
+Gli artisti non sono collegati direttamente ad altri artisti, né gli eventi ad altri eventi. Gli artisti si incontrano invece in schede comuni: una mostra collettiva elenca tutti gli artisti partecipanti, una pubblicazione tutti gli artisti di cui tratta.
+
+<!--T:17-->
+== Collegamenti tra schede di tipo diverso ==
+Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e la sezione in cui si inseriscono.
+
+<!--T:18-->
+=== Da un’opera ===
+{| class="wikitable"
+! A !! Sezione !! Significato
+|-
+| Artista || (impostato alla creazione dell’opera; non si può modificare) || Il catalogo a cui appartiene l’opera
+|-
+| [[Directory/it|Rubrica]] || ''Persone ed enti'' || Stampatore, editore, fonderia, fotografo, coautore e altre persone coinvolte
+|-
+| Rubrica || ''Provenienza'' || I proprietari e chi ha avuto l’opera in prestito
+|-
+| Rubrica || ''Transazioni'' || Venditore, acquirente e intermediario di una vendita
+|-
+| Rubrica || ''Date'' || Chi ha compiuto un’azione datata, per esempio un restauro
+|-
+| Rubrica || ''Attributi'' || Una persona o un’istituzione nominata in un segno, per esempio in una dedica
+|-
+| Rubrica || Immagini || Il fotografo di una fotografia
+|-
+| [[Publications/it|Pubblicazioni]] || ''Riferimenti'' || La bibliografia che cita o riproduce l’opera
+|-
+| Rubrica || ''Riferimenti'' || Una persona o un’istituzione che registra l’opera, per esempio in un inventario
+|-
+| Rubrica || ''Edizioni'', ''Esemplari'' || Chi ha autorizzato un’edizione postuma e chi ha ricevuto un’edizione
+|-
+| Rubrica || ''Singoli esemplari'' || Il detentore di un singolo esemplare
+|-
+| Pubblicazioni o rubrica || ''Altri titoli'' || La pubblicazione che usa un altro titolo o la persona che lo ha dato
+|-
+| [[Events/it|Eventi]] || ''Mostre'' || Le mostre in cui l’opera è stata esposta, con il prestatore (una voce della rubrica)
+|-
+| Eventi || ''Transazioni'' || L’asta o la fiera in cui è avvenuta una vendita
+|-
+| Tag || ''Tag'' || Le parole chiave dell’artista e i tag generali che si applicano all’opera
+|}
+
+<!--T:19-->
+=== Da una pubblicazione ===
+{| class="wikitable"
+! A !! Sezione !! Significato
+|-
+| [[Artists/it|Artisti]] || ''Artisti correlati'' || Gli artisti di cui tratta la pubblicazione; è questo che la inserisce nella loro bibliografia
+|-
+| Artisti || ''Riferimenti ad artisti'' || Le pagine per ogni artista
+|-
+| [[Directory/it|Rubrica]] || ''Persone ed enti'' || Autori, curatori, editori e altri collaboratori
+|-
+| [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi che la pubblicazione documenta
+|-
+| [[Objects/it|Opere]] || ''Opere citate'' || Le opere che cita o riproduce (lo stesso collegamento di ''Riferimenti'' dell’opera)
+|}
+
+<!--T:20-->
+=== Da un evento ===
+{| class="wikitable"
+! A !! Sezione !! Significato
+|-
+| [[Artists/it|Artisti]] || ''Artisti correlati'' || Gli artisti partecipanti e la loro relazione con l’evento
+|-
+| [[Directory/it|Rubrica]] || ''Persone ed enti correlati'' || Organizzatori, curatori, gallerie, sponsor e altri
+|-
+| [[Objects/it|Opere]] || ''Opere correlate'' || Le opere esposte (lo stesso collegamento di ''Mostre'' dell’opera)
+|-
+| [[Publications/it|Pubblicazioni]] || ''Pubblicazioni correlate'' || Le pubblicazioni sull’evento (lo stesso collegamento di ''Eventi correlati'' della pubblicazione)
+|}
+
+<!--T:21-->
+=== Da un artista ===
+{| class="wikitable"
+! A !! Sezione !! Significato
+|-
+| [[Directory/it|Rubrica]] || ''Artista - Relazioni con la rubrica'' || Gallerista, editore, collezionista, mentore, famiglia, erede e altri
+|-
+| Rubrica || ''Opere in collezioni'' (lo stesso collegamento di ''Artisti nella collezione'' della voce della rubrica) || Istituzioni che possiedono opere dell’artista
+|-
+| Rubrica || ''Società di gestione collettiva'' (dati principali) || La società che gestisce i diritti dell’artista
+|-
+| Rubrica || ''Voce propria della rubrica'' (dati principali) || La persona nella rubrica che corrisponde all’artista
+|-
+| [[Publications/it|Pubblicazioni]] || ''Pubblicazioni usate come riferimento'' || Le pagine in cui le pubblicazioni trattano dell’artista (lo stesso collegamento di ''Riferimenti ad artisti'' della pubblicazione)
+|}
+
+<!--T:22-->
+=== Da una voce della rubrica ===
+{| class="wikitable"
+! A !! Sezione !! Significato
+|-
+| Rubrica || ''Persone e organizzazioni correlate'' || Altre persone e istituzioni (si veda [[#Collegamenti tra voci della rubrica|sopra]])
+|-
+| [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi a cui la voce ha partecipato, con il suo ruolo (lo stesso collegamento di ''Persone ed enti correlati'' dell’evento)
+|-
+| [[Artists/it|Artisti]] || (collegamento al catalogo) || Permette ai curatori di questi artisti di modificare la voce e di vederla e usarla anche finché non è pubblica; si imposta con ''Creazione semplice di una voce della rubrica'' o nella pagina ''Rubrica''. Non esprime un rapporto.
+|}
+La pagina della voce della rubrica elenca anche i collegamenti che altre schede hanno con essa: le relazioni degli artisti (''Relazioni con l’artista''), le sue pubblicazioni, la sua collezione, le opere che possiede o ha posseduto, le opere a cui ha partecipato e le opere i cui segni la nominano.
+
+<!--T:23-->
+=== Mercanti d’arte e offerte ===
+Un mercante d’arte è collegato a una voce della rubrica e agli artisti per cui è autorizzato; un’offerta rimanda a un artista e all’opera offerta. Si veda [[Dealers and offers/it|Mercanti d’arte e offerte]].
+
+<!--T:24-->
+== Errori frequenti ==
+* '''Collegamenti speculari.''' Ogni collegamento si inserisce una sola volta; l’altro lato compare automaticamente.
+* '''Direzione sbagliata.''' Verifichi quale scheda è lo studio, la copia o il modello prima di scegliere il collegamento.
+* '''Suite e relazioni confuse.''' L’appartenenza a una serie va in ''Gruppo (suite)'' nei dati principali, i collegamenti storico-artistici in ''Opere correlate''.
+* '''Rapporto e collegamento al catalogo.''' Per collegare una galleria a un artista, usi ''Artista - Relazioni con la rubrica'' dell’artista; collegare la voce al catalogo dell’artista non esprime un rapporto.
+* '''L’artista come voce della rubrica.''' Se è stato l’artista stesso a possedere un’opera o a compiere un’azione, scelga in quella voce l’artista (''L’artista («dall’artista»)'' o ''Collezione dell’artista stesso'') invece di collegare una voce della rubrica.
+
+<!--T:25-->
+== Si veda anche ==
+* [[How openCR is structured/it|Com’è strutturato openCR]]
+* [[Objects/it|Opere]] · [[Publications/it|Pubblicazioni]] · [[Events/it|Eventi]] · [[Directory/it|Rubrica]] · [[Artists/it|Artisti]]
+* [[Sources and citations/it|Fonti e citazioni]]: da dove provengono le informazioni

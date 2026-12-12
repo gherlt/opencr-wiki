@@ -1,0 +1,42 @@
+<!--T:Page display title-->
+Il suo account
+
+<!--T:1-->
+Per consultare i cataloghi di openCR non occorre un account. Un account offre in più alcuni strumenti personali ed è la via d’accesso per artisti, eredi e curatori dei cataloghi.
+
+<!--T:2-->
+== Registrazione e accesso ==
+'''Registrazione''' nel menu in alto crea un account. Per tenere lontano lo spam, il team di openCR attiva ogni nuovo account a mano; fino ad allora non è possibile accedere. '''Accesso''' apre la finestra di accesso: inserisca il suo indirizzo e-mail o il suo alias e la password. L’alias non può contenere il segno @.
+
+<!--T:3-->
+Dopo l’accesso, il menu in alto offre:
+* '''Pannello personale''': la sua pagina iniziale personale, con il link ai preferiti;
+* '''Carrello''': la sua selezione di opere (si veda sotto);
+* '''Impostazioni''': il profilo, la password e le e-mail che desidera ricevere;
+* '''Esci'''.
+
+<!--T:4-->
+== Preferiti ==
+Negli elenchi di opere, chi ha effettuato l’accesso vede un '''cuore''' accanto a ogni opera. Vi faccia clic per salvare l’opera tra i preferiti: scelga uno dei suoi elenchi o ne crei uno nuovo ('''Scegliere un gruppo di opere o crearne uno nuovo''') e, se vuole, aggiunga un commento. Un cuore pieno significa che l’opera è già tra i preferiti; vi faccia clic per vedere in quale elenco si trova e per rimuoverla.
+
+<!--T:5-->
+Tutti i suoi preferiti si trovano nella pagina '''Elenco dei preferiti''', che si apre da '''Preferiti''' nel pannello personale: ogni opera con immagine, titolo, elenco e commento. Lì può spostare un’opera in un altro elenco, modificare il commento o rimuovere l’opera dai preferiti. I suoi preferiti sono visibili solo a lei.
+
+<!--T:9-->
+== Seguire artisti e opere ==
+openCR può inviarle un’e-mail quando c’è qualcosa di nuovo. Dopo il nome di un artista, nelle pagine dell’artista su open.cr, chi ha effettuato l’accesso vede un '''cuore''': vi faccia clic per seguire l’artista. Anche le opere dei suoi elenchi di preferiti valgono come seguite.
+* '''Che cosa contengono le e-mail:''' nuove opere, nuovi eventi e nuove pubblicazioni degli artisti che segue e modifiche alle sue opere preferite. Niente pubblicità e niente prezzi.
+* '''Iscriversi:''' il primo clic su un cuore mostra le condizioni. Dopo che le ha accettate, openCR invia un link all’indirizzo del suo profilo; le e-mail iniziano solo quando ha confermato con quel link. Il link è valido per 7 giorni.
+* '''Frequenza:''' una volta al giorno, oppure una volta alla settimana, il lunedì, e solo se c’è qualcosa di nuovo. La scelta si fa in ''E-mail su ciò che segue'' nelle sue ''Impostazioni''.
+* '''Interrompere le e-mail:''' con il link contenuto in ogni e-mail o nelle sue ''Impostazioni''. Per smettere di seguire un singolo artista, faccia di nuovo clic sul cuore pieno.
+
+<!--T:6-->
+== Carrello ==
+L’icona del '''carrello''' accanto a un’opera, negli elenchi e vicino al titolo nella pagina dell’opera, la aggiunge alla sua selezione; un altro clic la aggiunge una volta in più. Finché il carrello contiene opere, la riga in alto mostra l’icona con il loro numero. Il carrello elenca le opere scelte, ciascuna con un link alla sua pagina; può modificare la quantità, rimuovere singole opere o svuotare il carrello. Il carrello appartiene al suo account ed è ancora lì al prossimo accesso. È un elenco di lavoro personale, per esempio per raccogliere opere che le interessano. Non serve a ordinare né a comprare nulla. I venditori possono trasformare in offerte le opere del loro carrello (si veda [[Dealers and offers/it|Mercanti d’arte e offerte]]).
+
+<!--T:7-->
+== Per artisti ed eredi ==
+Gli artisti e gli eredi di un artista possono avere il loro catalogo su openCR. Poiché le immagini delle opere possono essere pubblicate solo dai legittimi titolari, l’identità dei nuovi curatori viene verificata prima che possano inserire dati; i nuovi curatori accettano inoltre le condizioni d’uso. Si vedano ''Il progetto'' su [https://open.cr open.cr] e le [[FAQ/it|Domande frequenti]].
+
+<!--T:8-->
+Una volta abilitati, i curatori lavorano nel '''Menu PRO'''; tutto ciò che lo riguarda si trova nella [[How openCR is structured/it|guida per i curatori]].

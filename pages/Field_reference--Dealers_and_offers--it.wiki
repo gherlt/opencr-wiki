@@ -1,0 +1,94 @@
+{{Draft/it}}
+<small>Altre lingue: [[Field reference/Dealers and offers|English]] · [[Field reference/Dealers and offers/es|Español]] · [[Field reference/Dealers and offers/de|Deutsch]] · [[Field reference/Dealers and offers/fr|Français]]</small>
+
+Tutti i campi dei moduli «[[Dealers and offers/it|Mercanti d’arte e offerte]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
+
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+== Mercanti d’arte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Account utente''' || L’account openCR del mercante d’arte; un solo mercante d’arte per account. Il ruolo dell’account è «Inserzionista» o «Inserzionista senza limiti». || collegamento a un utente<br />'''obbligatorio''' || 
+|-
+| '''Voce della rubrica''' || La voce della rubrica del mercante d’arte, con la quale appare ai visitatori; un solo mercante d’arte per voce della rubrica. || collegamento a una voce della rubrica<br />'''obbligatorio''' || 
+|-
+| '''Attivo''' || Tenere selezionato finché il mercante d’arte è attivo. Le offerte di un mercante d’arte non attivo non vengono mostrate ai visitatori. || casella di spunta || 
+|-
+| '''Attivo dal''' || Inizio dell’accordo con il mercante d’arte; le sue offerte vengono mostrate solo a partire da questo giorno. Lasciare vuoto per non porre limiti. || data || 
+|-
+| '''Attivo: al''' || Fine dell’accordo con il mercante d’arte; le sue offerte vengono mostrate solo fino a questo giorno. Lasciare vuoto per non porre limiti. || data || 
+|-
+| '''Budget mensile''' || Budget mensile per gli annunci del mercante d’arte, se previsto. || numero || 
+|-
+| '''Valuta''' || Valuta del budget mensile. || elenco || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|}
+
+== Artisti ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Artisti autorizzati''' || Un artista per cui il mercante d’arte può creare offerte. L’autorizzazione da sola non crea nessuna offerta. || collegamento a un artista || 
+|}
+
+== Offerte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Venditore''' || Il mercante d’arte, oppure l’artista che vende le proprie opere. Può sceglierlo solo chi ha il diritto di vendere a nome di più venditori. || il mercante d’arte o l’artista || 
+|-
+| '''Che cosa si offre''' || L’opera stessa, una delle sue edizioni o una delle sue parti. Un annuncio generale per l’artista non indica nessuno di questi elementi. || l’opera, una delle sue edizioni o delle sue parti || 
+|-
+| '''Esemplare (per esempio 12/50 o A.P. 3/10)''' || Quale esemplare viene offerto, per esempio 12/50 o A.P. 3/10. || testo || 
+|-
+| '''Numero di magazzino (il suo, mostrato al pubblico)''' || Il numero di magazzino del venditore per questo esemplare. I visitatori lo vedono, e compare nell’oggetto delle e-mail che inviano al venditore. || testo || 
+|-
+| '''Stato di conservazione''' || Lo stato di conservazione dell’esemplare offerto. Il modulo mostra che cosa significa il grado scelto. || elenco || immacolato, quasi immacolato, molto buono, buono, accettabile, scarso, pessimo, eccellente
+|-
+| '''Nota sullo stato (tutte le lingue)''' || Con parole proprie, ciò che il grado non dice, per esempio «lieve brunitura nel margine inferiore». || testo || 
+|-
+| '''Prezzo su richiesta''' || Selezionare per mostrare «Prezzo su richiesta» al posto dei prezzi. || casella di spunta || 
+|-
+| '''Visibile dal (facoltativo)''' || Primo giorno in cui viene mostrata l’offerta. Lasciare vuoto per non porre limiti. || data || 
+|-
+| '''Visibile fino al (facoltativo)''' || Ultimo giorno in cui viene mostrata l’offerta. Lasciare vuoto per non porre limiti. || data || 
+|-
+| '''Testo (tutte le lingue)''' || Testo dell’annuncio, usato in ogni lingua che non ha un testo proprio. || testo || 
+|-
+| '''Link alla sua pagina di questa offerta (tutte le lingue)''' || Link alla pagina del venditore dedicata all’offerta, usato in ogni lingua che non ha un link proprio. || testo || 
+|-
+| '''Pubblica: i visitatori vedono questa offerta''' || Selezionare per mostrare l’offerta ai visitatori. Una nuova offerta resta nascosta finché non si seleziona questa casella. || casella di spunta || 
+|}
+
+== Prezzi ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Paese''' || Il paese per cui vale questo prezzo. «Unione Europea» = tutti i paesi dell’UE; «Tutti gli altri paesi» = ogni paese senza una riga propria. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Valuta''' || Valuta dell’importo. || elenco<br />'''obbligatorio''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Importo''' || Il prezzo richiesto. || numero<br />'''obbligatorio''' || 
+|-
+| '''L’importo è''' || IVA esclusa, IVA inclusa, oppure IVA inclusa secondo il regime del margine, in cui l’IVA non è indicata separatamente. || elenco<br />'''obbligatorio''' || 
+|}
+
+== Altre lingue ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Lingua di questo testo. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Testo in questa lingua''' || Testo dell’annuncio in questa lingua. || testo || 
+|-
+| '''Link in questa lingua''' || Link per i visitatori che leggono in questa lingua. || testo || 
+|-
+| '''Nota sullo stato in questa lingua''' || La nota sullo stato in questa lingua. || testo || 
+|}
+
+== Si veda anche ==
+* [[Dealers and offers/it|Mercanti d’arte e offerte]]: come si usano questi moduli
+* [[Field reference/Base tables/it|Tabelle di base]]: gli elenchi comuni alla base dei menu a discesa
+* [[Field reference/it|Guida ai campi]]
+
+{{Editor guide/it}}

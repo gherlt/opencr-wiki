@@ -1,0 +1,526 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Objects|English]] · [[Field reference/Objects/es|Español]] · [[Field reference/Objects/fr|Français]] · [[Field reference/Objects/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Hauptdaten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Referenz''' || Die Nummer des Werks im Werkverzeichnis oder eine andere feste Referenz. Durchsuchbar und gut sichtbar angezeigt; verwenden Sie durchgehend ein einheitliches Schema. || Text || 
+|-
+| '''Titel''' || Der Haupttitel des Werks, in der Hauptsprache des Werkverzeichnisses. Andere Titel gehören in den Abschnitt „Weitere Titel“. || Text || 
+|-
+| '''Das Werk hat einen Titel''' || Anhaken, wenn das Werk einen Titel hat. Bei einem Werk ohne Titel den Haken entfernen: Das Werkverzeichnis zeigt dann „Ohne Titel“. || Ankreuzfeld || 
+|-
+| '''Objekttyp''' || Um welche Art von Werk es sich handelt. Entscheidet, welche der Felder für Grafiken, Skulpturen oder Unikate gelten. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+|-
+| '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um das Werk zu veröffentlichen. Solange der Haken fehlt, sehen es nur die Bearbeiter und Leser des Künstlers. || Ankreuzfeld || 
+|-
+| '''Entstehungsdatum: Zusatz''' || Wie sicher das Entstehungsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. Verwenden Sie den Zusatz, statt das Datum leer zu lassen. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Entstehungsdatum: Tag''' || Tag der Entstehung (1 bis 31), falls bekannt. || Zahl || 
+|-
+| '''Entstehungsdatum: Monat''' || Monat der Entstehung, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Entstehungsdatum: Ab Jahr''' || Bei einem Zeitraum von mehreren Jahren: das erste Jahr. Bei einem einzelnen Jahr leer lassen. || Zahl || 
+|-
+| '''Entstehungsdatum: Jahr''' || Jahr der Entstehung. Bei einem Zeitraum von mehreren Jahren: das letzte Jahr. || Zahl || 
+|-
+| '''Entstehungsort''' || Ort, an dem das Werk entstanden ist. || Text || 
+|-
+| '''Entstehungsland''' || Land, in dem das Werk entstanden ist. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Kopf einer Gruppe''' || Wählen, wenn dieser Datensatz für die ganze Gruppe steht, zum Beispiel für eine Suite oder eine Mappe. Die Werke der Gruppe sind Mitglieder und nennen diesen Datensatz als Kopf ihrer Gruppe. || Auswahl: Kopf oder Mitglied || 
+|-
+| '''Art der Gruppe''' || Nur für den Kopf einer Gruppe: um welche Art von Gruppe es sich handelt. Die Seiten zeigen sie an. || Liste || Suite, Mappe, Installation, Werkgruppe, Buch, Serie
+|-
+| '''Kopf der Gruppe''' || Für ein Mitglied einer Gruppe: der Datensatz, der für die ganze Gruppe steht. || Verknüpfung mit einem Werk || 
+|-
+| '''Position''' || Für ein Mitglied einer Gruppe: seine Position darin, zum Beispiel 3 für das dritte von zwölf Blättern. || Zahl || 
+|-
+| '''Papier''' || Für Grafiken: das Papier. Bei einer Auflage kann ein anderes Papier erfasst werden. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
+|-
+| '''Wasserzeichen''' || Für Grafiken: das Wasserzeichen des Papiers. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+|-
+| '''Papiergewicht (g/m²)''' || Für Grafiken: das Gewicht des Papiers in Gramm pro Quadratmeter. || Zahl || 
+|-
+| '''Anzahl Platten''' || Für Grafiken: wie viele Platten, Steine oder Stöcke verwendet wurden. || Zahl || 
+|-
+| '''Anzahl Farben''' || Für Grafiken: wie viele Farben gedruckt wurden. || Zahl || 
+|-
+| '''Gesamtauflage: Zusatz''' || Wie sicher die Zahl ist, zum Beispiel „ungefähr“ oder „Minimum“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Gesamtauflage''' || Die Gesamtzahl der Abzüge oder Exemplare, soweit bekannt. || Zahl || 
+|-
+| '''Mehrere Exemplare''' || Ob es von der Skulptur oder dem Multiple mehrere Exemplare gibt. || ja oder nein || 
+|-
+| '''Modell vorhanden''' || Bei Skulpturen: ob das Modell noch existiert. || ja, nein oder keine Angabe || 
+|-
+| '''Standort''' || Für Unikate: wo sich das Werk heute befindet (Stadt oder Institution). || Text || 
+|-
+| '''Standort: Land''' || Für Unikate: das Land, in dem sich das Werk heute befindet. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Erhaltungszustand''' || Für Unikate: der Erhaltungszustand, etwa Schäden und Restaurierungen. || Text || 
+|-
+| '''Status Web''' || Redaktionelle Notiz zum Status des Werks für die Website, für Teams, die ihre Prüfschritte festhalten. Sie verbirgt nichts und löst nichts aus; nur „Öffentlich“ zeigt oder verbirgt das Werk. || Liste || Nicht bereit zur Veröffentlichung, Bereit zur Veröffentlichung, Veröffentlichung genehmigt, NICHT zur Veröffentlichung genehmigt, Erfordert Überprüfung
+|-
+| '''Status Druck''' || Redaktionelle Notiz zum Status des Werks für das gedruckte Werkverzeichnis, für Teams, die ihre Prüfschritte festhalten. Sie verbirgt nichts und löst nichts aus. || Liste || Nicht bereit zur Veröffentlichung, Bereit zur Veröffentlichung, Veröffentlichung genehmigt, NICHT zur Veröffentlichung genehmigt, Erfordert Überprüfung
+|}
+
+== Korrekturen und Ergänzungen ==
+Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Werk gehört. Es fragt auch nach der Quelle, auf die er sich stützt, nach einem erläuternden Kommentar und nach den Abschnitten, die vom Werk kopiert werden sollen.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art''' || ''Korrekturdaten'': was eine Quelle berichtigt. ''Ergänzungsdaten'': was eine Quelle hinzufügt. Ein solcher Datensatz wird unter dem Werk angezeigt, zu dem er gehört, und erscheint nie als eigenes Werk. || Liste<br />'''Pflicht''' || Korrekturdaten, Ergänzungsdaten
+|}
+
+== Weitere Titel ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Titel''' || Der weitere Titel. || Text<br />'''Pflicht''' || 
+|-
+| '''Sprache''' || Sprache dieses Titels. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Art des Titels''' || In welchem Verhältnis dieser Titel zum Haupttitel steht, zum Beispiel „bevorzugt“, „anderer“ oder „übersetzt“. || Liste || bevorzugt, anderer, übersetzt, vom Eigentümer, vom Künstler, Inschrift auf dem Werk, historisch, beschreibend, veraltet, fehlerhaft
+|-
+| '''Publikation''' || Die Publikation, in der dieser Titel verwendet wird, falls es eine gibt. || Verknüpfung mit einer Publikation || 
+|-
+| '''Titel vergeben von (Adressbuch)''' || Die Person oder Institution, die diesen Titel verwendet, falls es eine gibt. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Kommentar''' || Anmerkung zur Quelle oder zum Kontext dieses Titels. || Text || 
+|-
+| '''Öffentlich''' || Anhaken, um diesen Titel zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Materialien & Techniken ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Reihenfolge''' || Reihenfolge der Einträge in der Liste. || Zahl || 
+|-
+| '''Komponente''' || Das Material, der Bildträger oder die Technik, zum Beispiel Öl, Leinwand oder Radierung. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
+|-
+| '''Zusatz zur Menge''' || Wie sicher die Menge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Menge''' || Wie viele, zum Beispiel 2 für zwei Tafeln. || Zahl || 
+|-
+| '''Einheit''' || Einheit der Menge. || Liste || Einheit, kg, g, cm, Zoll, m, Fuß, cm², m², Quadratzoll, Quadratfuß, Sek., min., h., m:s, h:m:s, Liter, cm³, mm³, m³, mm
+|-
+| '''Marke''' || Hersteller oder Marke, falls bekannt. || Text || 
+|-
+| '''Papier aus der Liste''' || Wenn die Komponente Papier ist: die Papiersorte. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
+|-
+| '''Papiermodell''' || Wenn die Komponente Papier ist: das Modell oder die Variante. || Text || 
+|-
+| '''Papiergewicht (gr/m²)''' || Wenn die Komponente Papier ist: das Gewicht in Gramm pro Quadratmeter. || Zahl || 
+|-
+| '''Ursprungsland''' || Land, in dem das Material hergestellt wurde. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Kommentar''' || Weitere Einzelheiten zu dieser Komponente. Wird auf der Seite nicht angezeigt. || Text || 
+|}
+
+== Farben ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Farbe''' || Eine Farbe des Werks, eines Bestandteils, einer Auflage oder eines einzelnen Eintrags unter „Materialien & Techniken“, aus dem Art & Architecture Thesaurus von Getty. || Liste<br />'''Pflicht''' || 524 Einträge, siehe [[Field reference/Base tables/de#Farben|Farben]]
+|-
+| '''Kommentar''' || Weitere Einzelheiten, zum Beispiel eine Pantone-Nummer. || Text || 
+|}
+
+== Attribute ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Attribut''' || Die Art des Zeichens: signiert, datiert, nummeriert, gestempelt, monogrammiert, mit Wasserzeichen und viele mehr. || Liste<br />'''Pflicht''' || 47 Einträge, siehe [[Field reference/Base tables/de#Attribute (Zeichen und Inschriften)|Attribute (Zeichen und Inschriften)]]
+|-
+| '''Text auf dem Werk''' || Die Transkription des Zeichens oder eine Beschreibung davon. || Text || 
+|-
+| '''Position''' || Wo sich das Zeichen auf dem Werk befindet: auf der Vorder- oder Rückseite, in einem Raster aus Positionen, Ecken und Rändern. || Liste || 35 Einträge, siehe [[Field reference/Base tables/de#Positionen auf dem Werk|Positionen auf dem Werk]]
+|-
+| '''Person oder Institution (Adressbuch)''' || Der Adressbucheintrag, den das Zeichen nennt: wer mitsigniert hat, wessen Stempel es ist, wem die Widmung gilt. Für den Künstler leer lassen. || Verknüpfung mit einem Adressbucheintrag || 
+|}
+
+== Maße ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Gemessener Teil''' || Was gemessen wurde: Darstellung, Blatt, Platte, Rahmen usw. || Liste || 45 Einträge, siehe [[Field reference/Base tables/de#Gemessene Teile|Gemessene Teile]]
+|-
+| '''Zusatz für die ganze Zeile''' || Ein Zusatz für das Maß als Ganzes, zum Beispiel „Lichtmaß“ oder „gerahmt“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Maß 1''' || Was der erste Wert angibt, zum Beispiel Höhe, Breite oder Durchmesser. || Liste || Höhe, Breite, Tiefe, Länge, Durchmesser, Volumen, Gewicht, Fläche, Laufzeit, Umfang, Größe, Dauer, Maßstab, Abstand, Anzahl, Bittiefe, Kilobyte, Megabyte, Auflösung, Materialstärke
+|-
+| '''Zusatz 1''' || Wie genau der erste Wert ist, zum Beispiel „ungefähr“ oder „Maximum“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Wert 1''' || Der erste gemessene Wert, meist Höhe, Breite oder Tiefe. || Text<br />'''Pflicht''' || 
+|-
+| '''Maß 2''' || Was der zweite Wert angibt, zum Beispiel Höhe, Breite oder Durchmesser. || Liste || Höhe, Breite, Tiefe, Länge, Durchmesser, Volumen, Gewicht, Fläche, Laufzeit, Umfang, Größe, Dauer, Maßstab, Abstand, Anzahl, Bittiefe, Kilobyte, Megabyte, Auflösung, Materialstärke
+|-
+| '''Zusatz 2''' || Wie genau der zweite Wert ist, zum Beispiel „ungefähr“ oder „Maximum“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Wert 2''' || Der zweite gemessene Wert, meist Höhe, Breite oder Tiefe. || Text || 
+|-
+| '''Maß 3''' || Was der dritte Wert angibt, zum Beispiel Höhe, Breite oder Durchmesser. || Liste || Höhe, Breite, Tiefe, Länge, Durchmesser, Volumen, Gewicht, Fläche, Laufzeit, Umfang, Größe, Dauer, Maßstab, Abstand, Anzahl, Bittiefe, Kilobyte, Megabyte, Auflösung, Materialstärke
+|-
+| '''Zusatz 3''' || Wie genau der dritte Wert ist, zum Beispiel „ungefähr“ oder „Maximum“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Wert 3''' || Der dritte gemessene Wert, meist Höhe, Breite oder Tiefe. || Text || 
+|-
+| '''Einheit''' || Einheit aller Werte dieses Eintrags, zum Beispiel cm. || Liste<br />'''Pflicht''' || Einheit, kg, g, cm, Zoll, m, Fuß, cm², m², Quadratzoll, Quadratfuß, Sek., min., h., m:s, h:m:s, Liter, cm³, mm³, m³, mm
+|}
+
+== Bestandteile des Objektes ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Reihenfolge''' || Reihenfolge der Bestandteile. || Zahl || 
+|-
+| '''Name (englisch)''' || Name des Bestandteils, zum Beispiel „Left panel“ oder „Pedestal“. || Text<br />'''Pflicht''' || 
+|}
+
+== Auflagen ==
+Ein Eintrag je Auflage einer Grafik. Jede Auflage hat eigene Materialien und Techniken, Attribute, Maße, Beteiligte, Daten und Notizen.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Reihenfolge''' || Reihenfolge der Auflagen. || Zahl || 
+|-
+| '''Name der Auflage''' || Name der Auflage, wie sie veröffentlicht wurde, zum Beispiel „Reguläre Auflage von 75“. || Text<br />'''Pflicht''' || 
+|-
+| '''Interner Name''' || Kurzer interner Name für die Bearbeiter. Wird nicht veröffentlicht. || Text || 
+|-
+| '''Art der Edition''' || Die Art der Auflage oder des Abzugs: reguläre Auflage, Künstlerexemplar (A.P., E.A.), hors commerce (H.C.), Druckerexemplar (P.P.), Bon à tirer usw., in der Schreibweise, die auf den Drucken steht. || Liste || 53 Einträge, siehe [[Field reference/Base tables/de#Arten von Auflagen|Arten von Auflagen]]
+|-
+| '''Zusatz zur Anzahl''' || Wie sicher die Zahl der Abzüge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Anzahl der Exemplare''' || Zahl der Abzüge dieser Auflage. || Zahl || 
+|-
+| '''Nummeriert''' || Anhaken, wenn die Abzüge einzeln nummeriert sind. || Ankreuzfeld || 
+|-
+| '''Nummerierung''' || Wie die Abzüge nummeriert sind, zum Beispiel „1/75 bis 75/75“. || Text || 
+|-
+| '''Papier''' || Das Papier dieser Auflage, falls es von dem des Werks abweicht. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
+|-
+| '''Wasserzeichen''' || Das Wasserzeichen des Papiers dieser Auflage. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+|-
+| '''Posthume Auflage''' || Anhaken, wenn die Auflage nach dem Tod des Künstlers gedruckt wurde. || Ankreuzfeld || 
+|-
+| '''Autorisiert von''' || Wer die Auflage autorisiert hat, vor allem bei posthumen Auflagen. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Empfänger''' || Für wen die Auflage bestimmt war, zum Beispiel für einen Verlag oder eine Galerie. || Verknüpfung mit einem Adressbucheintrag || 
+|}
+
+== Exemplare ==
+Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine Auflage.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Editionsname''' || Name dieser Gruppe von Güssen oder Exemplaren, zum Beispiel ''Auflage von 8''. || Text<br />'''Pflicht''' || 
+|-
+| '''Interner Name''' || Kurzer interner Name für die Bearbeiter. Wird nicht veröffentlicht. || Text || 
+|-
+| '''Art der Exemplare''' || Um welche Art von Exemplaren es sich handelt, zum Beispiel die reguläre Auflage oder Künstlerexemplare. || Liste || 53 Einträge, siehe [[Field reference/Base tables/de#Arten von Auflagen|Arten von Auflagen]]
+|-
+| '''Zusatz''' || Wie sicher die Zahl ist. Bei ''unbekannt'' gibt die Seite an, dass die Anzahl unbekannt ist, statt die Zahl zu zeigen. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Anzahl der Exemplare''' || Zahl der Güsse oder Exemplare. || Zahl || 
+|-
+| '''Nummeriert''' || Anhaken, wenn die Exemplare einzeln nummeriert sind. || Ankreuzfeld || 
+|-
+| '''Nummerierung''' || Wie die Exemplare nummeriert sind, zum Beispiel ''1/8 bis 8/8''. || Text || 
+|-
+| '''Posthume Auflage''' || Anhaken, wenn die Exemplare nach dem Tod des Künstlers hergestellt wurden. || Ankreuzfeld || 
+|-
+| '''Autorisiert von (Adressbuch)''' || Wer die Exemplare autorisiert hat, vor allem posthume. || Verknüpfung mit einem Adressbucheintrag || 
+|}
+
+== Einzelexemplare ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Identifikation''' || Was dieses Exemplar kennzeichnet, zum Beispiel seine Nummer in der Auflage. || Text || 
+|-
+| '''Inschrift''' || Was auf diesem Exemplar geschrieben steht. || Text || 
+|-
+| '''Besitzer''' || Wer das Exemplar hat, als Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Standort''' || Wo das Exemplar steht, zum Beispiel ein Platz, ein Park oder ein Gebäude. || Text || 
+|-
+| '''Land''' || Das Land, in dem sich das Exemplar befindet. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Inventarnummer''' || Die Inventarnummer, die der Besitzer dem Exemplar gegeben hat. || Text || 
+|-
+| '''Papier''' || Das Papier dieses Exemplars. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
+|-
+| '''Wasserzeichen''' || Das Wasserzeichen des Papiers dieses Exemplars. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+|-
+| '''Öffentlich zu sehen''' || Ob die Öffentlichkeit das Exemplar sehen kann. || ja, nein oder unbekannt || 
+|-
+| '''Dieses Exemplar auf den öffentlichen Seiten zeigen''' || Anhaken, um Besuchern das Exemplar zu zeigen. || Ankreuzfeld || 
+|}
+
+== Beteiligte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Person oder Institution (Adressbuch)''' || Die Person oder Institution. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Künstler selbst''' || Anhaken, wenn der Künstler selbst diese Rolle hatte; auf der Seite des Werks steht dann „Künstler selbst“ statt des Namens der Person. || Ankreuzfeld || 
+|-
+| '''Rolle''' || Ihre Rolle: Drucker, Verleger, Gießerei, Fotograf, Co-Autor usw. || Liste<br />'''Pflicht''' || 92 Einträge, siehe [[Field reference/Base tables/de#Aktivitäten|Aktivitäten]]
+|-
+| '''Kommentar''' || Weitere Einzelheiten, etwa Daten oder die genaue Rolle. || Text || 
+|}
+
+== Zuschreibung ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Entscheidung''' || Ob das Werk als Werk des Künstlers anerkannt ist. || Liste<br />'''Pflicht''' || anerkannt, unsicher, abgelehnt, in Prüfung
+|-
+| '''Verhältnis zum Künstler''' || In welchem Verhältnis das Werk zum Künstler steht, wenn es nicht einfach vom Künstler stammt: Zuschreibung an, Werkstatt von, Umkreis von, nach … || Liste || Zuschreibung an, wahrscheinlich von, möglicherweise von, Werkstatt von, Atelier von, Gehilfe von, Schüler von, Umkreis von, Schule von, Nachfolger von, Stil von, nach, Kopist von
+|-
+| '''Tag''' || Datum der Meinung, so viel wie bekannt: nur das Jahr, Monat und Jahr oder das ganze Datum. || Zahl || 
+|-
+| '''Monat''' || Datum der Meinung, so viel wie bekannt: nur das Jahr, Monat und Jahr oder das ganze Datum. || Monat (1 bis 12) || 
+|-
+| '''Jahr''' || Datum der Meinung, so viel wie bekannt: nur das Jahr, Monat und Jahr oder das ganze Datum. || Zahl || 
+|-
+| '''Aktuelle Meinung''' || Anhaken, wenn die Meinung derzeit vertreten wird. || Ankreuzfeld || 
+|-
+| '''Auf öffentlichen Seiten zeigen''' || Anhaken, um Besuchern die Meinung mit ihren Quellen und Notizen zu zeigen. || Ankreuzfeld || 
+|}
+
+== Daten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Ereignis''' || Die Art des Ereignisses: beendet, gedruckt, signiert, ausgestellt, restauriert usw. || Liste || Beendet, Gut zum Druck/Bon à tirer, Gedruckt, Platte erstellt, Skizziert, Erschaffen, Herausgegeben, Geschehen, Realisiert, Produziert, Gezeigt, Ausgestellt, Veröffentlicht, Getroffen, Zerstört, Zum Verkauf gestellt, Signiert, Verändert, Gesendet, Beauftragt, Entdeckt, Aufgeführt, Restauriert, Entworfen, Gesehen, Anderes, Druckplatte zerstört
+|-
+| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Von: Tag''' || Bei einem Zeitraum: sein Anfang, soweit bekannt. Bei einem einzelnen Datum leer lassen. || Zahl || 
+|-
+| '''Von: Monat''' || Bei einem Zeitraum: sein Anfang, soweit bekannt. Bei einem einzelnen Datum leer lassen. || Monat (1 bis 12) || 
+|-
+| '''Von: Jahr''' || Bei einem Zeitraum: sein Anfang, soweit bekannt. Bei einem einzelnen Datum leer lassen. || Zahl || 
+|-
+| '''Datum: Zusatz''' || Wie sicher das Enddatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Datum: Tag''' || Das Datum; bei einem Zeitraum sein Ende. || Zahl || 
+|-
+| '''Datum: Monat''' || Das Datum; bei einem Zeitraum sein Ende. || Monat (1 bis 12) || 
+|-
+| '''Datum: Jahr''' || Das Datum; bei einem Zeitraum sein Ende. || Zahl || 
+|-
+| '''Eine Person oder Institution (Adressbuch)''' || Wer die Handlung vorgenommen hat. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Künstler selbst''' || Anhaken, wenn der Künstler selbst sie vorgenommen hat; auf der Seite des Werks steht dann „Künstler selbst“ statt des Namens des Handelnden. || Auswahl || 
+|-
+| '''Ort''' || Stadt, in der es stattfand. || Text || 
+|-
+| '''Land''' || Land, in dem es stattfand. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|}
+
+== Ausstellungen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Ausstellung (Ereignis)''' || Die Ausstellung oder Messe. || Verknüpfung mit einem Ereignis<br />'''Pflicht''' || 
+|-
+| '''Referenz''' || Katalog- oder Losnummer oder die in der Ausstellung verwendete Bezeichnung. || Text || 
+|-
+| '''Titel in der Ausstellung''' || Titel, unter dem das Werk gezeigt wurde, falls er vom Haupttitel abweicht. || Text || 
+|-
+| '''Leihgeber''' || Wer das Werk als Leihgabe gegeben hat. || Verknüpfung mit einem Adressbucheintrag || 
+|}
+
+== Provenienz ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Position''' || Hält die Abfolge richtig, wenn Datierungen unvollständig sind. Einträge ohne Position folgen nach den anderen, nach Datum geordnet. || Zahl || 
+|-
+| '''Art''' || „Eigentum“ oder, wenn die Person oder Institution das Werk nur hatte, „Leihgabe“. Zeiträume dürfen sich überschneiden: Das Werk eines Sammlers kann als Leihgabe in einem Museum sein. „Lücke“: Hier fehlt jemand, und niemand weiß, wer; die Seite zeigt „[...]“. || Liste || Eigentum, Leihgabe, Lücke
+|-
+| '''Eigentümer (Adressbuch)''' || Der Eigentümer; bei einer Leihgabe, wer das Werk hatte. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Sammlung des Künstlers selbst''' || Anhaken, wenn das Werk in dieser Zeit dem Künstler gehörte; die Seite nennt dann statt eines Eigentümers die Sammlung des Künstlers selbst. || Ankreuzfeld || 
+|-
+| '''Sicherheit''' || Wie sicher es ist, dass es die richtige Person ist; ein leeres Feld sagt nichts darüber aus. Der Grund gehört in die Quellen. || Liste || wahrscheinlich, möglicherweise
+|-
+| '''Ort''' || Wo das Werk in dieser Zeit war. Bleibt das Feld leer, zeigt die Seite die Adresse aus dem Adressbuch. || Text || 
+|-
+| '''Land''' || Das Land dieses Orts. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Erwerbsart''' || Wie der Eigentümer zu dem Werk kam: Kauf, Geschenk, Erbschaft … || Liste || Kauf, Auktion, Tausch, Geschenk, Schenkung, Erbschaft, Vermächtnis, Auftrag, Übertragung, Beschlagnahme, Raub, Diebstahl, Restitution
+|-
+| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Von: Tag''' || Beginn des Zeitraums, soweit bekannt. || Zahl || 
+|-
+| '''Von: Monat''' || Beginn des Zeitraums, soweit bekannt. || Monat (1 bis 12) || 
+|-
+| '''Von: Jahr''' || Beginn des Zeitraums, soweit bekannt. || Zahl || 
+|-
+| '''Bis: Zusatz''' || Wie sicher das Enddatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Bis: Tag''' || Ende des Zeitraums, soweit bekannt. || Zahl || 
+|-
+| '''Bis: Monat''' || Ende des Zeitraums, soweit bekannt. || Monat (1 bis 12) || 
+|-
+| '''Bis: Jahr''' || Ende des Zeitraums, soweit bekannt. || Zahl || 
+|-
+| '''Auf öffentlichen Seiten zeigen''' || Anhaken, um diesen Eintrag zu veröffentlichen. Veröffentlichen Sie Eigentümer nur mit deren Zustimmung. || Ankreuzfeld || 
+|}
+
+== Transaktionen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art des Verkaufs''' || Die Art des Verkaufs. || Liste || Atelierverkauf, Ausstellungs-/Messeverkauf, Privatverkauf, Auktion (klassisch), Auktion (Internet), Galerieverkauf, Verkauf durch Editeur
+|-
+| '''Tag''' || Datum des Verkaufs. || Zahl || 
+|-
+| '''Monat''' || Datum des Verkaufs. || Monat (1 bis 12) || 
+|-
+| '''Jahr''' || Datum des Verkaufs. || Zahl || 
+|-
+| '''Preis''' || Der Preis. || Zahl || 
+|-
+| '''Währung''' || Währung des Preises. || Liste || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Startpreis''' || Startpreis bei der Auktion. || Zahl || 
+|-
+| '''Unterer Schätzwert''' || Unterer Schätzwert vor dem Verkauf. || Zahl || 
+|-
+| '''Oberer Schätzwert''' || Oberer Schätzwert vor dem Verkauf. || Zahl || 
+|-
+| '''Verkäufer''' || Der Verkäufer. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Käufer''' || Der Käufer. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Vermittler''' || Beteiligter Agent oder Makler. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Event (z. B. eine Kunstmesse)''' || Die Auktion oder Messe, falls sie als Ereignis erfasst ist. || Verknüpfung mit einem Ereignis || 
+|-
+| '''Name des Events''' || Name der Auktion oder Messe, falls sie nicht als Ereignis erfasst ist. || Text || 
+|-
+| '''Veranstaltungsort''' || Auktionshaus, Galerie oder Ort. || Text || 
+|-
+| '''Stadt''' || Stadt des Verkaufs. || Text || 
+|-
+| '''Land''' || Land des Verkaufs. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Losnummer''' || Losnummer bei der Auktion. || Text || 
+|-
+| '''Öffentlich''' || Anhaken, um diesen Verkauf zu veröffentlichen. Veröffentlichen Sie Verkäufe nur mit Zustimmung der Beteiligten. || Ankreuzfeld || 
+|}
+
+== Referenzen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Publikation''' || Die Publikation, in der das Werk vorkommt. || Verknüpfung mit einer Publikation || 
+|-
+| '''Adressbuch''' || Freiwillig: die Person oder Institution, die das Werk verzeichnet, zum Beispiel das Museum, dessen Inventarnummer die Referenz ist. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Referenz''' || Die Nummer des Werks in dieser Publikation oder die Nummer, die ihm der Adressbucheintrag gibt, zum Beispiel die Inventarnummer eines Museums. || Text || 
+|-
+| '''Band''' || Der Band, falls die Publikation mehrere hat. || Text || 
+|-
+| '''Seite''' || Seite oder Seiten, auf denen das Werk erwähnt wird, zum Beispiel 12–14. || Text || 
+|-
+| '''Abbildung''' || Nummer der Abbildung oder Tafel. || Text || 
+|-
+| '''Seite der Abbildung''' || Seite der Abbildung, falls sie von der des Textes abweicht. || Text || 
+|-
+| '''Farbig''' || Anhaken, wenn die Abbildung farbig ist. || Ankreuzfeld || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || Text || 
+|-
+| '''Öffentlich''' || Anhaken, um diese Referenz zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Tags (Inhaltsmarkierungen) ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Tag''' || Einer der eigenen Tags des Künstlers oder ein allgemeiner Tag. || Verknüpfung mit einem Tag des Künstlers<br />'''Pflicht''' || 
+|}
+
+== Verknüpfte Werke ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art der Verknüpfung''' || Wie die beiden Werke zusammenhängen, von diesem Werk aus gesehen: ist vorbereitende Studie für, hat Version usw. Siehe die Seite „Beziehungen“. || Liste<br />'''Pflicht''' || 43 Einträge, siehe [[Field reference/Base tables/de#Werkbeziehungstypen|Werkbeziehungstypen]]
+|-
+| '''Anderes Werk''' || Das andere Werk. || Verknüpfung mit einem Werk<br />'''Pflicht''' || 
+|}
+
+== Bilder ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Öffentlich''' || Anhaken, um die Abbildung zu veröffentlichen. || Ankreuzfeld || 
+|-
+| '''Für Web benutzen''' || Anhaken, um die Abbildung auf der Website zu zeigen. || Ankreuzfeld || 
+|-
+| '''Für WVZ benutzen''' || Anhaken, um die Abbildung im gedruckten Werkverzeichnis zu verwenden. || Ankreuzfeld || 
+|-
+| '''Als Hauptbild Web festlegen''' || Bei der Abbildung anhaken, die in Listen und Galerien als Vorschaubild dient. Genau eine Abbildung je Werk. || Ankreuzfeld || 
+|-
+| '''Beziehung des Bildes zum Werk''' || Für eine Abbildung, die das Werk nicht so zeigt, wie es heute ist, zum Beispiel eine historische Ansicht oder eine Vergleichsabbildung. Die Bildunterschrift nennt die Beziehung vor der Beschreibung. Lassen Sie sonst „gewöhnliche Aufnahme“ stehen. || Liste || Historische Ansicht, Vergleichsabbildung, Rekonstruktion, Restaurierungsaufnahme, Dokumentationsaufnahme, Kontextaufnahme, Installationsansicht
+|-
+| '''Beschreibung''' || Was die Abbildung zeigt: Vorderseite, Rückseite, Detail, Signatur usw. || Text || 
+|-
+| '''Dateititel''' || Ein kurzer Titel oder die Nummer der Fotografie selbst. || Text || 
+|-
+| '''Fotograf (Adressbuch)''' || Wer das Foto aufgenommen hat. || Verknüpfung mit einem Adressbucheintrag || 
+|-
+| '''Fotografen unter dem Bild nennen''' || Anhaken, um den Fotografen in der veröffentlichten Bildunterschrift zu nennen. || Ankreuzfeld || 
+|-
+| '''Datum des Bildes: Tag''' || Tag, an dem das Foto aufgenommen wurde. || Zahl || 
+|-
+| '''Datum des Bildes: Monat''' || Monat, in dem das Foto aufgenommen wurde. || Monat (1 bis 12) || 
+|-
+| '''Datum des Bildes: Jahr''' || Jahr, in dem das Foto aufgenommen wurde (nicht das Datum des Werks). || Zahl || 
+|}
+
+== Notizen ==
+Notizen lassen sich zu Werken, Künstlern, Adressbucheinträgen, Ereignissen, Publikationen und Quellen sowie zu einzelnen Feldern und Einträgen hinzufügen. Sie haben immer diese Felder.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art''' || Um welche Art von Notiz es sich handelt. || Liste || Kommentar, Kontext, Wirkungsgeschichte, Beschreibung
+|-
+| '''Feld''' || Das Feld, zu dem die Notiz gehört, oder der ganze Datensatz. Darüber entscheidet die Schaltfläche, die das Pop-up öffnet; steht sie für mehrere Felder, wählen Sie eines davon. || durch die Schaltfläche festgelegt oder eine Liste || 
+|-
+| '''Öffentlich''' || Anhaken, um Besuchern die Notiz zu zeigen. Eine nicht öffentliche Notiz sehen nur die Bearbeiter des Werkverzeichnisses. || Ankreuzfeld || 
+|-
+| '''Autor öffentlich''' || Anhaken, um Besuchern zu zeigen, wer die Notiz geschrieben hat. Nur möglich, wenn die Notiz öffentlich ist. || Ankreuzfeld || 
+|}
+
+== Texte einer Notiz ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Sprache des Textes; jede Sprache einmal. || ein Text je Sprache<br />'''Pflicht''' || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Titel''' || Eine Überschrift, falls die Notiz eine braucht. || Text || 
+|-
+| '''Text''' || Die Notiz in dieser Sprache. Hat eine öffentliche Notiz keinen Text in der Sprache des Besuchers, zeigt openCR eine automatische Übersetzung. || langer Text<br />'''Pflicht''' || 
+|}
+
+== Siehe auch ==
+* [[Objects/de|Werke]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

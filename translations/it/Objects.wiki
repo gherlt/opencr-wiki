@@ -1,0 +1,189 @@
+<!--T:Page display title-->
+Opere
+
+<!--T:1-->
+Le '''opere''' sono le opere d’arte di un catalogo: ogni dipinto, stampa, scultura, disegno, fotografia, libro o installazione che l’artista ha realizzato. Sono il cuore di un catalogo ragionato e le schede più ricche di dettagli. Ogni opera appartiene al catalogo di un solo artista.
+
+<!--T:2-->
+Questa pagina spiega com’è composta la scheda di un’opera e a che cosa fare attenzione. Per l’elenco di tutte le sezioni si veda [[How openCR is structured/Records and their sections/it|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
+
+<!--T:3-->
+== Creare un’opera ==
+Ci sono diverse vie, che portano tutte allo stesso tipo di scheda:
+* '''Creazione semplice di un’opera''' nel ''Menu PRO'': il modo più rapido per aggiungere una singola opera con la sua immagine.
+* '''Creazione semplice di un’opera – passo per passo''' nel ''Menu PRO'': la stessa cosa, in un modulo che guida attraverso i dati dell’opera un passo alla volta.
+* '''Caricamento in massa di nuove opere''' in ''Caricamento in massa'': crea un’opera per ogni immagine caricata, per un’intera cartella in una volta. Una schermata di valori predefiniti si applica a tutto il lotto: tra gli altri il tipo di opera, l’anno di creazione, il titolo, la suite, un modello, i tag, le misure, il fotografo e le impostazioni delle immagini, gli attributi, fino a due persone o enti e una fonte che viene citata in ogni immagine caricata; tutto il resto si aggiunge in seguito, opera per opera.
+* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
+* '''Duplica la scheda''', in alto nella pagina di un’opera in ''Modalità di modifica'', apre una pagina in una nuova scheda del browser. Lì si può dare un titolo alla copia e selezionare che cosa copiare: le parti, le edizioni e gli stati; i dati dell’opera e di ciascuno di questi elementi, come materiali, dimensioni, attributi, persone ed enti, date e note; e ciò che appartiene solo all’opera, come il suo posto in una suite, gli altri titoli, i tag, le opere correlate, i riferimenti e la provenienza. Se non si indica un titolo, quello della copia inizia con «copy of»; il riferimento inizia sempre così. Le attribuzioni non vengono copiate.
+
+<!--T:4-->
+Una nuova opera nasce '''pubblica''': la casella ''Pubblica'' è già selezionata nella Creazione semplice di un’opera e nel modulo passo per passo, e così ''Opera pubblica'' tra i valori di entrambi i caricamenti in massa. La deselezioni per tenere l’opera come bozza finché non decide di pubblicarla. ''Duplica la scheda'' fa eccezione: lì la casella ''Pubblica'' all’inizio non è selezionata, anche se l’originale è pubblico.
+
+<!--T:5-->
+== I dati principali ==
+I dati principali dell’opera si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID dell’opera apre ''Dati principali dell’opera''. I campi sono divisi in gruppi; i gruppi per i dati della stampa, la tiratura, le sculture e la collocazione attuale compaiono per i tipi di opera a cui si applicano e per ogni opera che vi contiene già dei valori.
+
+<!--T:6-->
+=== Identità e titolo ===
+* '''Titolo''' è il titolo principale dell’opera. Per un’opera senza titolo, deselezioni '''L’opera ha un titolo''': il campo del titolo scompare e il catalogo mostra «Senza titolo».
+* '''Riferimento''' è di norma il numero del catalogo ragionato. Si può cercare ed è mostrato in evidenza; usi quindi un unico schema coerente per tutto il catalogo (si veda [[Building a catalogue raisonné/it#Prima di iniziare: le decisioni|Prima di iniziare]]). Se un’altra opera dell’artista con lo stesso tipo di opera ha lo stesso riferimento, la finestra la elenca e chiede conferma prima di salvare.
+* '''Pubblica (visibile su open.cr)''' pubblica l’opera.
+* Gli ulteriori titoli, come quelli tradotti o usati in determinate pubblicazioni, vanno nella sezione '''Altri titoli''', non nel titolo principale.
+
+<!--T:7-->
+=== Classificazione ===
+* '''Tipo di opera''' dice di che tipo di opera si tratta: quadro, opera grafica, scultura, disegno, fotografia, installazione e così via. È obbligatorio e determina quali campi e sezioni specifici sono disponibili (si veda sotto).
+* Le '''schede di correzione e integrazione''' correggono o completano un’opera esistente. Compaiono sotto l’opera a cui appartengono, ciascuna con la propria matita per i dati principali, e non figurano mai come opere a sé. In ''Modalità di modifica'', l’icona (+) accanto a ''Correzioni e integrazioni'' ne crea una: scelga il tipo, la fonte che la giustifica e, se vuole, un commento, e selezioni le sezioni da copiare dall’opera. Poi modifichi ciò che la fonte riporta diversamente.
+* '''Stato web''' e '''Stato stampa''' in ''Stato redazionale'' registrano a che punto è l’opera per il sito web e per il catalogo a stampa. Sono appunti per il team: non pubblicano e non nascondono nulla. Si possono modificare anche con i due elenchi di selezione in alto nella pagina.
+* La provenienza delle informazioni si registra con le '''fonti''', per l’opera nel suo insieme, per singoli campi e per ogni misura. Si veda [[Sources and citations/it|Fonti e citazioni]].
+
+<!--T:8-->
+=== Data e luogo di creazione ===
+* Inserisca ciò che è noto: '''Anno''' e, se conosciuti, '''Mese''' e '''Giorno'''. Un mese ha bisogno di un anno e un giorno ha bisogno di un mese.
+* Per un periodo di più anni, '''Dall’anno''' contiene il primo anno e ''Anno'' l’ultimo.
+* Per le date incerte, aggiunga una '''Precisazione''' (approssimativo, prima, dopo, non prima, al più tardi e così via) invece di lasciarle vuote. Una precisazione può stare anche senza anno, per esempio ''sconosciuto''.
+* '''Luogo''' e '''Paese''' registrano dove è stata realizzata l’opera.
+
+<!--T:9-->
+=== Campi specifici per tipo ===
+A seconda del tipo di opera compaiono altri gruppi:
+* '''Opere grafiche e libri:''' ''Dati della stampa'', con la carta, la filigrana, la grammatura della carta e il numero di lastre e di colori, e ''Tiratura'', con la tiratura e la sua precisazione.
+* '''Sculture e multipli:''' ''Scultura e multiplo'', che indica se esiste un modello e se ci sono più esemplari, e ''Tiratura''.
+* '''Quadri, disegni, acquerelli, fotografie, sculture, multipli, installazioni e alcuni altri tipi:''' ''Collocazione attuale'', con la collocazione, il paese e lo stato di conservazione. Lo stato di conservazione non compare nella pagina.
+Monotipi, manifesti, opere su carta, bozzetti, disegni a colori e testi non hanno un gruppo di questo tipo.
+
+<!--T:10-->
+=== Note ===
+Le note non si inseriscono nei dati principali. Nella pagina dell’opera, in Modalità di modifica, il blocco '''Note''' ha un’icona (+) che apre la finestra delle note; la matita e il cestino accanto a una nota la modificano o la eliminano. ''Aggiungi una nota'' dopo un singolo valore aggiunge una nota a quel valore. Una nota ha un '''Tipo''', è '''Pubblica''' oppure no e contiene un testo per lingua, ciascuno con un titolo facoltativo. Le note private sono visibili solo ai curatori del catalogo. Le note pubbliche compaiono nella pagina dell’opera nella lingua del visitatore; se una nota non ha un testo in quella lingua, viene mostrata una traduzione automatica, con una riga che indica la lingua originale, oppure il testo originale se al momento non è disponibile nessuna traduzione. In Modalità di modifica ogni nota elenca tutti i suoi testi e segnala se manca il testo tedesco, inglese o spagnolo; per una nota pubblica, un pulsante prepara una bozza di traduzione da controllare. Le note private non vengono mai inviate al servizio di traduzione. Ogni edizione grafica e ogni voce di ''Esemplari'' ha il proprio blocco '''Note'''.
+
+<!--T:25-->
+== Sezioni della pagina dell’opera ==
+In ''Modalità di modifica'', l’icona (+) accanto al titolo di una sezione apre una finestra pop-up per una nuova voce, la matita prima di una voce la apre e il cestino dopo la voce la elimina. In una finestra, Ctrl+Invio salva. Dopo il salvataggio la pagina si ricarica. Se si elimina una voce, si eliminano anche le sue note e le sue fonti; la domanda che precede l’eliminazione le nomina. A queste domande si può rispondere con la tastiera: ''S'' o Invio per sì, ''N'' o Esc per no. Accanto all’ID, l’opera mostra ai suoi curatori quando la scheda è stata creata e modificata l’ultima volta, e da chi. Fanno eccezione i tag (pulsanti colorati, si veda [[#Tag|sotto]]), i singoli esemplari (in una pagina propria) e le immagini (''Gestione delle immagini'').
+
+<!--T:11-->
+== Descrivere l’opera ==
+* '''Materiali e tecniche''': di che cosa è fatta l’opera, per esempio olio su tela o incisione su carta. L’elenco dei materiali è lungo; scriva qualche lettera per cercarvi. Ogni voce ha una posizione che stabilisce l’ordine e può avere una quantità con la sua unità, una marca, la carta con modello e grammatura e il paese d’origine. ''Applica un modello'' (solo per l’opera nel suo insieme) aggiunge, dopo le righe esistenti, le righe di un modello per questo tipo di opera, generale o proprio dell’artista (si veda [[Artists/it#Modelli|Modelli]]).
+* '''Colori''': i colori dell’opera, di una parte o di un’edizione, oppure di una singola voce di ''Materiali e tecniche''. Si scelgono tra i colori dell’Art & Architecture Thesaurus (AAT) del Getty; ciascuno può avere un’annotazione, per esempio un numero Pantone.
+* '''Dimensioni''': una riga per ogni parte misurata, per esempio immagine, foglio e cornice. Una riga contiene fino a tre valori (di norma altezza × larghezza × profondità), ciascuno con la sua precisazione, e un’unità per tutta la riga: centimetri, se non ne sceglie un’altra.
+* '''Attributi''': ogni segno presente sull’opera: firmato, datato, numerato, timbrato, monogrammato, con filigrana e molti altri. Ogni voce può avere la sua posizione sull’opera, il testo così come è scritto sull’opera e una voce della [[Directory/it|rubrica]], per esempio la persona nominata in una dedica; questa voce non è mai l’artista. Una voce identica (stesso attributo, testo, posizione e voce della rubrica) viene rifiutata.
+
+<!--T:12-->
+== Opere in più parti, suite ed edizioni ==
+Diverse strutture descrivono opere composte da più elementi o appartenenti a un insieme. La pagina [[Relations/it|Relazioni]] le spiega nei dettagli; in breve:
+* '''Parti dell’opera''': una sola opera composta da più elementi, come un trittico. Ogni parte ha un nome, inserito in inglese (un elenco propone nomi standard con le loro traduzioni), e sezioni proprie per materiali e tecniche, attributi, dimensioni, persone ed enti. Crei '''prima''' le parti, poi aggiunga queste voci alla parte a cui appartengono.
+* '''Suite''': opere catalogate separatamente che formano una serie, come una cartella di stampe. Nei dati principali, ''Gruppo (suite)'' fa della scheda della suite la ''Testa di un gruppo'', con il suo ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie), che le pagine mostrano; ogni membro è ''Membro di un gruppo'', con la ''Testa del gruppo'' e la sua ''Posizione'' nella serie.
+* '''Edizioni''' (opere grafiche): una voce per ogni edizione: l’edizione regolare, le prove d’artista, le prove di stato, il ''bon à tirer'' e così via, ciascuna con il tipo, il numero di esemplari e la numerazione. Ogni edizione ha sezioni proprie per materiali e tecniche, attributi, dimensioni, persone ed enti, date e note.
+* '''Esemplari''': le fusioni o gli esemplari di una scultura o di un multiplo, con le stesse sezioni di un’edizione.
+* '''Singoli esemplari''': singoli esemplari fisici, come una fusione o un foglio stampato, con identificazione, iscrizione e detentore. Si inseriscono in una pagina propria.
+* '''Opere correlate''': collegamenti come ''è studio preparatorio per'', ''è copia da'', ''è una versione di'' o ''è una variante di colore di''. Inserisca ogni collegamento una sola volta; la direzione inversa viene mostrata automaticamente, e la finestra rifiuta lo stesso collegamento una seconda volta. Si possono collegare solo opere dello stesso artista.
+
+<!--T:13-->
+{| class="wikitable"
+! Domanda !! Allora usi
+|-
+| È una sola opera in più elementi, con un unico titolo e un’unica data? || '''Parti'''
+|-
+| Sono opere separate, ciascuna con il proprio titolo e la propria data, che formano una serie? || '''Suite'''
+|}
+
+<!--T:14-->
+== Persone e storia ==
+* '''Persone ed enti''': le persone e le istituzioni legate all’opera: stampatore, editore, fonderia, fotografo, coautore e altri. Una persona può avere più ruoli, ciascuno una sola volta.
+* '''Attribuzione''': le opinioni sulla paternità dell’opera (si veda [[#Attribuzione|sotto]]).
+* '''Provenienza''': la storia della proprietà, una voce per ogni proprietario con il periodo di proprietà (si veda [[#Provenienza|sotto]]).
+* '''Transazioni''': vendite e aste, con il tipo di vendita, la data, il prezzo e la valuta, il venditore, l’acquirente e l’intermediario e l’evento in cui è avvenuta la vendita, per esempio una fiera d’arte; per le aste anche il numero di lotto, la base d’asta e le stime. I tipi disponibili sono vendita da parte dell’artista, vendita in mostra o fiera d’arte, vendita privata, asta in sala o online, vendita in galleria e vendita da parte dell’editore.
+* '''Date''': avvenimenti datati nella vita dell’opera: finita, stampata, firmata, esposta, restaurata, distrutta e molti altri, ciascuno con la data o il periodo, chi ha agito e il luogo.
+
+<!--T:15-->
+Se il proprietario o chi ha agito è l’artista stesso, scelga l’artista invece di una voce della rubrica: selezioni ''L’artista («dall’artista»)'' in ''Persone ed enti'' o ''Collezione dell’artista stesso'' in ''Provenienza'', oppure scelga ''L’artista («dall’artista»)'' sotto ''Chi'' in ''Date''. La ricerca di una voce della rubrica allora scompare. Per una vendita questa scelta non esiste.
+
+<!--T:27-->
+=== Attribuzione ===
+La maggior parte delle opere non ha bisogno di voci qui. La sezione riguarda le opere la cui paternità è stata esaminata o è controversa. Ogni voce è un’opinione:
+* '''Decisione''' (obbligatoria): ''accettato'', ''incerto'', ''respinto'' o ''in revisione''.
+* '''Relazione con l’artista''': ''Dell’artista stesso'' o uno dei termini consueti della storia dell’arte: attribuito a, probabilmente di, forse di, bottega di, studio di, assistente di, allievo di, cerchia di, scuola di, seguace di, stile di, da, copista di. La finestra pop-up spiega la decisione e la relazione scelte; i visitatori trovano la stessa spiegazione dietro un punto interrogativo.
+* '''Data dell’opinione''': basta l’anno.
+* '''Opinione attuale''': lo deselezioni quando l’opinione non è più valida. La pagina aggiunge allora ''opinione precedente''.
+* '''Mostra nelle pagine pubbliche''' all’inizio non è selezionato. Finché non lo seleziona, solo i curatori vedono la voce, con le sue fonti e note.
+Di chi è l’opinione e dove è scritta si registra nelle fonti della voce salvata (si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]]).
+
+<!--T:28-->
+=== Provenienza ===
+Ogni voce della storia della proprietà ha un '''Tipo''':
+* '''Proprietà''': qualcuno che ha posseduto l’opera. Scelga il proprietario dalla rubrica o selezioni ''Collezione dell’artista stesso''. Per un proprietario di cui si conosce solo il paese, come «Collezione privata, Svizzera» in un catalogo d’asta, selezioni '''Collezione privata senza nome''' e scelga il paese.
+* '''Prestito''': qualcuno che ha avuto l’opera per un certo tempo senza esserne proprietario. Un prestito per una sola mostra si registra invece con la mostra.
+* '''Lacuna''': qui manca qualcuno, e nessuno sa chi né quanti. La pagina mostra ''[...]'', con le date se ne inserisce. Segni le lacune sempre oppure mai: se alcune sono segnate, chi legge considera completo il resto della storia.
+
+<!--T:29-->
+Altri campi, tutti facoltativi:
+* '''Certezza''': ''probabilmente'' o ''forse'', se non è certo che si tratti della persona giusta. Il motivo va nelle fonti o nelle note della voce. Le date incerte hanno una precisazione propria.
+* '''Modo di acquisizione''': acquisto, asta, scambio, dono, donazione, eredità, lascito, commissione, trasferimento, confisca, saccheggio, furto o restituzione. Il prezzo e il numero di lotto vanno in ''Transazioni''.
+* '''Città''' e '''Paese''': dove si trovava l’opera in quel periodo. Una città ha bisogno del suo paese. Se lascia vuoti questi campi, la pagina mostra l’indirizzo della rubrica. Per una collezione privata i visitatori vedono solo il paese.
+* '''Posizione''': mantiene l’ordine corretto quando le date sono incomplete. Le voci con una posizione vengono per prime, in quell’ordine; quelle senza posizione seguono, ordinate per data.
+
+<!--T:16-->
+La storia della proprietà e le vendite sono dati delicati. Un nuovo proprietario ha ''Mostra nelle pagine pubbliche'' già selezionato, una nuova vendita ha ''Pubblica'' già selezionato: li deselezioni e pubblichi questi dati solo con il consenso dei proprietari. Una voce della rubrica si può anche nascondere del tutto dalla storia della proprietà o dalle vendite (si veda [[Directory/it|Rubrica]]).
+
+<!--T:17-->
+== Bibliografia e mostre ==
+* '''Riferimenti''': ogni pubblicazione in cui l’opera è citata o riprodotta, con il numero dell’opera al suo interno, il volume, la pagina, il riferimento e la pagina dell’illustrazione e l’indicazione se l’illustrazione è a colori. Scelga la pubblicazione dall’elenco; una voce ha bisogno di una pubblicazione o di una voce della rubrica. La stessa voce non si può inserire due volte e, per una seconda voce della stessa pubblicazione, viene chiesta conferma prima di salvare.
+* '''Mostre''': le mostre in cui l’opera è stata esposta. Ogni mostra è un [[Events/it|evento]]; si possono scegliere solo eventi di un tipo che prevede opere esposte. La voce può registrare anche il riferimento, come il numero nel catalogo della mostra, il titolo con cui l’opera è stata esposta e il prestatore.
+
+<!--T:18-->
+Entrambi gli elenchi si possono compilare anche dall’altro lato: dalla [[Publications/it|pubblicazione]] (''Opere citate'', anche in serie) o dall’[[Events/it|evento]] (''Opere correlate'').
+
+<!--T:19-->
+== Immagini ==
+Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''Modalità di modifica'', oppure, per molte opere nuove in una volta, con ''Caricamento in massa di nuove opere''. ''Gestione delle immagini'' elenca le immagini dell’opera; lì ''Modifica la scheda'' apre la finestra di un’immagine. Per ogni immagine:
+* '''Imposta come immagine principale per il web''' (solo per immagini pubbliche) la rende l’unica immagine principale dell’opera, la miniatura negli elenchi e nelle gallerie, e la mette al primo posto. Ogni opera dovrebbe averne '''esattamente una'''. L’elenco ''Opere con più immagini principali o nessuna'' in ''Manutenzione dei dati'' trova le opere tra le cui immagini non c’è nessuna immagine principale, o ce n’è più di una.
+* '''Usa per il web''' e '''Usa per il CR''' segnano le immagini destinate al sito web e al catalogo ragionato a stampa. Le miniature nei risultati della ricerca provengono solo da immagini con ''Usa per il web'' selezionato; la pagina dell’opera mostra tutte le sue immagini pubbliche.
+* Scelga il fotografo in '''Fotografo (rubrica)''' e selezioni ''Indica il fotografo sotto l’immagine'' per mostrarne il nome. Descriva che cosa mostra l’immagine (recto, verso, dettaglio, firma) e usi la casella ''Pubblica'' propria dell’immagine.
+* '''Relazione dell’immagine con l’opera''' indica quando un’immagine non è una normale riproduzione dell’opera: ''Veduta storica'' (uno stato precedente), ''Immagine comparativa'', ''Ricostruzione'', ''Immagine di restauro'' e altre. Compare nella didascalia. La lasci su ''immagine ordinaria'' per un’immagine dell’opera nel suo stato attuale.
+* Le immagini si caricano e si gestiscono per l’opera nel suo insieme; anche un singolo esemplare può avere immagini proprie. La pagina ''Singoli esemplari'' le mostra sotto ciascun esemplare; faccia clic su una di esse per ingrandirla.
+* Le frecce ▲ e ▼ in ''Gestione delle immagini'' cambiano l’ordine delle immagini.
+* Non rinomini mai a mano il file di un’immagine e rimuova le immagini solo con gli strumenti appositi. Altrimenti il catalogo e i file salvati non corrispondono più.
+
+<!--T:26-->
+== Trovare e unire i doppioni ==
+Quando si sceglie una foto nella Creazione semplice di un’opera o nel modulo passo per passo, openCR la confronta con le immagini del catalogo dell’artista e mostra i possibili doppioni prima che venga salvato qualcosa. Per controllare un intero catalogo, usi '''Controllo delle immagini doppie''' in ''Manutenzione dei dati'', sotto ''Immagini''. Trova lo stesso file, o immagini della stessa opera, in due schede. Per ogni coppia di opere:
+* '''Non è un doppione''' se sono due opere diverse che si assomigliano, oppure '''Due opere, stessa immagine''' se lo stesso file appartiene a buon diritto a entrambe. La coppia non torna più tra i doppioni, e si possono collegare le due opere nello stesso momento.
+* '''Unisci schede''' se un’opera è stata inserita due volte. Una nuova pagina mostra le due schede, A e B, una accanto all’altra, con le differenze in giallo. Scelga quali dati principali conservare e, sezione per sezione, ''Usa A'', ''Usa B'' o ''Combina''; ''Procedi'' le unisce poi dopo un’ultima domanda. I collegamenti da altre schede passano all’opera che resta. Se entrambe le opere hanno un [[Glossary/it#ArtObjectID|Art Object ID]], si sceglie anche quale numero resta. L’altra scheda viene eliminata, e non si può tornare indietro. Una nota privata nell’opera che resta documenta l’unione, con il titolo, la data e il riferimento dell’altra opera, se erano diversi.
+
+<!--T:30-->
+== Eliminare un’opera ==
+Il cestino accanto ai dati principali di un’opera apre la pagina '''Elimina l’intera scheda'''. La pagina mostra l’opera, elenca tutto ciò che viene eliminato con essa, come titoli, dimensioni, provenienza e immagini, e indica i collegamenti che scompaiono mentre l’altra scheda resta, per esempio una mostra.
+* '''Per eliminare''', scriva ''ELIMINARE'' e l’ID dell’opera, come indicato nella pagina, e inserisca la sua password. La conferma va scritta con la tastiera; non può essere incollata.
+* '''Che cosa va risolto prima:''' un’opera non si può eliminare finché è la testa di un gruppo che ha membri, o finché ha schede di correzione o integrazione, singoli esemplari o offerte. Vanno inoltre conclusi prima i caricamenti in attesa di essere aggiunti al suo gruppo. La pagina indica che cosa impedisce l’eliminazione. Un’opera con un Art Object ID può essere eliminata solo dall’amministratore della piattaforma.
+* '''Se è stato un errore:''' una copia dell’opera e delle sue immagini resta in un cestino per 60 giorni. Chieda all’amministratore della piattaforma di ripristinarla; l’opera ritorna con il suo vecchio ID e con tutto ciò che conteneva.
+* '''Se l’opera è stata inserita due volte''', unisca invece le due schede: la pagina la guida fin lì. I collegamenti da altre schede passano allora all’opera che resta.
+
+<!--T:20-->
+== Tag ==
+I '''Tag''' assegnano all’opera parole chiave (epoche, stili, periodi, temi, luoghi): i tag propri dell’artista e quelli generali. In ''Modalità di modifica'', l’icona (+) apre una finestra pop-up con i tag che l’opera non ha ancora. I tag dell’opera compaiono come pulsanti verdi; gli altri tag dell’artista, e i tag generali già usati per le sue opere, come pulsanti rossi; un clic su un pulsante rimuove o aggiunge quel tag. I tag propri dell’artista si definiscono una volta per artista, nei ''Tag specifici dell’artista'' dell’[[Artists/it|artista]].
+
+<!--T:21-->
+== Prima della pubblicazione ==
+Controlli che l’opera abbia:
+* un titolo, oppure ''L’opera ha un titolo'' deselezionato per un’opera senza titolo;
+* un ''Tipo di opera'';
+* esattamente un’immagine principale;
+* materiali, dimensioni e un anno di creazione, per quanto noti;
+* pubbliche solo le voci sulla proprietà e sulle vendite che possono esserlo.
+
+<!--T:22-->
+Il ''Menu PRO'' porta a '''Manutenzione dei dati''', con elenchi che trovano le lacune in tutto il catalogo: per esempio opere senza immagine, senza titolo, senza dimensioni o senza anno di creazione, titoli o riferimenti doppi e traduzioni mancanti. L’elenco ''Opere con più immagini principali o nessuna'' (in ''Immagini'') mostra le immagini in questione con le loro dimensioni in pixel, e ''Imposta come immagine principale'' sotto quella giusta sistema subito l’opera. Gli elenchi sono raggruppati per argomento (''Opere'', ''Immagini'', ''Pubblicazioni'', ''Eventi'', ''Fonti e citazioni'', ''Altro''); faccia clic su un titolo per aprirlo. Poi selezioni ''Pubblica (visibile su open.cr)'' nei dati principali.
+
+<!--T:23-->
+== Errori frequenti ==
+* '''Altri titoli nel titolo principale.''' Tenga pulito il titolo principale; le traduzioni e le alternative vanno in ''Altri titoli''.
+* '''Parti aggiunte tardi.''' In seguito non è possibile spostare le voci in una parte. Se le parti vengono create dopo le dimensioni e gli attributi, queste voci vanno inserite di nuovo in ogni parte ed eliminate dall’opera.
+* '''Relazioni speculari.''' Una relazione tra due opere si inserisce una sola volta, in una delle due; la finestra rifiuta quella inversa.
+* '''Rinumerare.''' I numeri di catalogo e le posizioni in una suite vengono citati da altri. Stabilisca presto lo schema ed eviti di rinumerare in seguito.
+* '''Eliminare invece di nascondere.''' Per togliere un’opera da open.cr, deselezioni ''Pubblica''; non la elimini. Un’opera eliminata si può ripristinare solo per 60 giorni (si veda [[#Eliminare un’opera|sopra]]).
+
+<!--T:24-->
+== Si veda anche ==
+* [[How openCR is structured/Records and their sections/it|Le schede e le loro sezioni]]
+* [[Relations/it|Relazioni]]
+* [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]]
+* [[Field reference/it|Guida ai campi]]

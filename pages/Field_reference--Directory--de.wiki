@@ -1,0 +1,128 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Directory|English]] · [[Field reference/Directory/es|Español]] · [[Field reference/Directory/fr|Français]] · [[Field reference/Directory/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Directory/de|Adressbuch]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Hauptdaten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Typ''' || „Privatperson“, „Private Organisation“ oder „Öffentliche Organisation“. || Liste<br />'''Pflicht''' || Privatperson, Private Organisation, Öffentliche Organisation
+|-
+| '''Name 1''' || Bei einer Person: der Vorname. Bei einer Organisation: der vollständige Name. || Text<br />'''Pflicht''' || 
+|-
+| '''Name 2''' || Bei einer Person: der Nachname. Bei einer Organisation leer. || Text || 
+|-
+| '''Alias''' || Kurzname, der in jeder Liste erscheint, in der der Eintrag gewählt werden kann, und das Adressbuch wird überall gewählt. Machen Sie ihn eindeutig und wiedererkennbar. || Text<br />'''Pflicht''' || 
+|-
+| '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um den Eintrag zu veröffentlichen. || Ankreuzfeld || 
+|-
+| '''Sammlung: privat''' || Anhaken, um zu verbergen, von welchen Künstlern der Eintrag Werke sammelt. || Ankreuzfeld || 
+|-
+| '''Provenienz: privat''' || Anhaken, um den Namen in den Provenienzen aller Werke zu verbergen: Besucher lesen „Privatsammlung“ und das Land. || Ankreuzfeld || 
+|-
+| '''Transaktionen: privat''' || Anhaken, um den Namen bei den Verkäufen aller Werke zu verbergen. || Ankreuzfeld || 
+|}
+
+== Aktivitäten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Aktivität''' || Was die Person oder Institution tut: Galerie, Verleger, Fotograf, Kurator usw. Mehrere Aktivitäten sind möglich. || Liste<br />'''Pflicht''' || 92 Einträge, siehe [[Field reference/Base tables/de#Aktivitäten|Aktivitäten]]
+|-
+| '''Kommentar''' || Weitere Einzelheiten, etwa ein Zeitraum oder die genaue Rolle. || Text || 
+|}
+
+== Adressen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Typ''' || Die Art der Adresse: Firmensitz, Postanschrift, Wohnadresse, Atelier, Büro, Ausstellungsraum, Werkstatt oder Lager. || Liste || Firmensitz, Postanschrift, Wohnadresse, Atelier, Büro / Verwaltung, Ausstellungsraum, Werkstatt, Lager / Depot
+|-
+| '''Adresszeile 1''' || Erste Adresszeile. || Text || 
+|-
+| '''Adresszeile 2''' || Zweite Adresszeile. || Text || 
+|-
+| '''Straße''' || Straße und Hausnummer. || Text || 
+|-
+| '''PLZ''' || Postleitzahl. || Text || 
+|-
+| '''Stadt''' || Stadt. || Text || 
+|-
+| '''Bundesland / Provinz''' || Bundesland, Provinz oder Region. || Text || 
+|-
+| '''Land''' || Land. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Datum (von): Zusatz''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Datum (von): Tag''' || Tag, ab dem die Adresse galt, falls bekannt. || Zahl || 
+|-
+| '''Datum (von): Monat''' || Monat, ab dem die Adresse galt, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Datum (von): Jahr''' || Jahr, ab dem die Adresse galt. || Zahl || 
+|-
+| '''Datum (bis): Zusatz''' || Wie sicher das Enddatum ist, zum Beispiel „ungefähr“, „vor“ oder „spätestens“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Datum (bis): Tag''' || Tag, bis zu dem die Adresse galt, falls bekannt. || Zahl || 
+|-
+| '''Datum (bis): Monat''' || Monat, bis zu dem die Adresse galt, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Datum (bis): Jahr''' || Jahr, bis zu dem die Adresse galt. || Zahl || 
+|-
+| '''Anmerkung zum Zeitraum''' || Eine Anmerkung zu den Daten, wenn sie zu ungenau sind, um sie einzugeben, zum Beispiel „in den 1950er-Jahren“. || Text || 
+|-
+| '''Hauptadresse (standardmäßig angezeigt)''' || Bei der Hauptadresse anhaken. Listen von Adressbucheinträgen zeigen Stadt und Land dieser Adresse. || Ankreuzfeld || 
+|-
+| '''Derzeit gültig''' || Anhaken, wenn die Adresse noch gilt. || Ankreuzfeld || 
+|-
+| '''Öffentlich''' || Anhaken, um diese Adresse zu veröffentlichen. || Ankreuzfeld || 
+|-
+| '''Kommentar''' || Weitere Einzelheiten. || langer Text || 
+|}
+
+== Kontaktinformation ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art des Kontakts''' || Die Art des Kontakts: Telefon, E-Mail, Website, soziale Medien usw. || Liste || Telefon, Fax, E-Mail, Webseite, Handy, Skype, IM, Twitter, Andere, Facebook
+|-
+| '''Wert''' || Die Telefonnummer, die E-Mail-Adresse, die Webadresse oder der Kontoname. || Text<br />'''Pflicht''' || 
+|-
+| '''Öffentlich''' || Anhaken, um diesen Kontakt zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Verknüpfte Personen und Organisationen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Anderer Eintrag (Adressbuch)''' || Der andere Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
+|-
+| '''Beziehung''' || Wie die beiden zusammenhängen, von diesem Eintrag aus gesehen: arbeitet für, ist Mitglied von, ist Lehrer von usw. Erfassen Sie jede Beziehung nur einmal. || Liste<br />'''Pflicht''' || hat getroffen, ist Lehrer von, ist Schüler von, ist verwandt (Familie), ist verwandt (abstrakt), ist verwandt (emotional), ist Nachfolger von, ist Vorgänger von, hat übernommen, hat aufgenommen, ist Geschwister von, ist Sponsor von, ist Eigentümer von, ist Mitglied von, ist Kind von, arbeitet für, ist Gründer von, ist der Finanzier von, kennt, ist Kollege von
+|-
+| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Von: Tag''' || Tag, an dem die Beziehung begann, falls bekannt. || Zahl || 
+|-
+| '''Von: Monat''' || Monat, in dem die Beziehung begann, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Von: Jahr''' || Jahr, in dem die Beziehung begann. || Zahl || 
+|-
+| '''Bis: Zusatz''' || Wie sicher das Enddatum ist, zum Beispiel „ungefähr“, „vor“ oder „spätestens“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Bis: Tag''' || Tag, an dem die Beziehung endete, falls bekannt. || Zahl || 
+|-
+| '''Bis: Monat''' || Monat, in dem die Beziehung endete, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Bis: Jahr''' || Jahr, in dem die Beziehung endete. || Zahl || 
+|-
+| '''Auf öffentlichen Seiten zeigen''' || Anhaken, um diese Beziehung zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Siehe auch ==
+* [[Directory/de|Adressbuch]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

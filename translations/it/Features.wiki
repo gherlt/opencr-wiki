@@ -1,0 +1,65 @@
+<!--T:Page display title-->
+Funzionalità
+
+<!--T:1-->
+[https://open.cr openCR] è una piattaforma per redigere, pubblicare e consultare cataloghi ragionati. Questa pagina riassume ciò che sa fare; i link portano alle pagine che spiegano ogni funzionalità.
+
+<!--T:2-->
+== Per i visitatori ==
+* '''Consultazione gratuita.''' Ogni catalogo pubblicato è aperto a tutti, senza account. Si veda [[Visiting openCR/it|Visitare openCR]].
+* '''Tre lingue.''' Il sito si può leggere in inglese, spagnolo e tedesco; i termini standard, come i tipi di opere e i materiali, cambiano con la lingua. Si veda [[Visiting openCR/it#Lingue|Lingue]].
+* '''Ricerca e filtri.''' Un’unica ricerca comprende tutti i cataloghi. Le opere di un artista si possono filtrare per tipo, anno, tag e titolo, e visualizzare come elenco di testo, elenco con immagini o galleria. Si veda [[Browsing a catalogue/it|Sfogliare un catalogo]].
+* '''Ricerca per foto.''' Carichi la foto di un’opera e openCR mostra le opere più simili nel catalogo dell’artista. Si veda [[Search by photo/it|Ricerca per foto]].
+* '''Le novità.''' La pagina di ogni artista mostra le ultime opere aggiunte e porta a un elenco delle ultime schede modificate. Si veda [[Browsing a catalogue/it#Accessi rapidi dalla pagina dell’artista|Accessi rapidi dalla pagina dell’artista]].
+* '''Tutto su un’opera in una sola pagina.''' Immagini, materiali, dimensioni, firme, edizioni, attribuzione, storia della proprietà, mostre e bibliografia, nella misura in cui sono noti e possono essere pubblicati. Si veda [[Reading an artwork page/it|Leggere la pagina di un’opera]].
+* '''Le fonti dei dati.''' Se gli autori hanno registrato da dove proviene un’informazione, una piccola icona a forma di libro lo indica. Si veda [[Sources and citations/it#Leggere le fonti|Leggere le fonti]].
+* '''La vita e la carriera dell’artista.''' Cronologia, bibliografia, mostre, premi e testi sull’artista. Si veda [[Biography, bibliography and exhibitions/it|Biografia, bibliografia e mostre]].
+* '''Opere in vendita.''' Per ogni artista, una pagina mostra le opere in vendita, con filtri per tipo, venditore e prezzo. openCR la indirizza al venditore; non vende nulla direttamente. Si veda [[Reading an artwork page/it#Opere in vendita|Opere in vendita]].
+* '''Visualizzazione accessibile.''' Un interruttore nelle pagine di dettaglio aggiunge parole alle icone, ingrandisce i pulsanti e scrive per intero fonti e note.
+
+<!--T:3-->
+== Con un account gratuito ==
+* '''Preferiti.''' Salvi le opere nei suoi elenchi, con commenti. Si veda [[Your account/it#Preferiti|Preferiti]].
+* '''Carrello.''' Raccolga opere in un elenco di lavoro personale. Si veda [[Your account/it#Carrello|Carrello]].
+* '''Novità per e-mail.''' Segua un artista con il cuore dopo il nome: openCR le scrive quando c’è qualcosa di nuovo dell’artista o quando cambia una delle sue opere preferite. Si veda [[Your account/it#Seguire artisti e opere|Seguire artisti e opere]].
+* '''Menu PRO.''' Altri elenchi e filtri, per esempio le opere raggruppate per anno o per decennio, oppure impaginate come bozza di un catalogo a stampa.
+
+<!--T:4-->
+== Per artisti, eredi e curatori dei cataloghi ==
+Le funzionalità che seguono sono destinate a chi realizza un catalogo. Da dove cominciare: [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]].
+
+<!--T:5-->
+=== Realizzare il catalogo ===
+* '''Ogni dato inserito una sola volta.''' Opere, persone, pubblicazioni e mostre sono schede che rimandano l’una all’altra: un museo, un libro o una mostra si inserisce una sola volta e si collega a ogni opera. Si vedano [[How openCR is structured/it|Com’è strutturato openCR]] e [[Relations/it|Relazioni]].
+* '''Modifiche direttamente nella pagina.''' Vede la pagina così com’è e la modifica in finestre pop-up, voce per voce. Si veda [[Objects/it#Sezioni della pagina dell’opera|Sezioni della pagina dell’opera]].
+* '''Molte opere in una volta.''' Può caricare un’intera cartella di foto, usare modelli per le tecniche ricorrenti o copiare una scheda esistente. Si veda [[Objects/it#Creare un’opera|Creare un’opera]].
+* '''Opere complesse.''' Parti di un trittico, suite e cartelle, edizioni e prove grafiche, fusioni e singoli esemplari. Si veda [[Objects/it#Opere in più parti, suite ed edizioni|Opere in più parti, suite ed edizioni]].
+* '''Attribuzione.''' Può registrare le opinioni sul fatto che un’opera sia dell’artista, della bottega o non dell’artista. Si veda [[Objects/it#Attribuzione|Attribuzione]].
+* '''La storia della proprietà nei dettagli.''' Per ogni proprietario: in che modo è entrato in possesso dell’opera, dove si trovava e quanto è certo; i prestiti e le lacune nella storia hanno voci proprie. Si veda [[Objects/it#Provenienza|Provenienza]].
+* '''Vocabolari comuni.''' Materiali, tipi, paesi e molti altri termini si scelgono da elenchi tradotti da openCR; i colori provengono dall’Art & Architecture Thesaurus del Getty. Si veda [[Objects/it#Descrivere l’opera|Descrivere l’opera]].
+* '''Fonti per ogni affermazione.''' Può citare lettere, perizie, conversazioni o libri per una scheda, un singolo campo o una singola voce, come un proprietario o un’edizione. Si veda [[Sources and citations/it|Fonti e citazioni]].
+* '''Correzioni e integrazioni.''' Può registrare ciò che un’altra fonte dice della stessa opera, accanto ai suoi dati. Si veda [[Objects/it#Classificazione|Classificazione]].
+
+<!--T:6-->
+=== Tenere in ordine i dati ===
+* '''Controllo dei doppioni.''' openCR confronta le nuove foto, o le immagini di un intero catalogo; due schede della stessa opera si possono unire. Si veda [[Objects/it#Trovare e unire i doppioni|Trovare e unire i doppioni]].
+* '''Manutenzione dei dati.''' Alcuni elenchi trovano le lacune dell’intero catalogo: opere senza immagine, titolo, dimensioni o anno, riferimenti doppi, traduzioni mancanti oppure opere che mancano in un catalogo ragionato a stampa. Si veda [[Objects/it#Prima della pubblicazione|Prima della pubblicazione]].
+* '''Chi ha modificato che cosa, e quando.''' I curatori vedono quando una scheda è stata creata e modificata l’ultima volta, e da chi; un elenco mostra le ultime schede dell’artista modificate, e un’e-mail quotidiana può segnalare le modifiche. Si veda [[Building a catalogue raisonné/it#Seguire le modifiche|Seguire le modifiche]].
+* '''Una rete di sicurezza per le opere eliminate.''' Un’opera viene eliminata solo dopo una conferma scritta e la password del curatore, e per 60 giorni può essere ripristinata. Si veda [[Objects/it#Eliminare un’opera|Eliminare un’opera]].
+
+<!--T:7-->
+=== Pubblicare ===
+* '''È lei a decidere che cosa è pubblico.''' Ogni scheda, e molte singole voci, possono essere pubblicate o restare private; i proprietari possono comparire senza il loro nome. Si veda [[How openCR is structured/it#Che cosa vede il pubblico|Che cosa vede il pubblico]].
+* '''Più lingue.''' Biografie, descrizioni, titoli e note si possono scrivere in ogni lingua; le note pubbliche senza traduzione vengono tradotte automaticamente. Si veda [[How openCR is structured/it#Lingue|Lingue]].
+* '''Lettori senza diritti di modifica.''' Si può permettere a un curatore di mostre o a un erede di vedere l’intero catalogo, comprese le opere non ancora pubblicate, senza poter modificare nulla. Si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]].
+* '''Riconoscimento ai catalogatori.''' La pagina di ogni opera può indicare il nome delle persone che hanno redatto il catalogo. Si veda [[Artists/it#Catalogatori|Catalogatori]].
+* '''Immagini e diritti.''' Per ogni immagine si può indicare il fotografo. Le immagini degli artisti i cui diritti sono gestiti da una società di gestione collettiva non vengono mostrate su open.cr. Si veda [[Objects/it#Immagini|Immagini]].
+* '''Verso il libro stampato.''' Bozze di impaginazione con una o due opere per pagina e file XML per Adobe InDesign.
+
+<!--T:8-->
+=== Vendere ===
+* '''Offerte.''' Artisti, gallerie e mercanti d’arte possono offrire opere, con lo stato di conservazione, prezzi per paese e un link alla propria pagina. Si veda [[Dealers and offers/it|Mercanti d’arte e offerte]].
+
+<!--T:9-->
+== Portare il suo catalogo su openCR ==
+Gli artisti e gli eredi di un artista possono avere il loro catalogo su openCR, e un elenco di opere già esistente in un foglio di calcolo o in una banca dati si può importare. Si veda [[FAQ/it#Per artisti ed eredi|Per artisti ed eredi]].

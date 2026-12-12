@@ -41,7 +41,7 @@ openCR nennt die wichtigsten Arten von Datensätzen '''Entitäten'''. Jede hat i
 
 <!--T:8-->
 Zwei Arten unterstützender Datensätze vervollständigen das Bild:
-* '''Vokabulare''' sind die Listen hinter den Auswahlfeldern: Objekttypen, Materialien (''Komponenten''), Klassifikationen von Datumsangaben wie ''ungefähr'' oder ''vor'', Länder, Sprachen, Arten von Beziehungen und vieles mehr. Alle Werkverzeichnisse teilen sie, und sie sind in die Sprachen der Oberfläche übersetzt. Da eine Änderung alle betrifft, stimmen Sie neue Einträge am besten mit dem Plattform-Administrator ab.
+* '''Vokabulare''' sind die Listen hinter den Auswahlfeldern: Objekttypen, Materialien (''Komponenten''), Zusätze zu Datumsangaben wie ''ungefähr'' oder ''vor'', Länder, Sprachen, Arten von Beziehungen und vieles mehr. Alle Werkverzeichnisse teilen sie, und sie sind in die Sprachen der Oberfläche übersetzt. Da eine Änderung alle betrifft, stimmen Sie neue Einträge am besten mit dem Plattform-Administrator ab.
 * '''Tags''' sind die eigenen Schlagwörter jedes Künstlers, etwa Epochen, Stile, Perioden, Themen und Orte, mit denen die Werke eines Werkverzeichnisses gruppiert und gefiltert werden.
 
 <!--T:9-->

@@ -1,0 +1,19 @@
+<!--T:Page display title-->
+Droits d’auteur et licence
+
+<!--T:1-->
+Sauf mention contraire sur une page, les textes de ce wiki et les captures d’écran du logiciel openCR sont publiés sous la '''[https://creativecommons.org/licenses/by-nc-sa/4.0/ licence Creative Commons Attribution - Pas d’Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International]''' (CC BY-NC-SA 4.0).
+
+<!--T:2-->
+== Ce que vous pouvez faire ==
+Vous pouvez copier, citer et adapter le contenu à des fins '''non commerciales''', par exemple pour la recherche, l’enseignement ou la documentation muséale, à condition :
+* de '''citer''' le wiki openCR et de renvoyer par un lien à la page utilisée ;
+* de '''partager''' les versions adaptées sous la même licence ;
+* de '''ne pas''' utiliser le contenu à des fins commerciales.
+
+<!--T:3-->
+Pour toute autre utilisation, veuillez demander une autorisation.
+
+<!--T:4-->
+== Ce que la licence ne couvre pas ==
+Les '''images d’œuvres''' qui figurent dans ce wiki, y compris les œuvres visibles sur les captures d’écran, '''ne sont pas''' couvertes par cette licence. Les droits appartiennent aux artistes, à leurs successions ou à d’autres ayants droit. Elles sont montrées à titre de documentation seulement et ne peuvent pas être réutilisées.

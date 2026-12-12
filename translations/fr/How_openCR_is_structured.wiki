@@ -1,0 +1,95 @@
+<!--T:Page display title-->
+La structure d’openCR
+
+<!--T:1-->
+openCR n’enregistre pas un catalogue raisonné comme un seul long document. Il l’enregistre sous forme de nombreuses '''fiches''' reliées entre elles : une fiche par œuvre, par publication, par exposition, par personne ou institution, etc. Les fiches renvoient les unes aux autres, et le catalogue publié est composé à partir d’elles.
+
+<!--T:2-->
+Cette page explique quels types de fiches existent, ce que chacune contient et comment elles s’articulent. Le savoir accélère le travail quotidien : vous saisissez chaque information une seule fois, au bon endroit, et vous y renvoyez partout ailleurs.
+
+<!--T:3-->
+== Une plateforme, de nombreux catalogues ==
+openCR héberge côte à côte les catalogues de plusieurs artistes. Certaines informations appartiennent au catalogue d’un seul artiste ; d’autres sont communes et n’existent donc qu’une seule fois :
+
+<!--T:4-->
+* '''Propre à un artiste :''' les œuvres, les mots-clés de l’artiste et les paramètres de son catalogue.
+* '''Commun à tous :''' les personnes et les institutions, les publications et les vocabulaires des listes déroulantes. Un musée qui possède des œuvres de trois artistes est une seule entrée du carnet d’adresses, pas trois. Un livre sur plusieurs artistes est une seule publication, reliée à chacun d’eux.
+
+<!--T:5-->
+Les fiches communes sont un atout, mais elles demandent de l’attention : une modification d’une fiche commune se répercute dans tous les catalogues qui l’utilisent.
+
+<!--T:6-->
+== Les éléments de base ==
+openCR appelle '''entités''' les principaux types de fiches. Chacune a son propre formulaire et sa propre page dans ce guide.
+
+<!--T:7-->
+{| class="wikitable"
+! Entité !! Ce qu’elle enregistre !! Portée
+|-
+| '''[[Artists/fr|Artistes]]''' || L’artiste dont l’œuvre est cataloguée : noms, dates de vie, biographies, coordonnées et paramètres de son catalogue. || Le point de départ de chaque catalogue
+|-
+| '''[[Objects/fr|Œuvres]]''' || Les œuvres d’art : titre, type, dates, matériaux, dimensions, inscriptions, images, éditions, provenance, expositions et bibliographie. Dans les formulaires, elles s’appellent ''Œuvres''. || Le catalogue d’un seul artiste
+|-
+| '''[[Publications/fr|Publications]]''' || Les livres, articles, catalogues d’exposition, catalogues raisonnés et autres documents qui traitent de l’artiste ou de ses œuvres. || Communes ; reliées à un ou plusieurs artistes
+|-
+| '''[[Events/fr|Événements]]''' || Tout ce qui a une date : expositions, foires, prix, commandes, conférences et événements de la vie de l’artiste. || Créés pour un artiste ; d’autres artistes peuvent y participer
+|-
+| '''[[Directory/fr|Carnet d’adresses]]''' || Toutes les personnes, organisations et institutions qui apparaissent quelque part : propriétaires et collectionneurs, galeries, musées, imprimeurs, éditeurs, photographes, auteurs, commissaires d’exposition. || Commun à tous les catalogues
+|-
+| '''[[Dealers and offers/fr|Marchands et offres]]''' || Les galeries et les marchands qui proposent des œuvres à la vente, et leurs offres. || Un espace distinct pour les vendeurs
+|}
+
+<!--T:8-->
+Deux types de fiches auxiliaires complètent l’ensemble :
+* Les '''vocabulaires''' sont les listes qui se trouvent derrière les menus déroulants : types d’œuvres, matériaux (''composants''), précisions de dates comme ''approximatif'' ou ''avant'', pays, langues, types de relations et beaucoup d’autres. Ils sont communs à tous les catalogues et traduits dans les langues de l’interface. Comme une modification concerne tout le monde, il vaut mieux convenir des nouvelles entrées avec l’administrateur de la plateforme.
+* Les '''mots-clés''' sont les termes propres à chaque artiste, comme des époques, des styles, des périodes, des thèmes et des lieux, qui servent à regrouper et à filtrer les œuvres d’un catalogue.
+
+<!--T:9-->
+== Les fiches et leurs sections ==
+Chaque fiche a des '''données principales''', avec ses informations de base, et des '''sections''' pour les informations qui peuvent être multiples. Une œuvre, par exemple, peut avoir plusieurs titres, plusieurs mesures (image, feuille, cadre) et une longue provenance ; chacune de ces informations est une liste d’entrées dans sa propre section.
+
+<!--T:10-->
+Ce sont les œuvres qui ont le plus de sections, de ''Matériaux et techniques'' et ''Dimensions'' à ''Provenance'', ''Expositions'' et ''Œuvres liées''. Les artistes, les publications, les événements et les entrées du carnet d’adresses ont chacun les leurs.
+
+<!--T:11-->
+'''→ [[How openCR is structured/Records and their sections/fr|Toutes les sections de chaque entité]]'''
+
+<!--T:12-->
+== Comment les éléments sont reliés ==
+Les entités sont reliées par ces sections. Vus depuis l’œuvre, les liens les plus importants sont :
+
+<!--T:13-->
+* '''Œuvre → artiste :''' chaque œuvre appartient au catalogue d’un seul artiste.
+* '''Œuvre → carnet d’adresses :''' les propriétaires dans la provenance, les acheteurs et les vendeurs dans les transactions, les imprimeurs et les photographes comme intervenants.
+* '''Œuvre → publications :''' les publications où figure l’œuvre.
+* '''Œuvre → événements :''' les expositions où l’œuvre a été présentée.
+* '''Œuvre → autres œuvres :''' les études, les versions et les copies, les membres d’une suite, les parties d’une œuvre qui en compte plusieurs, les éditions d’une estampe ou d’une sculpture.
+
+<!--T:14-->
+Les publications, les événements et les entrées du carnet d’adresses sont reliés entre eux de la même façon : une publication a des auteurs qui figurent dans le carnet d’adresses et peut documenter un événement ; un événement a des participants qui figurent dans le carnet d’adresses et présente des œuvres. La page [[Relations/fr|Relations]] décrit en détail tous les types de liens.
+
+<!--T:15-->
+== Ce que voit le public ==
+Ce sont les rédacteurs qui décident de ce qui est publié. Plusieurs réglages déterminent ce que voit un visiteur :
+
+<!--T:16-->
+* '''Public''' ou ''Publique'' dans les données principales de chaque fiche : tant que la case n’est pas cochée, seuls les rédacteurs et les lecteurs de l’artiste voient la fiche (voir [[Building a catalogue raisonné/fr#Qui peut faire quoi|Qui peut faire quoi]]). C’est le réglage de tous les jours entre brouillon et publication.
+* '''Public''' ou ''Publique'' dans de nombreuses sections : certaines entrées peuvent rester cachées alors que la fiche elle-même est publiée. Une œuvre peut être publique tandis qu’une entrée de sa provenance reste privée.
+* '''Réglages de confidentialité du carnet d’adresses''' : trois réglages distincts d’une entrée du carnet d’adresses. ''Provenance privée'' l’affiche comme « Collection privée » dans les provenances, avec le pays seulement ; ''Transactions privées'' cache son nom dans les ventes ; ''Collection privée'' cache la liste des artistes qu’elle collectionne. Un collectionneur peut ainsi figurer dans le catalogue sans que ses achats soient rendus publics.
+* '''Type de fiche''' pour les œuvres : les ''données principales'' sont les œuvres elles-mêmes. Les ''données de correction'' et les ''données supplémentaires'' sont des fiches additionnelles rattachées à une fiche principale et affichées sous celle-ci ; elles n’apparaissent jamais comme des œuvres à part entière dans les listes et les rapports.
+* '''Notes privées''' : chaque note a sa propre case '''Publique'''. Seuls les rédacteurs du catalogue voient une note privée, même sur une fiche publique.
+* '''Afficher sur les pages publiques''', pour une attribution, n’est pas coché au départ, afin qu’une opinion comme ''rejeté'' ou ''en cours d’examen'' ne soit jamais publiée par inadvertance.
+
+<!--T:17-->
+== Langues ==
+L’interface d’openCR existe en '''anglais''', en '''espagnol''' et en '''allemand'''. Le contenu des catalogues est traduit de deux façons différentes :
+
+<!--T:18-->
+* Les '''vocabulaires''' sont traduits une seule fois, de manière centralisée. Si une traduction manque, les visiteurs voient le terme anglais au lieu d’un espace vide.
+* Les '''textes rédigés par les rédacteurs''', comme les biographies, les descriptions d’événements, les autres titres et les notes publiées, se saisissent séparément pour chaque langue. Si une biographie n’a pas été écrite dans la langue du visiteur, c’est le texte anglais qui s’affiche ou, à défaut, un texte dans une autre langue ; décidez donc tôt des langues que chaque catalogue couvrira. La section ''Artiste - langues choisies'' de l’artiste enregistre cette décision.
+
+<!--T:19-->
+== Voir aussi ==
+* [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]] : dans quel ordre saisir tout cela
+* [[Relations/fr|Relations]] : tous les types de liens entre les fiches
+* [[Field reference/fr|Référence des champs]] : ce que signifie chaque champ

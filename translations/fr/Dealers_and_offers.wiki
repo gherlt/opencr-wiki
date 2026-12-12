@@ -1,0 +1,79 @@
+<!--T:Page display title-->
+Marchands et offres
+
+<!--T:1-->
+'''Marchands et offres''' permet de proposer à la vente des œuvres d’un catalogue. Une '''offre''' est une annonce pour une œuvre, que les visiteurs voient sur la page de cette œuvre, ou une annonce générale pour l’œuvre d’un artiste. Le vendeur est soit un '''marchand''' (une galerie ou un marchand d’art), soit l’'''artiste''' qui vend ses propres œuvres.
+
+<!--T:2-->
+Cet espace est séparé du catalogue lui-même : les offres ne modifient jamais les données d’une œuvre dans le catalogue, et une œuvre peut figurer dans le catalogue sans jamais être proposée à la vente.
+
+<!--T:3-->
+== Marchands ==
+Un marchand est un vendeur qui a son propre compte openCR, relié à une entrée du [[Directory/fr|carnet d’adresses]] ; c’est sous cette entrée que les visiteurs voient le marchand. Les marchands sont créés et gérés par l’'''administrateur de la plateforme''' :
+* le rôle du compte du marchand, ''Annonceur'' ou ''Annonceur sans limite'' ;
+* le '''Compte utilisateur''' et l’'''Entrée du carnet d’adresses''' du marchand (un seul compte et une seule entrée par marchand) ;
+* si le marchand est '''Actif''' et, au besoin, la période de l’accord (''Actif du'', ''Actif jusqu’au'') ;
+* au besoin, un '''Budget mensuel''' et sa devise ;
+* les '''Artistes autorisés''', dont le marchand peut proposer les œuvres.
+
+<!--T:4-->
+Un ''Annonceur'' ne peut proposer que des œuvres publiques des artistes publics de cette liste. Un ''Annonceur sans limite'' peut proposer des œuvres publiques de tout artiste public ; chaque offre ajoute son artiste à la liste. Le fait de figurer dans la liste ne crée aucune offre. Retirer un artiste de la liste supprime, après un avertissement, les offres du marchand pour cet artiste. Les marchands voient les catalogues comme les visiteurs et ne peuvent pas les modifier.
+
+<!--T:5-->
+== Offres ==
+Les offres se créent sur le site des rédacteurs, artist.open.cr.
+* '''Une œuvre :''' sur la page de l’œuvre, l’icône « + » à côté de '''Mes offres''' (''Ajouter à mes offres'') crée une offre et l’ouvre dans une fenêtre contextuelle ; ''Annuler'' la retire tant que rien n’y a été enregistré. Les offres de l’œuvre, de ses éditions et de ses parties y sont énumérées, chacune avec un crayon pour la modifier, une icône pour la copier et une corbeille pour la supprimer. ''Copier cette offre'' est destiné à un deuxième exemplaire de la même œuvre : les prix et les textes sont copiés, mais pas le numéro de l’exemplaire ni le numéro de stock.
+* '''Plusieurs œuvres :''' mettez-les dans le [[Your account/fr#Panier|panier]], cochez-les et cliquez sur ''Ajouter à mes offres''. Chacune devient une offre et quitte le panier.
+* '''L’œuvre d’un artiste en général :''' ''Mes œuvres en vente'', dans le tableau de bord, ouvre la page '''My offerings''' (en anglais seulement), qui énumère toutes vos offres. ''New general advert (whole artist)'' y crée une annonce pour l’artiste.
+Une nouvelle offre '''n’est pas publique''' : les visiteurs ne la voient que lorsque vous cochez ''Publique : les visiteurs voient cette offre''. Qui peut créer et gérer quelles offres :
+* un '''marchand''' : les siennes ;
+* un '''administrateur de l’artiste''' : celles où ses artistes vendent leurs propres œuvres. Un '''rédacteur de l’artiste''' ne peut pas vendre ;
+* l’'''administrateur de la plateforme''' : toutes.
+
+<!--T:6-->
+La fenêtre contextuelle d’une offre a les champs suivants :
+{| class="wikitable"
+! Champ !! Signification
+|-
+| ''Vendeur'' || Le marchand, ou l’artiste qui vend ses propres œuvres. Seuls ceux qui peuvent vendre à plus d’un nom peuvent le choisir.
+|-
+| ''Ce qui est proposé'' || L’œuvre elle-même, l’une de ses éditions ou l’une de ses parties.
+|-
+| ''Exemplaire'' || L’exemplaire proposé, par exemple 12/50. Un vendeur qui a plusieurs exemplaires crée une offre pour chacun.
+|-
+| ''Numéro de stock'' || Le numéro que le vendeur donne lui-même à l’objet. Les visiteurs le voient.
+|-
+| ''État de conservation'' et ''Note sur l’état'' || L’un des huit degrés, de ''sans défaut'' à ''très mauvais'' (la fenêtre contextuelle explique le degré choisi), et une description de l’état avec les mots du vendeur.
+|-
+| ''Prix'' || Une ligne par pays et par devise. Un prix peut valoir pour un pays, pour l’Union européenne ou pour tous les autres pays ; il est indiqué hors TVA, TVA comprise, ou TVA comprise sous le régime de la marge.
+|-
+| ''Prix sur demande'' || Affiche ''Prix sur demande'' au lieu des prix.
+|-
+| ''Affiché à partir du'' et ''Affiché jusqu’au'' || La période pendant laquelle l’offre est affichée. Laissez ces champs vides pour ne pas la limiter.
+|-
+| ''Texte'' et ''Lien vers votre page de cette offre'' || Le texte de l’offre et le lien vers la page du vendeur qui lui est consacrée, pour toutes les langues.
+|-
+| ''Autres langues'' || Un texte, un lien et une note sur l’état propres à une langue. S’il n’y en a pas, ceux prévus pour toutes les langues s’affichent.
+|-
+| ''Publique : les visiteurs voient cette offre'' || Publie l’offre. L’offre publique d’une œuvre a besoin d’un prix ou de ''Prix sur demande''.
+|}
+
+<!--T:7-->
+== Ce que voient les visiteurs ==
+Sur la page d’une œuvre, les offres publiques apparaissent sous '''En vente''' tant que la période de l’offre comprend la date du jour : d’abord les offres pour l’œuvre elle-même, puis celles pour ses éditions, avec les détails de l’édition, et pour ses parties. Les offres d’un marchand ne sont affichées que si le marchand est ''Actif'' et que la date du jour se situe dans sa propre période (''Actif du'', ''Actif jusqu’au''). Chaque offre indique le vendeur (''Disponible auprès de'' : l’entrée du marchand dans le carnet d’adresses, ou l’artiste), l’exemplaire, l’état de conservation, les prix ou ''Prix sur demande'', le numéro de stock et le texte. Son lien, '''Voir la page du vendeur''', mène à la page du vendeur consacrée à l’offre ; une offre sans lien affiche à la place '''Contacter le vendeur''', qui ouvre une page nommant l’œuvre et donnant les coordonnées publiées du vendeur. Sous chaque offre, openCR ajoute qu’elle vient du vendeur et qu’open.cr n’a pas examiné l’objet proposé ; lorsqu’un artiste vend ses propres œuvres, il est aussi précisé que le vendeur est rédacteur de ce catalogue.
+
+<!--T:8-->
+'''Œuvres en vente''', dans le menu de l’artiste, rassemble toutes les œuvres publiques de l’artiste proposées à la vente, avec des filtres pour le type d’œuvre, le vendeur et le prix (voir [[Reading an artwork page/fr#Œuvres en vente|Œuvres en vente]]). Les annonces générales apparaissent sous '''Œuvres de cet artiste en vente''', sur la page de l’artiste et sur les pages de ses œuvres.
+
+<!--T:9-->
+== Pièges fréquents ==
+* '''L’offre n’apparaît pas.''' Vérifiez que ''Publique : les visiteurs voient cette offre'' est coché, que la date du jour se situe dans sa période et, pour l’offre d’un marchand, que le marchand est ''Actif''.
+* '''L’artiste ne peut pas être proposé.''' Pour un marchand dont le compte est ''Annonceur'', l’artiste doit figurer dans la liste. Demandez à l’administrateur de la plateforme de l’y ajouter.
+* '''Mettre fin à une offre.''' Pour ne plus afficher une offre, décochez ''Publique'' ou saisissez sous ''Affiché jusqu’au'' le dernier jour où elle doit apparaître. Pour arrêter toutes les offres d’un marchand, l’administrateur de la plateforme décoche ''Actif''.
+* '''Une suppression est définitive.''' Une offre supprimée disparaît avec ses prix et ses textes ; un marchand supprimé emporte toutes ses offres.
+* '''Les œuvres proposées à la vente ne peuvent pas être supprimées.''' Une œuvre, une édition ou une partie qui a une offre ne peut être supprimée qu’après celle-ci.
+
+<!--T:10-->
+== Voir aussi ==
+* [[Directory/fr|Carnet d’adresses]]
+* [[Objects/fr|Œuvres]]

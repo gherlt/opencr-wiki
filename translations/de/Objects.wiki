@@ -116,7 +116,7 @@ Jeder Eintrag der Provenienz hat eine '''Art''':
 
 <!--T:29-->
 Weitere Felder, alle freiwillig:
-* '''Sicherheit''': ''wahrscheinlich'' oder ''möglicherweise'', wenn nicht sicher ist, dass es die richtige Person ist. Der Grund gehört in die Quellen oder Notizen des Eintrags. Unsichere Datierungen haben ihre eigene Klassifikation.
+* '''Sicherheit''': ''wahrscheinlich'' oder ''möglicherweise'', wenn nicht sicher ist, dass es die richtige Person ist. Der Grund gehört in die Quellen oder Notizen des Eintrags. Unsichere Datierungen haben ihren eigenen Zusatz.
 * '''Erwerbsart''': Kauf, Auktion, Tausch, Geschenk, Schenkung, Erbschaft, Vermächtnis, Auftrag, Übertragung, Beschlagnahme, Raub, Diebstahl oder Restitution. Preis und Losnummer gehören zu ''Transaktionen''.
 * '''Ort''' und '''Land''': wo das Werk in dieser Zeit war. Ein Ort braucht sein Land. Bleiben die Felder leer, zeigt die Seite die Adresse aus dem Adressbuch. Bei einer Privatsammlung sehen Besucher nur das Land.
 * '''Position''': hält die Abfolge richtig, wenn Datierungen unvollständig sind. Einträge mit Position stehen zuerst, in dieser Reihenfolge; die ohne Position folgen, nach Datum geordnet.

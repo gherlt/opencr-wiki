@@ -116,7 +116,7 @@ Cada entrada del historial de propiedad tiene un '''Tipo''':
 
 <!--T:29-->
 Otros campos, todos opcionales:
-* '''Certeza''': ''probablemente'' o ''posiblemente'', cuando no es seguro que se trate de la persona correcta. El motivo va en las fuentes o en las notas de la entrada. Las fechas inciertas tienen su propia clasificación.
+* '''Certeza''': ''probablemente'' o ''posiblemente'', cuando no es seguro que se trate de la persona correcta. El motivo va en las fuentes o en las notas de la entrada. Las fechas inciertas tienen su propio calificador.
 * '''Forma de adquisición''': compra, subasta, intercambio, regalo, donación, herencia, legado, encargo, cesión, confiscación, saqueo, robo o restitución. El precio y el número de lote van en ''Transacciones''.
 * '''Ciudad''' y '''País''': dónde estuvo la obra durante ese tiempo. Una ciudad necesita su país. Si los deja vacíos, la página muestra la dirección del directorio. En una colección privada, los visitantes solo ven el país.
 * '''Posición''': mantiene la secuencia correcta cuando las fechas están incompletas. Las entradas con posición van primero, en ese orden; las que no la tienen siguen después, ordenadas por fecha.

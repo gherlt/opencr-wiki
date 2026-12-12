@@ -1,0 +1,22 @@
+<!--T:Page display title-->
+À propos du wiki openCR
+
+<!--T:1-->
+Le '''wiki openCR''' explique [https://open.cr openCR], la plateforme de catalogues raisonnés. Il comprend deux parties :
+* le '''guide des rédacteurs''', pour ceux qui élaborent des catalogues sur openCR, qui commence par [[How openCR is structured/fr|La structure d’openCR]], et la [[Field reference/fr|Référence des champs]] ;
+* le '''guide des visiteurs''', pour tous ceux qui consultent les catalogues, qui commence par [[Visiting openCR/fr|Visiter openCR]].
+
+<!--T:2-->
+== Comment le wiki est rédigé ==
+Le wiki est tenu par l’équipe openCR. Seuls les rédacteurs autorisés peuvent modifier les pages. Les pages en anglais sont la version de référence ; pour les traductions en espagnol, en allemand, en français et en italien, voir [[OpenCR Wiki:Translations|Traductions]].
+
+<!--T:3-->
+Les descriptions sont vérifiées à l’aide du logiciel openCR et de ses formulaires. La [[Field reference/fr|Référence des champs]] est générée à partir des formulaires et des notes sur les champs du logiciel, afin de rester en accord avec eux. Les pages portant la mention ''Brouillon'' sont encore en cours de relecture.
+
+<!--T:4-->
+== Vos remarques ==
+Les questions, les corrections et les suggestions sont les bienvenues par e-mail à info @ open.cr.
+
+<!--T:5-->
+== Réutilisation ==
+Pour les conditions de réutilisation des textes de ce wiki, voir [[OpenCR Wiki:Copyrights/fr|Droits d’auteur et licence]].

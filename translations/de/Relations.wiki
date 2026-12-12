@@ -14,7 +14,7 @@ Zu den Bausteinen selbst siehe [[How openCR is structured/de|Wie openCR aufgebau
 
 <!--T:4-->
 == Zwei Regeln für alle Verknüpfungen ==
-'''Jede Verknüpfung einmal erfassen.''' Eine Verknüpfung zwischen zwei Datensätzen wird einmal gespeichert, und openCR zeigt sie von beiden Seiten. Hat eine Verknüpfung eine Richtung, zeigt die andere Seite automatisch die umgekehrte Formulierung: Ist eine Zeichnung über ''ist vorbereitende Studie für'' mit einem Gemälde verknüpft, zeigt das Gemälde die umgekehrte Formulierung, ''hat vorbereitende Studie''. Wird auch die umgekehrte Verknüpfung erfasst, erscheint sie doppelt.
+'''Jede Verknüpfung einmal erfassen.''' Eine Verknüpfung zwischen zwei Datensätzen wird einmal gespeichert, und openCR zeigt sie von beiden Seiten. Hat eine Verknüpfung eine Richtung, zeigt die andere Seite automatisch die umgekehrte Formulierung: Ist eine Zeichnung über ''ist vorbereitende Studie für'' mit einem Gemälde verknüpft, zeigt das Gemälde die umgekehrte Formulierung, ''hat vorbereitende Studie''. Dieselbe Verknüpfung lehnen die Pop-ups beim zweiten Mal ab, von beiden Seiten aus.
 
 <!--T:5-->
 '''Auf die Richtung achten.''' „A ''ist vorbereitende Studie für'' B“ bedeutet, dass A die Studie ist. Falsch herum erfasst, ist jede angezeigte Formulierung umgekehrt. Bei symmetrischen Verknüpfungen wie ''ist ähnlich wie'' spielt die Richtung keine Rolle, aber auch sie werden nur einmal erfasst.

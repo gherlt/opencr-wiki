@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Biografia, bibliografia e mostre
+
+<!--T:1-->
+Oltre alle opere, il catalogo di un artista documenta la vita e la carriera dell’artista, la bibliografia e le mostre. Vi si accede dal menu della pagina dell’artista; una voce del menu in grigio non contiene ancora nulla.
+
+<!--T:2-->
+== Biografia ==
+La pagina '''Biografia''' è la '''cronologia''' dell’artista: avvenimenti datati della vita e della carriera, anno per anno, come borse di studio, commissioni, collaborazioni, fondazioni, conferenze e riconoscimenti. Ogni voce ne mostra il tipo e il luogo; '''► + info''' apre la voce completa.
+
+<!--T:3-->
+I testi scritti sull’artista non compaiono qui: la pagina principale dell’artista ne mostra l’inizio in '''Sull’artista''', e ''Continua a leggere'' apre la pagina con i testi completi. Se un testo non è stato scritto nella sua lingua, lo vede in inglese o, in mancanza, in un’altra lingua.
+
+<!--T:4-->
+== Bibliografia ==
+La '''Bibliografia''' elenca le pubblicazioni sull’artista: libri, cataloghi di mostre, cataloghi ragionati, articoli di riviste e giornali, interviste e altro, in ordine di data.
+
+<!--T:5-->
+La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati bibliografici, le '''Persone ed enti''' (autori, curatori, editore), le '''Lingue utilizzate''', gli '''Artisti correlati''' e le '''Opere citate''': le opere del catalogo che la pubblicazione cita o riproduce, con il numero di pagina e dell’illustrazione.
+
+<!--T:6-->
+== Mostre ==
+'''Mostre''' elenca le mostre a cui l’artista ha partecipato, anno per anno: mostre personali, mostre collettive ed esposizioni in fiere d’arte, ciascuna con la sede e il luogo. '''► + info''' apre la pagina della mostra.
+
+<!--T:7-->
+== Premi ==
+'''Premi''' elenca i premi, le medaglie e i riconoscimenti ricevuti dall’artista, con l’anno, il luogo e l’istituzione che li ha conferiti.
+
+<!--T:8-->
+== Pagine di mostre e altri eventi ==
+La pagina di un evento (''Dettagli dell’evento'') ne mostra il nome e il tipo, gli '''Artisti correlati''' con il loro ruolo (per esempio ''Artista espositore''), '''luoghi e date''' e le '''Opere correlate''': nel caso di una mostra, le opere esposte.
+
+<!--T:9-->
+== Pagine di persone e istituzioni ==
+Gallerie, collezionisti, musei, stampatori, editori e altre persone e istituzioni hanno una pagina propria (''Dettagli della voce della rubrica''). La pagina ne mostra il tipo, l’indirizzo, se è pubblicato, e il legame con le opere dei cataloghi: per esempio le opere possedute ('''Opere possedute''') o le opere stampate o pubblicate. Poiché queste pagine riguardano tutti i cataloghi di openCR, la pagina di uno stampatore può elencare opere di più artisti.
+
+<!--T:10-->
+Le informazioni sui proprietari vengono pubblicate solo con il loro consenso; i collezionisti privati spesso compaiono senza nome, oppure non compaiono affatto.

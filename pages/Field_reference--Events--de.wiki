@@ -1,0 +1,101 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Events|English]] · [[Field reference/Events/es|Español]] · [[Field reference/Events/fr|Français]] · [[Field reference/Events/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Hauptdaten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Art der Veranstaltung''' || Die Art des Ereignisses: Einzel- oder Gruppenausstellung, Messe, Preis, Vortrag, Geburt, Umzug usw. Entscheidet, welche Abschnitte sinnvoll sind. || Liste<br />'''Pflicht''' || 63 Einträge, siehe [[Field reference/Base tables/de#Veranstaltungstypen|Veranstaltungstypen]]
+|-
+| '''Name der Veranstaltung''' || Name des Ereignisses, in jeder Sprache angezeigt. || Text || 
+|-
+| '''Alias''' || Kurzname, der in jeder Liste erscheint, in der das Ereignis gewählt werden kann. Verwenden Sie ein einheitliches Muster, etwa Ort und Jahr. || Text<br />'''Pflicht''' || 
+|-
+| '''Referenz''' || Ein Zitierschlüssel oder Referenzcode. || Text || 
+|-
+| '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um das Ereignis zu veröffentlichen. || Ankreuzfeld || 
+|}
+
+== Beschreibung ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Die Sprache dieses Textes. Jede Sprache einmal. || ein Text je Sprache<br />'''Pflicht''' || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Beschreibung''' || Eine Beschreibung des Datensatzes in dieser Sprache. Immer öffentlich: Sie erscheint überall, wo der Datensatz erscheint. || langer Text<br />'''Pflicht''' || 
+|}
+
+== Orte und Daten ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Veranstaltungsort''' || Der Veranstaltungsort, zum Beispiel ein Museum oder eine Galerie. || Text || 
+|-
+| '''Stadt''' || Stadt des Veranstaltungsorts. || Text || 
+|-
+| '''Land''' || Land des Veranstaltungsorts. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Von: Tag''' || Tag, an dem das Ereignis an diesem Ort begann, falls bekannt. || Zahl || 
+|-
+| '''Von: Monat''' || Monat, in dem das Ereignis an diesem Ort begann, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Von: Jahr''' || Jahr, in dem das Ereignis an diesem Ort begann. || Zahl || 
+|-
+| '''Bis: Zusatz''' || Wie sicher das Enddatum ist, zum Beispiel „ungefähr“, „vor“ oder „spätestens“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Bis: Tag''' || Tag, an dem das Ereignis an diesem Ort endete, falls bekannt. || Zahl || 
+|-
+| '''Bis: Monat''' || Monat, in dem das Ereignis an diesem Ort endete, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Bis: Jahr''' || Jahr, in dem das Ereignis an diesem Ort endete. || Zahl || 
+|-
+| '''Dauer''' || Für Ereignisse, die eher durch ihre Dauer als durch Daten bestimmt sind: wie lange das Ereignis dauerte. || Zahl || 
+|-
+| '''Einheit''' || Einheit der Dauer, etwa min. oder h. || Liste || Einheit, kg, g, cm, Zoll, m, Fuß, cm², m², Quadratzoll, Quadratfuß, Sek., min., h., m:s, h:m:s, Liter, cm³, mm³, m³, mm
+|}
+
+== In Beziehung stehende Künstler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Künstler''' || Ein Künstler, der teilgenommen hat. || Verknüpfung mit einem Künstler<br />'''Pflicht''' || 
+|-
+| '''Beziehung''' || Die Rolle des Künstlers, zum Beispiel ausstellender Künstler, eingeladener Künstler, Autor oder Empfänger eines Preises. || Liste || Beziehung, Ausstellender Künstler, Inspiriert, Gast, Veranstalter, Sponsor, Förderer, Handelnder, Autor, Co-Autor, Helfer, Erhält Preis, Teilnehmer, Eingeladener Künstler, Kurator, Moderator, Wird geehrt, Leihgeber
+|}
+
+== In Beziehung stehende Beteiligte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Person oder Institution (Adressbuch)''' || Eine beteiligte Person oder Institution, als Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
+|-
+| '''Rolle''' || Ihre Rolle, zum Beispiel Veranstalter, Kurator, ausstellende Galerie, Sponsor oder Leihgeber. || Liste<br />'''Pflicht''' || Beziehung, Inspiriert, Gast, Veranstalter, Sponsor, Förderer, Handelnder, Teilnehmer, Kurator, Moderator, Ausstellende Galerie, Leihgeber
+|-
+| '''Ort''' || Bei einer Wanderausstellung: der eine Ort, für den die Rolle gilt. Für das ganze Ereignis leer lassen. || Verknüpfung mit einem Ort des Ereignisses || 
+|}
+
+== Verknüpfte Werke ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Werk''' || Das gezeigte Werk. || Verknüpfung mit einem Werk<br />'''Pflicht''' || 
+|-
+| '''Referenz''' || Katalog- oder Losnummer oder die in der Ausstellung verwendete Bezeichnung. || Text || 
+|-
+| '''Titel in der Ausstellung''' || Titel, unter dem das Werk gezeigt wurde, falls er vom Haupttitel abweicht. || Text || 
+|-
+| '''Leihgeber''' || Wer das Werk als Leihgabe gegeben hat. || Verknüpfung mit einem Adressbucheintrag || 
+|}
+
+== Siehe auch ==
+* [[Events/de|Ereignisse]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

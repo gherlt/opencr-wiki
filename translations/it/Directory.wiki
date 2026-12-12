@@ -1,0 +1,114 @@
+<!--T:Page display title-->
+Rubrica
+
+<!--T:1-->
+La '''rubrica''' è il registro unico di ogni persona, organizzazione e istituzione che compare in openCR: collezionisti e proprietari, gallerie e mercanti d’arte, musei e fondazioni, case d’aste, stampatori e fonderie, editori, fotografi, autori, curatori, sponsor e prestatori. Tutte le altre entità vi rimandano: i proprietari di un’opera e le persone e gli enti che vi hanno collaborato, gli autori di una pubblicazione, gli organizzatori di un evento, il gallerista di un artista.
+
+<!--T:2-->
+La rubrica è comune a tutti i cataloghi. Un museo che possiede opere di più artisti esiste una volta sola. Questa pagina spiega come si registrano le voci della rubrica e come si stabilisce che cosa ne vede il pubblico. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Rubrica|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
+
+<!--T:3-->
+== Prima di creare una voce ==
+* '''Prima cerchi.''' La persona o l’istituzione potrebbe esistere già, inserita per un altro artista. I doppioni dividono tra due schede le informazioni su uno stesso proprietario o su una stessa galleria.
+* '''Scelga con cura il nome breve.''' L’''Alias'' è ciò che compare in ogni elenco in cui si può scegliere una voce della rubrica, e dalla rubrica si sceglie ovunque. Scelga un alias unico e riconoscibile. Se si cambia un alias, cambia in tutti gli elenchi contemporaneamente: è corretto, ma può sorprendere gli altri che lavorano con quella voce.
+
+<!--T:4-->
+== La scheda principale ==
+I dati principali di una voce della rubrica si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita all’inizio della voce apre ''Scheda principale della voce''. ''Tipo'', ''Nome 1'' e ''Alias'' sono obbligatori.
+* '''Tipo''': ''Persona'', ''Organizzazione privata'' o ''Organizzazione pubblica''.
+* '''Pubblica (visibile su open.cr)''': pubblica la voce. Lo lasci deselezionato finché la voce non è completa.
+* '''Nome 1''' e '''Nome 2''': per una persona, di norma nome e cognome; per un’organizzazione, il nome completo in ''Nome 1'', lasciando vuoto ''Nome 2''.
+* '''Alias''': il nome breve (si veda sopra). Se un’altra voce ha già lo stesso alias, la finestra lo rifiuta e indica l’altra voce, se lei può vederla.
+* Le tre caselle di privacy descritte [[#Che cosa vede il pubblico|sotto]].
+Le osservazioni interne vanno in note private nel blocco ''Note'' della voce (si veda [[Objects/it#Note|Note]]). Il cestino dopo la scheda principale elimina la voce (si veda [[#Comune a più cataloghi|sotto]]).
+
+<!--T:5-->
+Le nuove voci si creano con '''Creazione semplice di una voce della rubrica''' nel ''Menu PRO'' oppure, in ''Modalità di modifica'', con l’icona (+) in alto nella pagina di una voce, che apre lo stesso modulo in una nuova scheda del browser. Il modulo chiede il tipo, i nomi e l’alias, un primo indirizzo, le caselle di privacy, fino a due attività e un numero di telefono, un cellulare, un sito web e un indirizzo e-mail; il tipo, ''Nome 1'', l’alias e la prima attività sono obbligatori. Quando si sceglie il tipo, il modulo imposta le caselle: per una persona, ''Pubblica'' è deselezionato e le tre caselle di privacy sono selezionate, in modo che la storia della proprietà e le vendite nascondano il nome della persona anche dopo che ''Pubblica'' è stato selezionato; per un’organizzazione, ''Pubblica'' è selezionato e le tre caselle di privacy sono deselezionate. Le controlli prima di salvare. Il primo indirizzo è pubblico se lo è la voce. Come la finestra pop-up, il modulo rifiuta un alias che un’altra voce ha già e indica l’altra voce, se lei può vederla. La nuova voce viene collegata al catalogo dell’artista (si veda [[#Comune a più cataloghi|sotto]]).
+
+<!--T:6-->
+== Sezioni ==
+In ''Modalità di modifica'', l’icona (+) accanto al titolo di una sezione apre una finestra pop-up per una nuova voce, la matita prima di una voce la apre e il cestino dopo la voce la elimina.
+* '''Recapiti''': telefono, cellulare, fax, e-mail, sito web, social media e altri. Ogni recapito ha la propria casella ''Pubblico'', così un sito web pubblico e un numero di telefono privato possono stare uno accanto all’altro. Il nuovo recapito di una persona è all’inizio deselezionato, quello di un’organizzazione selezionato. Gli indirizzi e-mail e web vengono verificati, e lo stesso recapito non si può inserire due volte.
+* '''Attività''': che cosa fa la voce. L’elenco comprende sia ruoli di persone sia tipi di istituzioni: Galleria, Casa editrice, Fotografo, Curatore, Stampatore, Scrittore, Museo, Casa d’aste, Fonderia, Fondazione, Università e molti altri. Una voce può avere più attività, per esempio sia ''Galleria'' sia ''Casa editrice'', ciascuna una sola volta. Un commento facoltativo compare solo in ''Modalità di modifica''. Le attività non hanno una casella ''Pubblica''; sono sempre visibili.
+* '''Persone e organizzazioni correlate''': collegamenti ad altre voci della rubrica: lavora per, è membro di, è fondatore di, è proprietario di, è sponsor di, è insegnante di, è collega di, è il successore di, ha rilevato, ha assorbito, è imparentato (famiglia), conosce e altri. La finestra pop-up cerca l’altra voce per nome o alias e mostra come si leggerà il collegamento in entrambe le pagine. Una relazione può riportare il periodo in cui è esistita, con inizio e fine, ciascuno con giorno, mese, anno e una precisazione; sono possibili anche anni avanti Cristo. ''Pubblica'' rende la relazione visibile nelle pagine pubbliche; la casella si seleziona da sola quando entrambe le voci sono pubbliche. Inserisca ogni relazione una sola volta; la direzione inversa (come ''è allievo di'' per ''è insegnante di'') viene mostrata automaticamente, e la finestra rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. La stessa relazione per un altro periodo è ammessa.
+* '''Eventi correlati''': gli eventi a cui partecipa la voce, ciascuno con il suo ruolo, come organizzatore, curatore o galleria espositrice. La finestra ''Aggiungi a un evento'' cerca tra gli eventi che può modificare; un ruolo si può limitare a un solo luogo di una mostra itinerante. È lo stesso elenco di ''Persone ed enti correlati'' nell’[[Events/it|evento]]. La vista pubblica elenca solo gli eventi pubblici.
+* '''Descrizione''', '''Fonti''' e '''Note''': un testo sulla voce, la provenienza delle informazioni e le osservazioni (si veda [[Sources and citations/it|Fonti e citazioni]]).
+
+<!--T:7-->
+La pagina mostra anche dove la voce compare in altre schede. Questi elenchi si modificano in quelle schede, non qui:
+* ''Relazioni con l’artista'': le relazioni degli artisti con la voce, inserite nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]];
+* ''Pubblicazioni (come editore)'', ''Pubblicazioni (come autore)'' e un elenco per ogni altro ruolo, come ''Pubblicazioni (come curatore)'' o ''Pubblicazioni (come sponsor)'': le pubblicazioni a cui la voce ha contribuito, inserite in ''Persone ed enti'' della pubblicazione;
+* ''Artisti nella collezione'': gli artisti di cui la voce possiede opere in quanto collezione (gli stessi collegamenti di ''Opere in collezioni'' degli artisti; in ''Modalità di modifica'' può aggiungere gli artisti di cui è curatore);
+* ''Opere possedute'': le opere che la voce possiede o ha posseduto, secondo la loro storia della proprietà;
+* ''Persona o ente'': le opere a cui la voce ha partecipato, ordinate per ruolo, secondo le loro ''Persone ed enti'';
+* ''Menzioni su opere'': le opere i cui segni e le cui iscrizioni nominano la voce, per esempio in una dedica.
+
+<!--T:8-->
+== Indirizzi ==
+Una voce può avere più indirizzi, che cambiano nel tempo; per questo hanno una pagina propria, '''Indirizzi'''. Nella pagina della voce, in ''Modalità di modifica'', vi porta ''Indirizzo'': con un segno (+) finché la voce non ha indirizzi, con una matita quando ne ha uno. La pagina elenca gli indirizzi: il segno (+) dopo ''Indirizzi'' ne aggiunge uno, la matita prima di un indirizzo lo apre in una finestra pop-up e il cestino dopo l’indirizzo lo elimina. Ogni indirizzo ha:
+* un tipo: Sede legale, Indirizzo postale / Corrispondenza, Residenza, Studio / Atelier, Ufficio / Amministrazione, Spazio espositivo / Showroom, Laboratorio / Produzione o Magazzino / Deposito;
+* le righe dell’indirizzo, la via, il codice postale, la città, lo stato o la provincia e il paese. Va compilato almeno uno di questi campi; nessuno è obbligatorio di per sé;
+* un periodo di validità (inizio e fine, ciascuno con una precisazione) e una nota sul periodo;
+* un commento;
+* '''Indirizzo principale (mostrato di norma)''': l’indirizzo principale della voce, quello mostrato nella sua pagina. Gli elenchi di voci della rubrica ne mostrano la città e il paese. Il primo indirizzo di una voce è il suo indirizzo principale e resta tale finché non se ne seleziona un altro. Se si elimina l’indirizzo principale, il suo posto viene preso dal primo indirizzo attuale;
+* '''Attualmente valido''': se l’indirizzo è ancora attuale. L’elenco segna gli altri come ''Non più attuale'';
+* la propria casella '''Pubblico''', così un indirizzo si può registrare senza pubblicarlo;
+* le sue fonti e le sue note (si veda [[Sources and citations/it|Fonti e citazioni]]). Una volta salvato un indirizzo, la sua finestra offre pulsanti ''Aggiungi una fonte'' per la via, il codice postale, la città e il paese, e uno per l’indirizzo nel suo insieme; le note si aggiungono allo stesso modo. Per l’indirizzo principale si possono aggiungere citazioni anche nella pagina della voce.
+
+<!--T:9-->
+== Che cosa vede il pubblico ==
+La rubrica contiene informazioni delicate: chi possiede che cosa, chi ha comprato che cosa e a quale prezzo. Più impostazioni agiscono insieme:
+
+<!--T:10-->
+{| class="wikitable"
+! Impostazione !! Effetto
+|-
+| '''Pubblica (visibile su open.cr)''' || Deselezionato: open.cr non mostra la pagina della voce, e le pagine pubbliche indicano ''Collezione privata'', ''Le transazioni sono private'' o ''dati privati'' al posto del suo nome. Nella vista dei curatori la vedono i curatori dei cataloghi a cui è collegata.
+|-
+| '''Collezione privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata come destinataria di una dedica.
+|-
+| '''Provenienza privata''' || Se la voce possiede o ha posseduto un’opera, la storia della proprietà mostra ''Collezione privata'' e il paese al posto del suo nome e nasconde le fonti di quella voce. La sua pagina pubblica non mostra le sue ''Opere possedute'', e la voce non viene nominata come destinataria di una dedica.
+|-
+| '''Transazioni private''' || Se la voce ha venduto o comprato un’opera, o ha fatto da intermediario, la vendita mostra ''Le transazioni sono private'' al posto del suo nome.
+|-
+| ''Pubblico'' o ''Pubblica'' nelle singole voci || Recapiti, indirizzi e relazioni si possono nascondere uno per uno; lo stesso vale per una singola voce della storia della proprietà di un’opera.
+|}
+
+<!--T:11-->
+Le impostazioni si possono combinare liberamente. Un caso tipico: un collezionista accetta di essere nominato come proprietario di opere, ma non che i suoi acquisti vengano pubblicati. Allora la voce è pubblica e ''Transazioni private'' è selezionato.
+
+<!--T:12-->
+Le caselle di privacy valgono per tutte le opere contemporaneamente. Per nascondere una sola voce della storia della proprietà di una sola opera, deselezioni invece ''Mostra nelle pagine pubbliche'' in quella voce.
+
+<!--T:13-->
+== Comune a più cataloghi ==
+Poiché la rubrica è comune, una voce può essere usata nei cataloghi di più artisti: qualsiasi catalogo può usare una voce pubblica. Una voce si può anche collegare ai cataloghi di determinati artisti. I curatori di un catalogo collegato possono modificare la voce, e vederla e usarla anche finché non è pubblica; per ogni altra voce, si rivolga all’amministratore della piattaforma. ''Creazione semplice di una voce della rubrica'' collega una nuova voce all’artista per cui viene creata. Nella pagina ''Rubrica'' del ''Menu PRO'', una voce pubblica di un’organizzazione privata o pubblica, il cui indirizzo principale ha un paese, si può collegare al catalogo dell’artista con ''Collega'' o scollegare con ''Scollega''; le persone e le voci non pubbliche non vi sono elencate.
+* Questo collegamento non esprime un rapporto. Per registrare che una galleria rappresenta un artista, aggiunga invece una relazione nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]].
+
+<!--T:14-->
+Le modifiche a una voce comune compaiono in tutti i cataloghi che la usano. Le voci usate dai cataloghi di più artisti possono essere eliminate solo da chi ha i diritti di modifica per tutti; in pratica, si rivolga all’amministratore della piattaforma. Una voce non si può eliminare finché altre schede vi rimandano, per esempio la storia della proprietà di un’opera, un evento o una pubblicazione; rimuova prima questi collegamenti.
+
+<!--T:15-->
+== Prima della pubblicazione ==
+* Il tipo, i nomi e l’alias sono completi.
+* Le attività sono registrate.
+* Le caselle di privacy corrispondono a ciò che la persona o l’istituzione ha accettato.
+* Solo i recapiti, gli indirizzi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'' o ''Pubblica''.
+Poi selezioni ''Pubblica (visibile su open.cr)'' nella scheda principale.
+
+<!--T:16-->
+== Errori frequenti ==
+* '''Doppioni.''' Cerchi prima di creare; la voce potrebbe esistere per un altro artista.
+* '''Proprietario mostrato come collezione privata.''' Se un proprietario compare inaspettatamente come ''Collezione privata'', o un venditore con ''Le transazioni sono private'', controlli ''Pubblica (visibile su open.cr)'' e le caselle di privacy nella scheda principale della voce.
+* '''Una voce per un collezionista sconosciuto.''' Se una fonte dice solo «Collezione privata, Svizzera», non crei una voce della rubrica: selezioni ''Collezione privata senza nome'' nella ''Provenienza'' dell’opera (si veda [[Objects/it#Provenienza|Provenienza]]).
+* '''Collegamento al catalogo usato come rapporto.''' Il gallerista, l’editore o il collezionista di un artista si registra nelle relazioni dell’artista con la rubrica; collegare la voce al catalogo dell’artista permette soltanto ai curatori dell’artista di modificarla e usarla, e non dice nulla sul loro rapporto.
+* '''Relazioni speculari.''' Una relazione tra due voci della rubrica si inserisce una sola volta.
+* '''L’artista come voce della rubrica.''' Se è stato l’artista stesso a possedere un’opera o a compiere un’azione, usi in quella voce la casella per l’artista (si veda [[Objects/it#Persone e storia|Opere]]) invece di creare una voce della rubrica per l’artista.
+
+<!--T:17-->
+== Si veda anche ==
+* [[Objects/it#Persone e storia|Persone e storia di un’opera]]
+* [[Artists/it#Recapiti, relazioni e collezioni|Relazioni di un artista]]
+* [[Publications/it|Pubblicazioni]]
+* [[Events/it|Eventi]]
+* [[Field reference/it|Guida ai campi]]

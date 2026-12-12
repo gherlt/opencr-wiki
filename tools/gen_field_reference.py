@@ -54,7 +54,7 @@ UI = {
     "ui.see_reference": "[[Field reference]]",
     "ui.see_structure": "[[How openCR is structured]]",
     "ui.base_title": "Base tables",
-    "ui.base_intro": "Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages; this page shows the entries in English. Because a change affects every catalogue, new entries are best agreed with the platform administrator.",
+    "ui.base_intro": "Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages. Because a change affects every catalogue, new entries are best agreed with the platform administrator.",
     "ui.base_intro2": "Each list below names the fields that use it. Some fields offer only part of a list; the field reference of the form shows exactly which entries.",
     "ui.edit_heading": "Changing and deleting entries",
     "ui.edit_1": "The lists are edited under ''Dashboard'' → '''Lookup tables''', by the platform administrator. Clicking an entry opens it with its fields and its translations.",
@@ -156,10 +156,23 @@ class Reference:
                 return m.group(0)
             if shown is None or shown == page:
                 shown = self.titles.get(page, shown or page)
-            # English headings stay valid as anchors on pages of the Translate extension
+            if anchor and not generated:
+                anchor = self.heading(page, anchor)
             return f"[[{page}/{self.lang}{'#' + anchor if anchor else ''}|{shown}]]"
 
         return re.sub(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]", link, text)
+
+    def heading(self, page, english):
+        """The heading of a guide page in the page's language: the n-th heading of the same translation unit."""
+        from check_translation import HEAD_RE, english_units
+        from translations import read_translation, title_to_file
+        local = read_translation(Path(__file__).resolve().parent.parent / "translations" / self.lang / title_to_file(page))
+        for unit, text in (english_units(page) or {}).items():
+            names = [h for _, h in HEAD_RE.findall(text)]
+            if english in names:
+                return HEAD_RE.findall(local[unit])[names.index(english)][1]
+        self.missing.append(f"heading {page}#{english}")
+        return english
 
     def base_link(self, vocab, shown=None):
         title = self.vocab_title(vocab)
@@ -259,7 +272,7 @@ class Reference:
                      and c["COLUMN_KEY"] != "PRI" and name.lower() not in ("sortorder", "public")
                      and name not in section.get("optional", []))
                     or name in section.get("required", []))
-        return {"label": label, "meaning": self.localise(self.own(key, tooltip)), "kind": kind, "required": required,
+        return {"label": label[:1].upper() + label[1:], "meaning": self.localise(self.own(key, tooltip)), "kind": kind, "required": required,
                 "vocab": vocab, "values": vals, "key": key}
 
     # ---- pages
@@ -271,8 +284,12 @@ class Reference:
                 links.append(f"[[Field reference/{page}{'' if lang == 'en' else '/' + lang}|{name}]]")
         return f"<small>{self.ui('ui.languages')} {' · '.join(links)}</small>\n"
 
-    def guide_link(self, guide):
-        return guide if self.lang == "en" else self.titles.get(guide, guide)
+    def page_name(self, page):
+        """A page of the field reference by its short name in the page's language."""
+        name = self.config["pages"][page].get("name")
+        if name:
+            return self.on_screen(name)
+        return page if self.lang == "en" else self.titles.get(page, page)
 
     def entity_page(self, page):
         out, count, current = [], 0, None
@@ -327,7 +344,7 @@ class Reference:
             uses = []
             for page, secs in by_page.items():
                 links = ", ".join(f"[[Field reference/{page}{suffix}#{sec}|{sec}]]" for sec in secs)
-                uses.append(f"{self.guide_link(page)} ({links})")
+                uses.append(f"{self.page_name(page)} ({links})")
             out.append(f"'''{self.ui('ui.used_in')}''' " + "; ".join(uses) + ".")
             note = self.config["texts"].get("note." + vocab)
             if note:
@@ -375,7 +392,7 @@ def main(data_dir, tooltips_dir, page, lang="en"):
     sys.stdout.reconfigure(encoding="utf-8", newline="\n")
     ref = Reference(data_dir, tooltips_dir, lang)
     if page == "texts":
-        w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
+        w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, quotechar=None)
         w.writerow(["key", "english"])
         w.writerows(ref.all_texts().items())
         return

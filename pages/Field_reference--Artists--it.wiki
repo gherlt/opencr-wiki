@@ -1,0 +1,226 @@
+{{Draft/it}}
+<small>Altre lingue: [[Field reference/Artists|English]] · [[Field reference/Artists/es|Español]] · [[Field reference/Artists/de|Deutsch]] · [[Field reference/Artists/fr|Français]]</small>
+
+Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
+
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+== Dati principali ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Cognome''' || Il cognome dell’artista usato nel catalogo. || testo || 
+|-
+| '''Nome''' || Il nome o i nomi dell’artista usati nel catalogo. || testo || 
+|-
+| '''Alias''' || Nome breve dell’artista, mostrato negli elenchi e nei menu a discesa. Gli altri nomi dell’artista vanno tra i nomi alternativi. || testo<br />'''obbligatorio''' || 
+|-
+| '''Sesso''' || Il sesso dell’artista. || elenco<br />'''obbligatorio''' || femminile, maschile, altro genere, donna trans, uomo trans, intersessuale, non binario, sconosciuto, non applicabile
+|-
+| '''Nazionalità''' || La nazionalità dell’artista. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Nascita: Precisazione''' || Quanto è certa la data di nascita, per esempio «approssimativo» o «prima». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Nascita: Giorno''' || Giorno di nascita, se noto. || numero || 
+|-
+| '''Nascita: Mese''' || Mese di nascita, se noto. || mese (da 1 a 12) || 
+|-
+| '''Nascita: Anno''' || Anno di nascita. || numero || 
+|-
+| '''Nascita: Città''' || Luogo di nascita. || testo || 
+|-
+| '''Nascita: Paese''' || Paese di nascita. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Decesso: Precisazione''' || Quanto è certa la data di morte, per esempio «approssimativo» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Decesso: Giorno''' || Giorno di morte, se noto. || numero || 
+|-
+| '''Decesso: Mese''' || Mese di morte, se noto. || mese (da 1 a 12) || 
+|-
+| '''Decesso: Anno''' || Anno di morte. || numero || 
+|-
+| '''Decesso: Città''' || Luogo di morte. Lasciare vuoto per un artista vivente. || testo || 
+|-
+| '''Decesso: Paese''' || Paese di morte. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Indirizzo, riga 1''' || Prima riga dell’indirizzo postale dell’artista. Viene pubblicata solo se «Indirizzo pubblico» è selezionato. || testo || 
+|-
+| '''Indirizzo, riga 2''' || Seconda riga dell’indirizzo postale. || testo || 
+|-
+| '''Indirizzo: Via''' || Via e numero civico. || testo || 
+|-
+| '''Indirizzo: Codice postale''' || Codice postale. || testo || 
+|-
+| '''Indirizzo: Città''' || Città dell’indirizzo postale. || testo || 
+|-
+| '''Indirizzo: Stato / Provincia''' || Stato, provincia o regione. || testo || 
+|-
+| '''Indirizzo: Paese''' || Paese dell’indirizzo postale. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Indirizzo pubblico''' || Selezionare per pubblicare l’indirizzo postale. È indipendente da «Pubblico»: anche un artista pubblicato può così mantenere privato il suo indirizzo. || casella di spunta || 
+|-
+| '''Pubblico (visibile su open.cr)''' || Selezionare per pubblicare l’artista. Finché non è selezionato, open.cr non mostra né le pagine dell’artista né le opere. Può modificarlo solo l’amministratore della piattaforma. || casella di spunta || 
+|-
+| '''Catalogo sul web''' || Nota redazionale sullo stato del catalogo per il web. Non nasconde nulla e non avvia nulla. Lasciare il valore predefinito, a meno che il team non segua questo stato. || elenco || Non pronto per la pubblicazione, Pronto per la pubblicazione, Approvato per la pubblicazione, NON approvato per la pubblicazione, Richiede una verifica
+|-
+| '''Catalogo a stampa''' || Nota redazionale sullo stato del catalogo a stampa. Non nasconde nulla e non avvia nulla. Lasciare il valore predefinito, a meno che il team non segua questo stato. || elenco || Non pronto per la pubblicazione, Pronto per la pubblicazione, Approvato per la pubblicazione, NON approvato per la pubblicazione, Richiede una verifica
+|-
+| '''Catalogatori''' || Le persone che redigono il catalogo, comprese quelle del passato, separate da virgole. I visitatori le vedono dopo il copyright, nella pagina di ogni opera. || testo || 
+|-
+| '''Lingua predefinita''' || La lingua principale del catalogo dell’artista. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Controllo dei doppioni delle immagini''' || Con quanto rigore una nuova immagine viene confrontata con le immagini di questo artista nel controllo dei doppioni: «Standard», oppure «Fine» per opere astratte che differiscono solo in piccoli dettagli. Può modificarlo solo l’amministratore della piattaforma. || elenco || Standard, Fine
+|-
+| '''Membro di una società di gestione collettiva''' || Selezionare se i diritti dell’artista sono gestiti da una società di gestione collettiva, come VG Bild-Kunst o SIAE. Le immagini delle opere dell’artista non vengono allora mostrate su open.cr. || casella di spunta || 
+|-
+| '''Società di gestione collettiva''' || La società di gestione collettiva, come voce della rubrica. || collegamento a una voce della rubrica || 
+|-
+| '''Voce propria della rubrica''' || La voce della rubrica che corrisponde a questo artista, così da poterlo indicare tra le persone e gli enti come chiunque altro. || collegamento a una voce della rubrica || 
+|-
+| '''Cartella delle immagini''' || La cartella per i file delle immagini dell’artista. Non viene mai rinominata. || testo<br />'''obbligatorio''' || 
+|}
+
+== Sull’artista ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di testo''' || «Vita» per la biografia (vita), «Arte» per la biografia storico-artistica. || elenco<br />'''obbligatorio''' || Vita, Arte
+|-
+| '''Lingua''' || Lingua della biografia; una voce per lingua e tipo. || un testo per lingua<br />'''obbligatorio''' || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Testo''' || Testo semplice; gli a capo vengono mantenuti. La pagina principale dell’artista ne mostra l’inizio. || testo lungo || 
+|}
+
+== Alias dell’artista ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Alias''' || Il nome alternativo. || testo<br />'''obbligatorio''' || 
+|-
+| '''Tipo di nome''' || Il tipo di nome: tradotto, pseudonimo, una grafia usata dall’artista o una usata da altri. || elenco<br />'''obbligatorio''' || Tradotto, Pseudonimo, Alternativa (dell'artista), Alternativa (da terzi)
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo nome. || casella di spunta || 
+|}
+
+== Recapiti ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || Il tipo di recapito: telefono, e-mail, sito web, social media e così via. || elenco<br />'''obbligatorio''' || Telefono, Fax, Email, Web, Cellulare, Skype, IM, Twitter, Altro, Facebook
+|-
+| '''Valore''' || Il numero di telefono, l’indirizzo e-mail, l’indirizzo web o il nome dell’account. || testo<br />'''obbligatorio''' || 
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo recapito. || casella di spunta || 
+|}
+
+== Artista - Relazioni con la rubrica ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Voce della rubrica''' || La persona o l’istituzione. || collegamento a una voce della rubrica<br />'''obbligatorio''' || 
+|-
+| '''Relazione''' || In che relazione sta la persona o l’istituzione con l’artista: gallerista, editore, collezionista, amico, mentore, famiglia, erede e altri. || elenco<br />'''obbligatorio''' || Editore, Gallerista, Famiglia, Discendente, Collezionista, Amico, Mentore, Discepolo, Proprietario, Dipendente, Genitore, Famiglia (stretta), Amante, Cliente, Committente, Partner, Rappresentante, Mecenate, Gallerista (coop.), Erede, ha una collezione pubblica, Catalogatore
+|-
+| '''Evento''' || Un evento legato alla relazione, se c’è. || collegamento a un evento || 
+|-
+| '''Pubblica''' || Selezionare per pubblicare questa relazione. || casella di spunta || 
+|}
+
+== Pubblicazioni usate come riferimento ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Pubblicazione''' || La pubblicazione a cui si rimanda. || collegamento a una pubblicazione<br />'''obbligatorio''' || 
+|-
+| '''Pagina''' || Pagina o pagine in cui si tratta dell’artista. || testo || 
+|-
+| '''Illustrazione''' || Numero della figura o della tavola, se si tratta di un’illustrazione. || testo || 
+|-
+| '''Riferimento''' || Una sigla di citazione per questo passo. || testo || 
+|-
+| '''Commento''' || Altri dettagli. || testo || 
+|}
+
+== Artista - lingue scelte ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Una lingua in cui si prevede di pubblicare il catalogo dell’artista. Registra il progetto; i testi in ciascuna lingua restano da scrivere. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|}
+
+== Definizione delle categorie ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di opera''' || Un tipo di opera usato dall’artista. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
+|-
+| '''Categoria''' || Una categoria proposta per filtrare le opere dell’artista di quel tipo. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Opera grafica (litografia), Opera grafica (incisione), Opera grafica (serigrafia), Opera grafica (linoleografia), Opera grafica (xilografia), Multiplo
+|}
+
+== Tag specifici dell’artista ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tag''' || Nome interno del tag, per i curatori. L’etichetta che vedono i visitatori si inserisce per ogni lingua in «Traduzioni». || testo || 
+|-
+| '''Tipo di tag''' || Il tipo di tag: epoca artistica, stile, periodo, tema o luogo. || elenco<br />'''obbligatorio''' || Epoca artistica, Stile, Periodo, Tema, Luogo
+|-
+| '''Anno di inizio: Precisazione''' || Quanto è certo il primo anno, per esempio «approssimativo», «prima» o «dopo». Può stare anche senza anno: «sconosciuto». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Anno di inizio''' || Primo anno a cui si applica il tag, per i periodi e le epoche. Altrimenti lasciare vuoto. || numero || 
+|-
+| '''Anno di fine: Precisazione''' || Quanto è certo l’ultimo anno, per esempio «approssimativo», «prima» o «dopo». Può stare anche senza anno: «sconosciuto». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Anno di fine''' || Ultimo anno a cui si applica il tag. || numero || 
+|}
+
+== Traduzioni ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Lingua dell’etichetta. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Tag''' || L’etichetta del tag come la vedono i visitatori in questa lingua. || testo || 
+|}
+
+== Gestione dei modelli ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Nome del modello''' || Nome del modello, per esempio «Incisione su Arches 300 g». || testo<br />'''obbligatorio''' || 
+|-
+| '''Tipo di opera''' || Il tipo di opera a cui è destinato il modello. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
+|}
+
+== Righe di un modello ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Componente''' || Un materiale, un supporto o una tecnica che il modello aggiunge alle nuove opere. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
+|-
+| '''Ordine''' || Ordine dei componenti. || numero || 
+|-
+| '''Quantità''' || Quanti. || numero || 
+|-
+| '''Unità''' || Unità della quantità. || elenco || unità, kg, g, cm, pollice, m, piede, cm², m², pollice quadrato, piede quadrato, sec., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
+|-
+| '''Marca''' || Produttore o marca. || testo || 
+|-
+| '''Commento''' || Altri dettagli. || testo || 
+|}
+
+== Opere in collezioni ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Collezione (voce della rubrica)''' || Il museo, l’istituzione o il collezionista che detiene opere dell’artista: tutte le voci pubbliche della rubrica e quelle private dell’artista. || collegamento a una voce della rubrica<br />'''obbligatorio''' || 
+|-
+| '''Pubblica''' || Selezionare per pubblicare questa voce. I visitatori la vedono solo se anche la voce della rubrica è pubblica e la sua collezione non è privata. || casella di spunta || 
+|}
+
+== Si veda anche ==
+* [[Artists/it|Artisti]]: come si usano questi moduli
+* [[Field reference/Base tables/it|Tabelle di base]]: gli elenchi comuni alla base dei menu a discesa
+* [[Field reference/it|Guida ai campi]]
+
+{{Editor guide/it}}

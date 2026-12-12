@@ -1,0 +1,94 @@
+{{Draft/es}}
+<small>Otros idiomas: [[Field reference/Dealers and offers|English]] · [[Field reference/Dealers and offers/de|Deutsch]] · [[Field reference/Dealers and offers/fr|Français]] · [[Field reference/Dealers and offers/it|Italiano]]</small>
+
+Todos los campos de los formularios de [[Dealers and offers/es|Marchantes y ofertas]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
+
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+== Vendedores ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Usuario''' || El acceso del marchante a openCR; un marchante por acceso. El rol de la cuenta es Anunciante o Anunciante ilimitado. || enlace a un usuario<br />'''obligatorio''' || 
+|-
+| '''Entrada del directorio''' || La entrada del directorio del marchante, que es como lo ven los visitantes; un marchante por entrada del directorio. || enlace a una entrada del directorio<br />'''obligatorio''' || 
+|-
+| '''Activo''' || Marque mientras el marchante esté activo. Las ofertas de un marchante inactivo no se muestran a los visitantes. || casilla || 
+|-
+| '''Activo desde''' || Comienzo del acuerdo con el marchante; las ofertas del marchante solo se muestran a partir de este día. Déjelo vacío para no poner límite. || fecha || 
+|-
+| '''Activo: hasta''' || Fin del acuerdo con el marchante; las ofertas del marchante solo se muestran hasta este día. Déjelo vacío para no poner límite. || fecha || 
+|-
+| '''Presupuesto mensual''' || Presupuesto mensual para los anuncios del marchante, si lo hay. || número || 
+|-
+| '''Moneda''' || Moneda del presupuesto mensual. || lista || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|}
+
+== Artistas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Artistas autorizados''' || Un artista para el que el marchante puede crear ofertas. La autorización por sí sola no crea ninguna oferta. || enlace a un artista || 
+|}
+
+== Ofertas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Vende''' || El marchante, o el artista que vende su propia obra. Solo puede elegirlo quien puede vender en más de un nombre. || el marchante o el artista || 
+|-
+| '''Qué se ofrece''' || La obra misma, una de sus ediciones o una de sus partes. En un anuncio general del artista no se indica ninguna. || la obra, una de sus ediciones o una de sus partes || 
+|-
+| '''Ejemplar (p. ej. 12/50 o P.A. 3/10)''' || Qué ejemplar ofrece, por ejemplo 12/50 o P.A. 3/10. || texto || 
+|-
+| '''N.º de inventario (el suyo, visible al público)''' || Su propio número de inventario de este ejemplar. Los visitantes lo ven, y figura en el asunto del correo electrónico que le envían. || texto || 
+|-
+| '''Estado de conservación''' || El estado de conservación del ejemplar ofrecido. El formulario muestra qué significa el grado elegido. || lista || inmaculado, casi inmaculado, muy bueno, bueno, aceptable, malo, muy malo, excelente
+|-
+| '''Nota sobre el estado (todos los idiomas)''' || Con sus propias palabras, lo que el grado no dice, por ejemplo «ligero amarilleo en el margen inferior». || texto || 
+|-
+| '''Precio a consultar''' || Marque para mostrar «Precio a consultar» en lugar de los precios. || casilla || 
+|-
+| '''Visible desde (opcional)''' || Primer día en que se muestra la oferta. Déjelo vacío para no poner límite. || fecha || 
+|-
+| '''Visible hasta (opcional)''' || Último día en que se muestra la oferta. Déjelo vacío para no poner límite. || fecha || 
+|-
+| '''Texto (todos los idiomas)''' || Texto del anuncio, que se usa en todos los idiomas que no tienen un texto propio. || texto || 
+|-
+| '''Enlace a su página de esta oferta (todos los idiomas)''' || Enlace a la página propia del vendedor sobre la oferta, que se usa en todos los idiomas que no tienen un enlace propio. || texto || 
+|-
+| '''Pública: los visitantes ven esta oferta''' || Marque para mostrar la oferta a los visitantes. Una oferta nueva queda oculta hasta que marque esta casilla. || casilla || 
+|}
+
+== Precios ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''País''' || El país para el que vale este precio. «Unión Europea» = todos los países de la UE; «Todos los demás países» = cada país que no tiene una línea propia. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
+|-
+| '''Moneda''' || Moneda del importe. || lista<br />'''obligatorio''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Importe''' || El precio que se pide. || número<br />'''obligatorio''' || 
+|-
+| '''El importe es''' || Neto (sin IVA), IVA incluido, o IVA incluido en el régimen especial de bienes usados y objetos de arte, en el que el IVA no se desglosa. || lista<br />'''obligatorio''' || 
+|}
+
+== Otros idiomas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Idioma''' || Idioma de este texto. || lista || Alemán, Inglés, Español, Francés, Italiano
+|-
+| '''Texto en este idioma''' || Texto del anuncio en este idioma. || texto || 
+|-
+| '''Enlace en este idioma''' || Enlace para los visitantes que leen en este idioma. || texto || 
+|-
+| '''Nota sobre el estado en este idioma''' || La nota sobre el estado en este idioma. || texto || 
+|}
+
+== Véase también ==
+* [[Dealers and offers/es|Marchantes y ofertas]]: cómo se usan estos formularios
+* [[Field reference/Base tables/es|Tablas base]]: las listas compartidas que hay detrás de los desplegables
+* [[Field reference/es|Referencia de campos]]
+
+{{Editor guide/es}}

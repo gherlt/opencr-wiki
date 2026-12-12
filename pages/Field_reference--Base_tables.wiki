@@ -1,7 +1,7 @@
 {{Draft}}
 <small>Other languages: [[Field reference/Base tables/es|Español]] · [[Field reference/Base tables/de|Deutsch]] · [[Field reference/Base tables/fr|Français]] · [[Field reference/Base tables/it|Italiano]]</small>
 
-Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages; this page shows the entries in English. Because a change affects every catalogue, new entries are best agreed with the platform administrator.
+Base tables are the shared lists behind the dropdowns of the forms: object types, materials, qualifiers, countries, languages, types of relations and many more. They are shared by all catalogues and translated into the interface languages. Because a change affects every catalogue, new entries are best agreed with the platform administrator.
 
 Each list below names the fields that use it. Some fields offer only part of a list; the field reference of the form shows exactly which entries.
 
@@ -1956,7 +1956,7 @@ The list holds the languages of the world. Most language fields offer only the f
 == Locators (where in the source) ==
 '''Used in:''' Sources ([[Field reference/Sources#Where in the source|Where in the source]]).
 
-Each locator has an abbreviation per language, which is put in front of the value in the reader's language: ''p. 14'', ''S. 14'', ''pág. 14''. Timecode has none. See [[Sources and citations#Where in the source|Where in the source]].
+Most locators have an abbreviation per language, which is put in front of the value in the reader's language: ''p. 14'', ''S. 14'', ''pág. 14''. See [[Sources and citations#Where in the source|Where in the source]].
 
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -2364,7 +2364,7 @@ Each locator has an abbreviation per language, which is put in front of the valu
 == Qualifiers ==
 '''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Dimensions|Dimensions]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Copies|Copies]], [[Field reference/Objects#Dates|Dates]], [[Field reference/Objects#Provenance|Provenance]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#Artist-specific tags|Artist-specific tags]]); Events ([[Field reference/Events#Places and dates|Places and dates]]); Directory ([[Field reference/Directory#Addresses|Addresses]], [[Field reference/Directory#Related persons and organizations|Related persons and organizations]]); Sources ([[Field reference/Sources#Source|Source]]).
 
-Date fields offer only the date qualifiers, such as approximate, before, after and at latest. Fields for quantities, measurements and print runs offer the others. ''probably'' and ''possibly'' are offered for the certainty of an owner in the provenance only.
+Date fields offer the qualifiers that suit a date, such as before, after and at latest; fields for quantities, measurements and print runs those that suit a number, such as maximum or framed. Some, such as approximate, are in both. ''probably'' and ''possibly'' are offered only for the certainty of an owner in the provenance.
 
 31 entries:
 <div style="column-width:15em; column-gap:2em;">

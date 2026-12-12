@@ -1,0 +1,118 @@
+<!--T:Page display title-->
+Publications
+
+<!--T:1-->
+Les '''publications''' sont la bibliographie d’un catalogue : livres, articles, catalogues d’exposition, catalogues raisonnés, articles de presse, brochures, vidéos et tout autre ouvrage publié qui traite de l’artiste ou reproduit ses œuvres. Ensemble, elles forment la '''bibliographie''' de l’artiste, et ce sont elles que citent les œuvres. Les lettres, les courriels, les certificats, les factures, les manuscrits et les journaux intimes inédits ne sont pas des publications, mais des sources d’un type à part ; voir [[Sources and citations/fr|Sources et citations]].
+
+<!--T:2-->
+Les publications sont communes à tous les catalogues : un livre sur trois artistes est une seule fiche, reliée à chacun d’eux. Cette page explique comment s’enregistre une publication et comment elle est reliée. Pour la liste des sections, voir [[How openCR is structured/Records and their sections/fr#Publications|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
+
+<!--T:3-->
+== Avant de créer une publication ==
+* '''Cherchez d’abord.''' La publication existe peut-être déjà, saisie pour un autre artiste. Utilisez la fiche existante au lieu de créer un doublon. Si vous avez le droit de la modifier, ajoutez votre artiste sous [[#Artistes liés|Artistes liés]] ; si elle n’appartient qu’à des artistes d’autres catalogues, demandez à l’administrateur de la plateforme d’ajouter le vôtre.
+* '''Les auteurs et les éditeurs''' sont des entrées du [[Directory/fr|carnet d’adresses]]. Créez d’abord celles dont vous avez besoin, pour les trouver au moment d’ajouter les contributeurs.
+* '''Choisissez le nom court.''' L’''Alias'' est le nom court de la publication. Les listes où l’on choisit une publication, par exemple lorsqu’une œuvre la cite, la trouvent par son alias comme par son titre. Donnez-lui toujours la même forme, par exemple auteur et année.
+
+<!--T:4-->
+== Les données principales ==
+Les données principales d’une publication se modifient dans une fenêtre contextuelle : en ''Mode édition'', le crayon devant l’ID de la publication ouvre ''Données principales de la publication''. Le formulaire de création d’une publication fait les mêmes vérifications. ''Type de publication'', ''Titre'' et ''Alias'' sont obligatoires. Les champs sont répartis en six groupes.
+
+<!--T:18-->
+=== Publication ===
+* '''Type de publication''' : il y a 23 types, parmi lesquels Livre, Article dans un magazine, Article de presse, Catalogue de l’exposition, Catalogue raisonné, Catalogue, Article dans un catalogue, Magazine, Brochure, Prospectus, Thèse, Communiqué de presse, Vidéo, Audio et Internet (blog, critique, etc.). Choisissez le plus proche ; dans le Menu PRO, la bibliographie peut être filtrée et triée par type.
+* '''Publique (affichée sur open.cr)''' : publie la publication ; ne cochez pas la case avant que la fiche soit complète. Les remarques internes ont leur place dans des notes privées, sur la page de la publication (voir [[Objects/fr#Notes|Notes]]).
+* '''Catalogue raisonné autorisé''' : à cocher uniquement pour le catalogue raisonné autorisé. Les listes affichent alors cette mention après son titre, et la page de la publication après le type de publication.
+* '''Alias''' : le nom court (voir ci-dessus). Si une autre publication a déjà le même alias, la fenêtre contextuelle la nomme et demande un autre alias ; ''Enregistrer quand même'' le conserve malgré tout.
+* '''Abréviation''' : une forme courte de citation, comme ''[CabraDeLuna1992a]'', si le catalogue en utilise une. La page ne l’affiche qu’en ''Mode édition''.
+* '''Référence''' : une clé de citation ou un code de référence externe. La page de la publication l’affiche, aussi pour les visiteurs.
+
+<!--T:5-->
+=== Titre ===
+* '''Titre''' et '''Sous-titre'''.
+* '''Publication''' : pour un article ou une contribution, l’ouvrage où il est paru, comme la revue, le journal ou le livre. Pour un livre à part entière, laissez ce champ vide.
+* '''Collection''', affichée sur la page de la publication.
+
+<!--T:19-->
+=== Date et lieu de publication ===
+* '''Jour''', '''Mois''' et '''Année'''. Laissez le jour et le mois vides si vous ne les connaissez pas ; n’indiquez jamais janvier à défaut d’information. Un mois a besoin d’une année, et un jour a besoin d’un mois.
+* '''Ville''' et '''Pays'''.
+
+<!--T:20-->
+=== Édition et étendue ===
+* '''Édition''' : la mention d’édition telle qu’elle figure sur la page de titre, par exemple ''7. Auflage''. Laissez ce champ vide pour un livre à édition unique. Ce n’est pas le tirage d’une œuvre d’art.
+* '''Volume''' et '''Nombre total de volumes'''. Le volume ne peut pas dépasser le total.
+* '''Nombre de pages''' et '''Nombre d’exemplaires''' (le tirage, si on le connaît). Vide ou 0 veut dire inconnu.
+
+<!--T:6-->
+=== Extrait ===
+Si la fiche décrit un extrait précis et non un ouvrage entier, par exemple un article, '''Page(s)''', '''Illustration''' et '''En couleur''' enregistrent sa ou ses pages, le numéro de l’illustration et si l’illustration est en couleur.
+
+<!--T:21-->
+=== ISBN, ISSN et lien ===
+'''ISBN''' pour les livres, '''ISSN''' pour les revues, et '''Lien''' : une adresse web de la publication ou de sa notice, commençant par http:// ou https://.
+
+<!--T:8-->
+== Contributeurs ==
+La section '''Intervenants''' d’une publication énumère tous ceux qui y ont contribué : auteur, éditeur scientifique, coauteur, écrivain, journaliste, maison d’édition, galerie, organisateur, sponsor, etc. Chaque entrée renvoie à une entrée du [[Directory/fr|carnet d’adresses]] et indique le rôle.
+* En ''Mode édition'', l’icône « + » à côté de ''Intervenants'' ouvre une fenêtre contextuelle : recherchez dans le carnet d’adresses par toute partie du nom, puis choisissez le rôle et, au besoin, la partie. Le crayon devant une entrée ouvre la même fenêtre pour la modifier ; la corbeille derrière elle retire ce seul rôle.
+* Une personne peut avoir plusieurs rôles dans la même publication, par exemple auteur et éditeur scientifique. Chaque rôle se saisit une seule fois : openCR refuse une deuxième fois la même personne avec le même rôle.
+* La mention des auteurs affichée avec la publication se compose des '''auteurs''', des '''coauteurs''', des '''écrivains''', des '''journalistes''' et des '''éditeurs scientifiques'''. Les coauteurs, les écrivains et les journalistes portent leur rôle entre parenthèses, les éditeurs scientifiques ''(ed.)''. Les autres rôles, comme la maison d’édition ou la galerie, n’y apparaissent pas. Une personne qui est à la fois auteur et éditeur scientifique y figure deux fois.
+* Un contributeur peut être limité à une partie de la publication : un essai, l’introduction, la préface, la postface, etc., à choisir dans la liste ou à saisir sous forme de nom. Laissez ce champ vide si le rôle vaut pour toute la publication. Comme chaque rôle ne se saisit qu’une fois, une personne qui a écrit à la fois la préface et un essai s’enregistre une seule fois comme auteur, sans partie.
+
+<!--T:9-->
+== Artistes liés ==
+'''Artistes liés''' énumère les artistes dont traite la publication. C’est ce qui place une publication dans la bibliographie d’un artiste : '''une publication sans entrée ici n’apparaît pas dans la bibliographie de l’artiste''', même si elle est publique. Les artistes liés déterminent aussi qui peut modifier la publication : les rédacteurs de leurs catalogues.
+* En ''Mode édition'', l’icône « + » à côté de ''Artistes liés'' ouvre une fenêtre contextuelle qui propose les artistes que vous pouvez modifier et qui ne sont pas encore liés à la publication. Le crayon devant une entrée modifie ses trois réglages ; pour lier un autre artiste à la place, retirez l’entrée avec la corbeille et ajoutez l’autre.
+* Retirer le dernier artiste lié fait disparaître la publication de la bibliographie de tous les artistes ; ensuite, seul l’administrateur de la plateforme peut la modifier. La corbeille avertit avant de le faire.
+
+<!--T:10-->
+Chaque entrée a trois réglages indépendants :
+{| class="wikitable"
+! Réglage !! Effet
+|-
+| '''Utilisation sur le web''' || Lu par le filtre ''Utilisation'' des listes de publications du Menu PRO. Il ne cache pas la publication : la bibliographie sur open.cr l’affiche dans tous les cas.
+|-
+| '''Utilisation dans le CR''' || Les maquettes du catalogue raisonné n’impriment que les références d’une œuvre aux publications pour lesquelles cette case est cochée pour l’artiste de l’œuvre.
+|-
+| '''Utilisation comme référence dans le CR''' || Marque une publication de référence du catalogue. Lu par le filtre ''Utilisation'' des listes PRO.
+|}
+Une entrée ajoutée dans la fenêtre contextuelle a au départ ''Utilisation sur le web'' et ''Utilisation dans le CR'' cochés, et ''Utilisation comme référence dans le CR'' non coché. Une publication créée avec ''Création simple d’une publication'' reçoit son artiste sans que ''Utilisation sur le web'' et ''Utilisation dans le CR'' soient cochés : cochez ''Utilisation dans le CR'' si les maquettes du catalogue raisonné doivent imprimer ses références. Sur la page de l’artiste, ''Publications utilisées comme référence'' énumère les entrées de l’artiste dans ''Références à des artistes'' (voir plus bas). Dans la vue publique, une publication n’y apparaît que si elle est publique et si ''Utilisation sur le web'' ou ''Utilisation dans le CR'' est coché pour cet artiste ; en ''Mode édition'', toutes les entrées y figurent.
+
+<!--T:11-->
+Si une publication traite de plusieurs artistes à des pages différentes, les pages par artiste s’enregistrent sous '''Références à des artistes'''. En ''Mode édition'', l’icône « + » y ouvre une fenêtre contextuelle avec l’artiste, ''Page'', ''Illustration'', ''Référence'' et un ''Commentaire'', que la page de la publication affiche sous l’entrée, aussi dans la vue publique. Un artiste peut avoir plusieurs entrées. Les mêmes entrées apparaissent sur la page de l’artiste sous ''Publications utilisées comme référence'' (dans la vue publique, seulement aux conditions décrites ci-dessus), où elles peuvent aussi être ajoutées et modifiées.
+
+<!--T:12-->
+== Événements, langues et publications liées ==
+* '''Événements liés''' : les événements que documente la publication, par exemple l’exposition qu’accompagne un catalogue d’exposition, avec la page et l’illustration si c’est utile. La fenêtre contextuelle recherche les événements par nom, lieu, ville, année ou numéro.
+* '''Langues utilisées''' : les langues dans lesquelles la publication est écrite, chacune une seule fois. La fenêtre contextuelle propose d’abord les langues du site, puis toutes les langues. Cela décrit la publication elle-même et n’a rien à voir avec les langues du catalogue sur openCR.
+* '''Publications liées''' : les liens vers d’autres publications : fait partie de, est une version de, est copie de, fac-similé de, est basé sur, est préparatoire à, dérivé de, est similaire à, est liée à. Saisissez chaque lien une seule fois, sur l’une des deux publications ; la page de chacune montre le lien de son propre point de vue. openCR refuse une deuxième fois le même lien, dans un sens comme dans l’autre, et une publication ne peut pas être liée à elle-même.
+
+<!--T:13-->
+== Œuvres citées ==
+La section '''Œuvres référencées''' énumère les œuvres que la publication mentionne ou reproduit, avec leur numéro de référence, la page, le numéro de l’illustration et la page de l’illustration. Chaque entrée enregistre aussi si l’illustration est en couleur, ce que montre la bibliographie de l’œuvre. C’est la même liste que la bibliographie d’une [[Objects/fr|œuvre]], vue de l’autre côté. Lorsque vous dépouillez une publication, ''Saisir des références en série'' ajoute ses œuvres l’une après l’autre dans une seule fenêtre contextuelle.
+
+<!--T:14-->
+== Images ==
+Les images de la publication, comme sa couverture, se téléversent avec le téléversement d’images et appartiennent à la publication ; la page les montre dans sa colonne de droite, en ''Mode édition'' sous le titre ''Images de la publication''. En ''Mode édition'', le crayon d’une image ouvre une fenêtre contextuelle pour sa case ''Publique'', sa description dans chaque langue et son photographe. Les images d’une publication commune à plusieurs artistes sont modifiées ou supprimées par l’administrateur de la plateforme.
+
+<!--T:15-->
+== Avant de publier ==
+* Le type, le titre, la date et le lieu sont complets, dans la mesure où on les connaît.
+* Les auteurs et les éditeurs scientifiques sont enregistrés avec ces rôles.
+* Chaque artiste dont traite la publication figure sous ''Artistes liés''.
+Cochez ensuite ''Publique (affichée sur open.cr)'' dans les données principales.
+
+<!--T:16-->
+== Pièges fréquents ==
+* '''Les doublons.''' Avant de créer une publication, cherchez-la ; elle a peut-être été saisie pour un autre artiste.
+* '''Absente de la bibliographie.''' Si une publication n’apparaît pas dans la bibliographie d’un artiste, vérifiez d’abord ''Artistes liés'' : en général, il manque l’entrée de l’artiste. Sinon, vérifiez que la publication est publique.
+* '''Une mention des auteurs vide.''' Seuls les auteurs, les coauteurs, les écrivains, les journalistes et les éditeurs scientifiques y apparaissent. L’auteur d’un texte saisi avec un autre rôle, comme ''organisateur'', n’y figure pas.
+* '''Titre et ouvrage confondus.''' Pour un article, le titre de l’article se saisit sous ''Titre'', la revue ou le livre sous ''Publication''.
+* '''Les relations en double sens.''' Une relation entre deux publications se saisit une seule fois.
+
+<!--T:17-->
+== Voir aussi ==
+* [[Objects/fr#Bibliographie et expositions|Bibliographie et expositions d’une œuvre]]
+* [[Events/fr|Événements]]
+* [[Directory/fr|Carnet d’adresses]]
+* [[Field reference/fr|Référence des champs]]

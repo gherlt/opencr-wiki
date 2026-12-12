@@ -1,0 +1,115 @@
+{{Draft/fr}}
+<small>Autres langues : [[Field reference/Sources|English]] · [[Field reference/Sources/es|Español]] · [[Field reference/Sources/de|Deutsch]] · [[Field reference/Sources/it|Italiano]]</small>
+
+Tous les champs des formulaires « [[Sources and citations/fr|Sources et citations]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
+
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+== Source ==
+Le formulaire d’une source. Les champs affichés dépendent du ''Type'' ; voir [[Sources and citations/fr#Types de sources|Types de sources]]. Une source du type ''Publication'' n’a que ''Publication'', ''Nom dans les listes'' et ''Publique''. Les types qui couvrent une période affichent la date sous ''Date (début)'' et ''Date (fin)''. Le formulaire s’ouvre dans la fenêtre de citation, avec ''Nouvelle source'' ou, pour la source choisie, ''Modifier la source'', et à partir de ''Source de ces images'' lors du téléversement d’images. La source est enregistrée aussitôt, indépendamment de la fiche : ''Enregistrer la source et l’utiliser'' dans la fenêtre, ''Enregistrer la source'' lors des téléversements ; dans les deux cas, elle devient la source choisie.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type''' || De quel type de source il s’agit : une publication, une lettre, un courriel, un rapport d’expertise, un entretien, un site web, etc. Le type détermine quels autres champs le formulaire affiche et quelles personnes il demande. || liste<br />'''obligatoire''' || Publication, Lettre / correspondance, Courriel, Certificat, Facture / bon de livraison, Manuscrit / notes / journal, Rapport d'expertise, Dossier d'archives, Entretien, Communication personnelle, Examen physique de l'œuvre, Film / vidéo, Photographie (à titre de preuve), Site web, Documentation fournie, Autre document
+|-
+| '''Nom dans les listes''' || Le nom sous lequel les rédacteurs trouvent la source lorsqu’ils la recherchent. Laissé vide, il est formé à partir du titre de la source dans la langue du rédacteur. Les visiteurs voient le titre, pas ce nom. || texte || 
+|-
+| '''Titre original''' || Le titre propre de la source, tel qu’il est écrit, si elle en a un : le titre d’un manuscrit, d’un rapport, d’un dossier, d’un film ou d’une page web. Il est affiché entre guillemets et n’est jamais traduit. || texte || 
+|-
+| '''Publication''' || Seulement pour le type Publication, où ce champ est obligatoire : la publication de la bibliographie qui constitue la source, que l’on trouve par son titre. La source tire son titre et son année de la publication ; tous les autres détails figurent dans la bibliographie. || lien vers une publication || 
+|-
+| '''Date (début): Précision''' || Degré de certitude de la date, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Date (début): Jour''' || Jour où la source a été écrite, établie ou réalisée, si on le connaît. Pour les types qui couvrent une période, cette date s’appelle « Date (début) ». Les publications n’ont pas de date propre. || nombre || 
+|-
+| '''Date (début): Mois''' || Mois de la date, sous forme de nombre de 1 à 12, si on le connaît. || mois (1 à 12) || 
+|-
+| '''Date (début): Année''' || Année de la date. || nombre || 
+|-
+| '''Date (fin): Précision''' || Degré de certitude de la fin de la période, par exemple approximatif ou au plus tard. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Date (fin): Jour''' || Dernier jour de la période, seulement pour les types qui en couvrent une : lettres et correspondance, manuscrits, notes et journaux intimes, dossiers d’archives, films et vidéos, et autres documents. || nombre || 
+|-
+| '''Date (fin): Mois''' || Mois de la fin de la période, sous forme de nombre de 1 à 12. || mois (1 à 12) || 
+|-
+| '''Date (fin): Année''' || Année de la fin de la période. || nombre || 
+|-
+| '''Langue''' || La langue dans laquelle la source est écrite ou parlée ; n’importe quelle langue peut être choisie. Pour les lettres, les courriels, les manuscrits, les rapports d’expertise, les entretiens, les films et vidéos, les sites web et les autres documents. || liste || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+|-
+| '''Ville''' || L’endroit où la source a été écrite, établie ou conservée, affiché tel qu’il a été saisi. Pour les lettres, les certificats, les dossiers d’archives, les entretiens, les examens physiques, les photographies et les autres documents. || texte || 
+|-
+| '''Pays''' || Le pays de cet endroit, affiché dans la langue du lecteur. Pour les mêmes types que la ville. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Numéro de référence''' || Un numéro de dossier, de certificat ou de facture, ou la cote d’un fonds d’archives. Pour les lettres, les certificats, les factures et bons de livraison, les manuscrits, les rapports d’expertise, les dossiers d’archives, les films et vidéos, les photographies et les autres documents. || texte || 
+|-
+| '''Adresse web''' || Pour les sites web, où ce champ est obligatoire : l’adresse de la page utilisée. || texte || 
+|-
+| '''Consulté le''' || Pour les sites web, où ce champ est obligatoire : le jour où la page a été consultée. || date || 
+|-
+| '''Publique''' || Cochez pour que les visiteurs voient la source. Les visiteurs ne voient une citation que si la citation et sa source sont toutes deux publiques ; les rédacteurs voient tout, et les entrées non publiques sont signalées. || case à cocher || 
+|}
+
+== Personnes ==
+Une ligne pour chaque rôle du type, par exemple ''Expéditeur'' et ''Destinataire'' d’une lettre ; les rôles de chaque type sont énumérés sous [[Sources and citations/fr#Types de sources|Types de sources]]. Chaque ligne nomme une entrée du carnet d’adresses ou un artiste, à trouver avec ''Rechercher un nom'', ou indique ''Inconnu''. Un rôle obligatoire est marqué d’un astérisque.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Rôle''' || Le rôle de la personne dans la source, comme Expéditeur et Destinataire d’une lettre ou Examinateur d’un rapport d’expertise. Il ne se choisit pas : le formulaire affiche une ligne pour chaque rôle du type, avec le nom du rôle. Un rôle marqué d’un astérisque est obligatoire et doit nommer une personne ou être Inconnu. || fixé par le type || 
+|-
+| '''Rechercher un nom''' || La personne ou l’institution, en tant qu’entrée du carnet d’adresses, à trouver avec Rechercher un nom. || lien vers une entrée du carnet d’adresses || 
+|-
+| '''Rechercher un nom: artiste''' || La personne, en tant qu’artiste d’openCR, à trouver avec Rechercher un nom. || lien vers un artiste || 
+|-
+| '''Inconnu''' || Choisissez Inconnu si personne ne peut dire de qui il s’agissait, par exemple pour un examinateur dont le nom n’a pas été noté. La source signale alors ce rôle comme inconnu. || bouton || 
+|}
+
+== Description ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || Langue du texte ; chaque langue une seule fois. || un texte par langue || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Description''' || Une courte description de la source dans cette langue, si elle est utile. Les publications n’en ont pas ; leurs données se trouvent dans la bibliographie. || texte long || 
+|}
+
+== Citations ==
+Les citations s’ajoutent dans la fenêtre de citation, sur les pages des œuvres, des artistes, des entrées du carnet d’adresses, des événements, des publications et des sources, dans la vue des rédacteurs : ''Ajouter une source'' après une valeur cite une source pour cette valeur, ''Ajouter une source pour la fiche entière'' sous ''Sources'', au bas de la page, pour la fiche dans son ensemble. Chaque citation s’enregistre séparément avec ''Enregistrer'', et la page se recharge pour l’afficher ; ''Modifier'' et ''Retirer'' se trouvent dans l’encadré qui énumère les sources d’une valeur et dans la liste ''Sources'' au bas de la page. Lors du téléversement d’images, la source facultative ''Source de ces images'' est citée pour chaque image téléversée, comme citation de l’image entière. Voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Source''' || La source citée. Tant que rien n’est saisi, la fenêtre contextuelle propose trois des sources déjà citées dans le catalogue de l’artiste (pour une fiche sans artiste, citées n’importe où), sous Utilisées récemment, Les plus utilisées ou Créées récemment ; Créées récemment prend les sources les plus récentes de toutes. La liste des types limite ces propositions à un type, et la recherche trouve toute source par son nom dans les listes. Nouvelle source en crée une sur-le-champ. Chaque source proposée affiche son titre, son type et le nombre de fois où elle est citée ; en dessous, une publication affiche ce que son titre ne peut pas dire (le type de publication, qui l’a écrite ou éditée, et le lieu), et toute autre source son nom dans les listes. La source choisie s’affiche avec son type et le nombre de fois où elle est citée ; Changer de source ramène à la liste. || lien vers une source<br />'''obligatoire''' || 
+|-
+| '''Champ''' || Le champ que la citation justifie. C’est le bouton qui ouvre la fenêtre contextuelle qui le détermine : le bouton après une valeur cite une source pour cette valeur, Ajouter une source pour la fiche entière, au bas de la page, pour la fiche dans son ensemble. Si un bouton vaut pour plusieurs champs, comme la date, le lieu et le pays de création, la fenêtre demande lequel. || fixé par le bouton, ou liste || 
+|-
+| '''Citation textuelle''' || Le passage qui justifie la valeur, mot pour mot, dans la langue de la source. Les citations textuelles ne sont jamais traduites. || texte long || 
+|-
+| '''Langue de la citation textuelle''' || La langue de la citation textuelle ; n’importe quelle langue peut être choisie. || liste || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+|-
+| '''Publique''' || Cochez pour afficher cette citation dans la vue publique. Les visiteurs ne la voient que si sa source est publique elle aussi. Si la fiche elle-même n’est pas publique, la fenêtre contextuelle l’indique. || case à cocher || 
+|}
+
+== Endroit dans la source ==
+Autant de lignes que l’on veut par citation, ajoutées avec ''Ajouter page, figure …'' et retirées avec ''Retirer''. Chaque ligne se compose d’une liste et d’un champ de texte.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type d’emplacement''' || À quoi se rapporte l’endroit indiqué à côté : page, volume, figure, planche, numéro de catalogue, folio, feuille, code temporel ou article. Son abréviation, comme p., fig. ou n°, est placée devant l’endroit dans la langue du lecteur. || liste<br />'''obligatoire''' || Page, Volume, Figure, Planche, Numéro de catalogue, Folio, Feuille, Code temporel, Article
+|-
+| '''Page, numéro …''' || L’endroit dans la source, sous forme de texte libre de 50 caractères au maximum, comme 14, 12–14 ou 00:03:20. Une ligne laissée vide n’est pas enregistrée. || texte || 
+|}
+
+== Commentaires d’une citation ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || À choisir lorsqu’on ajoute un commentaire : un commentaire par langue. La langue de la page est présélectionnée ; une langue qui a déjà un commentaire n’est plus proposée. || un texte par langue || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Commentaire''' || Une remarque sur la citation dans cette langue, par exemple pourquoi on doute de la source, ou comment une valeur en a été déduite. Facultatif. « Appliquer » l’ajoute à la liste de la fenêtre contextuelle, où elle peut être modifiée ou retirée ; « Enregistrer » enregistre la citation avec ses commentaires. || texte long || 
+|}
+
+== Voir aussi ==
+* [[Sources and citations/fr|Sources et citations]] : comment utiliser ces formulaires
+* [[Field reference/Base tables/fr|Tables de base]] : les listes communes des menus déroulants
+* [[Field reference/fr|Référence des champs]]
+
+{{Editor guide/fr}}

@@ -1,0 +1,139 @@
+<!--T:Page display title-->
+Artisti
+
+<!--T:1-->
+La scheda dell’'''artista''' è il punto di partenza di ogni catalogo. Contiene i nomi dell’artista, le date di nascita e di morte e le biografie, e riunisce le impostazioni che danno forma all’intero catalogo: le lingue, le categorie, i tag e i modelli per le nuove opere. Le opere, gli eventi e i tag dell’artista appartengono tutti all’artista.
+
+<!--T:2-->
+Questa pagina spiega che cosa contiene la scheda dell’artista e come si imposta. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Artisti|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
+
+<!--T:3-->
+== Chi lavora su un artista ==
+Ogni curatore è assegnato a uno o più artisti, come '''amministratore dell’artista''' o come '''curatore dell’artista'''. I due ruoli hanno gli stessi diritti nei cataloghi dei loro artisti, con una sola eccezione: solo gli amministratori dell’artista possono mettere in vendita opere a nome dell’artista (si veda [[Dealers and offers/it|Mercanti d’arte e offerte]]). Un '''lettore dell’artista''' vede l’intero catalogo, compreso ciò che non è ancora pubblicato, ma non può modificare nulla (si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]]). Per aggiungere o rimuovere qualcuno per un artista, si rivolga all’amministratore della piattaforma.
+
+<!--T:4-->
+I nuovi artisti vengono creati dall’amministratore della piattaforma. In quel momento si fissa anche il nome della cartella per i file delle immagini dell’artista. La cartella è gestita automaticamente e non viene mai rinominata, perché le immagini esistenti continuino a funzionare; i dati principali la mostrano come ''Cartella delle immagini'', che non si può modificare.
+
+<!--T:25-->
+== Le pagine dell’artista ==
+Un artista ha tre pagine. La pagina iniziale mostra i dati principali: i nomi, le date di nascita e di morte e l’indirizzo. ''Altri dettagli dell’artista'' porta alla pagina dei dettagli, con le altre sezioni. ''Sull’artista'' contiene i testi sull’artista. Ogni pagina ha il proprio pulsante ''Modalità di modifica''. In ''Modalità di modifica'', la maggior parte delle sezioni ha accanto al titolo un’icona (+), che aggiunge una voce in una finestra pop-up, una matita prima di ogni voce e un cestino dopo di essa. I tag e i modelli si modificano in pagine proprie (si veda sotto).
+
+<!--T:5-->
+== I dati principali ==
+I dati principali di un artista si modificano in una finestra pop-up: nella pagina iniziale dell’artista, in ''Modalità di modifica'', la matita prima dell’ID dell’artista apre ''Dati principali dell’artista''. I campi sono divisi in gruppi.
+=== Nome e persona ===
+* '''Cognome''' e '''Nome''' sono i nomi dell’artista usati nel catalogo. Il cognome è obbligatorio.
+* '''Sesso''' (obbligatorio) e '''Nazionalità''' si scelgono da elenchi comuni.
+* Altre forme del nome, come pseudonimi, traduzioni e grafie alternative, '''non''' si inseriscono qui, ma come nomi alternativi (si veda [[#Nomi alternativi|sotto]]).
+
+<!--T:6-->
+=== Nascita e morte ===
+* Nascita e morte hanno ciascuna giorno, mese, anno e una precisazione, oltre a città e paese. Inserisca ciò che è noto e, per le date incerte, aggiunga una precisazione (approssimativo, prima, dopo e così via) invece di lasciarle vuote.
+* Un mese ha bisogno di un anno e un giorno ha bisogno di un mese. Una precisazione può stare anche senza anno. La data di morte non può precedere la data di nascita.
+
+<!--T:8-->
+=== Indirizzo ===
+* L’indirizzo postale ha un proprio interruttore, '''Indirizzo pubblico'''. È separato da ''Pubblico'' di proposito: un artista vivente può volere che il catalogo sia pubblico, ma non il suo indirizzo. Finché non è selezionato, la pagina iniziale mostra ''dati privati'' al posto dell’indirizzo, tranne che in ''Modalità di modifica''.
+
+<!--T:26-->
+=== Stato di pubblicazione ===
+* '''Catalogo sul web''' e '''Catalogo a stampa''' in ''Stato di pubblicazione del catalogo'' sono appunti per il team sullo stato di avanzamento del catalogo. Non nascondono nulla e non cambiano nulla nelle pagine.
+
+<!--T:28-->
+=== Catalogatori ===
+* '''Catalogatori''' indica le persone che redigono il catalogo, comprese quelle del passato, separate da virgole. I visitatori vedono i nomi nella pagina di ogni opera, dopo il copyright, sotto ''Catalogazione''. Lasci vuoto il campo se non va nominato nessuno.
+
+<!--T:7-->
+=== Impostazioni del catalogo ===
+Solo l’amministratore della piattaforma può modificare queste impostazioni; gli altri curatori le vedono come testo.
+* '''Pubblico (visibile su open.cr)''' pubblica l’artista. Finché non è selezionato, open.cr non mostra né le pagine dell’artista né le pagine e le immagini delle sue opere; nella vista dei curatori, i curatori dell’artista continuano a vedere tutto.
+* '''Alias''' è il nome breve dell’artista negli elenchi e nei menu a discesa. Ogni artista ha il suo: la finestra rifiuta un alias già assegnato a un altro artista.
+* '''Lingua predefinita''' è la lingua principale del catalogo dell’artista. Al momento non è usata da nessuna pagina.
+* '''Controllo dei doppioni delle immagini''' stabilisce con quanto rigore le nuove immagini vengono confrontate con le altre immagini dell’artista.
+* '''Membro di una società di gestione collettiva''' e '''Società di gestione collettiva''' registrano se i diritti dell’artista sono gestiti da una società, e da quale (per esempio VG Bild-Kunst). La società è una voce della [[Directory/it|rubrica]] con l’attività ''Società di gestione collettiva''. Le immagini delle opere di un membro non vengono mostrate su open.cr.
+* '''Voce propria della rubrica''' è la persona nella [[Directory/it|rubrica]] che corrisponde all’artista.
+
+<!--T:9-->
+== Biografie ==
+I testi sull’artista si trovano nella pagina '''Sull’artista''', uno per lingua e tipo:
+* '''Vita''': la biografia (vita);
+* '''Arte''': la biografia storico-artistica.
+Nel riquadro ''Sull’artista'', la pagina iniziale mostra l’inizio del testo sulla vita o, se questo manca, di quello sull’arte; ''Continua a leggere'' apre la pagina. Lì, in ''Modalità di modifica'', l’icona (+) accanto a ''Vita'' o ''Arte'' aggiunge un testo in una lingua che non ne ha ancora uno, la matita modifica un testo e il cestino lo elimina.
+
+<!--T:10-->
+Scriva una biografia per ogni lingua in cui viene pubblicato il catalogo. Se ne manca una, i visitatori vedono il testo inglese o, in mancanza, quello in un’altra lingua, con il nome di quella lingua. I testi sono in testo semplice; gli a capo vengono mantenuti.
+
+<!--T:11-->
+== Nomi alternativi ==
+Ogni altra forma conosciuta del nome dell’artista si registra come '''nome alternativo''', nella sezione ''Alias dell’artista'' della pagina dei dettagli. Ogni nome ha il suo ''Tipo di nome'':
+* ''Tradotto'': il nome in un’altra lingua o in un altro alfabeto;
+* ''Pseudonimo'';
+* ''Alternativa (dell’artista)'': una grafia usata dall’artista;
+* ''Alternativa (da terzi)'': una grafia usata da altri, per esempio nella bibliografia.
+
+<!--T:12-->
+Ogni nome alternativo ha la propria casella ''Pubblico'', già selezionata per un nome nuovo. Lo stesso nome non si può inserire due volte. La fonte in cui è stato trovato un nome si registra come citazione, che la pagina dell’artista mostra con un segno dopo il nome. Nella vista dei curatori, il pulsante ''Aggiungi una fonte'' dopo il nome ne aggiunge una; si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
+
+<!--T:13-->
+== Recapiti, relazioni e collezioni ==
+* '''Recapiti''': numeri di telefono, indirizzi e-mail, siti web, social media e altri. Ogni recapito ha la propria casella ''Pubblico'', non selezionata per un recapito nuovo; di solito si pubblica solo il sito web o un indirizzo professionale. Gli indirizzi e-mail e web vengono verificati, e lo stesso recapito non si può inserire due volte.
+* '''Artista - Relazioni con la rubrica''': le persone e le istituzioni intorno all’artista, come gallerista, editore, collezionista, amico, mentore, discepolo, mecenate, rappresentante, famiglia ed erede. Ogni relazione rimanda a una voce della [[Directory/it|rubrica]] e può indicare anche uno degli eventi dell’artista. Ha la propria casella ''Pubblica'', già selezionata per una relazione nuova; la pagina pubblica mostra la relazione solo finché anche la voce della rubrica è pubblica. La stessa voce con la stessa relazione non si può inserire due volte.
+* '''Opere in collezioni''': i musei, le istituzioni e i collezionisti che possiedono opere dell’artista. Ciascuno è una voce della rubrica, che mostra lo stesso collegamento dall’altro lato, in ''Artisti nella collezione''; si può aggiungere da entrambe le pagine. Ogni collezione ha la propria casella ''Pubblica''; i visitatori la vedono solo finché anche la voce della rubrica è pubblica e la sua collezione non è privata.
+
+<!--T:14-->
+Per collegare una persona o un’istituzione all’artista, usi ''Artista - Relazioni con la rubrica''. Collegare una voce della rubrica al catalogo dell’artista è un’altra cosa: permette ai curatori dell’artista di modificare la voce e di vederla e usarla anche finché non è pubblica (si veda [[Directory/it#Comune a più cataloghi|Rubrica]]). Non dice nulla su un rapporto tra i due.
+
+<!--T:27-->
+== Pubblicazioni usate come riferimento ==
+'''Pubblicazioni usate come riferimento''' elenca le pubblicazioni che trattano dell’artista. Ogni voce registra la pagina, l’illustrazione, il riferimento e un commento; questi dati compaiono nella pubblicazione, in ''Riferimenti ad artisti'', lo stesso elenco visto dall’altro lato. La vista pubblica elenca solo le pubblicazioni pubbliche che hanno l’artista in ''Artisti correlati'' con ''Utilizzo sul web'' o ''Utilizzo nel CR'' selezionato; si veda [[Publications/it#Artisti correlati|Pubblicazioni]].
+
+<!--T:15-->
+== Impostare il catalogo ==
+Queste sezioni determinano come si inseriscono e si presentano le opere. Le compili prima di inserire molte opere; in seguito cambiano di rado.
+
+<!--T:16-->
+=== Lingue scelte ===
+Le lingue in cui si prevede di pubblicare il catalogo dell’artista, elencate in ''Artista - lingue scelte'', solo in ''Modalità di modifica''. La finestra pop-up aggiunge una lingua alla volta, tra le lingue dei cataloghi: tedesco, inglese, francese, italiano e spagnolo; il cestino ne rimuove una. È una dichiarazione d’intenti: registra il progetto, ma ogni testo in ogni lingua resta da scrivere.
+
+<!--T:17-->
+=== Definizione delle categorie ===
+Il raggruppamento proprio dell’artista per filtrare le opere del catalogo. Ogni [[Objects/it#Classificazione|tipo di opera]] appartiene a una categoria. Per tutti i cataloghi vale una classificazione generale; nel catalogo dell’artista si può assegnare a un tipo di opera una categoria diversa. La finestra ''Definizione delle categorie'' elenca tutti i tipi di opera, con il numero di opere dell’artista di quel tipo e una categoria per ciascuno; ''Classificazione generale'' mantiene quella generale. Le categorie sono Quadro, Opera grafica, Scultura, Disegno, Acquerello, Opera su carta, Fotografia, Multimedia, Installazione, Libro, Multiplo, Audio, Happening, Testo, Altro e le tecniche grafiche (litografia, incisione, serigrafia, linoleografia, xilografia). La sezione mostra solo le assegnazioni proprie dell’artista.
+
+<!--T:18-->
+=== Tag ===
+Le parole chiave proprie dell’artista per raggruppare le opere, nella sezione ''Tag specifici dell’artista''. L’icona (+) apre una pagina per un nuovo tag, e la matita prima di un tag apre la pagina per modificarlo. Ogni tag ha un ''Tipo di tag'':
+* ''Epoca artistica'' (storia dell’arte);
+* ''Stile'';
+* ''Periodo'';
+* ''Tema'';
+* ''Luogo''.
+
+<!--T:19-->
+Un tag può avere un periodo di validità (''Anno di inizio'', ''Anno di fine'', ciascuno con una precisazione), utile per i periodi e le epoche. Il nome inserito in ''Tag'' è il nome interno; l’etichetta che vedono i visitatori si inserisce per ogni lingua, come traduzione. I tag appartengono a un solo artista; solo i tag generali, creati dall’amministratore della piattaforma, sono disponibili in tutti i cataloghi. Un tag si può eliminare solo finché nessuna opera e nessun caricamento in sospeso lo usa. I tag si assegnano alle opere nella sezione ''Tag'' dell’opera.
+
+<!--T:20-->
+=== Modelli ===
+I modelli per le nuove opere si trovano nella sezione ''Gestione dei modelli'', visibile solo ai curatori dell’artista. Un modello ha un nome, un tipo di opera e delle righe di materiali e tecniche, per esempio «Incisione su Arches 300 g». Quando si caricano opere con un modello, le sue righe vengono copiate in ogni nuova opera. I modelli fanno risparmiare molto lavoro di scrittura nelle serie di stampe. I modelli generali, senza artista, sono disponibili per tutti gli artisti.
+
+<!--T:22-->
+== Prima della pubblicazione ==
+* I nomi, le date di nascita e di morte e la nazionalità sono completi, per quanto noti.
+* Esiste una biografia in ogni lingua in cui viene pubblicato il catalogo.
+* Solo i recapiti, i nomi alternativi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'' o ''Pubblica''.
+* ''Indirizzo pubblico'' è selezionato solo se l’indirizzo può davvero essere pubblicato.
+Chieda poi all’amministratore della piattaforma di selezionare ''Pubblico (visibile su open.cr)''.
+
+<!--T:23-->
+== Errori frequenti ==
+* '''Alias e nomi alternativi.''' L’''Alias'' nei dati principali è il nome breve del catalogo. Gli pseudonimi e gli altri nomi vanno tra i nomi alternativi, anche se la loro sezione si intitola ''Alias dell’artista''.
+* '''Indirizzo pubblicato insieme all’artista.''' ''Pubblico (visibile su open.cr)'' e ''Indirizzo pubblico'' sono interruttori separati; li controlli entrambi.
+* '''Relazioni e collegamenti al catalogo.''' Una relazione (gallerista, editore e così via) si inserisce in ''Artista - Relazioni con la rubrica''. Collegare una voce della rubrica al catalogo permette soltanto ai curatori dell’artista di modificarla e usarla.
+* '''Biografie in una sola lingua.''' Senza traduzione, i visitatori che leggono il catalogo in un’altra lingua trovano un testo in una lingua straniera.
+* '''Eliminare un artista.''' Solo l’amministratore della piattaforma può eliminare un artista, e solo finché non vi rimandano opere o altre schede. Per togliere un catalogo da open.cr, gli chieda invece di deselezionare ''Pubblico (visibile su open.cr)''.
+
+<!--T:24-->
+== Si veda anche ==
+* [[Objects/it|Opere]]
+* [[Directory/it|Rubrica]]
+* [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]]
+* [[Field reference/it|Guida ai campi]]

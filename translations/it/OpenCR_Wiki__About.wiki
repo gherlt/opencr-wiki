@@ -1,0 +1,22 @@
+<!--T:Page display title-->
+Informazioni su openCR Wiki
+
+<!--T:1-->
+'''openCR Wiki''' spiega [https://open.cr openCR], la piattaforma per i cataloghi ragionati. È composto da due parti:
+* la '''guida per i curatori''', per chi realizza i cataloghi su openCR, che comincia con [[How openCR is structured/it|Com’è strutturato openCR]], e la [[Field reference/it|Guida ai campi]];
+* la '''guida per i visitatori''', per chiunque consulti i cataloghi, che comincia con [[Visiting openCR/it|Visitare openCR]].
+
+<!--T:2-->
+== Come viene scritto il wiki ==
+Il wiki è curato dal team di openCR. Solo i redattori autorizzati possono modificare le pagine. Le pagine in inglese sono la versione di riferimento; per le traduzioni in spagnolo, tedesco, francese e italiano si veda [[OpenCR Wiki:Translations|Traduzioni]].
+
+<!--T:3-->
+Le descrizioni vengono verificate sul software di openCR e sui suoi moduli. La [[Field reference/it|Guida ai campi]] è generata dai moduli e dalle note ai campi del software, così da restare sempre allineata. Le pagine contrassegnate come ''bozza'' sono ancora in revisione.
+
+<!--T:4-->
+== Commenti ==
+Domande, correzioni e suggerimenti sono benvenuti per e-mail a info @ open.cr.
+
+<!--T:5-->
+== Riutilizzo ==
+Per sapere come si possono riutilizzare i testi di questo wiki si veda [[OpenCR Wiki:Copyrights/it|Diritti d’autore]].

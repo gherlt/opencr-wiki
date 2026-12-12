@@ -1,0 +1,140 @@
+{{Draft/fr}}
+<small>Autres langues : [[Field reference/Publications|English]] · [[Field reference/Publications/es|Español]] · [[Field reference/Publications/de|Deutsch]] · [[Field reference/Publications/it|Italiano]]</small>
+
+Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
+
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+== Données principales ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type de publication''' || Le type de publication : livre, article, catalogue d’exposition, catalogue raisonné, etc. Dans le Menu PRO, la bibliographie peut être filtrée et triée par type. || liste<br />'''obligatoire''' || Livre, Article dans un magazine, Article de presse, Internet (blog, critique, etc.), Video, Audio, Autres médias, Catalogue raisonné, Catalogue de l'exposition, Brochure, Prospectus, Article dans un livre, Actes de colloque, Registre d'entrée, Inventaire, Collection, Catalogue, Article dans un catalogue, Magazine, Supplément, Communication dans un colloque, Thèse, Communiqué de presse
+|-
+| '''Titre''' || Titre de la publication ; pour un article, le titre de l’article. || texte<br />'''obligatoire''' || 
+|-
+| '''Sous-titre''' || Sous-titre. || texte || 
+|-
+| '''Publication''' || Pour un article ou une contribution : la revue, le journal ou le livre où il est paru. Vide pour un livre à part entière. || texte || 
+|-
+| '''Collection''' || La collection à laquelle appartient la publication. || texte || 
+|-
+| '''Alias''' || Le nom court de la publication. Les listes où l’on choisit une publication la trouvent par son alias comme par son titre. Donnez-lui toujours la même forme, par exemple auteur et année. || texte<br />'''obligatoire''' || 
+|-
+| '''Abréviation''' || Forme courte pour les notes de bas de page, si le catalogue en utilise une. || texte || 
+|-
+| '''Référence''' || Une clé de citation ou un code de référence. La page de la publication l’affiche, aussi pour les visiteurs. || texte || 
+|-
+| '''Date et lieu de publication: Jour''' || Jour de publication, si on le connaît. || nombre || 
+|-
+| '''Date et lieu de publication: Mois''' || Mois de publication, si on le connaît. Laissez le champ vide s’il est inconnu ; n’indiquez jamais janvier à défaut d’information. || mois (1 à 12) || 
+|-
+| '''Date et lieu de publication: Année''' || Année de publication. || nombre || 
+|-
+| '''Date et lieu de publication: Ville''' || Lieu de publication. || texte || 
+|-
+| '''Date et lieu de publication: Pays''' || Pays de publication. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Édition''' || De quelle édition du livre il s’agit, exactement comme l’écrit la page de titre, par exemple « 7. Auflage » ou « 2e édition revue ». Laissez le champ vide pour un livre à édition unique et pour une réimpression sans changement. Une édition ultérieure vraiment différente (autres œuvres, autres numéros) s’enregistre comme une publication à part, liée à celle-ci par « est une version de ». Il ne s’agit pas de l’édition d’une œuvre : un tirage s’indique sur l’œuvre elle-même. || texte || 
+|-
+| '''Volume''' || Numéro du volume, pour un ouvrage en plusieurs volumes. || nombre || 
+|-
+| '''Nombre total de volumes''' || Nombre de volumes de l’ouvrage entier. || nombre || 
+|-
+| '''Nombre de pages''' || Nombre de pages. || nombre || 
+|-
+| '''Nombre d’exemplaires''' || Tirage, si on le connaît. || nombre || 
+|-
+| '''Page(s)''' || Pour un extrait : sa ou ses pages. || texte || 
+|-
+| '''Illustration''' || Pour un extrait : le numéro de la figure ou de la planche. || texte || 
+|-
+| '''En couleur''' || Pour un extrait : cochez si l’illustration est en couleur. || case à cocher || 
+|-
+| '''ISBN''' || ISBN d’un livre. || texte || 
+|-
+| '''ISSN''' || ISSN d’une revue ou d’une collection. || texte || 
+|-
+| '''Lien''' || Adresse web de la publication ou de sa notice, par exemple dans une bibliothèque. || texte || 
+|-
+| '''Catalogue raisonné autorisé''' || Cochez s’il s’agit d’un catalogue raisonné autorisé. Il est alors mis en évidence dans la bibliographie et sur sa page. || case à cocher || 
+|-
+| '''Publique (affichée sur open.cr)''' || Cochez pour publier la publication. || case à cocher || 
+|}
+
+== Intervenants ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Personne ou institution (carnet d’adresses)''' || Le contributeur, en tant qu’entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses || 
+|-
+| '''Rôle''' || Le rôle du contributeur. Une personne peut avoir plusieurs rôles ici, chacun une seule fois. La mention des auteurs affiche les auteurs, les coauteurs, les écrivains, les journalistes et les éditeurs scientifiques. || liste<br />'''obligatoire''' || 92 entrées, voir [[Field reference/Base tables/fr#Activités|Activités]]
+|-
+| '''Partie de la publication''' || La partie qu’a écrite le contributeur, comme un essai, l’introduction ou la préface. À laisser vide si le rôle vaut pour toute la publication. || liste || Essai, Introduction, Prologue, Épigraphe, Texte, Épilogue, Postface, Conclusion, Préface
+|}
+
+== Artistes liés ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Artiste''' || Un artiste dont traite la publication. Elle ne figure que dans la bibliographie des artistes énumérés ici. || lien vers un artiste<br />'''obligatoire''' || 
+|-
+| '''Utilisation sur le web''' || Lu par le filtre « Utilisation » des listes PRO et, avec « Utilisation dans le CR », par « Publications utilisées comme référence » sur la page de l’artiste. La bibliographie de l’artiste sur open.cr affiche la publication dans tous les cas. || case à cocher || 
+|-
+| '''Utilisation dans le CR''' || Les maquettes du CR n’impriment que les références d’une œuvre aux publications pour lesquelles cette case est cochée pour l’artiste de l’œuvre. || case à cocher || 
+|-
+| '''Utilisation comme référence dans le CR''' || Marque une publication de référence pour le catalogue ; lu par le filtre « Utilisation » des listes PRO. || case à cocher || 
+|}
+
+== Références à des artistes ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Artiste''' || L’artiste dont il est question sur ces pages. || lien vers un artiste<br />'''obligatoire''' || 
+|-
+| '''Page''' || La ou les pages où il est question de l’artiste. || texte || 
+|-
+| '''Illustration''' || Numéro de la figure ou de la planche, s’il s’agit d’une illustration. || texte || 
+|-
+| '''Référence''' || Une clé de citation pour ce passage. || texte || 
+|-
+| '''Commentaire''' || Autres détails. || texte || 
+|}
+
+== Événements liés ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Événement''' || Un événement que documente la publication, comme l’exposition d’un catalogue d’exposition. || lien vers un événement<br />'''obligatoire''' || 
+|-
+| '''Page''' || La ou les pages sur l’événement. || texte || 
+|-
+| '''Illustration''' || Numéro de la figure ou de la planche d’une illustration de l’événement. || texte || 
+|-
+| '''Référence''' || Une clé de citation pour cette entrée. || texte || 
+|-
+| '''Commentaire''' || Autres détails. || texte || 
+|}
+
+== Langues utilisées ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || Une langue dans laquelle la publication est écrite. || liste<br />'''obligatoire''' || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+|}
+
+== Publications liées ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Autre publication''' || L’autre publication. || lien vers une publication<br />'''obligatoire''' || 
+|-
+| '''Type de relation''' || Le lien entre les deux publications, vu depuis cette publication. Saisissez chaque lien une seule fois. || liste<br />'''obligatoire''' || fait partie de, est copie de, est liée à, est une version de, est similaire à, est basé sur, est préparatoire à, dérivé de, fac-similé de
+|}
+
+== Voir aussi ==
+* [[Publications/fr|Publications]] : comment utiliser ces formulaires
+* [[Field reference/Base tables/fr|Tables de base]] : les listes communes des menus déroulants
+* [[Field reference/fr|Référence des champs]]
+
+{{Editor guide/fr}}

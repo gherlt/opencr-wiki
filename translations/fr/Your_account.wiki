@@ -1,0 +1,42 @@
+<!--T:Page display title-->
+Votre compte
+
+<!--T:1-->
+Vous n’avez pas besoin de compte pour consulter les catalogues sur openCR. Un compte ajoute quelques outils personnels, et c’est la porte d’entrée pour les artistes, leurs héritiers et les rédacteurs de catalogues.
+
+<!--T:2-->
+== S’inscrire et se connecter ==
+'''S’inscrire''', dans le menu du haut, crée un compte. Pour écarter le spam, l’équipe openCR active chaque nouveau compte à la main ; d’ici là, vous ne pouvez pas vous connecter. '''Se connecter''' ouvre la fenêtre de connexion : saisissez votre adresse e-mail ou votre alias, et votre mot de passe. L’alias ne peut pas contenir le signe @.
+
+<!--T:3-->
+Une fois que vous êtes connecté, le menu du haut propose :
+* '''Tableau de bord''' : votre page d’accueil personnelle, avec le lien vers vos favoris ;
+* '''Panier''' : votre sélection d’œuvres (voir plus bas) ;
+* '''Paramètres''' : votre profil, votre mot de passe et les e-mails que vous souhaitez recevoir ;
+* '''Se déconnecter'''.
+
+<!--T:4-->
+== Favoris ==
+Dans les listes d’œuvres, les visiteurs connectés voient un '''cœur''' à côté de chaque œuvre. Cliquez dessus pour enregistrer l’œuvre dans vos favoris : choisissez l’une de vos listes ou créez-en une nouvelle ('''Choisir un groupe d’œuvres ou en créer un'''), et ajoutez un commentaire si vous le souhaitez. Un cœur plein signifie que l’œuvre figure déjà dans vos favoris ; cliquez dessus pour voir dans quelle liste et pour l’en retirer.
+
+<!--T:5-->
+Tous vos favoris se trouvent sur la page '''Liste de favoris''', accessible par '''Favoris''' dans votre tableau de bord : chaque œuvre y figure avec son image, son titre, sa liste et votre commentaire. Vous pouvez y déplacer une œuvre vers une autre liste, modifier le commentaire ou retirer le favori. Vous êtes le seul à voir vos favoris.
+
+<!--T:9-->
+== Suivre des artistes et des œuvres ==
+openCR peut vous envoyer un e-mail lorsqu’il y a du nouveau. Après le nom d’un artiste, sur ses pages d’open.cr, les visiteurs connectés voient un '''cœur''' : cliquez dessus pour suivre l’artiste. Les œuvres de vos listes de favoris comptent elles aussi comme suivies.
+* '''Ce que contiennent les e-mails :''' les nouvelles œuvres, les nouveaux événements et les nouvelles publications des artistes que vous suivez, ainsi que les modifications de vos œuvres favorites. Pas de publicité et pas de prix.
+* '''S’abonner :''' le premier clic sur un cœur affiche les conditions. Une fois que vous les avez acceptées, openCR envoie un lien à l’adresse de votre profil ; les e-mails ne commencent que lorsque vous avez confirmé avec ce lien. Il est valable 7 jours.
+* '''Fréquence :''' une fois par jour, ou une fois par semaine, le lundi, et seulement s’il y a du nouveau. Vous faites ce choix sous ''E-mails sur ce que vous suivez'' dans vos ''Paramètres''.
+* '''Arrêter les e-mails :''' avec le lien contenu dans chaque e-mail ou dans vos ''Paramètres''. Pour ne plus suivre un artiste en particulier, cliquez de nouveau sur le cœur plein.
+
+<!--T:6-->
+== Panier ==
+L’icône du '''panier''' à côté d’une œuvre, dans les listes et près du titre sur la page de l’œuvre, ajoute celle-ci à votre sélection ; un nouveau clic l’ajoute une fois de plus. Tant que le panier contient des œuvres, la ligne du haut affiche l’icône avec leur nombre. Le panier énumère les œuvres choisies, chacune avec un lien vers sa page ; vous pouvez modifier la quantité, retirer des œuvres une à une ou vider le panier. Il est rattaché à votre compte et vous le retrouvez à votre prochaine connexion. C’est une liste de travail personnelle, par exemple pour rassembler les œuvres qui vous intéressent. Il ne commande et n’achète rien. Les vendeurs peuvent transformer les œuvres de leur panier en offres (voir [[Dealers and offers/fr|Marchands et offres]]).
+
+<!--T:7-->
+== Pour les artistes et leurs héritiers ==
+Les artistes et les héritiers d’un artiste peuvent avoir leur catalogue sur openCR. Comme les images d’œuvres ne peuvent être publiées que par leurs ayants droit, l’identité des nouveaux rédacteurs de catalogues est vérifiée avant qu’ils puissent saisir des données, et ils acceptent les conditions d’utilisation. Voir ''À propos du projet'' sur [https://open.cr open.cr] et la [[FAQ/fr|FAQ]].
+
+<!--T:8-->
+Une fois leur accès créé, les rédacteurs de catalogues travaillent dans le '''Menu PRO''' ; tout ce qui s’y rapporte se trouve dans le [[How openCR is structured/fr|guide des rédacteurs]].

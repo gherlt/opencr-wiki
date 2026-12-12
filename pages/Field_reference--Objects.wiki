@@ -33,7 +33,7 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Country of creation''' || Country where the work was made. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Head of a group''' || Choose it if this record stands for the whole group, for example a suite or a portfolio. The works of the group are members and name this record as the head of their group. || tick box || 
+| '''Head of a group''' || Choose this if the record stands for the whole group, for example a suite or a portfolio. The works of the group are members and name this record as the head of their group. || choice: head or member || 
 |-
 | '''Kind of group''' || For the head of a group only: what kind of group it is. The pages show it. || list || Suite, Portfolio, Installation, Group of works, Book, Series
 |-
@@ -55,9 +55,9 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Tirage''' || The total number of impressions or copies, as far as it is known. || number || 
 |-
-| '''Several copies''' || Tick if there are several copies of the sculpture or multiple. || tick box || 
+| '''Several copies''' || Whether there are several copies of the sculpture or multiple. || yes or no || 
 |-
-| '''Model exists''' || For sculptures: tick if the model still exists. || tick box || 
+| '''Model exists''' || For sculptures: whether the model still exists. || yes, no or not stated || 
 |-
 | '''Location''' || For unique works: where the work is now (city or institution). || text || 
 |-
@@ -258,7 +258,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Paper''' || The paper of this copy. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
-| '''watermark''' || The watermark of this copy's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+| '''Watermark''' || The watermark of this copy's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
 |-
 | '''Publicly viewable''' || Whether the public can see the copy. || yes, no or unknown || 
 |-
@@ -305,19 +305,19 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''From: Day''' || Start date, as far as known. || number || 
+| '''From: Day''' || For a period: its start, as far as known. Leave it empty for a single date. || number || 
 |-
-| '''From: Month''' || Start date, as far as known. || month (1 to 12) || 
+| '''From: Month''' || For a period: its start, as far as known. Leave it empty for a single date. || month (1 to 12) || 
 |-
-| '''From: Year''' || Start date, as far as known. || number || 
+| '''From: Year''' || For a period: its start, as far as known. Leave it empty for a single date. || number || 
 |-
 | '''Date: Qualifier''' || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''Date: Day''' || End date; the same as the start date for a single day. || number || 
+| '''Date: Day''' || The date; for a period, its end. || number || 
 |-
-| '''Date: Month''' || End date; the same as the start date for a single day. || month (1 to 12) || 
+| '''Date: Month''' || The date; for a period, its end. || month (1 to 12) || 
 |-
-| '''Date: Year''' || End date; the same as the start date for a single day. || number || 
+| '''Date: Year''' || The date; for a period, its end. || number || 
 |-
 | '''A person or institution (directory)''' || Who performed the action. || link to a directory entry || 
 |-
@@ -363,19 +363,19 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''From: Day''' || Start of the ownership, as far as known. || number || 
+| '''From: Day''' || Start of the period, as far as known. || number || 
 |-
-| '''From: Month''' || Start of the ownership, as far as known. || month (1 to 12) || 
+| '''From: Month''' || Start of the period, as far as known. || month (1 to 12) || 
 |-
-| '''From: Year''' || Start of the ownership, as far as known. || number || 
+| '''From: Year''' || Start of the period, as far as known. || number || 
 |-
 | '''To: Qualifier''' || How certain the end date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
-| '''To: Day''' || End of the ownership, as far as known. || number || 
+| '''To: Day''' || End of the period, as far as known. || number || 
 |-
-| '''To: Month''' || End of the ownership, as far as known. || month (1 to 12) || 
+| '''To: Month''' || End of the period, as far as known. || month (1 to 12) || 
 |-
-| '''To: Year''' || End of the ownership, as far as known. || number || 
+| '''To: Year''' || End of the period, as far as known. || number || 
 |-
 | '''Show on public pages''' || Tick to publish this entry. Publish ownership only with the owner's consent. || tick box || 
 |}
@@ -429,13 +429,13 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Publication''' || The publication in which the work appears. || link to a publication || 
 |-
-| '''Address book''' || The author or institution, when the source is not a publication. || link to a directory entry || 
+| '''Address book''' || Optional: the person or institution that records the work, for example the museum whose inventory number the reference is. || link to a directory entry || 
 |-
-| '''Reference''' || A citation as free text, only when the publication cannot be picked from the list. || text || 
+| '''Reference''' || The number of the work in this publication, or the number the directory entry gives it, for example a museum's inventory number. || text || 
 |-
 | '''Volume''' || The volume, if the publication has several. || text || 
 |-
-| '''page''' || Page or pages where the work is mentioned, for example 12–14. || text || 
+| '''Page''' || Page or pages where the work is mentioned, for example 12–14. || text || 
 |-
 | '''Illustration''' || Number of the figure or plate. || text || 
 |-
@@ -480,7 +480,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Description''' || What the image shows: front, back, detail, signature and so on. || text || 
 |-
-| '''File Title''' || Inventory or identification number of the photograph itself. || text || 
+| '''File Title''' || A short title or number of the photograph itself. || text || 
 |-
 | '''Photographer (directory)''' || Who took the photograph. || link to a directory entry || 
 |-

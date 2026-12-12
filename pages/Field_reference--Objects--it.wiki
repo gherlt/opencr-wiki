@@ -1,0 +1,526 @@
+{{Draft/it}}
+<small>Altre lingue: [[Field reference/Objects|English]] · [[Field reference/Objects/es|Español]] · [[Field reference/Objects/de|Deutsch]] · [[Field reference/Objects/fr|Français]]</small>
+
+Tutti i campi dei moduli «[[Objects/it|Opere]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
+
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+== Dati principali ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Riferimento''' || Il numero dell’opera nel catalogo ragionato o un altro riferimento stabile. Si può cercare ed è mostrato in evidenza; usare un unico schema coerente. || testo || 
+|-
+| '''Titolo''' || Il titolo principale dell’opera, nella lingua principale del catalogo. Gli ulteriori titoli vanno in «Altri titoli». || testo || 
+|-
+| '''L’opera ha un titolo''' || Selezionare se l’opera ha un titolo. Deselezionare per le opere senza titolo: il catalogo mostra allora «Senza titolo». || casella di spunta || 
+|-
+| '''Tipo di opera''' || Di che tipo di opera si tratta. Determina quali campi sono disponibili tra quelli per le opere grafiche, le sculture o le opere uniche. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
+|-
+| '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare l’opera. Finché non è selezionato, la vedono solo i curatori e i lettori dell’artista. || casella di spunta || 
+|-
+| '''Data di creazione: Precisazione''' || Quanto è certa la data di creazione, per esempio «approssimativo», «prima» o «dopo». Da usare invece di lasciare vuota la data. || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data di creazione: Giorno''' || Giorno di creazione (da 1 a 31), se noto. || numero || 
+|-
+| '''Data di creazione: Mese''' || Mese di creazione, se noto. || mese (da 1 a 12) || 
+|-
+| '''Data di creazione: Dall’anno''' || Per un periodo di più anni: il primo anno. Lasciare vuoto per un solo anno. || numero || 
+|-
+| '''Data di creazione: Anno''' || Anno di creazione. Per un periodo di più anni: l’ultimo anno. || numero || 
+|-
+| '''Luogo di creazione''' || Luogo in cui è stata realizzata l’opera. || testo || 
+|-
+| '''Paese di creazione''' || Paese in cui è stata realizzata l’opera. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Testa di un gruppo''' || Da scegliere se questa scheda rappresenta l’intero gruppo, per esempio una suite o una cartella. Le opere del gruppo sono membri e indicano questa scheda come testa del loro gruppo. || scelta: testa o membro || 
+|-
+| '''Tipo di gruppo''' || Solo per la testa di un gruppo: di che tipo di gruppo si tratta. Le pagine lo mostrano. || elenco || Suite, Cartella, Installazione, Gruppo di opere, Libro, Serie
+|-
+| '''Testa del gruppo''' || Per il membro di un gruppo: la scheda che rappresenta l’intero gruppo. || collegamento a un’opera || 
+|-
+| '''Posizione''' || Per il membro di un gruppo: la sua posizione al suo interno, per esempio 3 per il terzo di dodici fogli. || numero || 
+|-
+| '''Carta''' || Per le opere grafiche: la carta. Un’edizione può indicare una carta diversa. || elenco || 115 voci, si veda [[Field reference/Base tables/it#Carte da stampa|Carte da stampa]]
+|-
+| '''Filigrana''' || Per le opere grafiche: la filigrana della carta. || elenco || 46 voci, si veda [[Field reference/Base tables/it#Filigrane|Filigrane]]
+|-
+| '''Grammatura della carta (g/m²)''' || Per le opere grafiche: la grammatura della carta in grammi al metro quadrato. || numero || 
+|-
+| '''Numero di lastre''' || Per le opere grafiche: quante lastre, pietre o matrici di legno sono state usate. || numero || 
+|-
+| '''Numero di colori''' || Per le opere grafiche: quanti colori sono stati stampati. || numero || 
+|-
+| '''Tiratura: Precisazione''' || Quanto è certo il numero, per esempio «approssimativo» o «minimo». || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Tiratura''' || Il numero totale di esemplari, per quanto noto. || numero || 
+|-
+| '''Più esemplari''' || Indica se esistono più esemplari della scultura o del multiplo. || sì o no || 
+|-
+| '''Modello esistente''' || Per le sculture: indica se il modello esiste ancora. || sì, no o non indicato || 
+|-
+| '''Collocazione''' || Per le opere uniche: dove si trova oggi l’opera (città o istituzione). || testo || 
+|-
+| '''Collocazione: Paese''' || Per le opere uniche: il paese in cui si trova oggi l’opera. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Stato di conservazione''' || Per le opere uniche: lo stato di conservazione, con le condizioni e i restauri. || testo || 
+|-
+| '''Stato web''' || Nota redazionale sullo stato dell’opera per il sito web, per i team che seguono le fasi di revisione. Non nasconde nulla e non avvia nulla; solo «Pubblica» mostra o nasconde. || elenco || Non pronto per la pubblicazione, Pronto per la pubblicazione, Approvato per la pubblicazione, NON approvato per la pubblicazione, Richiede una verifica
+|-
+| '''Stato stampa''' || Nota redazionale sullo stato dell’opera per il catalogo ragionato a stampa, per i team che seguono le fasi di revisione. Non nasconde nulla e non avvia nulla. || elenco || Non pronto per la pubblicazione, Pronto per la pubblicazione, Approvato per la pubblicazione, NON approvato per la pubblicazione, Richiede una verifica
+|}
+
+== Correzioni e integrazioni ==
+La finestra pop-up ''Correzioni e integrazioni'' crea una scheda che appartiene all’opera. Chiede anche la fonte che la giustifica, un commento esplicativo e le sezioni da copiare dall’opera.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || ''Dati di correzione'': ciò che una fonte corregge. ''Dati supplementari'': ciò che una fonte aggiunge. Una scheda di questo tipo compare sotto l’opera a cui appartiene e mai come opera a sé. || elenco<br />'''obbligatorio''' || dati di correzione, dati supplementari
+|}
+
+== Altri titoli ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Titolo''' || L’ulteriore titolo. || testo<br />'''obbligatorio''' || 
+|-
+| '''Lingua''' || Lingua di questo titolo. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Tipo di titolo''' || In che rapporto sta questo titolo con il titolo principale, per esempio «preferito», «alternativo» o «tradotto». || elenco || preferito, alternativo, tradotto, del proprietario, dell'artista, iscrizione sull'opera, storico, descrittivo, obsoleto, errato
+|-
+| '''Pubblicazione''' || La pubblicazione in cui è usato questo titolo, se c’è. || collegamento a una pubblicazione || 
+|-
+| '''Titolo dato da (rubrica)''' || La persona o l’istituzione che usa questo titolo, se c’è. || collegamento a una voce della rubrica || 
+|-
+| '''Commento''' || Nota sulla fonte o sul contesto di questo titolo. || testo || 
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo titolo. || casella di spunta || 
+|}
+
+== Materiali e tecniche ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Posizione''' || Ordine delle voci nell’elenco. || numero || 
+|-
+| '''Componente''' || Il materiale, il supporto o la tecnica, per esempio olio, tela o incisione. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
+|-
+| '''Precisazione della quantità''' || Quanto è certa la quantità. || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Quantità''' || Quanti, per esempio 2 per due pannelli. || numero || 
+|-
+| '''Unità''' || Unità della quantità. || elenco || unità, kg, g, cm, pollice, m, piede, cm², m², pollice quadrato, piede quadrato, sec., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
+|-
+| '''Marca''' || Produttore o marca, se noti. || testo || 
+|-
+| '''Carta dall’elenco''' || Se il componente è carta: il suo tipo. || elenco || 115 voci, si veda [[Field reference/Base tables/it#Carte da stampa|Carte da stampa]]
+|-
+| '''Modello di carta''' || Se il componente è carta: il modello o la varietà. || testo || 
+|-
+| '''Grammatura della carta (gr/m²)''' || Se il componente è carta: la grammatura in grammi al metro quadrato. || numero || 
+|-
+| '''Paese d’origine''' || Paese in cui è stato prodotto il materiale. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Commento''' || Altri dettagli su questo componente. Non compare nella pagina. || testo || 
+|}
+
+== Colori ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Colore''' || Un colore dell’opera, di una parte, di un’edizione o di una voce di «Materiali e tecniche», dall’Art & Architecture Thesaurus del Getty. || elenco<br />'''obbligatorio''' || 524 voci, si veda [[Field reference/Base tables/it#Colori|Colori]]
+|-
+| '''Commento''' || Altri dettagli, per esempio un numero Pantone. || testo || 
+|}
+
+== Attributi ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Attributo''' || Il tipo di segno: firmato, datato, numerato, timbrato, monogrammato, filigrana e molti altri. || elenco<br />'''obbligatorio''' || 47 voci, si veda [[Field reference/Base tables/it#Attributi (segni e iscrizioni)|Attributi (segni e iscrizioni)]]
+|-
+| '''Testo sull’opera''' || La trascrizione del segno o una sua descrizione. || testo || 
+|-
+| '''Posizione sull’opera''' || In quale punto dell’opera si trova il segno: recto o verso, secondo una griglia di posizioni, angoli e bordi. || elenco || 35 voci, si veda [[Field reference/Base tables/it#Posizioni sull’opera|Posizioni sull’opera]]
+|-
+| '''Persona o istituzione (rubrica)''' || La voce della rubrica nominata nel segno: chi ha firmato insieme all’artista, di chi è il timbro, a chi è dedicata l’opera. Lasciare vuoto per l’artista. || collegamento a una voce della rubrica || 
+|}
+
+== Dimensioni ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Parte misurata''' || Che cosa è stato misurato: immagine, foglio, lastra, cornice e così via. || elenco || 45 voci, si veda [[Field reference/Base tables/it#Parti misurate|Parti misurate]]
+|-
+| '''Precisazione di tutta la riga''' || Una precisazione per l’intera misura, per esempio «a vista» o «incorniciato». || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Dimensione 1''' || Che cosa misura il primo valore, per esempio altezza, larghezza o diametro. || elenco || Altezza, Larghezza, Profondità, Lunghezza, Diametro, Volume, Peso, Superficie, Tempo di riproduzione, Circonferenza, Dimensioni, Durata, Scala, Distanza, Quantità, Profondità di bit, Kilobyte, Megabyte, Risoluzione, Spessore del materiale
+|-
+| '''Precisazione 1''' || Quanto è esatto il primo valore, per esempio «approssimativo» o «massimo». || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Valore 1''' || Il primo valore misurato, di norma altezza, larghezza o profondità. || testo<br />'''obbligatorio''' || 
+|-
+| '''Dimensione 2''' || Che cosa misura il secondo valore, per esempio altezza, larghezza o diametro. || elenco || Altezza, Larghezza, Profondità, Lunghezza, Diametro, Volume, Peso, Superficie, Tempo di riproduzione, Circonferenza, Dimensioni, Durata, Scala, Distanza, Quantità, Profondità di bit, Kilobyte, Megabyte, Risoluzione, Spessore del materiale
+|-
+| '''Precisazione 2''' || Quanto è esatto il secondo valore, per esempio «approssimativo» o «massimo». || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Valore 2''' || Il secondo valore misurato, di norma altezza, larghezza o profondità. || testo || 
+|-
+| '''Dimensione 3''' || Che cosa misura il terzo valore, per esempio altezza, larghezza o diametro. || elenco || Altezza, Larghezza, Profondità, Lunghezza, Diametro, Volume, Peso, Superficie, Tempo di riproduzione, Circonferenza, Dimensioni, Durata, Scala, Distanza, Quantità, Profondità di bit, Kilobyte, Megabyte, Risoluzione, Spessore del materiale
+|-
+| '''Precisazione 3''' || Quanto è esatto il terzo valore, per esempio «approssimativo» o «massimo». || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Valore 3''' || Il terzo valore misurato, di norma altezza, larghezza o profondità. || testo || 
+|-
+| '''Unità''' || Unità di tutti i valori di questa voce, per esempio cm. || elenco<br />'''obbligatorio''' || unità, kg, g, cm, pollice, m, piede, cm², m², pollice quadrato, piede quadrato, sec., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
+|}
+
+== Parti dell’opera ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Posizione''' || Ordine delle parti. || numero || 
+|-
+| '''Nome (inglese)''' || Nome della parte, per esempio «Pannello sinistro» o «Piedistallo». || testo<br />'''obbligatorio''' || 
+|}
+
+== Edizioni ==
+Una voce per ogni edizione di una stampa. Ogni edizione ha i propri materiali e tecniche, attributi, dimensioni, persone ed enti, date e note.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Posizione''' || Ordine delle edizioni. || numero || 
+|-
+| '''Nome dell’edizione''' || Nome dell’edizione così come è stata pubblicata, per esempio «Edizione regolare di 75». || testo<br />'''obbligatorio''' || 
+|-
+| '''Nome interno''' || Breve nome interno per i curatori. Non viene pubblicato. || testo || 
+|-
+| '''Tipo di edizione''' || Il tipo di edizione o di prova: edizione regolare, prova d’artista (A.P., E.A.), hors commerce (H.C.), prova dello stampatore (P.P.), bon à tirer e così via, con la grafia usata sulle stampe. || elenco || 53 voci, si veda [[Field reference/Base tables/it#Tipi di edizione|Tipi di edizione]]
+|-
+| '''Precisazione del numero''' || Quanto è certo il numero di esemplari. || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Numero di esemplari''' || Numero di esemplari di questa edizione. || numero || 
+|-
+| '''Numerata''' || Selezionare se gli esemplari sono numerati singolarmente. || casella di spunta || 
+|-
+| '''Numerazione''' || Come sono numerati gli esemplari, per esempio «da 1/75 a 75/75». || testo || 
+|-
+| '''Carta''' || La carta di questa edizione, se diversa da quella dell’opera. || elenco || 115 voci, si veda [[Field reference/Base tables/it#Carte da stampa|Carte da stampa]]
+|-
+| '''Filigrana''' || La filigrana della carta di questa edizione. || elenco || 46 voci, si veda [[Field reference/Base tables/it#Filigrane|Filigrane]]
+|-
+| '''Edizione postuma''' || Selezionare se l’edizione è stata stampata dopo la morte dell’artista. || casella di spunta || 
+|-
+| '''Autorizzata da''' || Chi ha autorizzato l’edizione, soprattutto per le edizioni postume. || collegamento a una voce della rubrica || 
+|-
+| '''Destinatario''' || A chi era destinata l’edizione, per esempio a un editore o a una galleria. || collegamento a una voce della rubrica || 
+|}
+
+== Esemplari ==
+Le fusioni o gli esemplari di una scultura o di un multiplo, con le stesse sezioni di un’edizione.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Nome dell’edizione''' || Nome di questo gruppo di fusioni o esemplari, per esempio ''Edizione di 8''. || testo<br />'''obbligatorio''' || 
+|-
+| '''Nome interno dell’edizione''' || Breve nome interno per i curatori. Non viene pubblicato. || testo || 
+|-
+| '''Tipo di esemplari''' || Di che tipo di esemplari si tratta, per esempio l’edizione regolare o gli esemplari dell’artista. || elenco || 53 voci, si veda [[Field reference/Base tables/it#Tipi di edizione|Tipi di edizione]]
+|-
+| '''Precisazione''' || Quanto è certo il numero. Con ''sconosciuto'', la pagina indica che la quantità è sconosciuta invece di mostrare il numero. || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
+|-
+| '''Numero di esemplari''' || Numero di fusioni o di esemplari. || numero || 
+|-
+| '''Numerata''' || Selezionare se gli esemplari sono numerati singolarmente. || casella di spunta || 
+|-
+| '''Numerazione''' || Come sono numerati gli esemplari, per esempio ''da 1/8 a 8/8''. || testo || 
+|-
+| '''Edizione postuma''' || Selezionare se gli esemplari sono stati realizzati dopo la morte dell’artista. || casella di spunta || 
+|-
+| '''Autorizzata da (rubrica)''' || Chi ha autorizzato gli esemplari, soprattutto quelli postumi. || collegamento a una voce della rubrica || 
+|}
+
+== Singoli esemplari ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Identificazione''' || Ciò che identifica questo esemplare, per esempio il suo numero nell’edizione. || testo || 
+|-
+| '''Iscrizione''' || Che cosa è scritto su questo esemplare. || testo || 
+|-
+| '''Detentore''' || Chi detiene l’esemplare, come voce della rubrica. || collegamento a una voce della rubrica || 
+|-
+| '''Ubicazione''' || Il luogo in cui si trova l’esemplare, per esempio una piazza, un parco o un edificio. || testo || 
+|-
+| '''Paese''' || Il paese in cui si trova l’esemplare. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Numero d’inventario''' || Il numero d’inventario dell’esemplare presso il detentore. || testo || 
+|-
+| '''Carta''' || La carta di questo esemplare. || elenco || 115 voci, si veda [[Field reference/Base tables/it#Carte da stampa|Carte da stampa]]
+|-
+| '''Filigrana''' || La filigrana della carta di questo esemplare. || elenco || 46 voci, si veda [[Field reference/Base tables/it#Filigrane|Filigrane]]
+|-
+| '''Visibile al pubblico''' || Se il pubblico può vedere l’esemplare. || sì, no o sconosciuto || 
+|-
+| '''Mostra questo esemplare nelle pagine pubbliche''' || Selezionare per mostrare l’esemplare ai visitatori. || casella di spunta || 
+|}
+
+== Persone ed enti ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Persona o istituzione (rubrica)''' || La persona o l’istituzione. || collegamento a una voce della rubrica || 
+|-
+| '''L’artista («dall’artista»)''' || Selezionare se è stato l’artista stesso ad avere questo ruolo; la pagina dell’opera indica allora «dall’artista» invece di nominare la persona. || casella di spunta || 
+|-
+| '''Ruolo''' || Il suo ruolo: stampatore, editore, fonderia, fotografo, coautore e così via. || elenco<br />'''obbligatorio''' || 92 voci, si veda [[Field reference/Base tables/it#Attività|Attività]]
+|-
+| '''Commento''' || Altri dettagli, come le date o il ruolo preciso. || testo || 
+|}
+
+== Attribuzione ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Decisione''' || Se l’opera è accettata come opera dell’artista. || elenco<br />'''obbligatorio''' || accettato, incerto, respinto, in revisione
+|-
+| '''Relazione con l’artista''' || In che relazione sta l’opera con l’artista, se non è semplicemente dell’artista: attribuito a, bottega di, cerchia di, da … || elenco || attribuito a, probabilmente di, forse di, bottega di, studio di, assistente di, allievo di, cerchia di, scuola di, seguace di, stile di, da, copista di
+|-
+| '''Giorno''' || Data dell’opinione, quanto si sa: solo l’anno, mese e anno, o la data completa. || numero || 
+|-
+| '''Mese''' || Data dell’opinione, quanto si sa: solo l’anno, mese e anno, o la data completa. || mese (da 1 a 12) || 
+|-
+| '''Anno''' || Data dell’opinione, quanto si sa: solo l’anno, mese e anno, o la data completa. || numero || 
+|-
+| '''Opinione attuale''' || Selezionare se l’opinione è ancora valida. || casella di spunta || 
+|-
+| '''Mostra nelle pagine pubbliche''' || Selezionare per mostrare ai visitatori l’opinione, con le sue fonti e le sue note. || casella di spunta || 
+|}
+
+== Date ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Evento''' || Il tipo di avvenimento: finito, stampato, firmato, esposto, restaurato e così via. || elenco || Finito, Bon à tirer (BAT), Stampato, Lastra creata, Abbozzato, Creato, Emesso, Avvenuto, Realizzato, Prodotto, Mostrato, Esposto, Pubblicato, Incontrato, Distrutto, Messa in vendita, Firmato, Modificato, Trasmesso, Commissionato, Scoperto, Eseguito, Restaurato, Progettato, Visto, Altro, Lastra distrutta
+|-
+| '''Da: Precisazione''' || Quanto è certa la data di inizio. || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Da: Giorno''' || Per un periodo: il suo inizio, se noto. Lasciare vuoto per una data singola. || numero || 
+|-
+| '''Da: Mese''' || Per un periodo: il suo inizio, se noto. Lasciare vuoto per una data singola. || mese (da 1 a 12) || 
+|-
+| '''Da: Anno''' || Per un periodo: il suo inizio, se noto. Lasciare vuoto per una data singola. || numero || 
+|-
+| '''Data: Precisazione''' || Quanto è certa la data di fine. || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data: Giorno''' || La data; per un periodo, la sua fine. || numero || 
+|-
+| '''Data: Mese''' || La data; per un periodo, la sua fine. || mese (da 1 a 12) || 
+|-
+| '''Data: Anno''' || La data; per un periodo, la sua fine. || numero || 
+|-
+| '''Una persona o un’istituzione (rubrica)''' || Chi ha compiuto l’azione. || collegamento a una voce della rubrica || 
+|-
+| '''L’artista («dall’artista»)''' || Selezionare se è stato l’artista stesso a compiere l’azione; la pagina dell’opera indica allora «dall’artista» invece di nominare la persona. || scelta || 
+|-
+| '''Città''' || Città in cui è avvenuta l’azione. || testo || 
+|-
+| '''Paese''' || Paese in cui è avvenuta l’azione. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|}
+
+== Mostre ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Mostra (evento)''' || La mostra o la fiera. || collegamento a un evento<br />'''obbligatorio''' || 
+|-
+| '''Riferimento''' || Numero di catalogo o di lotto, oppure l’etichetta usata nella mostra. || testo || 
+|-
+| '''Titolo usato nella mostra''' || Titolo con cui l’opera è stata esposta, se diverso dal titolo principale. || testo || 
+|-
+| '''Prestatore''' || Chi ha prestato l’opera. || collegamento a una voce della rubrica || 
+|}
+
+== Provenienza ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Posizione''' || Mantiene l’ordine corretto quando le date sono incomplete. Le voci senza posizione vengono dopo le altre, ordinate per data. || numero || 
+|-
+| '''Tipo''' || Proprietà, oppure prestito se la persona o l’istituzione ha soltanto avuto l’opera. I periodi possono sovrapporsi: l’opera di un collezionista può essere in prestito a un museo. Lacuna: qui manca qualcuno, e nessuno sa chi; la pagina mostra «[...]». || elenco || Proprietà, Prestito, Lacuna
+|-
+| '''Proprietario (rubrica)''' || Il proprietario; per un prestito, chi ha avuto l’opera. || collegamento a una voce della rubrica || 
+|-
+| '''Collezione dell’artista stesso''' || Selezionare se in questo periodo l’opera apparteneva all’artista; la pagina indica allora la collezione dell’artista stesso invece di un proprietario. || casella di spunta || 
+|-
+| '''Certezza''' || Quanto è certo che si tratti della persona giusta; vuoto non dice nulla in proposito. Il motivo va nelle fonti. || elenco || probabilmente, forse
+|-
+| '''Città''' || Dove si trovava l’opera in questo periodo. Se lasciato vuoto, la pagina mostra l’indirizzo della rubrica. || testo || 
+|-
+| '''Paese''' || Il paese di quel luogo. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Modo di acquisizione''' || In che modo il proprietario è entrato in possesso dell’opera: acquisto, dono, eredità … || elenco || acquisto, asta, scambio, dono, donazione, eredità, lascito, commissione, trasferimento, confisca, saccheggio, furto, restituzione
+|-
+| '''Da: Precisazione''' || Quanto è certa la data di inizio. || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Da: Giorno''' || Inizio del periodo, se noto. || numero || 
+|-
+| '''Da: Mese''' || Inizio del periodo, se noto. || mese (da 1 a 12) || 
+|-
+| '''Da: Anno''' || Inizio del periodo, se noto. || numero || 
+|-
+| '''A: Precisazione''' || Quanto è certa la data di fine. || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''A: Giorno''' || Fine del periodo, se nota. || numero || 
+|-
+| '''A: Mese''' || Fine del periodo, se nota. || mese (da 1 a 12) || 
+|-
+| '''A: Anno''' || Fine del periodo, se nota. || numero || 
+|-
+| '''Mostra nelle pagine pubbliche''' || Selezionare per pubblicare questa voce. Pubblicare la proprietà solo con il consenso del proprietario. || casella di spunta || 
+|}
+
+== Transazioni ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di vendita''' || Il tipo di vendita. || elenco || vendita da parte dell'artista, vendita in mostra/fiera d'arte, vendita privata, asta (in sala), asta (online), vendita in galleria, vendita da parte dell'editore
+|-
+| '''Giorno''' || Data della vendita. || numero || 
+|-
+| '''Mese''' || Data della vendita. || mese (da 1 a 12) || 
+|-
+| '''Anno''' || Data della vendita. || numero || 
+|-
+| '''Prezzo''' || Il prezzo. || numero || 
+|-
+| '''Valuta''' || Valuta del prezzo. || elenco || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Base d’asta''' || Base d’asta. || numero || 
+|-
+| '''Stima minima''' || Stima minima prima della vendita. || numero || 
+|-
+| '''Stima massima''' || Stima massima prima della vendita. || numero || 
+|-
+| '''Venditore''' || Il venditore. || collegamento a una voce della rubrica || 
+|-
+| '''Acquirente''' || L’acquirente. || collegamento a una voce della rubrica || 
+|-
+| '''Intermediario''' || Agente o mediatore coinvolto. || collegamento a una voce della rubrica || 
+|-
+| '''Evento (p. es. una fiera d’arte)''' || L’asta o la fiera, se è registrata come evento. || collegamento a un evento || 
+|-
+| '''Nome dell’evento''' || Nome dell’asta o della fiera, se non è registrata come evento. || testo || 
+|-
+| '''Luogo''' || Casa d’aste, galleria o luogo. || testo || 
+|-
+| '''Città''' || Città della vendita. || testo || 
+|-
+| '''Paese''' || Paese della vendita. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''N. di lotto''' || Numero di lotto all’asta. || testo || 
+|-
+| '''Pubblica''' || Selezionare per pubblicare questa vendita. Pubblicare le vendite solo con il consenso delle persone coinvolte. || casella di spunta || 
+|}
+
+== Riferimenti ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Pubblicazione''' || La pubblicazione in cui compare l’opera. || collegamento a una pubblicazione || 
+|-
+| '''Rubrica''' || Facoltativo: la persona o l’istituzione che registra l’opera, per esempio il museo di cui il riferimento è il numero d’inventario. || collegamento a una voce della rubrica || 
+|-
+| '''Riferimento''' || Il numero dell’opera in questa pubblicazione, oppure il numero che le assegna la voce della rubrica, per esempio il numero d’inventario di un museo. || testo || 
+|-
+| '''Volume''' || Il volume, se la pubblicazione ne ha più di uno. || testo || 
+|-
+| '''Pagina''' || Pagina o pagine in cui è citata l’opera, per esempio 12–14. || testo || 
+|-
+| '''Illustrazione''' || Numero della figura o della tavola. || testo || 
+|-
+| '''Pagina dell’illustrazione''' || Pagina dell’illustrazione, se diversa da quella del testo. || testo || 
+|-
+| '''A colori''' || Selezionare se l’illustrazione è a colori. || casella di spunta || 
+|-
+| '''Commento''' || Altri dettagli. || testo || 
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo riferimento. || casella di spunta || 
+|}
+
+== Tag ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tag''' || Uno dei tag propri dell’artista o un tag generale. || collegamento a un tag dell’artista<br />'''obbligatorio''' || 
+|}
+
+== Opere correlate ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di relazione''' || In che relazione stanno le due opere, dal punto di vista di quest’opera: «è studio preparatorio per», «ha come versione» e così via. Si veda la pagina Relazioni. || elenco<br />'''obbligatorio''' || 43 voci, si veda [[Field reference/Base tables/it#Tipi di relazioni tra opere|Tipi di relazioni tra opere]]
+|-
+| '''Altra opera''' || L’altra opera. || collegamento a un’opera<br />'''obbligatorio''' || 
+|}
+
+== Immagini ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Pubblica''' || Selezionare per pubblicare l’immagine. || casella di spunta || 
+|-
+| '''Usa per il web''' || Selezionare per mostrare l’immagine nel sito web. || casella di spunta || 
+|-
+| '''Usa per il CR''' || Selezionare per usare l’immagine nel catalogo ragionato a stampa. || casella di spunta || 
+|-
+| '''Imposta come immagine principale per il web''' || Selezionare per l’immagine usata come miniatura negli elenchi e nelle gallerie. Esattamente un’immagine per opera. || casella di spunta || 
+|-
+| '''Relazione dell’immagine con l’opera''' || Per un’immagine che non mostra l’opera nel suo stato attuale, per esempio una veduta storica o un’immagine comparativa. La didascalia la indica prima della descrizione. Altrimenti lasciare «immagine ordinaria». || elenco || Veduta storica, Immagine comparativa, Ricostruzione, Immagine di restauro, Immagine documentaria, Immagine di contesto, Veduta dell'allestimento
+|-
+| '''Descrizione''' || Che cosa mostra l’immagine: recto, verso, dettaglio, firma e così via. || testo || 
+|-
+| '''Titolo del file''' || Un breve titolo o il numero della fotografia stessa. || testo || 
+|-
+| '''Fotografo (rubrica)''' || Chi ha scattato la fotografia. || collegamento a una voce della rubrica || 
+|-
+| '''Indica il fotografo sotto l’immagine''' || Selezionare per indicare il fotografo nella didascalia pubblicata. || casella di spunta || 
+|-
+| '''Data dell’immagine: Giorno''' || Giorno in cui è stata scattata la fotografia. || numero || 
+|-
+| '''Data dell’immagine: Mese''' || Mese in cui è stata scattata la fotografia. || mese (da 1 a 12) || 
+|-
+| '''Data dell’immagine: Anno''' || Anno in cui è stata scattata la fotografia (non la data dell’opera). || numero || 
+|}
+
+== Note ==
+Si possono aggiungere note a opere, artisti, voci della rubrica, eventi, pubblicazioni e fonti, e anche a singoli campi e singole voci. Hanno sempre questi campi.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || Di che tipo di nota si tratta. || elenco || Commento, Contesto, Storia della ricezione, Descrizione
+|-
+| '''Campo''' || Il campo a cui appartiene la nota, oppure l’intera scheda. Lo determina il pulsante che apre la finestra pop-up; se il pulsante vale per più campi, sceglierne uno. || stabilito dal pulsante, oppure un elenco || 
+|-
+| '''Pubblica''' || Selezionare per mostrare la nota ai visitatori. Una nota privata è visibile solo ai curatori del catalogo. || casella di spunta || 
+|-
+| '''Autore pubblico''' || Selezionare per mostrare ai visitatori chi ha scritto la nota. Possibile solo se la nota è pubblica. || casella di spunta || 
+|}
+
+== Testi di una nota ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Lingua''' || Lingua del testo; ogni lingua una sola volta. || un testo per lingua<br />'''obbligatorio''' || Tedesco, Inglese, Spagnolo, Francese, Italiano
+|-
+| '''Titolo''' || Un titolo, se la nota ne ha bisogno. || testo || 
+|-
+| '''Testo''' || La nota in questa lingua. Se una nota pubblica non ha un testo nella lingua del visitatore, openCR mostra una traduzione automatica. || testo lungo<br />'''obbligatorio''' || 
+|}
+
+== Si veda anche ==
+* [[Objects/it|Opere]]: come si usano questi moduli
+* [[Field reference/Base tables/it|Tabelle di base]]: gli elenchi comuni alla base dei menu a discesa
+* [[Field reference/it|Guida ai campi]]
+
+{{Editor guide/it}}

@@ -1,0 +1,73 @@
+<!--T:Page display title-->
+Leggere la pagina di un’opera
+
+<!--T:1-->
+La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il catalogo sa di quell’opera. Non tutte le opere hanno tutte le sezioni: una sezione compare solo se il catalogo contiene informazioni in merito.
+
+<!--T:2-->
+== In alto ==
+* Le '''immagini''' dell’opera. Faccia clic su un’immagine per ingrandirla. Nel caso di una suite, la pagina mostra le immagini delle opere che ne fanno parte.
+* L’'''artista''' e il '''Riferimento''' dell’opera: il suo numero nel catalogo ragionato.
+* Il '''titolo''', il '''tipo di opera''' (quadro, opera grafica, scultura e così via), la '''data''' e il '''luogo''' di creazione. Le date possono essere approssimative; parole come ''approssimativo'', ''prima'' o ''dopo'' indicano il loro grado di certezza.
+* Per le opere di una '''suite''' o di un altro gruppo (una cartella, una serie, un libro): il gruppo a cui appartengono e la loro posizione al suo interno. Nella scheda del gruppo stesso: le opere che comprende.
+* I '''materiali e le tecniche''', per esempio olio su tela o incisione su carta, con i '''colori''', se sono registrati.
+
+<!--T:3-->
+== Descrizione ==
+{| class="wikitable"
+! Sezione !! Che cosa contiene
+|-
+| '''Attributi''' || Firme, date, numeri, timbri e altri segni presenti sull’opera, con ciò che vi è scritto e il punto in cui si trovano, per esempio ''firmato e datato, recto, in basso a destra''
+|-
+| '''Dimensioni''' || Le misure, per esempio altezza × larghezza × profondità in cm, spesso più di una: dell’immagine, del foglio o della cornice. Le precisazioni tra parentesi, come ''a vista'' (misura presa all’interno della cornice) o ''approssimativo'', indicano come sono state prese.
+|-
+| '''Parti dell’opera''' || Per le opere composte da più elementi, come un trittico: ogni parte con i propri dati
+|-
+| '''Edizioni''' || Per le opere grafiche e le sculture: le edizioni, come l’edizione regolare, le prove d’artista o le fusioni, con il numero di esemplari e la numerazione
+|-
+| '''Collocazione''' || Dove si trova oggi l’opera, se questo dato può essere pubblicato
+|-
+| '''Altri titoli''' || Ulteriori titoli dell’opera: traduzioni, titoli alternativi o titoli usati in determinate pubblicazioni o da determinati proprietari
+|-
+| '''Note''' || Altre informazioni degli autori del catalogo. Se una nota non ha un testo nella sua lingua, viene tradotta automaticamente; una riga sotto le note indica allora la lingua originale.
+|}
+
+<!--T:4-->
+== Storia ==
+{| class="wikitable"
+! Sezione !! Che cosa contiene
+|-
+| '''Persone ed enti''' || Persone e istituzioni che hanno partecipato alla realizzazione dell’opera: stampatore, editore, fonderia, collaboratori
+|-
+| '''Attribuzione''' || Le opinioni sulla paternità dell’opera: la decisione (''accettato'', ''incerto'', ''respinto'' o ''in revisione''), la relazione con l’artista, come ''attribuito a'' o ''bottega di'', e la data. L’indicazione ''opinione precedente'' segnala un’opinione non più valida. Il punto interrogativo dopo una voce spiega i termini.
+|-
+| '''Date''' || Avvenimenti datati nella vita dell’opera: quando è stata finita, stampata, firmata, restaurata e così via
+|-
+| '''Mostre''' || Le mostre in cui l’opera è stata esposta
+|-
+| '''Provenienza''' || I proprietari precedenti e quelli attuali, con i rispettivi periodi di proprietà, nella misura in cui possono essere pubblicati; se è noto, anche dove si trovavano e in che modo sono entrati in possesso dell’opera, per esempio ''acquisto'', ''dono'' o ''eredità''. Davanti a un proprietario non certo si legge ''probabilmente'' o ''forse'', davanti a chi ha avuto l’opera senza esserne proprietario ''Prestito''. ''[...]'' segnala una lacuna: lì manca qualcuno, e nessuno sa chi.
+|-
+| '''Riferimenti''' || Le pubblicazioni in cui l’opera è citata o riprodotta, con il numero di pagina e dell’illustrazione
+|-
+| '''Opere correlate''' || Collegamenti ad altre opere: studi, versioni, copie, modelli e simili
+|-
+| '''Tag''' || Le parole chiave dell’artista per l’opera; faccia clic su una di esse per vedere tutte le opere che la portano
+|}
+
+<!--T:5-->
+I nomi di persone, istituzioni, mostre e pubblicazioni sono di solito link: portano alla pagina corrispondente, per esempio a tutto ciò che il catalogo contiene su una galleria. Una piccola icona a forma di libro dopo un valore o una voce ne segnala le fonti: vi passi sopra con il mouse per vederne i titoli, oppure faccia clic o la tocchi per elencarle (si veda [[Sources and citations/it#Leggere le fonti|Leggere le fonti]]).
+
+<!--T:6-->
+== In fondo ==
+* '''Fonti''', se l’opera ne ha: il numero delle sue citazioni e quelle riferite all’opera nel suo insieme, che indicano da dove provengono le informazioni sull’opera (si veda [[Sources and citations/it#Leggere le fonti|Leggere le fonti]]).
+* L’avviso di '''copyright''' delle immagini, seguito dalle persone che hanno redatto il catalogo (''Catalogazione''), se il catalogo le nomina.
+* '''Condividere''': link per condividere la pagina.
+* '''Contattare l’artista''': i modi per mettersi in contatto con l’artista o con gli autori del catalogo, nella misura in cui li pubblicano. ''e-mail tramite open.cr'' apre il suo programma di posta con un messaggio indirizzato all’artista presso openCR. Lo usi per fare una domanda sull’opera o per fornire informazioni, per esempio se è il proprietario dell’opera o se sa di una mostra che manca.
+* '''Ultimo aggiornamento''': il giorno dell’ultima modifica dell’opera visibile ai visitatori. Se un’opera non è stata modificata dal 7 dicembre 2026, non compare nessuna data.
+
+<!--T:7-->
+== Opere in vendita ==
+Se un’opera è in vendita presso una galleria, un mercante d’arte o l’artista, la pagina mostra l’offerta sotto '''In vendita''': il venditore (''Disponibile presso''), l’esemplare offerto, lo stato di conservazione, il prezzo o ''Prezzo su richiesta'', il numero di magazzino del venditore e un breve testo. Un venditore può chiedere prezzi diversi in paesi diversi; per ogni prezzo è indicato se l’IVA è inclusa. '''Vai alla pagina del venditore''' porta alla pagina del venditore dedicata all’offerta; se non ce n’è una, '''Contattare il venditore''' apre una pagina che indica l’opera ed elenca i recapiti pubblicati del venditore. Un’offerta può riguardare anche una sola edizione o una sola parte dell’opera; in tal caso riporta il nome di quell’edizione o di quella parte. Sotto ogni offerta un avviso precisa che essa proviene dal venditore e che open.cr non ha esaminato l’oggetto offerto. Se il venditore è l’artista, l’avviso aggiunge che il venditore è anche curatore di questo catalogo.
+
+<!--T:8-->
+'''Opere in vendita''' nel menu dell’artista elenca tutte le opere dell’artista in vendita, con le offerte sotto ciascuna opera. Si possono filtrare per tipo di opera, venditore e prezzo. I prezzi vengono confrontati in una sola valuta, così come li indicano i venditori; non viene convertito nulla. Se filtra per prezzo, le opere con ''Prezzo su richiesta'' seguono quelle con un prezzo. La voce del menu è grigia finché non c’è nulla in vendita. Gli annunci che riguardano l’opera dell’artista in generale compaiono sotto '''Opere di questo artista in vendita''', nella pagina dell’artista e nelle pagine delle sue opere.

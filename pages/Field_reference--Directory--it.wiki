@@ -1,0 +1,128 @@
+{{Draft/it}}
+<small>Altre lingue: [[Field reference/Directory|English]] · [[Field reference/Directory/es|Español]] · [[Field reference/Directory/de|Deutsch]] · [[Field reference/Directory/fr|Français]]</small>
+
+Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
+
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+== Dati principali ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || Persona, organizzazione privata o organizzazione pubblica. || elenco<br />'''obbligatorio''' || Persona, Organizzazione privata, Organizzazione pubblica
+|-
+| '''Nome 1''' || Per una persona: il nome. Per un’organizzazione: il nome completo. || testo<br />'''obbligatorio''' || 
+|-
+| '''Nome 2''' || Per una persona: il cognome. Vuoto per un’organizzazione. || testo || 
+|-
+| '''Alias''' || Nome breve, mostrato in ogni elenco in cui si può scegliere la voce, e dalla rubrica si sceglie ovunque. Deve essere unico e riconoscibile. || testo<br />'''obbligatorio''' || 
+|-
+| '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare la voce. || casella di spunta || 
+|-
+| '''Collezione privata''' || Selezionare per nascondere di quali artisti la voce colleziona opere. || casella di spunta || 
+|-
+| '''Provenienza privata''' || Selezionare per nascondere il nome nella storia della proprietà di tutte le opere: i visitatori leggono «Collezione privata» e il paese. || casella di spunta || 
+|-
+| '''Transazioni private''' || Selezionare per nascondere il nome nelle vendite di tutte le opere. || casella di spunta || 
+|}
+
+== Attività ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Attività''' || Che cosa fa la persona o l’istituzione: galleria, casa editrice, fotografo, curatore e così via. Sono possibili più attività. || elenco<br />'''obbligatorio''' || 92 voci, si veda [[Field reference/Base tables/it#Attività|Attività]]
+|-
+| '''Commento''' || Altri dettagli, come un periodo o il ruolo preciso. || testo || 
+|}
+
+== Indirizzi ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo''' || Il tipo di indirizzo: sede legale, indirizzo postale, residenza, studio, ufficio, showroom, laboratorio o magazzino. || elenco || Sede legale, Indirizzo postale / Corrispondenza, Residenza, Studio / Atelier, Ufficio / Amministrazione, Spazio espositivo / Showroom, Laboratorio / Produzione, Magazzino / Deposito
+|-
+| '''Indirizzo, riga 1''' || Prima riga dell’indirizzo. || testo || 
+|-
+| '''Indirizzo, riga 2''' || Seconda riga dell’indirizzo. || testo || 
+|-
+| '''Via''' || Via e numero civico. || testo || 
+|-
+| '''Codice postale''' || Codice postale. || testo || 
+|-
+| '''Città''' || Città. || testo || 
+|-
+| '''Stato / Provincia''' || Stato, provincia o regione. || testo || 
+|-
+| '''Paese''' || Paese. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
+|-
+| '''Data (inizio): Precisazione''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data (inizio): Giorno''' || Giorno a partire dal quale l’indirizzo era valido, se noto. || numero || 
+|-
+| '''Data (inizio): Mese''' || Mese a partire dal quale l’indirizzo era valido, se noto. || mese (da 1 a 12) || 
+|-
+| '''Data (inizio): Anno''' || Anno a partire dal quale l’indirizzo era valido. || numero || 
+|-
+| '''Data (fine): Precisazione''' || Quanto è certa la data di fine, per esempio «approssimativo», «prima» o «al più tardi». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Data (fine): Giorno''' || Giorno fino al quale l’indirizzo era valido, se noto. || numero || 
+|-
+| '''Data (fine): Mese''' || Mese fino al quale l’indirizzo era valido, se noto. || mese (da 1 a 12) || 
+|-
+| '''Data (fine): Anno''' || Anno fino al quale l’indirizzo era valido. || numero || 
+|-
+| '''Nota sul periodo''' || Una nota sulle date, se sono troppo vaghe per essere inserite, per esempio «negli anni Cinquanta». || testo || 
+|-
+| '''Indirizzo principale (mostrato di norma)''' || Selezionare per l’indirizzo principale. Gli elenchi di voci della rubrica mostrano la città e il paese di questo indirizzo. || casella di spunta || 
+|-
+| '''Attualmente valido''' || Selezionare se l’indirizzo è ancora attuale. || casella di spunta || 
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo indirizzo. || casella di spunta || 
+|-
+| '''Commento''' || Altri dettagli. || testo lungo || 
+|}
+
+== Recapiti ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Tipo di recapito''' || Il tipo di recapito: telefono, e-mail, sito web, social media e così via. || elenco || Telefono, Fax, Email, Web, Cellulare, Skype, IM, Twitter, Altro, Facebook
+|-
+| '''Valore''' || Il numero di telefono, l’indirizzo e-mail, l’indirizzo web o il nome dell’account. || testo<br />'''obbligatorio''' || 
+|-
+| '''Pubblico''' || Selezionare per pubblicare questo recapito. || casella di spunta || 
+|}
+
+== Persone e organizzazioni correlate ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Altra voce (rubrica)''' || L’altra voce della rubrica. || collegamento a una voce della rubrica<br />'''obbligatorio''' || 
+|-
+| '''Relazione''' || In che relazione stanno le due voci, dal punto di vista di questa voce: «lavora per», «è membro di», «è insegnante di» e così via. Inserire ogni relazione una sola volta. || elenco<br />'''obbligatorio''' || ha incontrato, è insegnante di, è allievo di, è imparentato (famiglia), è correlato (astratto), è correlato (emotivo), è il successore di, è il predecessore di, ha rilevato, ha assorbito, è fratello o sorella di, è sponsor di, è proprietario di, è membro di, è figlio di, lavora per, è fondatore di, è il finanziatore di, conosce, è collega di
+|-
+| '''Da: Precisazione''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Da: Giorno''' || Giorno in cui è iniziata la relazione, se noto. || numero || 
+|-
+| '''Da: Mese''' || Mese in cui è iniziata la relazione, se noto. || mese (da 1 a 12) || 
+|-
+| '''Da: Anno''' || Anno in cui è iniziata la relazione. || numero || 
+|-
+| '''A: Precisazione''' || Quanto è certa la data di fine, per esempio «approssimativo», «prima» o «al più tardi». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''A: Giorno''' || Giorno in cui è finita la relazione, se noto. || numero || 
+|-
+| '''A: Mese''' || Mese in cui è finita la relazione, se noto. || mese (da 1 a 12) || 
+|-
+| '''A: Anno''' || Anno in cui è finita la relazione. || numero || 
+|-
+| '''Pubblica''' || Selezionare per pubblicare questa relazione. || casella di spunta || 
+|}
+
+== Si veda anche ==
+* [[Directory/it|Rubrica]]: come si usano questi moduli
+* [[Field reference/Base tables/it|Tabelle di base]]: gli elenchi comuni alla base dei menu a discesa
+* [[Field reference/it|Guida ai campi]]
+
+{{Editor guide/it}}

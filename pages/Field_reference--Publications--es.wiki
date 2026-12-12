@@ -1,0 +1,140 @@
+{{Draft/es}}
+<small>Otros idiomas: [[Field reference/Publications|English]] · [[Field reference/Publications/de|Deutsch]] · [[Field reference/Publications/fr|Français]] · [[Field reference/Publications/it|Italiano]]</small>
+
+Todos los campos de los formularios de [[Publications/es|Publicaciones]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
+
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+== Datos principales ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo de publicación''' || La clase de publicación: libro, artículo, catálogo de exposición, catálogo razonado, etc. En el Menú PRO, la bibliografía puede filtrarse y ordenarse por ella. || lista<br />'''obligatorio''' || Libro, Artículo en revista, Artículo de periódico, Internet (blog, reseña, etc.), Video, Audio, Otros medios, Catálogo razonado, Catálogo de la exposición, Prospecto, Folleto, Artículo en libro, Actas de congreso, Registro de entrada, Inventario, Colección, Catálogo, Artículo en catálogo, Revista, Suplemento, Ponencia en congreso, Tesis, Nota de prensa
+|-
+| '''Título''' || Título de la publicación; en un artículo, el título del artículo. || texto<br />'''obligatorio''' || 
+|-
+| '''Subtítulo''' || Subtítulo. || texto || 
+|-
+| '''Publicación''' || En un artículo o una contribución: la revista, el periódico o el libro en que aparece. Vacío en un libro independiente. || texto || 
+|-
+| '''Colección''' || La colección a la que pertenece la publicación. || texto || 
+|-
+| '''Alias''' || El nombre corto de la publicación. Las listas en las que se elige una publicación la encuentran tanto por su alias como por su título. Use un patrón coherente, como autor y año. || texto<br />'''obligatorio''' || 
+|-
+| '''Abreviatura''' || Forma abreviada para las notas al pie, si el catálogo la usa. || texto || 
+|-
+| '''Referencia''' || Una clave de cita o un código de referencia. Figura en la página de la publicación, también para los visitantes. || texto || 
+|-
+| '''Fecha y lugar de publicación: Día''' || Día de publicación, si se conoce. || número || 
+|-
+| '''Fecha y lugar de publicación: Mes''' || Mes de publicación, si se conoce. Déjelo vacío cuando no se conozca; no use nunca enero como relleno. || mes (de 1 a 12) || 
+|-
+| '''Fecha y lugar de publicación: Año''' || Año de publicación. || número || 
+|-
+| '''Fecha y lugar de publicación: Ciudad''' || Lugar de publicación. || texto || 
+|-
+| '''Fecha y lugar de publicación: País''' || País de publicación. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
+|-
+| '''Edición''' || Qué edición del libro es, escrita exactamente como figura en su portada, por ejemplo «7. Auflage» o «2nd revised edition». Déjelo vacío en un libro que solo tiene una edición y en una reimpresión que no cambió nada. Una edición posterior que difiere de verdad —otras obras, otros números— se registra como publicación propia, enlazada con esta mediante «es versión de». No es la edición de una obra de arte: la tirada se registra en la propia obra. || texto || 
+|-
+| '''Volumen''' || Número del volumen, en una obra en varios volúmenes. || número || 
+|-
+| '''Número de volúmenes''' || Número de volúmenes de la obra completa. || número || 
+|-
+| '''Número de páginas''' || Número de páginas. || número || 
+|-
+| '''Número de ejemplares''' || Tirada, si se conoce. || número || 
+|-
+| '''Página(s)''' || En un extracto: su página o sus páginas. || texto || 
+|-
+| '''Ilustración''' || En un extracto: el número de la figura o lámina. || texto || 
+|-
+| '''En color''' || En un extracto: marque si la ilustración es en color. || casilla || 
+|-
+| '''ISBN''' || ISBN de un libro. || texto || 
+|-
+| '''ISSN''' || ISSN de una revista o de una colección. || texto || 
+|-
+| '''Enlace''' || Dirección web de la publicación o de su ficha, por ejemplo en una biblioteca. || texto || 
+|-
+| '''Catálogo razonado autorizado''' || Marque si se trata de un catálogo razonado autorizado. Entonces se destaca en la bibliografía y en su página. || casilla || 
+|-
+| '''Pública (se muestra en open.cr)''' || Marque para hacer pública la publicación. || casilla || 
+|}
+
+== Partícipes ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Persona o institución (directorio)''' || El colaborador, como entrada del directorio. || enlace a una entrada del directorio || 
+|-
+| '''Rol''' || La función del colaborador. Una persona puede tener aquí varias funciones, cada una de ellas una sola vez. La autoría que se muestra con la publicación recoge autores, coautores, escritores, periodistas y editores. || lista<br />'''obligatorio''' || 92 entradas, véase [[Field reference/Base tables/es#Actividades|Actividades]]
+|-
+| '''Parte de la publicación''' || La parte que escribió el colaborador, como un ensayo, la introducción o el prefacio. Déjelo vacío cuando la función se aplica a toda la publicación. || lista || Ensayo, Introducción, Prólogo, Epígrafe, Texto, Epílogo, Posfacio, Conclusión, Prefacio
+|}
+
+== Artistas relacionados ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Artista''' || Un artista del que trata la publicación. Solo los artistas que figuran aquí tienen la publicación en su bibliografía. || enlace a un artista<br />'''obligatorio''' || 
+|-
+| '''Usar en la web''' || Lo lee el filtro «Limitación uso» de las listas PRO y, junto con «Usar en el CR», la lista «Publicaciones usadas como referencia» de la página del artista. La bibliografía del artista en open.cr muestra la publicación en cualquier caso. || casilla || 
+|-
+| '''Usar en el CR''' || Los borradores del CR imprimen las referencias de una obra solo de las publicaciones que tienen esta casilla marcada para el artista de la obra. || casilla || 
+|-
+| '''Usar como referencia en el CR''' || Marca una publicación de referencia para el catálogo; la lee el filtro «Limitación uso» de las listas PRO. || casilla || 
+|}
+
+== Referencias a artistas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Artista''' || El artista del que se trata en estas páginas. || enlace a un artista<br />'''obligatorio''' || 
+|-
+| '''Página''' || Página o páginas en las que se trata del artista. || texto || 
+|-
+| '''Ilustración''' || Número de la figura o lámina, si es una ilustración. || texto || 
+|-
+| '''Referencia''' || Una clave de cita para este pasaje. || texto || 
+|-
+| '''Comentario''' || Más detalles. || texto || 
+|}
+
+== Eventos relacionados ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Evento''' || Un evento que documenta la publicación, como la exposición de un catálogo de exposición. || enlace a un evento<br />'''obligatorio''' || 
+|-
+| '''Página''' || Página o páginas sobre el evento. || texto || 
+|-
+| '''Ilustración''' || Número de la figura o lámina de una ilustración del evento. || texto || 
+|-
+| '''Referencia''' || Una clave de cita para esta entrada. || texto || 
+|-
+| '''Comentario''' || Más detalles. || texto || 
+|}
+
+== Idiomas empleados ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Idioma''' || Un idioma en el que está escrita la publicación. || lista<br />'''obligatorio''' || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+|}
+
+== Publicaciones relacionadas ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Otra publicación''' || La otra publicación. || enlace a una publicación<br />'''obligatorio''' || 
+|-
+| '''Tipo de relación''' || Cómo se relacionan las dos publicaciones, vistas desde esta publicación. Introduzca cada enlace una sola vez. || lista<br />'''obligatorio''' || es parte de, es copia de, está relacionado con, es versión de, es similar a, está basado en, es la preparación para, derivado de, facsímil de
+|}
+
+== Véase también ==
+* [[Publications/es|Publicaciones]]: cómo se usan estos formularios
+* [[Field reference/Base tables/es|Tablas base]]: las listas compartidas que hay detrás de los desplegables
+* [[Field reference/es|Referencia de campos]]
+
+{{Editor guide/es}}

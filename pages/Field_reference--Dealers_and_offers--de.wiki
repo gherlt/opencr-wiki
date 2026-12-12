@@ -1,0 +1,94 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Dealers and offers|English]] · [[Field reference/Dealers and offers/es|Español]] · [[Field reference/Dealers and offers/fr|Français]] · [[Field reference/Dealers and offers/it|Italiano]]</small>
+
+Jedes Feld der Formulare im Bereich [[Dealers and offers/de|Händler und Angebote]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
+
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+== Händler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Benutzerkonto''' || Das openCR-Benutzerkonto des Händlers; ein Händler je Benutzerkonto. Die Rolle des Kontos ist „Inserent“ oder „Inserent unbegrenzt“. || Verknüpfung mit einem Benutzer<br />'''Pflicht''' || 
+|-
+| '''Adressbuch-Eintrag''' || Der Adressbucheintrag des Händlers, unter dem Besucher den Händler sehen; ein Händler je Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
+|-
+| '''Aktiv''' || Anhaken, solange der Händler aktiv ist. Angebote eines nicht aktiven Händlers werden Besuchern nicht gezeigt. || Ankreuzfeld || 
+|-
+| '''Aktiv ab''' || Beginn der Vereinbarung mit dem Händler; die Angebote des Händlers werden erst ab diesem Tag gezeigt. Leer lassen für keine Begrenzung. || Datum || 
+|-
+| '''Aktiv: bis''' || Ende der Vereinbarung mit dem Händler; die Angebote des Händlers werden nur bis zu diesem Tag gezeigt. Leer lassen für keine Begrenzung. || Datum || 
+|-
+| '''Monatsbudget''' || Monatsbudget für die Anzeigen des Händlers, falls es eines gibt. || Zahl || 
+|-
+| '''Währung''' || Währung des Monatsbudgets. || Liste || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|}
+
+== Künstler ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Freigegebene Künstler''' || Ein Künstler, für den der Händler Angebote anlegen darf. Die Freigabe allein legt noch kein Angebot an. || Verknüpfung mit einem Künstler || 
+|}
+
+== Angebote ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Verkauf durch''' || Der Händler oder der Künstler, der sein eigenes Werk verkauft. Wählen kann hier nur, wer unter mehr als einem Namen verkaufen darf. || der Händler oder der Künstler || 
+|-
+| '''Angeboten wird''' || Das Werk selbst, eine seiner Auflagen oder einer seiner Bestandteile. Bei einer allgemeinen Anzeige für den Künstler entfällt diese Angabe. || das Werk, eine seiner Auflagen oder einer seiner Bestandteile || 
+|-
+| '''Exemplar (z. B. 12/50 oder E.A. 3/10)''' || Welches Exemplar Sie anbieten, zum Beispiel 12/50 oder A.P. 3/10. || Text || 
+|-
+| '''Lagernummer (Ihre eigene, öffentlich sichtbar)''' || Ihre eigene Lagernummer für dieses Exemplar. Besucher sehen sie, und sie steht im Betreff ihrer E-Mail an Sie. || Text || 
+|-
+| '''Zustand''' || Der Zustand des angebotenen Exemplars. Das Formular zeigt, was die gewählte Stufe bedeutet. || Liste || makellos, fast makellos, sehr gut, gut, akzeptabel, schlecht, sehr schlecht, ausgezeichnet
+|-
+| '''Anmerkung zum Zustand (alle Sprachen)''' || In Ihren eigenen Worten, was die Stufe nicht sagt, zum Beispiel „leichte Bräunung im unteren Rand“. || Text || 
+|-
+| '''Preis auf Anfrage''' || Anhaken, um statt der Preise „Preis auf Anfrage“ zu zeigen. || Ankreuzfeld || 
+|-
+| '''Sichtbar ab (optional)''' || Erster Tag, an dem das Angebot gezeigt wird. Leer lassen für keine Begrenzung. || Datum || 
+|-
+| '''Sichtbar bis (optional)''' || Letzter Tag, an dem das Angebot gezeigt wird. Leer lassen für keine Begrenzung. || Datum || 
+|-
+| '''Text (alle Sprachen)''' || Text der Anzeige, verwendet in jeder Sprache ohne eigenen Text. || Text || 
+|-
+| '''Link zu Ihrer Seite dieses Angebots (alle Sprachen)''' || Link zur eigenen Seite des Verkäufers über das Angebot, verwendet in jeder Sprache ohne eigenen Link. || Text || 
+|-
+| '''Öffentlich: Besucher sehen dieses Angebot''' || Anhaken, um Besuchern das Angebot zu zeigen. Ein neues Angebot bleibt verborgen, bis Sie dies anhaken. || Ankreuzfeld || 
+|}
+
+== Preise ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Land''' || Das Land, für das dieser Preis gilt. „Europäische Union“ = alle EU-Länder; „Alle anderen Länder“ = jedes Land ohne eigene Zeile. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
+|-
+| '''Währung''' || Währung des Betrags. || Liste<br />'''Pflicht''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Betrag''' || Der verlangte Preis. || Zahl<br />'''Pflicht''' || 
+|-
+| '''Der Betrag ist''' || Netto (ohne MwSt.), inkl. MwSt. oder inkl. MwSt. mit Differenzbesteuerung, bei der die MwSt. nicht gesondert ausgewiesen wird. || Liste<br />'''Pflicht''' || 
+|}
+
+== Andere Sprachen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Sprache''' || Sprache dieses Textes. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+|-
+| '''Text in dieser Sprache''' || Text der Anzeige in dieser Sprache. || Text || 
+|-
+| '''Link in dieser Sprache''' || Link für Besucher, die in dieser Sprache lesen. || Text || 
+|-
+| '''Anmerkung zum Zustand in dieser Sprache''' || Die Anmerkung zum Zustand in dieser Sprache. || Text || 
+|}
+
+== Siehe auch ==
+* [[Dealers and offers/de|Händler und Angebote]]: wie diese Formulare verwendet werden
+* [[Field reference/Base tables/de|Basis-Tabellen]]: die gemeinsamen Listen hinter den Auswahlfeldern
+* [[Field reference/de|Feldreferenz]]
+
+{{Editor guide/de}}

@@ -1,0 +1,73 @@
+<!--T:Page display title-->
+Lire la page d’une œuvre
+
+<!--T:1-->
+La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catalogue sait de cette œuvre. Toutes les œuvres n’ont pas toutes les sections : une section n’apparaît que si le catalogue contient des informations à son sujet.
+
+<!--T:2-->
+== En haut de la page ==
+* Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. Pour une suite, la page montre les images des œuvres qui la composent.
+* L’'''artiste''' et la '''Référence''' de l’œuvre : son numéro dans le catalogue raisonné.
+* Le '''titre''', le '''type d’œuvre''' (tableau, estampe, sculpture, etc.), la '''date''' et le '''lieu''' de création. Les dates peuvent être approximatives ; des mots comme ''approximatif'', ''avant'' ou ''après'' indiquent leur degré de certitude.
+* Pour les œuvres qui font partie d’une '''suite''' ou d’un autre groupe (un portfolio, une série, un livre) : le groupe auquel elles appartiennent et leur position dans celui-ci. Sur la fiche du groupe lui-même : les œuvres qu’il comprend.
+* Les '''matériaux et techniques''', par exemple huile sur toile ou gravure sur papier, avec les '''couleurs''' lorsqu’elles sont enregistrées.
+
+<!--T:3-->
+== Description ==
+{| class="wikitable"
+! Section !! Ce qu’elle contient
+|-
+| '''Attributs''' || Les signatures, les dates, les numéros, les cachets et les autres marques sur l’œuvre, avec leur texte et leur emplacement, par exemple ''signé et daté au recto, en bas à droite''
+|-
+| '''Dimensions''' || Les mesures, par exemple hauteur × largeur × profondeur en cm, souvent plusieurs : pour l’image, la feuille ou le cadre. Des précisions entre parenthèses, comme ''à vue'' (mesuré à l’intérieur du cadre) ou ''approximatif'', indiquent comment elles ont été prises.
+|-
+| '''Parties de l’œuvre''' || Pour les œuvres composées de plusieurs éléments, comme un triptyque : chaque partie avec ses propres données
+|-
+| '''Éditions''' || Pour les estampes et les sculptures : les éditions, comme l’édition courante, les épreuves d’artiste ou les fontes, avec leur nombre et leur numérotation
+|-
+| '''Lieu de conservation''' || L’endroit où se trouve l’œuvre aujourd’hui, lorsque cela peut être publié
+|-
+| '''Autres titres''' || Les autres titres de l’œuvre : traductions, titres alternatifs, ou titres utilisés dans certaines publications ou par certains propriétaires
+|-
+| '''Notes''' || D’autres informations des auteurs du catalogue. Une note sans texte dans votre langue est traduite automatiquement ; une ligne sous les notes indique alors la langue originale.
+|}
+
+<!--T:4-->
+== Histoire ==
+{| class="wikitable"
+! Section !! Ce qu’elle contient
+|-
+| '''Intervenants''' || Les personnes et les institutions qui ont participé à la réalisation de l’œuvre : imprimeur, éditeur, fonderie, collaborateurs
+|-
+| '''Attribution''' || Les opinions sur la question de savoir si l’œuvre est de l’artiste : la décision (''accepté'', ''incertain'', ''rejeté'' ou ''en cours d’examen''), la relation avec l’artiste, comme ''attribué à'' ou ''atelier de'', et la date. ''opinion antérieure'' signale une opinion qui n’est plus valable. Le point d’interrogation après une entrée explique les termes.
+|-
+| '''Dates''' || Les événements datés de la vie de l’œuvre : quand elle a été terminée, imprimée, signée, restaurée, etc.
+|-
+| '''Expositions''' || Les expositions où l’œuvre a été présentée
+|-
+| '''Provenance''' || Les propriétaires passés et présents, avec leurs périodes de propriété, dans la mesure où ils peuvent être publiés ; si on le sait, aussi l’endroit où ils se trouvaient et la façon dont ils ont acquis l’œuvre, par exemple ''achat'', ''cadeau'' ou ''héritage''. ''Probablement'' ou ''Peut-être'' précède un propriétaire qui n’est pas certain, ''Prêt'' une personne qui a eu l’œuvre sans en être propriétaire. ''[...]'' marque une lacune : il manque quelqu’un à cet endroit, et personne ne sait qui.
+|-
+| '''Références''' || Les publications où l’œuvre est mentionnée ou reproduite, avec la page et le numéro de l’illustration
+|-
+| '''Œuvres liées''' || Les liens vers d’autres œuvres : études, versions, copies, modèles, etc.
+|-
+| '''Mots-clés''' || Les mots-clés de l’artiste pour cette œuvre ; cliquez sur l’un d’eux pour voir toutes les œuvres qui le portent
+|}
+
+<!--T:5-->
+Les noms de personnes, d’institutions, d’expositions et de publications sont généralement des liens : ils mènent à la page correspondante, par exemple à tout ce que le catalogue contient sur une galerie. Une petite icône de livre après une valeur ou une entrée signale ses sources : placez le pointeur dessus pour voir leurs titres, ou cliquez dessus ou touchez-la pour en afficher la liste (voir [[Sources and citations/fr#Lire les sources|Lire les sources]]).
+
+<!--T:6-->
+== En bas de la page ==
+* Les '''Sources''', si l’œuvre en a : le nombre de ses citations et celles qui portent sur l’œuvre dans son ensemble, qui indiquent d’où viennent les informations sur l’œuvre (voir [[Sources and citations/fr#Lire les sources|Lire les sources]]).
+* La mention de '''copyright''' pour les images, suivie des personnes qui ont établi le catalogue (''Catalogage''), si le catalogue les nomme.
+* '''Partager''' : des liens pour partager la page.
+* '''Contacter l’artiste''' : les moyens de contacter l’artiste ou les auteurs du catalogue, dans la mesure où ils les publient. ''e-mail via open.cr'' ouvre votre propre messagerie avec un message à l’adresse de l’artiste chez openCR. Servez-vous-en pour poser une question sur l’œuvre ou pour transmettre des informations, par exemple si vous possédez l’œuvre ou si vous connaissez une exposition qui manque.
+* '''Dernière mise à jour''' : le jour de la dernière modification de l’œuvre que les visiteurs peuvent voir. Une œuvre qui n’a pas été modifiée depuis le 7 décembre 2026 n’affiche pas de date.
+
+<!--T:7-->
+== Œuvres en vente ==
+Si une galerie, un marchand ou l’artiste propose une œuvre à la vente, la page affiche l’offre sous '''En vente''' : le vendeur (''Disponible auprès de''), l’exemplaire proposé, l’état de conservation, le prix ou ''Prix sur demande'', le numéro de stock du vendeur et un court texte. Un vendeur peut demander des prix différents selon les pays ; chaque prix indique si la TVA est comprise. '''Voir la page du vendeur''' mène à la page du vendeur consacrée à l’offre ; s’il n’y en a pas, '''Contacter le vendeur''' ouvre une page qui nomme l’œuvre et donne les coordonnées publiées du vendeur. Une offre peut aussi porter sur une seule édition ou une seule partie de l’œuvre ; cette édition ou cette partie est alors indiquée. Sous chaque offre, une mention précise qu’elle vient du vendeur et qu’open.cr n’a pas examiné l’objet proposé. Lorsque l’artiste est le vendeur, elle ajoute que le vendeur est aussi rédacteur de ce catalogue.
+
+<!--T:8-->
+'''Œuvres en vente''', dans le menu de l’artiste, énumère toutes les œuvres de l’artiste proposées à la vente, avec les offres sous chaque œuvre. Vous pouvez les filtrer par type d’œuvre, par vendeur et par prix. Les prix sont comparés dans une seule monnaie, tels que les vendeurs les indiquent ; rien n’est converti. Lorsque vous filtrez par prix, les œuvres avec ''Prix sur demande'' viennent après celles dont le prix est indiqué. L’entrée du menu est grise tant que rien n’est à vendre. Les annonces pour l’œuvre de l’artiste en général apparaissent sous '''Œuvres de cet artiste en vente''', sur la page de l’artiste et sur les pages de ses œuvres.

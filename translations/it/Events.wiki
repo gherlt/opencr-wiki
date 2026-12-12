@@ -1,0 +1,96 @@
+<!--T:Page display title-->
+Eventi
+
+<!--T:1-->
+Gli '''eventi''' sono tutto ciò che, in un catalogo, è accaduto in un determinato momento: mostre e fiere, premi e borse di studio, commissioni, conferenze, performance e gli avvenimenti della vita dell’artista, come nascita, viaggi, traslochi, matrimonio e morte. Insieme formano la '''cronologia''' e la '''storia espositiva''' dell’artista, e a essi rimandano le opere quando sono state esposte da qualche parte.
+
+<!--T:2-->
+Un evento viene creato per un artista; altri artisti possono parteciparvi. Questa pagina spiega come si registra un evento. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Eventi|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
+
+<!--T:3-->
+== Prima di creare un evento ==
+* '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’amministratore della piattaforma. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti correlati''; non crei una seconda scheda.
+* '''Persone e istituzioni''': organizzatori, curatori, gallerie, musei, sponsor e prestatori sono voci della [[Directory/it|rubrica]]. Nella finestra pop-up di ''Persone ed enti correlati'', il link ''Nuova voce della rubrica'' apre ''Creazione semplice di una voce della rubrica'' in una nuova scheda del browser, per una voce che manca; in seguito la cerchi nella finestra. I prestatori devono esistere nella rubrica prima di poter essere scelti. La sede di un luogo, invece, si scrive come testo.
+* '''Scelga il nome breve.''' L’''Alias'' identifica l’evento ovunque lo si possa scegliere, per esempio quando si inseriscono le mostre di un’opera; la maggior parte degli elenchi lo mostra con il tipo di evento e l’anno. Usi uno schema coerente, come luogo e anno.
+
+<!--T:17-->
+== Creare un evento ==
+'''Creazione semplice di un evento''' nel ''Menu PRO'' crea un evento per l’artista in un unico modulo: il tipo di evento, il nome, l’alias, il riferimento, una prima descrizione (salvata nella lingua della pagina), la relazione dell’artista con l’evento, un primo luogo con le sue date e fino a due persone o enti con i loro ruoli, scelti tra le voci della rubrica del catalogo dell’artista. Il tipo, l’alias e l’anno di inizio sono obbligatori. Come la finestra pop-up, il modulo rifiuta un alias che un altro evento ha già: indica quell’evento e ne chiede uno diverso. La casella ''Pubblico'' è selezionata all’inizio; la deselezioni finché la scheda è incompleta. Tutto il resto si aggiunge in seguito nella pagina dell’evento, in ''Modalità di modifica''.
+
+<!--T:4-->
+== I dati principali ==
+I dati principali di un evento si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID dell’evento apre ''Dati principali dell’evento''. La finestra è volutamente breve:
+* '''Pubblico (visibile su open.cr)''': pubblica l’evento. Lo lasci deselezionato finché la scheda non è completa.
+* '''Tipo di evento''': ce ne sono circa 60, per esempio Mostra personale, Mostra collettiva, Esposizione in fiera, Premio, Borsa di studio, Omaggio, Commissione, Conferenza, Performance, Pubblicazione, Nascita, Decesso, Matrimonio, Viaggio e Trasloco / Emigrazione. È obbligatorio. Si possono aggiungere opere solo ai tipi di evento che possono comprendere opere: le mostre e le fiere, ma anche, per esempio, Premio, Vendita, Commissione, Performance e Pubblicazione; non, per esempio, Esposizione (solo per la biografia), Borsa di studio, Omaggio, Conferenza, Viaggio, Nascita o Matrimonio (si veda [[#Opere esposte|sotto]]).
+* '''Nome dell’evento''': un solo nome per tutte le lingue. Senza nome, la pagina mostra soltanto il tipo di evento.
+* '''Alias''': il nome breve (si veda sopra). È obbligatorio. Se un altro evento ha già lo stesso alias, la finestra indica quell’evento e ne chiede uno diverso.
+* '''Riferimento''': una sigla di citazione o un codice di riferimento, se ne usa uno. Compare solo in ''Modalità di modifica'', sotto l’alias.
+Per la nascita, il decesso, la fondazione o lo scioglimento di una voce della [[Directory/it|rubrica]], il tipo e l’alias non si possono modificare.
+
+<!--T:18-->
+Il cestino dopo i dati principali elimina l’intero evento, con i suoi luoghi, i partecipanti, le descrizioni, le note e le citazioni. L’eliminazione viene rifiutata finché altre schede rimandano ancora all’evento: opere esposte, pubblicazioni, immagini, vendite, relazioni di artisti con la rubrica o una fonte sull’evento; rimuova prima questi collegamenti. Un evento comune ad artisti di più cataloghi, come pure i suoi luoghi, le sue persone ed enti e le sue pubblicazioni, può essere eliminato solo da chi può modificare tutti questi artisti, oppure dall’amministratore della piattaforma.
+
+<!--T:5-->
+== Descrizione in ogni lingua ==
+'''Descrizione''' contiene un testo sull’evento, uno per ogni lingua del sito. È sempre pubblica. I visitatori vedono il testo nella loro lingua; se manca, quello inglese, o altrimenti il testo in un’altra lingua. In ''Modalità di modifica'', l’icona (+) accanto a ''Descrizione'' aggiunge un testo in una lingua che non ne ha ancora uno; la matita prima di un testo lo modifica e il cestino dopo il testo lo elimina. Il nome dell’evento non si traduce: il ''Nome dell’evento'' dei dati principali compare in ogni lingua.
+
+<!--T:6-->
+== Dove e quando ==
+'''Luoghi e date''' registra dove e quando si è svolto l’evento: la sede (''Luogo''), la città e il paese, e le date di inizio e di fine. Ogni data ha giorno, mese e anno e una precisazione per le date incerte (approssimativo, prima e così via); lasci vuoti il giorno e il mese se non sono noti. Un luogo può avere anche una durata con la sua unità di tempo, per esempio per una performance; la pagina la mostra dopo le date. Va compilato almeno uno tra la sede, la città, il paese e l’anno di inizio.
+
+<!--T:7-->
+Una mostra itinerante è '''un solo''' evento con più luoghi, uno per ogni sede e con le proprie date. Non è un evento separato per ogni sede.
+
+<!--T:8-->
+== Chi ha partecipato ==
+Due sezioni registrano i partecipanti, ciascuno con il suo ruolo:
+* '''Artisti correlati''': gli artisti coinvolti e la loro relazione con l’evento, per esempio artista espositore, artista invitato, partecipante, ospite, autore o coautore, oppure destinatario di un premio. La finestra pop-up propone gli artisti di cui può modificare il catalogo. Un artista può avere più relazioni con lo stesso evento, ciascuna una sola volta.
+* '''Persone ed enti correlati''': le persone e le istituzioni coinvolte, per esempio come organizzatore, curatore, galleria espositrice, sponsor, promotore o moderatore. Ciascuna è una voce della [[Directory/it|rubrica]]: la finestra cerca nella rubrica una parte qualsiasi del nome, e il suo link ''Nuova voce della rubrica'' apre ''Creazione semplice di una voce della rubrica'' in una nuova scheda del browser. Una persona può avere più ruoli nello stesso evento, ogni ruolo una volta per l’intero evento e una volta per ogni luogo. La vista pubblica elenca solo le voci pubbliche della rubrica.
+
+<!--T:9-->
+In una mostra itinerante, il ruolo di una persona o di un ente si può limitare a un solo luogo, per esempio quello di un curatore che ha lavorato a una sola tappa: scelga quel luogo in ''Luogo''. Lasci ''Intero evento'' per i ruoli che valgono per tutto l’evento. Se si elimina un luogo, i ruoli limitati a quel luogo tornano a valere per l’intero evento. Gli artisti sono sempre correlati all’intero evento.
+
+<!--T:10-->
+== Opere esposte ==
+'''Opere correlate''' elenca le opere presentate nell’evento, soprattutto in una mostra o in una fiera. La sua icona (+) compare solo per i tipi di evento che possono comprendere opere (si veda [[#I dati principali|sopra]]). Per ogni opera si possono registrare:
+* il '''Riferimento''': per esempio il numero dell’opera nel catalogo della mostra o il suo numero di lotto;
+* il '''Titolo usato nella mostra''', se l’opera è stata esposta con un altro titolo;
+* il '''Prestatore''': la voce della [[Directory/it|rubrica]] che ha prestato l’opera.
+
+<!--T:11-->
+È lo stesso elenco della sezione ''Mostre'' di un’[[Objects/it|opera]], visto dall’altro lato. Per registrare un’intera mostra, la via più rapida è aggiungere qui le sue opere: la finestra pop-up cerca le opere dell’artista per numero di catalogo, titolo o ID e, se si sceglie una suite, una casella aggiunge anche le opere della suite non ancora elencate, con lo stesso prestatore; il loro riferimento e il loro titolo restano vuoti. Un’opera può essere elencata una sola volta per evento. Si possono aggiungere opere solo di artisti elencati in ''Artisti correlati'' di cui può modificare il catalogo. La scelta di una mostra come tipo di evento non aggiunge di per sé nessuna opera.
+
+<!--T:12-->
+== Pubblicazioni ==
+'''Pubblicazioni correlate''' elenca le pubblicazioni che documentano l’evento, soprattutto il catalogo della mostra, ma anche recensioni e articoli, con pagina, illustrazione e riferimento quando sono utili. La finestra pop-up cerca le pubblicazioni per titolo, alias, abbreviazione, anno o ID, a partire da quelle degli artisti dell’evento. Propone solo pubblicazioni già collegate ai suoi artisti; se il catalogo manca, lo colleghi prima al suo artista. È lo stesso collegamento di ''Eventi correlati'' nella [[Publications/it|pubblicazione]]; il commento di una voce compare solo nella pagina della pubblicazione.
+
+<!--T:13-->
+== Immagini ==
+Le immagini dell’evento, come vedute dell’allestimento, inviti o manifesti, appartengono all’evento. In ''Modalità di modifica'', l’icona (+) accanto a ''Immagini dell’evento'' apre il caricamento delle immagini in una nuova scheda del browser; la matita sotto un’immagine apre una finestra pop-up con la casella ''Pubblica'', la descrizione in ogni lingua, il fotografo e ''Imposta come immagine principale per il web'', che sceglie l’immagine mostrata quando si condivide l’evento. Le immagini di un evento comune a più artisti vengono modificate o eliminate dall’amministratore della piattaforma.
+
+<!--T:19-->
+== Fonti e note ==
+I blocchi ''Fonti'' e ''Note'' della pagina dell’evento registrano da dove provengono le informazioni ed eventuali osservazioni sull’evento. Si possono documentare con citazioni, una per una, anche il nome, il tipo di evento e ogni opera esposta. Si veda [[Sources and citations/it|Fonti e citazioni]].
+
+<!--T:14-->
+== Prima della pubblicazione ==
+* Sono registrati il tipo, il nome, l’alias e almeno un luogo con le date.
+* Per le mostre: gli artisti partecipanti e, per quanto note, le opere esposte.
+* Esiste una descrizione nelle lingue in cui viene pubblicato il catalogo.
+* I partecipanti che non devono comparire in pubblico sono nascosti nella loro voce della [[Directory/it|rubrica]].
+Poi selezioni ''Pubblico (visibile su open.cr)'' nei dati principali.
+
+<!--T:15-->
+== Errori frequenti ==
+* '''Una scheda per ogni sede.''' Una mostra itinerante è un solo evento con più luoghi.
+* '''Mostre collettive doppie.''' Prima di crearne una, controlli su open.cr o presso l’amministratore della piattaforma se la mostra esiste già per un altro artista.
+* '''Manca l’artista.''' Le opere di un artista si possono aggiungere solo dopo che l’artista è stato inserito in ''Artisti correlati''.
+* '''Mostra senza opere.''' Le opere esposte vanno aggiunte; non viene aggiunto nulla automaticamente.
+
+<!--T:16-->
+== Si veda anche ==
+* [[Objects/it#Bibliografia e mostre|Mostre di un’opera]]
+* [[Publications/it|Pubblicazioni]]
+* [[Directory/it|Rubrica]]
+* [[Sources and citations/it|Fonti e citazioni]]
+* [[Field reference/it|Guida ai campi]]

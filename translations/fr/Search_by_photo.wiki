@@ -1,0 +1,48 @@
+<!--T:Page display title-->
+Recherche par photo
+
+<!--T:1-->
+openCR peut trouver une œuvre à partir d’une photo. Vous téléversez une photo d’une œuvre ; la page la compare avec les photos de toutes les œuvres publiées du catalogue d’un artiste et affiche les 15 plus ressemblantes. Cette recherche est destinée aux propriétaires qui veulent savoir si leur œuvre figure déjà dans le catalogue, et sous quelle entrée. La recherche par photo existe sur [https://open.cr open.cr] et, pour le catalogue d’Enrique Brinkmann, sur [https://www.enriquebrinkmann.es enriquebrinkmann.es].
+
+<!--T:2-->
+== Où la trouver ==
+* '''Sur open.cr''' : '''Recherche par photo''' dans le menu des pages de l’artiste, ou l’encadré '''Découvrir par photo''' sur la page de l’artiste. L’entrée du menu est grise tant que la recherche par photo n’est pas disponible pour ce catalogue.
+* '''Sur enriquebrinkmann.es''' : '''Search by photo''' dans le menu à droite du site, ou directement à l’adresse [https://www.enriquebrinkmann.es/reports/image_search.php?lang=eng enriquebrinkmann.es/reports/image_search.php].
+
+<!--T:3-->
+== Prendre la photo ==
+La recherche compare des images entières. Elle ne trouve une œuvre à coup sûr que si la photo montre l’œuvre seule, et en entier :
+* prise '''bien de face''', et non de biais : les bords de l’œuvre sont parallèles aux bords de la photo ;
+* '''recadrée exactement sur les bords de l’œuvre''' : sans mur ni arrière-plan autour ;
+* '''sans cadre ni passe-partout''' ;
+* '''complète''' : un détail ou une partie de l’œuvre ne suffit pas ;
+* '''sans reflets ni éblouissements''', par exemple ceux d’un verre.
+
+<!--T:4-->
+Recadrez et redressez la photo et corrigez sa perspective avant de la téléverser, par exemple avec l’éditeur de photos de votre téléphone : la page ne recadre et ne corrige rien. Des croquis sur la page montrent quelles photos conviennent et lesquelles ne conviennent pas.
+
+<!--T:5-->
+La photo peut être un fichier JPEG, PNG ou WebP, et sur open.cr aussi un fichier TIFF ; les photos HEIC des iPhone peuvent être exportées en JPEG. Sur open.cr, elle peut avoir jusqu’à 10 Mo, et vous pouvez faire une recherche toutes les 5 minutes ; la page a besoin de cookies. Sur enriquebrinkmann.es, elle peut avoir jusqu’à 25 Mo et 50 mégapixels, et le nombre de recherches par heure est limité. Votre photo sert uniquement à la recherche et est supprimée aussitôt ; elle n’est pas conservée.
+
+<!--T:6-->
+== Les résultats ==
+Au bout de quelques secondes, la page affiche jusqu’à 15 œuvres en deux groupes, les plus ressemblantes d’abord. Chaque œuvre est présentée avec son image et ses données principales. Cliquez sur une œuvre pour ouvrir sa page.
+
+<!--T:7-->
+=== Probablement votre œuvre ===
+Ce groupe n’apparaît que si la photo d’une œuvre correspond nettement mieux à la vôtre que toutes les autres. Il contient en général une seule œuvre ; il peut en contenir davantage si le catalogue a presque la même image pour plusieurs œuvres. Si aucune œuvre ne se détache, le groupe est absent et la liste commence par les œuvres ressemblantes : l’œuvre n’est alors probablement pas dans le catalogue, ou la photo ne respecte pas les règles ci-dessus.
+
+<!--T:8-->
+=== Œuvres ressemblantes ===
+Le reste de la liste : des œuvres qui ressemblent à votre photo, pas des correspondances. Elles sont classées d’après leur aspect général : les '''tons''' (plus ou moins clairs), les '''couleurs''' et la '''texture''' (des traits fins ou grossiers, la direction des lignes). L’endroit où se trouvent les traits dans l’image ne compte pas ; c’est pourquoi des œuvres de la même série apparaissent souvent ici.
+* C’est l’aspect qui est comparé, pas le sujet : une œuvre sur le même sujet mais avec une autre surface peut manquer, et des œuvres d’autres années avec une surface semblable peuvent apparaître.
+* Entre deux places voisines, l’écart est faible : la deuxième œuvre est nettement plus ressemblante que la quinzième, mais l’ordre de deux œuvres voisines ne veut pas dire grand-chose.
+* Une œuvre qui a plusieurs photos dans le catalogue apparaît une seule fois, avec la photo la plus proche de la vôtre.
+
+<!--T:9-->
+== Si votre œuvre ne figure pas dans la liste ==
+Essayez d’abord de nouveau avec une photo prise bien de face et recadrée exactement sur les bords de l’œuvre : une photo avec un mur, un cadre ou une partie coupée ne trouve presque jamais l’œuvre. Si l’œuvre n’apparaît toujours pas, il se peut qu’elle ne soit pas encore dans le catalogue ou qu’elle n’ait pas de photo publiée. Sur open.cr, vous pouvez écrire à l’artiste ou aux auteurs du catalogue (voir la [[FAQ/fr|FAQ]]). Sur enriquebrinkmann.es, '''My work is not in this list''' indique où écrire. Envoyez de bonnes images du recto et du verso de l’œuvre, son titre, ses dimensions, son support et sa technique, l’année de création et la provenance.
+
+<!--T:10-->
+== Ce qu’une correspondance ne prouve pas ==
+Si une œuvre figure dans la liste, cela signifie seulement que votre photo ressemble à celle du catalogue. Cela ne confirme pas que votre œuvre est authentique : une reproduction de la photo du catalogue est tout aussi ressemblante.

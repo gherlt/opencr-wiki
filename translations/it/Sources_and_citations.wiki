@@ -1,0 +1,201 @@
+<!--T:Page display title-->
+Fonti e citazioni
+
+<!--T:1-->
+Ogni affermazione di un catalogo ragionato dovrebbe essere verificabile: quale libro indica questo numero di catalogo, chi ha misurato quest’opera, da dove viene questa data? openCR lo registra con '''fonti''' e '''citazioni''', le note a piè di pagina del catalogo online.
+
+<!--T:2-->
+* Una '''fonte''' è ciò da cui proviene un’informazione: una pubblicazione, una lettera, una perizia, un’intervista, una conversazione con l’artista, un sito web. Si inserisce una sola volta e si riutilizza ovunque venga citata, in qualsiasi catalogo.
+* Una '''citazione''' collega una scheda, o un suo campo, a una fonte, con l’indicazione del punto della fonte: «questa data proviene da quella lettera, pagina 2».
+
+<!--T:3-->
+Una scheda o un campo può avere un numero qualsiasi di citazioni.
+
+<!--T:4-->
+== Fonti ==
+Una fonte non è un riferimento scritto come testo. È conservata in campi separati, e openCR ne compone il titolo nella lingua di chi legge. La stessa lettera compare come
+* ''Letter from A to B, Paris, 12 March 1974'' in inglese,
+* ''Brief von A an B, Paris, 12. März 1974'' in tedesco,
+* ''Carta de A a B, Paris, 12 de marzo de 1974'' in spagnolo.
+
+<!--T:5-->
+Il tipo, i ruoli, il paese e la data vengono tradotti; i nomi, la città e il titolo originale compaiono così come sono stati inseriti.
+
+<!--T:6-->
+Una fonte ha i campi seguenti. Quali siano disponibili nel modulo dipende dal tipo.
+{| class="wikitable"
+! Campo !! Contenuto
+|-
+| '''Tipo''' || Di che tipo di fonte si tratta; si veda [[#Tipi di fonti|Tipi di fonti]]. Obbligatorio.
+|-
+| '''Persone''' || Una riga per ogni ruolo previsto dal tipo, per esempio ''Mittente'' e ''Destinatario'' di una lettera. Ogni persona è una voce della [[Directory/it|rubrica]] o un [[Artists/it|artista]], da trovare con ''Cerca un nome''. Se nessuno sa dire chi fosse, scelga '''Sconosciuto''': l’esaminatore sconosciuto, il proprietario sconosciuto.
+|-
+| '''Data''' || Giorno, mese e anno, tutti facoltativi, con una precisazione come ''approssimativo''. I tipi che comprendono un periodo hanno ''Data (inizio)'' e ''Data (fine)''.
+|-
+| '''Città''', '''Paese''' || Dove la fonte è stata scritta o rilasciata, o dove è conservata.
+|-
+| '''Lingua''' || La lingua della fonte.
+|-
+| '''Numero di riferimento''' || Il numero di un fascicolo, di un certificato o di una fattura, oppure la segnatura di un archivio.
+|-
+| '''Indirizzo web''', '''Consultato il''' || Per i siti web: l’indirizzo e il giorno della consultazione. Entrambi sono obbligatori.
+|-
+| '''Titolo originale''' || Il titolo proprio della fonte, così com’è scritto, se ne ha uno.
+|-
+| '''Descrizione''' || Una breve descrizione, un testo per ogni lingua dell’interfaccia.
+|-
+| '''Nome negli elenchi''' || Il nome con cui i curatori trovano la fonte quando la cercano. Se lasciato vuoto, viene formato dal titolo.
+|-
+| '''Pubblica''' || Se i visitatori vedono la fonte; si veda [[#Chi vede che cosa|Chi vede che cosa]].
+|}
+
+<!--T:7-->
+Una fonte del tipo ''Pubblicazione'' indica soltanto una [[Publications/it|pubblicazione]] della bibliografia, che si trova tramite il titolo. Il suo titolo è composto dal titolo e dall’anno della pubblicazione; gli autori e tutti gli altri dati si trovano nella bibliografia.
+
+<!--T:8-->
+=== Tipi di fonti ===
+Ogni tipo ha i propri ruoli. Un ruolo contrassegnato come ''obbligatorio'' deve indicare una persona o essere impostato su ''Sconosciuto''. Ogni tipo tranne ''Pubblicazione'' ha una data; «data inizio–fine» indica i tipi che comprendono un periodo.
+{| class="wikitable"
+! Tipo !! Ruoli !! Altri campi
+|-
+| '''Pubblicazione''' || — || la pubblicazione
+|-
+| '''Lettera / corrispondenza''' || Mittente (obbligatorio), Destinatario (obbligatorio) || data inizio–fine, città e paese, lingua, numero di riferimento
+|-
+| '''E-mail''' || Mittente (obbligatorio), Destinatario (obbligatorio) || data, lingua
+|-
+| '''Certificato''' || Emittente (obbligatorio), Destinatario || data, città e paese, numero di riferimento
+|-
+| '''Fattura / bolla di consegna''' || Emittente (obbligatorio), Destinatario || data, numero di riferimento
+|-
+| '''Manoscritto / appunti / diario''' || Autore (obbligatorio) || data inizio–fine, lingua, numero di riferimento, titolo originale
+|-
+| '''Perizia''' || Esaminatore (obbligatorio) || data, lingua, numero di riferimento, titolo originale
+|-
+| '''Fascicolo d’archivio''' || Archivio depositario (obbligatorio) || data inizio–fine, città e paese, numero di riferimento (la segnatura), titolo originale
+|-
+| '''Intervista''' || Intervistato (obbligatorio), Intervistatore || data, città e paese, lingua
+|-
+| '''Comunicazione personale''' || Informatore (obbligatorio), Destinatario || data
+|-
+| '''Esame diretto dell’opera''' || Esaminatore (obbligatorio) || data, città e paese
+|-
+| '''Film / video''' || Regista, Produttore || data inizio–fine, lingua, numero di riferimento, titolo originale
+|-
+| '''Fotografia (come prova)''' || Fotografo || data, città e paese, numero di riferimento
+|-
+| '''Sito web''' || Autore, Casa editrice || data, indirizzo web e data di consultazione (obbligatori), lingua, titolo originale
+|-
+| '''Materiale fornito''' || Fornitore (obbligatorio), Destinatario || data
+|-
+| '''Altro documento''' || Autore, Emittente || data inizio–fine, città e paese, lingua, numero di riferimento, titolo originale
+|}
+
+<!--T:9-->
+=== Scegliere il tipo ===
+* Le informazioni ricevute in una conversazione, al telefono o in modo informale, per esempio dall’artista, da un erede, da un proprietario o da un mercante d’arte, sono una '''Comunicazione personale''', con quella persona come ''Informatore''.
+* L’esame dell’opera stessa, per esempio per misurarla, è un '''Esame diretto dell’opera'''. Il parere scritto di un esperto è una '''Perizia'''.
+* Le fotografie, le scansioni o i documenti che qualcuno le ha trasmesso sono '''Materiale fornito''', con quella persona o istituzione come ''Fornitore''.
+* Le opere a stampa e pubblicate vanno nella bibliografia: le inserisca come [[Publications/it|pubblicazioni]] e le citi con una fonte del tipo '''Pubblicazione'''. Le lettere inedite, le e-mail, i certificati, le fatture, i manoscritti e i diari sono fonti con un tipo proprio, non pubblicazioni.
+* Usi '''Altro documento''' solo se nessun altro tipo è adatto.
+
+<!--T:10-->
+=== Chi può creare e modificare le fonti ===
+Ogni curatore può creare una fonte. La fonte viene salvata subito (''Salva la fonte e usala'' nella finestra delle citazioni, ''Salva la fonte'' nel caricamento delle immagini), indipendentemente dalla scheda che si sta modificando, e da quel momento può essere citata in qualsiasi catalogo. Una fonte può essere modificata solo dal curatore che l’ha creata e dall’amministratore della piattaforma.
+
+<!--T:11-->
+Le scansioni o le fotografie di una fonte, per esempio di una lettera o di un certificato, si aggiungono nella pagina della fonte con ''Aggiungi scansioni''; può farlo chi ha il diritto di modificare la fonte.
+
+<!--T:12-->
+== Citazioni ==
+Una citazione collega una scheda, o uno dei suoi campi, a una fonte. Contiene:
+{| class="wikitable"
+! Campo !! Contenuto
+|-
+| '''Campo''' || Il campo che la citazione documenta, oppure ''Intera scheda''.
+|-
+| '''Fonte''' || Una fonte esistente, da trovare tramite il suo nome negli elenchi, o una nuova. Prima che si scriva qualcosa, l’elenco propone le fonti già citate nel catalogo dell’artista.
+|-
+| '''Punto della fonte''' || Un numero qualsiasi di indicazioni, ciascuna con un tipo e un valore; si veda sotto.
+|-
+| '''Citazione testuale''' || Il passo che documenta il valore, parola per parola, nella lingua della fonte, con la sua ''Lingua della citazione testuale''. Le citazioni testuali non vengono mai tradotte.
+|-
+| '''Commento''' || Un’osservazione sulla citazione, un testo per ogni lingua dell’interfaccia: per esempio perché la fonte è dubbia o come se ne è ricavato un valore.
+|-
+| '''Pubblica''' || Se i visitatori vedono questa citazione.
+|}
+
+<!--T:13-->
+Chi può modificare una scheda può aggiungerne, modificarne e rimuoverne le citazioni. Le citazioni di una misura, o di qualsiasi altra voce nella pagina di un’opera, seguono l’opera; quelle di un’immagine, la scheda a cui appartiene; quelle di un indirizzo, la sua voce della rubrica; quelle di una relazione, l’una o l’altra delle due voci che collega; quelle di un nome alternativo, il suo artista. Le citazioni di una fonte possono essere modificate da chi può modificare la fonte.
+
+<!--T:14-->
+=== Punto della fonte ===
+''Aggiungi pagina, figura …'' aggiunge un’indicazione. Il suo valore è un testo libero di 50 caratteri al massimo, come ''14'', ''12–14'' o ''00:03:20''. L’abbreviazione viene anteposta nella lingua di chi legge: ''p. 14'', ''S. 14'', ''pág. 14''.
+{| class="wikitable"
+! Indicazione !! Inglese !! Tedesco !! Spagnolo
+|-
+| Pagina || p. || S. || pág.
+|-
+| Volume || vol. || Bd. || vol.
+|-
+| Figura || fig. || Abb. || fig.
+|-
+| Tavola || pl. || Taf. || lám.
+|-
+| Numero di catalogo || no. || Nr. || n.º
+|-
+| Carta || fol. || fol. || fol.
+|-
+| Foglio || sheet || Bl. || h.
+|-
+| Timecode || colspan="3" | (nessuna abbreviazione)
+|-
+| Voce || item || Pos. || part.
+|}
+
+<!--T:15-->
+=== Aggiungere citazioni ===
+Le citazioni si aggiungono nella pagina della scheda stessa, nella vista dei curatori (''Modalità di modifica''): la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte. I pulsanti compaiono per chi può modificare la scheda.
+* ''Aggiungi una fonte'', un piccolo libro con un segno (+) dopo un valore, aggiunge una citazione a quel valore. Le misure, gli indirizzi, le relazioni e i nomi alternativi mostrati nella pagina hanno un pulsante proprio. Lo stesso vale, nella pagina di un’opera, per ogni altro titolo, persona o ente, attribuzione, voce della provenienza, vendita, parte, edizione, esemplare e singolo esemplare, e per ogni immagine di un’opera, di un evento o di una pubblicazione. Le citazioni degli indirizzi di una voce della rubrica si aggiungono nella loro finestra, nella pagina ''Indirizzi'' della voce (si veda [[Directory/it#Indirizzi|Indirizzi]]).
+* ''Aggiungi una fonte per l’intera scheda'', sotto '''Fonti''' in fondo alla pagina, aggiunge una citazione alla scheda nel suo insieme.
+* ''Modifica'' e ''Rimuovi'' si trovano nel riquadro che elenca le fonti di un valore e nell’elenco ''Fonti'' in fondo alla pagina. ''Rimuovi'' chiede una conferma.
+Ogni pulsante apre la '''finestra delle citazioni'''. ''Salva'' salva subito la citazione, da sola, e la pagina si ricarica per mostrarla; ''Annulla'' chiude la finestra senza salvare.
+
+<!--T:21-->
+Nella finestra:
+* '''Campo''' compare solo se il pulsante vale per più campi, come la data, il luogo e il paese di creazione: scelga quello che la fonte documenta.
+* '''Fonte''': sotto l’elenco dei tipi, il campo di ricerca e ''Nuova fonte'', la finestra propone tre delle fonti già citate nel catalogo dell’artista (per una scheda senza artista, citate ovunque), come ''Usate di recente'', ''Le più usate'' o ''Create di recente''; ''Create di recente'' prende le fonti più nuove in assoluto. Se si sceglie un tipo al posto di ''Tutti i tipi'', la proposta si limita a quel tipo; scrivendo, si cerca tra tutte le fonti in base al loro nome negli elenchi. Faccia clic su una fonte per sceglierla; ''Cambia fonte'' riporta all’elenco.
+* '''Nuova fonte''' trasforma la finestra nel modulo della fonte. ''Salva la fonte e usala'' salva la fonte e torna alla citazione con la fonte già scelta; ''Indietro'' torna senza salvarla. Una fonte scelta che può modificare ha ''Modifica la fonte''.
+* Gli altri campi, da ''Punto della fonte'' a ''Pubblica'', sono descritti in [[#Citazioni|Citazioni]].
+
+<!--T:16-->
+Le fonti si collegano anche in altri due punti:
+* '''Caricamento di immagini''': ''Caricamento in massa di nuove opere'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del fotografo, che è indicato nell’immagine stessa.
+* '''Copia di un’opera''': con ''Copia le fonti'' (selezionato all’inizio), ogni sezione copiata mantiene le citazioni dell’originale.
+
+<!--T:17-->
+== Leggere le fonti ==
+* Un valore con fonti è seguito da una piccola icona a forma di libro, con il numero delle citazioni se sono più di una. Vi passi sopra con il mouse per vedere i titoli delle fonti. Se vi fa clic o la tocca, oppure la raggiunge con la tastiera e preme Invio, un riquadro le elenca: il titolo di ogni fonte con il punto della fonte (''p. 14'', ''n. 25''), la citazione testuale nella lingua originale e il commento. Esc, un clic altrove o il pulsante di chiusura chiudono il riquadro.
+* Ogni titolo è un link. Una fonte ''Pubblicazione'' apre la pagina della pubblicazione. Qualsiasi altra fonte apre la propria '''pagina della fonte''': tipo, persone (con un link alla loro pagina della rubrica o dell’artista), data, luogo, lingua, titolo originale, numero di riferimento, indirizzo web e descrizione, e le schede che la citano, sotto ''Citazioni nelle schede'' con il loro numero.
+* In fondo alla pagina, '''Fonti''' conta le citazioni, per esempio ''3 fonti (2 su campi, 1 sull’intera scheda)'', ed elenca quelle della scheda nel suo insieme, seguite dalle eventuali citazioni di un campo che la pagina non mostra.
+* Le pagine di opere, voci della rubrica, pubblicazioni, eventi, artisti e fonti mostrano questi segni allo stesso modo, per esempio accanto a titoli, nomi, date, indirizzi e relazioni; ogni misura di un’opera ha il proprio.
+* L’interruttore '''Visualizzazione accessibile''' in alto nella pagina mette parole accanto alle icone, ingrandisce i pulsanti e scrive le fonti per intero sotto il loro valore invece che in un riquadro. Il browser ricorda l’impostazione.
+
+<!--T:18-->
+=== Chi vede che cosa ===
+I visitatori vedono una citazione solo se sia la citazione sia la sua fonte sono impostate come ''Pubblica''. Nella vista dei curatori compaiono tutte le citazioni, e quelle nascoste ai visitatori sono contrassegnate con ''(non pubblica)''. Se una voce nasconde il nome di una persona, per esempio come ''Collezione privata'' nella storia della proprietà, i visitatori non ne vedono nemmeno le fonti, perché potrebbero rivelarne il nome.
+
+<!--T:19-->
+== Il vecchio campo per l’origine dei dati ==
+Fino a ottobre 2026 le opere e le loro misure avevano un unico campo ''Data source type'', con una ''Data source''. Le fonti e le citazioni lo hanno sostituito. I suoi valori sono diventati citazioni della scheda nel suo insieme:
+* una pubblicazione (un catalogo ragionato, la bibliografia): una fonte ''Pubblicazione'', con il ''Riferimento'' dell’opera come ''numero di catalogo'', se l’opera ne aveva uno;
+* l’artista, gli eredi, un editore o un proprietario: una ''Comunicazione personale'' con quella persona come ''Informatore'';
+* un esame fisico: un ''Esame diretto dell’opera''.
+Se i vecchi dati non indicavano una persona, l’informatore o l’esaminatore è ''Sconosciuto''. Se sa chi era, lo comunichi all’amministratore della piattaforma, che può completare la fonte.
+
+<!--T:20-->
+== Si veda anche ==
+* [[Publications/it|Pubblicazioni]]: la bibliografia
+* [[Objects/it|Opere]] · [[Directory/it|Rubrica]] · [[Artists/it|Artisti]]
+* [[Reading an artwork page/it|Leggere la pagina di un’opera]]
+* [[Field reference/Sources|Guida ai campi: fonti]]: ogni campo del modulo delle fonti e delle citazioni

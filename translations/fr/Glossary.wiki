@@ -1,0 +1,133 @@
+<!--T:Page display title-->
+Glossaire
+
+<!--T:1-->
+Termes employés dans les catalogues raisonnés et sur openCR, classés dans l’ordre alphabétique des termes anglais, indiqués entre parenthèses lorsqu’ils diffèrent.
+
+<!--T:2-->
+; Intervenant (''agent'')
+: Une personne ou une institution qui a participé à la réalisation ou à la publication d’une œuvre : imprimeur, éditeur, fonderie, photographe, collaborateur. Sur openCR, les intervenants sont des entrées du [[#Directory|carnet d’adresses]].
+
+<!--T:32-->
+; <span id="ArtObjectID"></span>Art Object ID
+: Un numéro qui n’appartient qu’à une seule œuvre, édition ou partie. Il figure sur la page de l’œuvre, et le lien permanent de l’œuvre (''open.cr permalink'') le contient.
+
+<!--T:3-->
+; Épreuve d’artiste (''artist’s proof'' ; A.P., E.A., P.A.)
+: Les épreuves d’une estampe réservées à l’artiste, en dehors de l’édition numérotée. Elles portent la mention ''A.P.'' (artist’s proof), ''E.A.'' (épreuve d’artiste) ou ''P.A.'' (prueba de artista).
+
+<!--T:4-->
+; Attribut (''attribute'')
+: Sur openCR, toute marque sur une œuvre : signature, monogramme, date, numéro, cachet, timbre sec, filigrane, inscription. Elle est enregistrée avec son emplacement sur l’œuvre et, si possible, une transcription.
+
+<!--T:33-->
+; Attribution
+: L’opinion sur la question de savoir si une œuvre est de l’artiste. Sur openCR, elle a deux parties : une décision (''accepté'', ''incertain'', ''rejeté'' ou ''en cours d’examen'') et, si l’œuvre n’est pas simplement de l’artiste, sa relation avec l’artiste, comme ''attribué à'', ''atelier de'', ''entourage de'' ou ''d’après''.
+
+<!--T:5-->
+; Bon à tirer (BAT)
+: L’épreuve approuvée par l’artiste, qui sert de modèle pour toute l’édition.
+
+<!--T:6-->
+; Fonte (''cast'')
+: Un exemplaire d’une sculpture obtenu à partir d’un moule, par exemple en bronze. Une édition de sculpture se compose d’un certain nombre de fontes.
+
+<!--T:7-->
+; Catalogue raisonné
+: L’inventaire complet et scientifique de toutes les œuvres connues d’un artiste (ou de toutes ses œuvres d’un même genre, comme les estampes), avec, pour chaque œuvre, les images, les données techniques, les dates, la provenance, les expositions et la bibliographie.
+
+<!--T:30-->
+; Citation
+: Sur openCR, le lien entre une valeur, ou une fiche entière, et la [[#Source|source]] dont elle provient, avec l’endroit dans la source, par exemple une page. Une petite icône de livre après une valeur signale ses citations ; s’il y en a plusieurs, elle en indique le nombre. Voir [[Sources and citations/fr|Sources et citations]].
+
+<!--T:8-->
+; Composant (''component'')
+: Sur openCR, un matériau, un support ou une technique d’une œuvre, par exemple l’huile, la toile, le papier ou la gravure.
+
+<!--T:9-->
+; <span id="Directory"></span>Carnet d’adresses (''directory'')
+: Sur openCR, le registre de toutes les personnes et institutions : propriétaires, galeries, musées, imprimeurs, éditeurs, photographes, auteurs. Une même entrée peut apparaître dans plusieurs catalogues.
+
+<!--T:10-->
+; Édition (''edition'')
+: L’ensemble des épreuves tirées d’une même planche, d’une même pierre ou d’un même bois (pour les estampes) ou des fontes réalisées d’après un même modèle (pour les sculptures), généralement limité et numéroté, par exemple ''1/75 à 75/75''.
+
+<!--T:11-->
+; Hors commerce (H.C.)
+: Les épreuves en dehors de l’édition numérotée, destinées à l’origine à l’imprimeur, à l’éditeur ou à la promotion.
+
+<!--T:12-->
+; Épreuve (''impression'')
+: Une feuille tirée d’une planche, d’une pierre ou d’un bois.
+
+<!--T:13-->
+; Référence, référence interne (''reference, internal reference'')
+: Le numéro d’une œuvre dans le catalogue raisonné. Les formulaires et la page de l’œuvre l’appellent ''Référence'' ; les listes d’œuvres peuvent être triées ''par référence interne''.
+
+<!--T:14-->
+; LIDO
+: Un format de données pour l’échange d’informations sur les objets de musée. Certaines fiches d’openCR ont été importées de fichiers LIDO.
+
+<!--T:15-->
+; Partie mesurée (''measurement extent'')
+: Ce à quoi se rapporte une mesure : l’image, la feuille, la planche, le cadre, etc. Une estampe peut avoir plusieurs mesures, une par partie mesurée.
+
+<!--T:16-->
+; Monogramme (''monogram'')
+: Les initiales de l’artiste, utilisées à la place d’une signature complète.
+
+<!--T:17-->
+; Multiple
+: Une œuvre conçue pour être produite en plusieurs exemplaires identiques, souvent sous forme d’édition.
+
+<!--T:18-->
+; Œuvre en plusieurs parties (''multi-part work'')
+: Une seule œuvre composée de plusieurs éléments, comme un diptyque ou un triptyque. Sur openCR, ces éléments sont des ''parties''.
+
+<!--T:19-->
+; Édition posthume (''posthumous edition'')
+: Une édition imprimée ou fondue après la mort de l’artiste, généralement autorisée par les héritiers ou la succession.
+
+<!--T:20-->
+; Épreuve d’imprimeur (''printer’s proof'' ; P.P.)
+: Une épreuve réservée à l’imprimeur.
+
+<!--T:21-->
+; Tirage (''print run'')
+: Le nombre total d’épreuves d’une estampe.
+
+<!--T:22-->
+; Provenance
+: L’historique des propriétaires d’une œuvre, de l’artiste au propriétaire actuel. Une lacune, lorsque personne ne sait qui a eu l’œuvre, est signalée par ''[...]''.
+
+<!--T:23-->
+; Précision (''qualifier'')
+: Un mot qui indique le degré de certitude ou d’exactitude d’une valeur : ''approximatif'', ''avant'', ''après'', ''au plus tôt'', ''au plus tard'' pour les dates ; ''à vue'', ''maximum'', ''encadré'' et d’autres pour les mesures ; ''probablement'' et ''peut-être'' pour les propriétaires.
+
+<!--T:24-->
+; Recto, verso
+: Le devant et le dos d’une feuille ou d’un tableau.
+
+<!--T:25-->
+; Dimensions à vue (''sight size'')
+: Les dimensions de la partie visible d’une œuvre encadrée, prises à l’intérieur du cadre ou du passe-partout.
+
+<!--T:31-->
+; <span id="Source"></span>Source
+: Ce dont provient une information : une publication, une lettre, un rapport d’expertise, un entretien, une conversation avec l’artiste, un site web. Sur openCR, une source est saisie une seule fois et peut être citée dans n’importe quel catalogue. Voir [[Sources and citations/fr|Sources et citations]].
+
+<!--T:26-->
+; Suite
+: Une série d’œuvres cataloguées séparément mais conçues comme un tout, par exemple un portfolio d’estampes. Sur openCR, une suite a sa propre fiche, et chaque membre indique sa position dans la suite.
+
+<!--T:27-->
+; Mot-clé (''tag'')
+: Un terme qui sert à regrouper les œuvres dans le catalogue de l’artiste, par exemple une période, un style, un thème ou un lieu.
+
+<!--T:28-->
+; Épreuve d’essai (''trial proof'')
+: Une épreuve tirée alors que la planche est encore en cours de travail, pour en vérifier l’état.
+
+<!--T:29-->
+; Filigrane (''watermark'')
+: Un motif dans le papier, visible par transparence, qui permet d’identifier le fabricant ou le papier.

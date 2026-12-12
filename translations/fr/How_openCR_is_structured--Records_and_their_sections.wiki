@@ -1,0 +1,142 @@
+<!--T:Page display title-->
+Les fiches et leurs sections
+
+<!--T:1-->
+Chaque fiche d’openCR a des '''données principales''', avec ses informations de base, et des '''sections''' pour les informations qui peuvent être multiples. Une œuvre, par exemple, peut avoir plusieurs titres, plusieurs mesures (image, feuille, cadre) et une longue provenance ; chacune de ces informations est une liste d’entrées dans sa propre section.
+
+<!--T:2-->
+Cette page énumère les sections de chaque entité, sous le nom qu’elles portent sur la page de la fiche. En ''Mode édition'', un crayon en haut de la page ouvre les données principales dans une fenêtre contextuelle ; l’icône « + » à côté du titre d’une section ajoute une entrée, le crayon devant une entrée la modifie et la corbeille derrière elle la supprime. La plupart des pages ont aussi les blocs ''Sources'' et ''Notes'' (voir [[Sources and citations/fr|Sources et citations]]). Pour une vue d’ensemble, voir [[How openCR is structured/fr|La structure d’openCR]].
+
+<!--T:3-->
+== Œuvres ==
+{| class="wikitable"
+! Section !! Ce qu’on y trouve
+|-
+| Matériaux et techniques || Ce dont l’œuvre est faite : huile, toile, papier, acrylique, gravure, etc.
+|-
+| Couleurs || Les couleurs de l’œuvre
+|-
+| Attributs || Les marques et les inscriptions : signé, daté, numéroté, estampillé, avec leur emplacement et le texte figurant sur l’œuvre
+|-
+| Dimensions || Les dimensions, une ligne par partie mesurée (par exemple image, feuille, cadre)
+|-
+| Parties de l’œuvre || Les parties nommées d’une œuvre qui en compte plusieurs, comme les panneaux d’un triptyque
+|-
+| Éditions || Les éditions d’une estampe : édition courante, épreuves d’artiste, épreuves d’essai, etc.
+|-
+| Exemplaires || Les fontes ou les exemplaires d’une sculpture ou d’un multiple
+|-
+| Exemplaires individuels || Des exemplaires physiques pris un par un, comme une fonte ou une épreuve, saisis chacun sur sa propre page
+|-
+| Autres titres || Les autres titres de l’œuvre : alternatifs, traduits, ou tels qu’ils sont utilisés dans une publication
+|-
+| Intervenants || Les personnes et les institutions qui ont participé à l’œuvre : imprimeur, éditeur, fonderie, photographe, coauteur
+|-
+| Attribution || Les opinions sur la question de savoir si l’œuvre est de l’artiste
+|-
+| Dates || Les événements datés de la vie de l’œuvre, comme la signature, l’impression ou la restauration
+|-
+| Expositions || Les expositions où l’œuvre a été présentée
+|-
+| Provenance || L’historique des propriétaires, avec les prêts et les lacunes
+|-
+| Transactions || Les ventes et les ventes aux enchères
+|-
+| Références || Les publications qui mentionnent ou reproduisent l’œuvre
+|-
+| Mots-clés || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à cette œuvre
+|-
+| Œuvres liées || Les liens vers d’autres œuvres : étude pour, copie d’après, version de, etc.
+|-
+| Notes || Les remarques sur l’œuvre, publiques ou privées
+|-
+| Corrections et compléments || Les fiches avec ce qu’une autre source corrige ou ajoute
+|}
+Les images figurent dans la colonne de gauche de la page. En ''Mode édition'', ''Téléverser une image'' en ajoute une et ''Gestion des images'' en donne la liste (voir [[Objects/fr#Images|Images]]).
+
+<!--T:4-->
+== Artistes ==
+La page principale de l’artiste montre les données principales. Les sections se trouvent sur la page de détail, ''Plus de détails sur l’artiste'' :
+{| class="wikitable"
+! Section !! Ce qu’on y trouve
+|-
+| Coordonnées || Les numéros de téléphone, les adresses e-mail, les sites web, les réseaux sociaux
+|-
+| Alias de l’artiste || Les autres noms : traductions, pseudonymes et autres graphies du nom de l’artiste
+|-
+| Artiste - Relations avec le carnet d’adresses || Les liens vers des personnes et des institutions : galeriste, éditeur, famille, mentor, héritier, etc.
+|-
+| Publications utilisées comme référence || Les pages où des publications traitent de l’artiste
+|-
+| Artiste - langues choisies || Les langues dans lesquelles le catalogue de l’artiste doit être publié (visible seulement en ''Mode édition'')
+|-
+| Gestion des modèles || Les modèles de matériaux et de techniques pour les nouvelles œuvres (visibles seulement pour les rédacteurs de l’artiste)
+|-
+| Définition des catégories || Les types d’œuvres que ce catalogue range dans une autre catégorie que le classement général, pour filtrer le catalogue
+|-
+| Mots-clés propres à l’artiste || Les mots-clés de l’artiste pour regrouper les œuvres
+|-
+| Œuvres dans des collections || Les musées, les institutions et les collectionneurs qui possèdent des œuvres de l’artiste
+|}
+Les biographies ont leur propre page, ''À propos de l’artiste'', avec un texte par langue et par type (''Vie'' ou ''Art'').
+
+<!--T:5-->
+== Publications ==
+{| class="wikitable"
+! Section !! Ce qu’on y trouve
+|-
+| Intervenants || Les auteurs, les éditeurs scientifiques, les maisons d’édition et les autres contributeurs
+|-
+| Langues utilisées || Les langues dans lesquelles la publication est écrite
+|-
+| Artistes liés || Les artistes dont traite la publication ; c’est par eux qu’elle figure dans leur bibliographie et que se décide qui peut la modifier
+|-
+| Références à des artistes || Les pages où la publication traite de chaque artiste
+|-
+| Événements liés || Les événements que documente la publication, par exemple l’exposition qu’accompagne un catalogue d’exposition
+|-
+| Publications liées || Les liens vers d’autres publications : partie de, version de, copie ou fac-similé de, basé sur, etc.
+|-
+| Œuvres référencées || Les œuvres qui citent cette publication
+|-
+| Images de la publication || Les images de la publication, comme sa couverture
+|}
+
+<!--T:6-->
+== Événements ==
+{| class="wikitable"
+! Section !! Ce qu’on y trouve
+|-
+| Artistes liés || Les artistes qui ont participé, et leur relation avec l’événement
+|-
+| Intervenants liés || Les personnes et les institutions concernées : organisateur, commissaire d’exposition, galerie, sponsor
+|-
+| Lieux et dates || Où et quand l’événement a eu lieu ; une exposition itinérante en a plusieurs
+|-
+| Publications liées || Les publications qui documentent l’événement
+|-
+| Description || Un texte sur l’événement, un par langue
+|-
+| Œuvres liées || Les œuvres présentées, avec la référence, le prêteur et le titre utilisé dans l’exposition
+|-
+| Images de l’événement || Les images de l’événement, comme des vues d’installation ou des affiches
+|}
+
+<!--T:7-->
+== Carnet d’adresses ==
+{| class="wikitable"
+! Section !! Ce qu’on y trouve
+|-
+| Adresse || L’adresse principale ; en ''Mode édition'', un lien vers la page ''Adresses'' avec toutes les adresses, chacune avec son type et sa période de validité
+|-
+| Coordonnées || Les numéros de téléphone, les adresses e-mail, les sites web
+|-
+| Activités || Ce que fait la personne ou l’institution : galerie, éditeur, photographe, commissaire d’exposition, etc.
+|-
+| Personnes et organisations liées || Les liens entre des entrées du carnet d’adresses, par exemple entre une personne et une institution
+|-
+| Événements liés || Les événements auxquels l’entrée a participé, avec son rôle
+|-
+| Description || Un texte sur l’entrée
+|}
+La page énumère aussi les endroits où l’entrée apparaît dans d’autres fiches. Ces listes sont remplies à partir de ces fiches (''Artistes de la collection'' peut aussi se remplir ici) : ''Relations avec l’artiste'', ''Publications (comme éditeur)'', ''Publications (comme auteur)'' et une liste pour chaque autre rôle, comme ''Publications (comme coauteur)'', ''Artistes de la collection'', ''Œuvres possédées'' (d’après les provenances), ''Intervenant'' et ''Mentions sur des œuvres''.

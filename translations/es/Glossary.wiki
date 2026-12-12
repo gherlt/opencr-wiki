@@ -101,7 +101,7 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 : La historia de la propiedad de una obra, desde el artista hasta el propietario actual. Una laguna, cuando nadie sabe quién tuvo la obra, se muestra como ''[...]''.
 
 <!--T:23-->
-; Clasificación (''qualifier'')
+; Calificador (''qualifier'')
 : Una palabra que indica lo seguro o lo exacto que es un valor: ''aproximado'', ''antes de'', ''después de'', ''como muy pronto'', ''como muy tarde'' en las fechas; ''a la vista'', ''máximo'', ''enmarcado'' y otras en las medidas; ''probablemente'' y ''posiblemente'' en los propietarios.
 
 <!--T:24-->

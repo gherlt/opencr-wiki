@@ -56,7 +56,7 @@ One line for each role of the type, for example ''Sender'' and ''Recipient'' of 
 |-
 | '''Role''' || The role of the person in the source, such as Sender and Recipient of a letter or Examiner of an expert report. It is not chosen: the form shows one line for each role of the type, labelled with the role. A role marked with an asterisk is required and must name a person or be set to Unknown. || set by the type || 
 |-
-| '''Search name''' || The person or institution, as a directory entry (the form says address book), found with Search name. || link to a directory entry || 
+| '''Search name''' || The person or institution, as a directory entry, found with Search name. || link to a directory entry || 
 |-
 | '''Search name: artist''' || The person, as an artist of openCR, found with Search name. || link to an artist || 
 |-
@@ -67,9 +67,9 @@ One line for each role of the type, for example ''Sender'' and ''Recipient'' of 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || The form has one Description box per system language, labelled with the language, for example Description (English). || one box per language || German, English, Spanish, French, Italian
+| '''Language''' || Language of the text; each language once. || one text per language || German, English, Spanish, French, Italian
 |-
-| '''Description''' || A short description of the source in this language. Optional: an empty box is not saved. Publications have none; their details are in the bibliography. || long text || 
+| '''Description''' || A short description of the source in this language, if it needs one. Publications have none; their details are in the bibliography. || long text || 
 |}
 
 == Citations ==
@@ -102,7 +102,7 @@ Any number of lines per citation, added with ''Add page, figure …'' and remove
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || Chosen when a comment is added: one comment per language. The page's language is preselected; a language that already has a comment is not offered again. || one box per language || German, English, Spanish, French, Italian
+| '''Language''' || Chosen when a comment is added: one comment per language. The page's language is preselected; a language that already has a comment is not offered again. || one text per language || German, English, Spanish, French, Italian
 |-
 | '''Comment''' || A remark on the citation in this language, for example why the source is doubted or how a value was derived from it. Optional. "Apply" adds it to the pop-up's list, where it can be edited or removed; "Save" stores the citation with its comments. || long text || 
 |}

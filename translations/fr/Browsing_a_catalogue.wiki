@@ -1,0 +1,54 @@
+<!--T:Page display title-->
+Parcourir un catalogue
+
+<!--T:1-->
+On trouve les œuvres d’un artiste par l’entrée '''Œuvres''' du menu de sa page. Elle ouvre la page '''Recherche d’œuvres''', où vous choisissez quelles œuvres afficher et comment les afficher.
+
+<!--T:2-->
+== Choisir les œuvres ==
+{| class="wikitable"
+! Option !! Ce qu’elle fait
+|-
+| '''Type d’œuvre''' / '''Catégorie d’œuvre''' || N’affiche que certains types d’œuvres, par exemple seulement les tableaux ou seulement les estampes. ''Type d’œuvre'' utilise les types généraux ; ''Catégorie d’œuvre'', le classement propre à l’artiste, si le catalogue en définit un. Chaque entrée indique le nombre d’œuvres qu’elle contient.
+|-
+| '''Année de création''' (''De'', ''À'') || Limite les œuvres à une période. ''avec Date inconnue'' inclut les œuvres dont l’année n’est pas connue.
+|-
+| '''Mots-clés''' || Affiche les œuvres qui portent l’un des mots-clés de l’artiste, comme une période, un style ou un thème.
+|-
+| '''Le titre contient''' || Affiche les œuvres dont le titre contient les mots que vous saisissez.
+|}
+
+<!--T:3-->
+Laissez une option telle quelle pour tout inclure. Cliquez ensuite sur '''Utilisez des critères pour sélectionner des œuvres'''.
+
+<!--T:4-->
+== Choisir la présentation ==
+'''Présentation''' détermine l’aspect de la liste :
+* '''Liste des titres (sans images)''' et '''Liste courte (sans images)''' : des listes de texte compactes, pratiques pour avoir une vue d’ensemble de nombreuses œuvres ;
+* '''Liste avec vignettes''', '''Liste compacte avec images''', '''Liste avec images moyennes''' et '''Liste avec grandes images''' : des listes avec les données principales de chaque œuvre et une image de taille croissante ;
+* '''Galerie d’images''' : les images seules, disposées en grille.
+
+<!--T:5-->
+'''Ordre''' trie la liste : '''par date''', '''par référence interne''' (le numéro de catalogue, en tri alphabétique ou numérique), '''par type d’œuvre, titre et date''', '''par titre''' ou '''par ID'''.
+
+<!--T:6-->
+== Raccourcis depuis la page de l’artiste ==
+La page de l’artiste offre des liens directs vers les œuvres, sans formulaire à remplir :
+* '''Découvrir par type d’œuvre''' : toutes les œuvres d’un type, avec le nombre d’œuvres par type ;
+* '''Découvrir par année''' : toutes les œuvres d’une année ;
+* '''Découvrir par mot-clé''' : toutes les œuvres qui portent l’un des mots-clés de l’artiste ;
+* '''Les 5 dernières œuvres ajoutées''' : les œuvres entrées le plus récemment dans le catalogue ; ''Afficher les 50 dernières œuvres ajoutées'' ouvre une liste plus longue ;
+* '''Modifiées récemment''' : les œuvres, les événements et les publications de l’artiste qui ont été modifiés en dernier, les plus récents d’abord, avec la date de la modification. Vous pouvez limiter la liste à un type de fiche et à une période, des 7 derniers jours à la dernière année. Elle couvre les modifications depuis le 7 décembre 2026, et seulement celles que les visiteurs peuvent voir.
+
+<!--T:7-->
+== Dans la liste ==
+Chaque entrée présente les données principales de l’œuvre : le titre, le type et la date et, selon la présentation, le numéro de catalogue, les matériaux et une image. Pour les œuvres qui font partie d’une série (une ''suite''), l’entrée indique de quelle suite il s’agit et la position de l’œuvre.
+
+<!--T:8-->
+'''► + infos''' ouvre la page complète de l’œuvre ; voir [[Reading an artwork page/fr|Lire la page d’une œuvre]]. Un clic sur une image l’agrandit.
+
+<!--T:9-->
+== Conseils ==
+* '''Une œuvre manque.''' Vérifiez le filtre des années : les œuvres sans année connue n’apparaissent qu’avec ''avec Date inconnue''. Sinon, il se peut que l’œuvre ne soit pas encore publiée.
+* '''Trop de résultats.''' Combinez les filtres, par exemple un type d’œuvre et une période.
+* '''Les œuvres sans titre''' apparaissent sous la mention « Sans titre » et se retrouvent plus facilement par année ou par type.

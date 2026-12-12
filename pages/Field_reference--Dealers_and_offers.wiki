@@ -37,7 +37,7 @@ Every field of the [[Dealers and offers]] forms, under the headings of the page.
 |-
 | '''Seller''' || The dealer, or the artist selling their own work. It can be chosen only by those who may sell in more than one name. || the dealer or the artist || 
 |-
-| '''What is offered''' || The work itself, one of its editions or one of its parts. A general advert for the artist has none. || the work, one of its editions or parts || 
+| '''What is offered''' || The work itself, one of its editions or one of its parts. A general advert for the artist names no work. || the work, one of its editions or parts || 
 |-
 | '''Copy (for example 12/50 or A.P. 3/10)''' || Which copy you offer, for example 12/50 or A.P. 3/10. || text || 
 |-

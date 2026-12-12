@@ -1,0 +1,2669 @@
+{{Draft/de}}
+<small>Andere Sprachen: [[Field reference/Base tables|English]] · [[Field reference/Base tables/es|Español]] · [[Field reference/Base tables/fr|Français]] · [[Field reference/Base tables/it|Italiano]]</small>
+
+Basis-Tabellen sind die gemeinsamen Listen hinter den Auswahlfeldern der Formulare: Objekttypen, Materialien, Zusätze, Länder, Sprachen, Arten von Beziehungen und viele mehr. Alle Werkverzeichnisse teilen sie, und sie sind in die Sprachen der Oberfläche übersetzt. Da eine Änderung jedes Werkverzeichnis betrifft, stimmen Sie neue Einträge am besten mit dem Plattform-Administrator ab.
+
+Jede Liste unten nennt die Felder, in denen sie verwendet wird. Manche Felder bieten nur einen Teil einer Liste an; die Feldreferenz des Formulars zeigt genau, welche Einträge.
+
+== Einträge ändern und löschen ==
+Die Listen bearbeitet der Plattform-Administrator unter ''Übersicht'' → '''Basis-Tabellen'''. Ein Klick auf einen Eintrag öffnet ihn mit seinen Feldern und seinen Übersetzungen.
+
+'''Ein Eintrag, der noch verwendet wird, lässt sich nicht löschen.''' Die Schaltfläche '''Datensatz löschen''' erscheint erst, wenn kein Datensatz den Eintrag mehr verwendet. Solange er verwendet wird, nennt ein gelber Kasten am Ende der Seite jede Art von Datensatz und jedes Feld, in denen der Eintrag noch vorkommt, mit der Zahl der Zeilen und Links zu bis zu zehn dieser Datensätze.
+
+Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen anderen Eintrag oder leeren Sie das Feld; laden Sie dann die Seite neu. ''Datensatz löschen'' entfernt den Eintrag mit allen seinen Übersetzungen, nach zwei Rückfragen. Wird ein Eintrag von vielen Datensätzen verwendet, ist es meist besser, ihn zu behalten.
+
+== Überblick ==
+* [[#Adressbuch-Beziehungstypen|Adressbuch-Beziehungstypen]] (20)
+* [[#Adresstypen|Adresstypen]] (8)
+* [[#Aktivitäten|Aktivitäten]] (92)
+* [[#Arten alternativer Namen|Arten alternativer Namen]] (4)
+* [[#Arten von Auflagen|Arten von Auflagen]] (53)
+* [[#Arten von Beziehungen zum Künstler|Arten von Beziehungen zum Künstler]] (22)
+* [[#Arten von Datensätzen|Arten von Datensätzen]] (57)
+* [[#Arten von Gruppen|Arten von Gruppen]] (6)
+* [[#Arten von Handlungen|Arten von Handlungen]] (27)
+* [[#Arten von Provenienzeinträgen|Arten von Provenienzeinträgen]] (3)
+* [[#Arten von Titeln|Arten von Titeln]] (10)
+* [[#Attribute (Zeichen und Inschriften)|Attribute (Zeichen und Inschriften)]] (47)
+* [[#Beziehung des Bildes zum Werk|Beziehung des Bildes zum Werk]] (7)
+* [[#Biographietypen|Biographietypen]] (2)
+* [[#Datensatztypen|Datensatztypen]] (3)
+* [[#Druckpapiere|Druckpapiere]] (115)
+* [[#Erwerbsarten|Erwerbsarten]] (13)
+* [[#Farben|Farben]] (524)
+* [[#Fundstellenarten (Stelle in der Quelle)|Fundstellenarten (Stelle in der Quelle)]] (9)
+* [[#Gemessene Teile|Gemessene Teile]] (45)
+* [[#Geschlechter|Geschlechter]] (9)
+* [[#Kommunikationstypen|Kommunikationstypen]] (10)
+* [[#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]] (335)
+* [[#Länder|Länder]] (264)
+* [[#Maßeinheiten|Maßeinheiten]] (21)
+* [[#Messtypen|Messtypen]] (20)
+* [[#Notiztypen|Notiztypen]] (4)
+* [[#Objekttypen|Objekttypen]] (25)
+* [[#Positionen auf dem Werk|Positionen auf dem Werk]] (35)
+* [[#Publikationsbeziehungstypen|Publikationsbeziehungstypen]] (9)
+* [[#Publikationsteile|Publikationsteile]] (9)
+* [[#Publikationstypen|Publikationstypen]] (23)
+* [[#Quellentypen|Quellentypen]] (16)
+* [[#Redaktioneller Status|Redaktioneller Status]] (5)
+* [[#Rollen bei Ereignissen|Rollen bei Ereignissen]] (19)
+* [[#Sprachen|Sprachen]] (109)
+* [[#Stufen der Dublettenprüfung|Stufen der Dublettenprüfung]] (2)
+* [[#Tag-Typen|Tag-Typen]] (5)
+* [[#Transaktionstypen|Transaktionstypen]] (7)
+* [[#Typen von Adressbucheinträgen|Typen von Adressbucheinträgen]] (3)
+* [[#Veranstaltungstypen|Veranstaltungstypen]] (63)
+* [[#Wasserzeichen|Wasserzeichen]] (46)
+* [[#Werkbeziehungstypen|Werkbeziehungstypen]] (43)
+* [[#Werkkategorien|Werkkategorien]] (20)
+* [[#Werkzustände|Werkzustände]] (8)
+* [[#Währungen|Währungen]] (7)
+* [[#Zuschreibung: Entscheidung|Zuschreibung: Entscheidung]] (4)
+* [[#Zuschreibung: Verhältnis zum Künstler|Zuschreibung: Verhältnis zum Künstler]] (13)
+* [[#Zusätze|Zusätze]] (31)
+
+== Adressbuch-Beziehungstypen ==
+'''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]).
+
+20 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* hat getroffen
+* ist Lehrer von
+* ist Schüler von
+* ist verwandt (Familie)
+* ist verwandt (abstrakt)
+* ist verwandt (emotional)
+* ist Nachfolger von
+* ist Vorgänger von
+* hat übernommen
+* hat aufgenommen
+* ist Geschwister von
+* ist Sponsor von
+* ist Eigentümer von
+* ist Mitglied von
+* ist Kind von
+* arbeitet für
+* ist Gründer von
+* ist der Finanzier von
+* kennt
+* ist Kollege von
+</div>
+
+== Adresstypen ==
+'''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]]).
+
+8 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Firmensitz
+* Postanschrift
+* Wohnadresse
+* Atelier
+* Büro / Verwaltung
+* Ausstellungsraum
+* Werkstatt
+* Lager / Depot
+</div>
+
+== Aktivitäten ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Beteiligte|Beteiligte]]); Publikationen ([[Field reference/Publications/de#Beteiligte|Beteiligte]]); Adressbuch ([[Field reference/Directory/de#Aktivitäten|Aktivitäten]]); Quellen ([[Field reference/Sources/de#Personen|Personen]]).
+
+92 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Galerie
+* Drucker
+* Verleger
+* Museum
+* Ausstellungshalle
+* Stiftung
+* Sammlerkreis
+* Künstler
+* Privatperson
+* Öffentliche Einrichtung
+* Vereinigung
+* Regierung
+* Körperschaften/Anstalten öffentlichen Rechts
+* Privates Unternehmen
+* Kunsthändler
+* Erbe
+* Verein
+* Familie
+* Akademie
+* Universität
+* Öffentlich-rechtliche Bank
+* Privatbank
+* Druckmedien (Zeitung, Zeitschrift usw.)
+* Schriftsteller
+* Journalist
+* Sammler
+* Kunstkritiker
+* Auktionshaus
+* Webseite
+* Kulturzentrum
+* Fotograf
+* Autor
+* Gießerei
+* Auftraggeber
+* Herausgeber
+* Besuch
+* Mitarbeiter
+* Leihgeber
+* Helfer
+* Buchdrucker
+* Kunstverein
+* Übersetzer
+* Verwertungsgesellschaft
+* Schule
+* Typografie
+* Messe
+* Religiöse Institution
+* Sponsor
+* Veranstalter
+* Druckerwerkstatt
+* Performer
+* Komponist
+* Regisseur
+* Produzent
+* Moderator
+* Interviewer
+* Rechtsanwalt
+* Agent
+* Kurator
+* Co-Künstler
+* Co-Autor
+* Kulturzentrum
+* Schauspieler
+* Kameramann
+* Zusammensteller
+* Dargestellter
+* Filmemacher
+* Geehrter
+* Gastgeber
+* Gastgebende Institution
+* Illustrator
+* Musiker
+* Erzähler
+* Forscher
+* Rechteinhaber
+* Drehbuchautor
+* Sänger
+* Redner
+* Urheberrechtsinhaber
+* Urheber
+* Designer
+* Schenker
+* Interviewpartner
+* Liedtexter
+* Gegenstand
+* Absender
+* Empfänger
+* Aussteller
+* Prüfer
+* Informant
+* Verwahrendes Archiv
+* Lieferant
+</div>
+
+== Arten alternativer Namen ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Alias des Künstlers|Alias des Künstlers]]).
+
+4 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Übersetzt
+* Pseudonym
+* Alternative (vom Künstler)
+* Alternative (von Dritten)
+</div>
+
+== Arten von Auflagen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]]).
+
+53 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* A.P.
+* AP
+* a.p.
+* ap
+* E.A.
+* EA
+* e.a.
+* ea
+* H.C.
+* HC
+* h.c.
+* hc
+* Probe
+* Probedruck
+* assai
+* BAT
+* bon à tirer
+* Gut zum Druck
+* bon a tirer
+* b.a.t.
+* good to print
+* p.a.
+* P.A.
+* pa
+* PA
+* numbered (arabic)
+* numbered (roman)
+* lettered
+* Cancellation proof
+* Artist Proof (generic)
+* P.E.
+* P.T.
+* P.C.
+* F.T.
+* FAT
+* EI
+* proof (generic)
+* P.G.C.
+* Trial proof
+* T.P.
+* Künstlerhandabzug
+* state proof
+* printer proof
+* P.P.
+* PP
+* p.p.
+* pp
+* working proof
+* color trial proof
+* CTP
+* color proof
+* Re-strike
+* E/C
+</div>
+
+== Arten von Beziehungen zum Künstler ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Künstler - Beziehungen Adressbuch|Künstler - Beziehungen Adressbuch]]).
+
+22 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Verleger
+* Galerist
+* Familie
+* Nachkomme
+* Sammler
+* Freund
+* Mentor
+* Schüler
+* Eigentümer
+* Mitarbeiter
+* Elternteil
+* Familie (eng)
+* Liebhaber
+* Kunde
+* Auftraggeber
+* Ehepartner/Lebensgefährte
+* Repräsentant
+* Mäzen/Förderer
+* Galerist (koop.)
+* Erbe
+* hat eine öffentliche Sammlung
+* Katalogisierer
+</div>
+
+== Arten von Datensätzen ==
+'''Verwendet in:''' Händler und Angebote ([[Field reference/Dealers and offers/de#Angebote|Angebote]]).
+
+57 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Künstleralias
+* Künstlerbiografie
+* Künstler-Kontaktdaten
+* Künstler-Sammlung
+* Künstler-Adressbuch-Beziehung
+* Künstler
+* Quellenangabe
+* Fundstelle
+* Adressbuch-Aktivität
+* Adressbuch-Adresse
+* Adressbuch-Künstler
+* Adressbuch-Kontaktdaten
+* Beschreibung
+* Adressbuch
+* Adressbuch-Beziehung
+* Ereignis-Beteiligter
+* Künstler des Ereignisses
+* Ort des Ereignisses
+* Ausgestelltes Objekt
+* Ereignis
+* Externe Datei
+* Bild
+* Notiz
+* Notiztext
+* Objektdatum
+* Objektattribut
+* Objekt-Beteiligter
+* Objektzuschreibung
+* Objektliteratur
+* Objekt
+* Objektzertifikat
+* Objektfarbe
+* Objektkomponente
+* Edition
+* Objektmaß
+* Objektteil
+* Druckedition
+* Foto Edition
+* Objektprovenienz
+* Attribut des Exemplars
+* Objektbeziehung
+* Objektexemplar
+* Skulptur Edition
+* Objektzustand
+* Objekt-Tag
+* Objekttitel
+* Objekttransaktion
+* Publikations-Beteiligter
+* Literatur zum Künstler
+* Künstler der Publikation
+* Event der Publikation
+* Sprache der Publikation
+* Beziehung der Publikation
+* Veröffentlichung
+* Quellen-Beteiligter
+* Quelle
+* Tag
+</div>
+
+== Arten von Gruppen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]]).
+
+6 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Suite
+* Mappe
+* Installation
+* Werkgruppe
+* Buch
+* Serie
+</div>
+
+== Arten von Handlungen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Daten|Daten]]).
+
+27 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Beendet
+* Gut zum Druck/Bon à tirer
+* Gedruckt
+* Platte erstellt
+* Skizziert
+* Erschaffen
+* Herausgegeben
+* Geschehen
+* Realisiert
+* Produziert
+* Gezeigt
+* Ausgestellt
+* Veröffentlicht
+* Getroffen
+* Zerstört
+* Zum Verkauf gestellt
+* Signiert
+* Verändert
+* Gesendet
+* Beauftragt
+* Entdeckt
+* Aufgeführt
+* Restauriert
+* Entworfen
+* Gesehen
+* Anderes
+* Druckplatte zerstört
+</div>
+
+== Arten von Provenienzeinträgen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Provenienz|Provenienz]]).
+
+''Lücke'' steht für jemanden, der in der Geschichte der Eigentümer fehlt; die Seite zeigt ''[...]''.
+
+3 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Eigentum
+* Leihgabe
+* Lücke
+</div>
+
+== Arten von Titeln ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Weitere Titel|Weitere Titel]]).
+
+10 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* bevorzugt
+* anderer
+* übersetzt
+* vom Eigentümer
+* vom Künstler
+* Inschrift auf dem Werk
+* historisch
+* beschreibend
+* veraltet
+* fehlerhaft
+</div>
+
+== Attribute (Zeichen und Inschriften) ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Attribute|Attribute]]).
+
+47 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* signiert
+* betitelt
+* nummeriert (arabisch)
+* datiert
+* gestempelt
+* trocken gestempelt
+* nummeriert (römische Ziffern)
+* mit Buchstaben nummeriert
+* mit Wasserzeichen
+* bezeichnet
+* nummeriert
+* geschrieben
+* gewidmet
+* nicht signiert
+* nicht nummeriert
+* handsigniert mit Bleistift
+* handsigniert mit Tinte
+* plattensigniert
+* stempelsigniert
+* nachlassgestempelt - Nachlass/Erben
+* post mortem - Unterschriftsstempel
+* monogrammiert mit Bleistift
+* monogrammiert mit Tinte
+* handsigniert
+* handsigniert im Kolophon
+* Avant la lettre
+* in der Platte nummeriert
+* monogrammiert
+* handkoloriert
+* gefaltet
+* ungefaltet
+* farbig
+* in Schwarzweiß
+* einfarbig
+* nicht limitiert
+* nummeriert auf Zertifikat
+* nachlasssigniert - Nachlass / Erben
+* signiert auf Zertifikat
+* gestempelt auf Zertifikat
+* datiert auf Zertifikat
+* Gedruckte Unterschrift
+* beidseitig
+* stempelnummeriert
+* zerstört
+* übermalt
+* etikettiert
+* Copyright-Vermerk
+</div>
+
+== Beziehung des Bildes zum Werk ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Bilder|Bilder]]).
+
+Eine Abbildung ohne Eintrag ist eine gewöhnliche Aufnahme des Werks, wie es heute ist.
+
+7 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Historische Ansicht
+* Vergleichsabbildung
+* Rekonstruktion
+* Restaurierungsaufnahme
+* Dokumentationsaufnahme
+* Kontextaufnahme
+* Installationsansicht
+</div>
+
+== Biographietypen ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Über den Künstler|Über den Künstler]]).
+
+2 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Leben
+* Kunst
+</div>
+
+== Datensatztypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Korrekturen und Ergänzungen|Korrekturen und Ergänzungen]]).
+
+Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem Hauptdatensatz zugeordnet.
+
+3 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Hauptdaten
+* Korrekturdaten
+* Ergänzungsdaten
+</div>
+
+== Druckpapiere ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Einzelexemplare|Einzelexemplare]]).
+
+115 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Arches
+* BFK Rives
+* Hahnemuehle
+* Velin d'Arches
+* Velin BFK Rives
+* Velin Johannot
+* Zerkall
+* Cartiera Magnani
+* Japan
+* Somerset
+* Bockingford
+* Fabriano
+* Saunders
+* Ripple
+* Saint Armand
+* Stonehenge
+* Maidstone
+* Moulin du Gue
+* Canson
+* Michel
+* Guarro
+* V. PIERA
+* Creysse
+* Sala Gaspar
+* Rives
+* Tàpies
+* Tàpies-Sala Gaspar
+* Johannot
+* Edizioni del Cinquale
+* Paperki
+* Guarro "Super Alfa"
+* Van Ginkel
+* Chiffon de Mandeure
+* Filicarta di Brughero
+* Richard de Bas
+* Chiffon de la Dore
+* Guarro "Alfa"
+* Japan "Gasenshi"
+* Japan "Goyu"
+* Japan "Kaji Natural"
+* Japan "Hosho/Mitsumata"
+* Japan "Hosokawa Ohban"
+* Japan "Inomachi" (Japan Nacre)
+* Japan "Iyo"
+* Japan "Kochi"
+* Japan "Moriki"
+* Japan "Okawara"
+* Japan "Suzuki"
+* Japan "Torinoko"
+* Japan "Kozo"
+* Japan "Gampi"
+* Strathmore
+* Guarro-Casas
+* Auvergne
+* Moulin de Larroque
+* Capellades
+* Aquari
+* Lafranca
+* Santos
+* Biblos
+* Tumba-Bütten Goya
+* Japan "Kozo Torinoko"
+* Alejandre
+* Chiffon del Moulin de Larroque
+* Old Mill
+* Ivory
+* BFK
+* Eskulan
+* Modigliani
+* Magnani
+* Kraft
+* Vélin Chiffon
+* Lana
+* Papier de Hollande / van Gelder
+* Vitela
+* Ile de France
+* Montval
+* Sarrió
+* Schoeller Turm
+* Chiffon de Arches
+* Japon ancien
+* Japon nacré
+* Ingres
+* Chine
+* Van Gelder Zonen
+* Vélin Bouffant
+* Vergé d'Arches
+* Turner
+* Mandeure
+* Japan Imperial
+* pergamino
+* Roy Louis
+* Japan "Misumi"
+* Sirène
+* Bristol
+* Hosho
+* Piera
+* Japan "Bun Koshi"
+* estraza / estrassa
+* Manila
+* Iris de Larroque
+* Molivell Guarro
+* Japan "Hodomura"
+* Vitela de Arches
+* Offset
+* Vitela de Rives
+* Vitela de Lana
+* Arches BFK
+* Duchene
+* Tracing paper
+* Roca
+* Lucisioni
+* Connoisseur
+* Epson
+* Vitela de Montval
+</div>
+
+== Erwerbsarten ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Provenienz|Provenienz]]).
+
+13 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Kauf
+* Auktion
+* Tausch
+* Geschenk
+* Schenkung
+* Erbschaft
+* Vermächtnis
+* Auftrag
+* Übertragung
+* Beschlagnahme
+* Raub
+* Diebstahl
+* Restitution
+</div>
+
+== Farben ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Farben|Farben]]).
+
+524 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Schwarz
+* Weiß
+* Rot
+* Grün
+* Blau
+* Gelb
+* Magenta
+* Cyan
+* Braun
+* Orange
+* pink
+* aniline
+* bister
+* cadmium green
+* greige
+* brick red
+* baby pink
+* amethyst
+* alizarine
+* alabaster
+* beige
+* purple
+* yellow green
+* olive
+* burnt sienna
+* burnt umber
+* blue colors
+* dark grayish brown
+* light brownish gray
+* strong reddish brown
+* light grayish reddish brown
+* dark yellowish brown
+* dark grayish yellowish brown
+* light olive brown
+* dark grayish yellow
+* vivid orange yellow
+* vivid greenish yellow
+* light grayish olive
+* light olive gray
+* very light green
+* very dark green
+* very pale green
+* dark grayish green
+* light greenish gray
+* brilliant bluish green
+* very light bluish green
+* very dark bluish green
+* dark olive green
+* dark grayish olive green
+* vivid yellowish green
+* very deep yellowish green
+* very light yellowish green
+* very dark yellowish green
+* very light blue
+* very pale blue
+* dark grayish blue
+* light bluish gray
+* vivid greenish blue
+* very light greenish blue
+* very dark greenish blue
+* brilliant purplish blue
+* very light purplish blue
+* very pale purplish blue
+* very deep purple
+* very light purple
+* very dark purple
+* very pale purple
+* dark grayish purple
+* dark purplish gray
+* dark reddish purple
+* very deep reddish purple
+* very dark reddish purple
+* vivid violet
+* very light violet
+* brilliant purplish pink
+* dark yellowish pink
+* very deep red
+* very dark red
+* dark grayish red
+* dark reddish gray
+* vivid purplish red
+* very deep purplish red
+* very dark purplish red
+* light grayish purplish red
+* vivid reddish orange
+* achromatic colors
+* anthracene
+* bronze
+* celadon
+* khaki
+* burnt ocher
+* flesh pink
+* dawn
+* blood red
+* amber
+* charcoal
+* blackish blue
+* brilliant yellow
+* blackish red
+* blackish green
+* blackish purple
+* brilliant yellow green
+* dark olive
+* brownish black
+* brilliant orange
+* brownish pink
+* Umbra natur
+* raw sienna
+* light grayish brown
+* deep reddish brown
+* dark grayish reddish brown
+* deep yellowish brown
+* light grayish yellowish brown
+* moderate olive brown
+* brilliant orange yellow
+* brilliant greenish yellow
+* dark grayish olive
+* dark greenish gray
+* dark bluish green
+* deep olive green
+* brilliant yellowish green
+* dark bluish gray
+* brilliant greenish blue
+* dark purplish blue
+* light purplish gray
+* deep reddish purple
+* brilliant violet
+* brown colors
+* black-and-white
+* strong purplish pink
+* deep yellowish pink
+* light grayish red
+* strong purplish red
+* strong reddish orange
+* chromatic colors
+* buff
+* chrome green
+* cadmium orange
+* fuchsia
+* eggplant
+* cadmium red
+* aniline yellow
+* cream
+* bluish black
+* dark yellow
+* dark red
+* bluish green
+* brilliant purple
+* deep yellow green
+* grayish olive
+* brownish gray
+* brownish orange
+* dark pink
+* Antwerp blue
+* strong greenish yellow
+* deep bluish green
+* grayish olive green
+* strong yellowish green
+* strong greenish blue
+* deep purplish blue
+* grayish reddish purple
+* strong violet
+* green colors
+* Grau
+* deep purplish pink
+* grayish yellowish pink
+* deep purplish red
+* deep reddish orange
+* light reddish brown
+* grayish yellowish brown
+* dark olive brown
+* strong orange yellow
+* indeterminate colors
+* variable neutral colors
+* light purplish pink
+* light yellowish pink
+* moderate purplish red
+* moderate reddish orange
+* moderate reddish brown
+* light yellowish brown
+* deep orange yellow
+* deep greenish yellow
+* light bluish green
+* moderate olive green
+* deep yellowish green
+* deep greenish blue
+* grayish purplish blue
+* light reddish purple
+* deep violet
+* olive colors
+* aqua
+* camel
+* chromium oxide
+* copper
+* orchid
+* granite
+* carmine
+* asphaltum
+* dark gray
+* bluish gray
+* deep yellow
+* deep red
+* brilliant green
+* dark purple
+* grayish yellow green
+* light olive
+* dark brown
+* deep orange
+* deep pink
+* neutrals
+* light greenish yellow
+* orange colors
+* moderate bluish green
+* strong olive green
+* light yellowish green
+* light greenish blue
+* light purplish blue
+* moderate reddish purple
+* light violet (violet)
+* moderate purplish pink
+* moderate yellowish pink
+* dark purplish red
+* dark reddish orange
+* dark reddish brown
+* moderate yellowish brown
+* light orange yellow
+* light yellow green
+* moderate olive
+* deep brown
+* light orange
+* grayish pink
+* bluish white
+* grayish yellow
+* grayish red
+* Dunkelgrün
+* deep purple
+* rhodamine
+* litho purple
+* cerise
+* aureolin
+* ebony
+* earth
+* chrysocolla
+* Indian red
+* ash
+* pink colors
+* strong bluish green
+* moderate yellowish green
+* moderate greenish blue
+* moderate purplish blue
+* pale reddish purple
+* moderate violet
+* dark purplish pink
+* pale yellowish pink
+* grayish purplish red
+* grayish reddish orange
+* grayish reddish brown
+* strong yellowish brown
+* moderate orange yellow
+* moderate greenish yellow
+* moderate yellow green
+* olive black
+* grayish brown
+* moderate orange
+* light pink
+* brilliant blue
+* greenish yellow
+* moderate red
+* deep green
+* grayish purple
+* manganese violet
+* cochineal
+* barium yellow
+* ecru
+* maroon
+* cobalt green
+* lacquer red
+* azurite blue
+* purple colors
+* vivid bluish green
+* dark yellowish green
+* dark greenish blue
+* pale purplish blue
+* strong reddish purple
+* dark violet
+* pale purplish pink
+* strong yellowish pink
+* dark orange yellow
+* dark greenish yellow
+* pale yellow green
+* olive gray
+* light brown
+* reddish orange
+* moderate pink
+* dark blue
+* light yellow
+* purplish red
+* grayish green
+* light purple
+* Mars violet
+* crimson
+* bitumin
+* graphite
+* Mars brown
+* emerald
+* madder
+* baby blue
+* grayish purplish pink
+* vivid yellowish pink
+* pale orange yellow
+* pale greenish yellow
+* pale violet
+* red colors
+* strong purplish blue
+* vivid reddish purple
+* pale pink
+* deep blue
+* moderate yellow
+* reddish black
+* greenish black
+* moderate purple
+* naphthalene violet
+* dragon's blood
+* cadmium yellow
+* ink black
+* mummy
+* forest green
+* Mars orange
+* Berlin blue
+* strong yellow green
+* variable olive colors
+* moderate brown
+* strong orange
+* grayish violet
+* yellow colors
+* vivid purplish blue
+* grayish greenish yellow
+* vivid yellow green
+* olive brown
+* vivid orange
+* pinkish gray
+* grayish blue
+* orange yellow
+* reddish gray
+* greenish gray
+* pale purple
+* nigrosin
+* garnet
+* canary yellow
+* ivory
+* putty
+* green earth
+* minium
+* Bremen blue
+* yellow green colors
+* variable yellow green colors
+* reddish brown
+* variable orange colors
+* pinkish white
+* greenish blue
+* pale yellow
+* strong red
+* greenish white
+* purplish black
+* plum
+* geranium red
+* chartreuse
+* light gray
+* red oxide
+* hemlock green
+* peach
+* cerulean blue
+* hunter green
+* Pompeian red
+* cobalt blue
+* strong brown
+* purplish pink
+* light blue
+* strong yellow
+* vivid red
+* light green
+* purplish gray
+* hematite
+* chrome yellow
+* Mars black
+* roofer's red (primer color)
+* yellowish brown
+* strong pink
+* moderate blue
+* vivid yellow
+* variable red colors
+* moderate green
+* purplish white
+* incarnadine
+* gamboge
+* medium gray
+* sepia
+* ivy
+* quinacridone red
+* copen blue
+* variable brown colors
+* vivid pink
+* pale blue
+* yellowish gray
+* olive green
+* reddish purple
+* kermes
+* Gold
+* oyster white
+* sienna
+* jade
+* red lead
+* cornflower
+* yellowish pink
+* pale drab gray
+* purplish blue
+* yellowish white
+* pale green
+* strong purple
+* lake
+* Indian yellow
+* Silber
+* kelly green
+* salmon
+* variable pink colors
+* pearl
+* strong blue
+* variable yellow colors
+* strong green
+* vivid purple
+* lemon yellow
+* Spanish red
+* lime
+* sandarac
+* cyanine
+* slate
+* very pale violet
+* vivid green
+* Spanish brown
+* Mars red
+* Mars yellow
+* tan
+* malachite
+* Delfter Blau
+* variable purple colors
+* steel gray
+* Violett
+* yellowish green
+* xanthine
+* mauve
+* massicot yellow
+* taupe
+* Ming green
+* della Robbia blue
+* vivid blue
+* variable green colors
+* para red
+* mustard
+* terracotta
+* mint green
+* diamin azo blue
+* variable blue colors
+* permanent red
+* Naples yellow
+* Umbra
+* Paris green
+* French blue
+* rose
+* ocher
+* Vandyke brown
+* peridot
+* French ultramarine
+* ruby
+* parchment
+* Venetian red
+* pistachio
+* gentian
+* scarlet (variable red)
+* quercitron
+* prasinous
+* haint blue
+* scarlet lake
+* strontium yellow
+* Prussian green
+* indigo
+* scarlet vermilion
+* sulfur yellow
+* Scheele's green
+* ink blue
+* spectrum red
+* topaz
+* teal
+* kingfisher
+* Tyrian purple
+* Turner's yellow
+* verdigris
+* lapis lazuli (color range)
+* vermilion
+* zinc yellow
+* viridian
+* lavender
+* lilac
+* logwood
+* methyl blue
+* midnight
+* monastral
+* navy blue
+* Payne's gray
+* peacock blue
+* periwinkle
+* permanent blue
+* pewter
+* phenyl blue
+* powder blue
+* Preußischblau
+* royal blue
+* sapphire
+* smalt
+* steel blue (color range)
+* Thalo blue
+* turquoise
+* Ultramarin
+* verditer
+* Windsor blue
+</div>
+
+== Fundstellenarten (Stelle in der Quelle) ==
+'''Verwendet in:''' Quellen ([[Field reference/Sources/de#Fundstelle|Fundstelle]]).
+
+Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sprache des Lesers vorangestellt wird: ''p. 14'', ''S. 14'', ''pág. 14''. Siehe [[Sources and citations/de#Fundstelle|Fundstelle]].
+
+9 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Seite
+* Band
+* Abbildung
+* Tafel
+* Katalognummer
+* Folio
+* Blatt
+* Zeitmarke
+* Position
+</div>
+
+== Gemessene Teile ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Maße|Maße]]).
+
+45 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Gesamtmaß
+* Plattenrand
+* Blatt
+* Sekundärträger
+* Passepartout
+* Montierung
+* Rahmen
+* Rapport
+* Deckel
+* Sockel
+* Stellfläche
+* Mosaikstein
+* Rippung
+* mit Sockel
+* Platte
+* Papier
+* Buch
+* Zeitschrift
+* Katalog
+* Mappe
+* Karton
+* Schachtel
+* Kassette
+* Gewebe
+* Holz
+* Etui
+* Umschlag
+* Einband
+* Schutzumschlag
+* Album
+* Plakat
+* Chinapapier
+* Holzplatte
+* Teil
+* Zertifikat
+* mit Montierung
+* gefaltet
+* Darstellung
+* Objekt mit Sockel
+* Objekt mit Montierung
+* Objekt
+* ohne Montierung
+* entfaltet
+* gefaltetes Papier
+* Druckbereich
+</div>
+
+== Geschlechter ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]).
+
+9 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* weiblich
+* männlich
+* divers
+* trans Frau
+* trans Mann
+* intergeschlechtlich
+* nichtbinär
+* unbekannt
+* nicht zutreffend
+</div>
+
+== Kommunikationstypen ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Kontaktinformation|Kontaktinformation]]); Adressbuch ([[Field reference/Directory/de#Kontaktinformation|Kontaktinformation]]).
+
+10 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Telefon
+* Fax
+* E-Mail
+* Webseite
+* Handy
+* Skype
+* IM
+* Twitter
+* Andere
+* Facebook
+</div>
+
+== Komponenten (Materialien und Techniken) ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]]); Künstler ([[Field reference/Artists/de#Zeilen einer Vorlage|Zeilen einer Vorlage]]).
+
+335 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Öl
+* Acryl
+* Tempera
+* Mischtechnik
+* Email
+* auf
+* in
+* Leinwand
+* Glas
+* Polycarbonat
+* über
+* Holz
+* Bleistift
+* Papier
+* geklebt auf
+* mit
+* Grundierung
+* Karton
+* Fotopapier
+* Handkolorierung
+* Kupfer
+* Stahl
+* Eisen
+* Gips
+* Granit
+* Bronze
+* Gold
+* handkoloriert vom Künstler
+* Aquarell
+* Gouache
+* Baumwollstoff
+* Asphalt
+* Kugelschreiber
+* Kautschuk / Gummi
+* Stoffband
+* Klebstoff
+* Collage
+* Farbe
+* Zeichnung
+* Schnur
+* Graphit
+* Metallnetz
+* Materie
+* Pastellfarbe
+* Pigmente
+* Anstrich/Malerei
+* Pyrographie
+* Harz
+* Schreibfeder
+* Tinte
+* Triptychon
+* Diptychon
+* Tusche
+* Stoff
+* Baumwollstoff
+* Stahlnetz
+* Hartfaserplatte
+* Kunststofflaminat
+* Papier (handgeschöpft)
+* transparentes Acetatpapier
+* Faserzement
+* Sperrholz
+* Bitumenemulsion
+* Tinte (verdünnt)
+* Tusche (verdünnt)
+* Aquarell (verdünnt)
+* Lavierung
+* Tinte (Sepia)
+* Zeichnung (farbig)
+* Zeichnung (einfarbig)
+* Mineralfarbe
+* Methacrylat
+* Goldpigmente
+* Kohle
+* Farbbleistift
+* Papier (recycelt)
+* Aquatinta-Radierung (einfarbig)
+* farbige Aquatinta-Radierung
+* Serigraphie (einfarbig)
+* Farbserigraphie
+* Stich (einfarbig)
+* Farbradierung
+* Farblithographie
+* Radierung (einfarbig)
+* Lithographie (einfarbig)
+* Farbgraphik
+* Graphik (einfarbig)
+* Holzschnitt (einfarbig)
+* Farbholzschnitt
+* Linolschnitt (einfarbig)
+* Kaltnadelradierung (einfarbig)
+* Multiple
+* Heliogravur
+* Plakat (einfarbig)
+* Farbplakat
+* Offset (einfarbig)
+* Fotokopie
+* Fotolithographie
+* Offsetlithographie (einfarbig)
+* Farboffsetlithographie
+* Farboffset
+* Farblinolschnitt
+* Andere
+* Kupferplatte
+* Metallplatte
+* Aluminiumplatte
+* Steinplatte
+* Holzplatte
+* Linoleumplatte
+* Kupfer
+* Metall
+* Aluminium
+* Stein
+* Linoleum
+* Zink
+* Zinkplatte
+* ,
+* (
+* )
+* mitteldichte Holzfaserplatte (MDF)
+* von
+* Packpapier
+* Formica®
+* Graphik (à la poupée)
+* Kreidestift / Kreide
+* Zeichnung (technisch)
+* Airbrush
+* Zeichnung (Architektur)
+* Blindprägung
+* Digitaldruck
+* Kalligraphie
+* Carborundum
+* Ex libris
+* Holzkohle
+* Komposition
+* ausgeschnittenes Papier
+* Monotypie
+* Polyptychon
+* Freitext
+* Weichgrundätzung (Vernis mou) (einfarbig)
+* Weichgrundätzung (Vernis mou) (farbig)
+* Radierung
+* Weichgrundätzung (Vernis mou)
+* Aquatinta-Radierung
+* Lithographie
+* Serigraphie
+* Rötel
+* Pappmaché
+* Radierung mit Reservage (Zucker)
+* PLANTILLA DE PLÁSTICO
+* GRABADO AL AZÚCAR (UN COLOR)
+* GRABADO AL AZÚCAR (COLORES)
+* Malgrund
+* schwarzes Papier
+* Passepartoutkarton
+* weißer Karton
+* Sackleinen
+* Blatt
+* Kaltnadelradierung
+* Aquatinta-Radierung (Seife)
+* Aquatinta-Radierung (Zuckerlösung)
+* Aquatinta-Radierung (Harz)
+* Aquatinta-Radierung (Teer)
+* Aquatinta-Radierung (Firnis)
+* Aquatinta-Radierung (Pinselätzung)
+* Chine collé
+* oder
+* und
+* Schablone
+* Plastikschablone
+* Holzschablone
+* CD-ROM
+* Schachtel
+* Exemplar
+* Stück
+* Radierung (eau-forte)
+* Blinddruck/Gaufrage
+* Zucker
+* Grattage
+* Basrelief
+* Trockenstempel
+* Buch
+* Suite
+* Mappe/Portfolio
+* Stoff
+* Flock
+* Krakelee/Craquelé
+* Steinradierung
+* Matrize
+* Monotypie
+* Offset
+* Polymeremulsion
+* Schriftstück
+* gehöht
+* überarbeitet
+* Holztafel
+* farbige Tinte
+* Stencil / Pochoir
+* Kupferstich (Grabstichel)
+* Schabkunst (Mezzotinto, Schwarzkunst)
+* Kartondruck
+* Rhodoïd™
+* Digitaldruck
+* ähnlich
+* Einfärbung
+* Packpapier
+* Löschpapier
+* Zeitungsdruckpapier
+* Seidenpapier
+* Marmormehl
+* Brailleschrift
+* Faksimile
+* Reproduktion
+* Replika
+* Fotografie
+* Messerschramme
+* ausgeschnittene Platte
+* Transparentpapier
+* Kartonpapier
+* Acetatpapier
+* Skizze
+* Aufbau
+* Rahmen
+* Bildträger
+* patinierte Bronze
+* Patina
+* Röntgenplatte
+* Rötel
+* Pressspan
+* Spanplatte
+* Kreide
+* Wellpappe
+* Holz (Zedernholz)
+* Blech
+* schwarzer Sand
+* Skulptur
+* Metallgerüst
+* montiert auf
+* Terrakotta
+* Leuchtkasten
+* Erde
+* Polyester
+* Graphit-Stift
+* Wachsmalstift
+* Hasenleim
+* Schokolade
+* Flasche
+* Filz
+* Leinentuch
+* Text
+* Katalog-Kassette
+* Kassette
+* Holzkiste
+* Film
+* Schlitten
+* Gürtel
+* Fett
+* Taschenlampe
+* Magnetband
+* Album
+* LP-Box
+* Druck
+* Margarine
+* Kunststoffhülle
+* handschriftliche Anmerkung
+* Postkarte
+* Andruckbogen
+* gestempelt
+* genäht
+* Kassettenrekorder
+* Heftpflaster
+* Fischgräte
+* Pergamentpapier
+* Briefpapier
+* Etikett
+* Holzbesen
+* Silberfolie
+* Gaze
+* Schwefel
+* Zinkklischee
+* Postumschlag
+* Butter
+* Wachs
+* Plastikdose
+* Blechdose
+* Boxhandschuh
+* Blutwurst
+* Hasenblut
+* Gelatine
+* Tonpapier
+* Lichtpause
+* Buchdruck
+* Zeitschrift
+* Aktentasche
+* Schraubenzieher
+* Schiefertafel
+* Pappschachtel
+* Plastiktüte
+* Wolle
+* Metallklammer
+* Gusseisen
+* Messzylinder
+* Fotoapparat
+* PVC-Goldfolie
+* ausgeschnitten
+* Langspielplatte
+* von
+* Streichholzschachtel
+* Schuhcreme
+* Zuckertütchen
+* Spielzeugeisenbahn
+* Fahne
+* Faden
+* Geige
+* Banknote
+* Magnet
+* Tee
+* Spiegel
+* Karteikarte
+* Schüssel
+* Teebeutel
+* Päckchen Verbandspflaster
+* Pfannkuchentüte
+* Plastik
+* Draht
+* Keramik
+* Tiefdruckfarbe
+* Hintergrund
+* Gelschreiber
+* Kohlestift
+* Firnis
+* Granolith
+* Farbkaltnadelradierung
+* Pochoir-Kolorierung
+* Gips
+</div>
+
+== Länder ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Einzelexemplare|Einzelexemplare]], [[Field reference/Objects/de#Daten|Daten]], [[Field reference/Objects/de#Provenienz|Provenienz]], [[Field reference/Objects/de#Transaktionen|Transaktionen]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]); Publikationen ([[Field reference/Publications/de#Hauptdaten|Hauptdaten]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Preise|Preise]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+
+264 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Ascension
+* Andorra
+* Vereinigte Arabische Emirate
+* Afghanistan
+* Antigua und Barbuda
+* Anguilla
+* Albanien
+* Armenien
+* Niederländische Antillen
+* Angola
+* Antarktika
+* Argentinien
+* Amerikanisch-Samoa
+* Österreich
+* Australien
+* Aruba
+* Åland
+* Aserbaidschan
+* Bosnien und Herzegowina
+* Barbados
+* Bangladesch
+* Belgien
+* Burkina Faso
+* Bulgarien
+* Bahrain
+* Burundi
+* Benin
+* Saint-Barthélemy
+* Bermuda
+* Brunei Darussalam
+* Bolivien
+* Bonaire, Sint Eustatius und Saba
+* Brasilien
+* Bahamas
+* Bhutan
+* Bouvetinsel
+* Botswana
+* Belarus (Weißrussland)
+* Belize
+* Kanada
+* Kokosinseln
+* Kongo, Demokratische Republik
+* Europäische Gemeinschaft
+* Zentralafrikanische Republik
+* Republik Kongo
+* Schweiz (Confoederatio Helvetica)
+* Côte d'Ivoire (Elfenbeinküste)
+* Cookinseln
+* Chile
+* Kamerun
+* China, Volksrepublik
+* Kolumbien
+* Clipperton-Insel
+* Costa Rica
+* Serbien und Montenegro
+* Kuba
+* Kap Verde
+* Curaçao
+* Weihnachtsinsel
+* Zypern
+* Tschechische Republik
+* Deutschland
+* Diego Garcia
+* Dschibuti
+* Dänemark
+* Dominica
+* Dominikanische Republik
+* Algerien
+* Ceuta und Melilla
+* Ecuador
+* Estland
+* Ägypten
+* Westsahara
+* Eritrea
+* Spanien
+* Äthiopien
+* Europäische Union
+* Finnland
+* Fidschi
+* Falklandinseln
+* Mikronesien
+* Färöer
+* Frankreich
+* Frankreich (Mutterland)
+* Gabun
+* Vereinigtes Königreich
+* Grenada
+* Georgien
+* Französisch-Guayana
+* Guernsey (Kanalinsel)
+* Ghana
+* Gibraltar
+* Grönland
+* Gambia
+* Guinea
+* Guadeloupe
+* Äquatorialguinea
+* Griechenland
+* Südgeorgien und die Südlichen Sandwichinseln
+* Guatemala
+* Guam
+* Guinea-Bissau
+* Guyana
+* Hongkong
+* Heard und McDonaldinseln
+* Honduras
+* Kroatien
+* Haiti
+* Ungarn
+* Kanarische Inseln
+* Indonesien
+* Irland
+* Israel
+* Insel Man
+* Indien
+* Britisches Territorium im Indischen Ozean
+* Irak
+* Iran, Islamische Republik
+* Island
+* Italien
+* Jersey (Kanalinsel)
+* Jamaika
+* Jordanien
+* Japan
+* Kenia
+* Kirgisistan
+* Kambodscha
+* Kiribati
+* Komoren
+* St. Kitts und Nevis
+* Korea, Demokratische Volksrepublik (Nordkorea)
+* Korea, Republik (Südkorea)
+* Kuwait
+* Kaimaninseln
+* Kasachstan
+* Laos, Demokratische Volksrepublik
+* Libanon
+* St. Lucia
+* Liechtenstein
+* Sri Lanka
+* Liberia
+* Lesotho
+* Litauen
+* Luxemburg
+* Lettland
+* Libyen
+* Marokko
+* Monaco
+* Moldawien (Republik Moldau)
+* Montenegro
+* Saint-Martin (franz. Teil)
+* Madagaskar
+* Marshallinseln
+* Mazedonien
+* Mali
+* Myanmar (Burma)
+* Mongolei
+* Macao
+* Nördliche Marianen
+* Martinique
+* Mauretanien
+* Montserrat
+* Malta
+* Mauritius
+* Malediven
+* Malawi
+* Mexiko
+* Malaysia
+* Mosambik
+* Namibia
+* Neukaledonien
+* Niger
+* Norfolkinsel
+* Nigeria
+* Nicaragua
+* Niederlande
+* Norwegen
+* Nepal
+* Nauru
+* Neutrale Zone
+* Niue
+* Neuseeland
+* Oman
+* Panama
+* Peru
+* Französisch-Polynesien
+* Papua-Neuguinea
+* Philippinen
+* Pakistan
+* Polen
+* Saint-Pierre und Miquelon
+* Pitcairninseln
+* Puerto Rico
+* Staat Palästina
+* Portugal
+* Palau
+* Paraguay
+* Katar
+* Réunion
+* Rumänien
+* Serbien
+* Russische Föderation
+* Ruanda
+* Saudi-Arabien
+* Salomonen
+* Seychellen
+* Sudan
+* Schweden
+* Singapur
+* St. Helena
+* Slowenien
+* Svalbard und Jan Mayen
+* Slowakei
+* Sierra Leone
+* San Marino
+* Senegal
+* Somalia
+* Suriname
+* Südsudan
+* São Tomé und Príncipe
+* Sowjetunion (UdSSR)
+* El Salvador
+* Sint Maarten (niederl. Teil)
+* Syrien, Arabische Republik
+* Swasiland
+* Tristan Da Cunha
+* Turks- und Caicosinseln
+* Tschad
+* Französische Süd- und Antarktisgebiete
+* Togo
+* Thailand
+* Tadschikistan
+* Tokelau
+* Osttimor (Timor-Leste)
+* Turkmenistan
+* Tunesien
+* Tonga
+* Osttimor (Timor-Leste)
+* Türkei
+* Trinidad und Tobago
+* Tuvalu
+* Republik China (Taiwan)
+* Tansania, Vereinigte Republik
+* Ukraine
+* Uganda
+* Kleinere Amerikanische Überseeinseln
+* Vereinigte Staaten von Amerika
+* Uruguay
+* Usbekistan
+* Vatikanstadt
+* St. Vincent und die Grenadinen
+* Venezuela
+* Britische Jungferninseln
+* Amerikanische Jungferninseln
+* Vietnam
+* Vanuatu
+* Wallis und Futuna
+* Samoa
+* Jemen
+* Mayotte
+* Jugoslawien
+* Südafrika
+* Sambia
+* Simbabwe
+</div>
+
+== Maßeinheiten ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]]); Künstler ([[Field reference/Artists/de#Zeilen einer Vorlage|Zeilen einer Vorlage]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]).
+
+21 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Einheit
+* kg
+* g
+* cm
+* Zoll
+* m
+* Fuß
+* cm²
+* m²
+* Quadratzoll
+* Quadratfuß
+* Sek.
+* min.
+* h.
+* m:s
+* h:m:s
+* Liter
+* cm³
+* mm³
+* m³
+* mm
+</div>
+
+== Messtypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Maße|Maße]]).
+
+20 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Höhe
+* Breite
+* Tiefe
+* Länge
+* Durchmesser
+* Volumen
+* Gewicht
+* Fläche
+* Laufzeit
+* Umfang
+* Größe
+* Dauer
+* Maßstab
+* Abstand
+* Anzahl
+* Bittiefe
+* Kilobyte
+* Megabyte
+* Auflösung
+* Materialstärke
+</div>
+
+== Notiztypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Notizen|Notizen]]).
+
+4 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Kommentar
+* Kontext
+* Wirkungsgeschichte
+* Beschreibung
+</div>
+
+== Objekttypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]]); Künstler ([[Field reference/Artists/de#Kategoriendefinition|Kategoriendefinition]], [[Field reference/Artists/de#Vorlagenverwaltung|Vorlagenverwaltung]]).
+
+25 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Gemälde
+* Grafik
+* Skulptur
+* Zeichnung
+* Multimedia
+* Fotografie
+* Audio
+* Aquarell
+* Andere
+* Happening
+* Buch
+* Text
+* Installation
+* Papierarbeit
+* Lithographie
+* Radierung
+* Serigraphie
+* Linolschnitt
+* Holzschnitt
+* Multiple
+* Digitaldruck
+* Plakat
+* Entwurf
+* Monotypie
+* Farbzeichnung
+</div>
+
+== Positionen auf dem Werk ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Attribute|Attribute]]).
+
+35 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Frontseite unten links
+* Frontseite unten mittig
+* Frontseite unten rechts
+* Frontseite Mitte links
+* Frontseite Mitte mittig
+* Frontseite Mitte rechts
+* Frontseite oben links
+* Frontseite oben mittig
+* Frontseite oben rechts
+* Rückseite unten links
+* Rückseite unten mittig
+* Rückseite unten rechts
+* Rückseite oben links
+* Rückseite oben mittig
+* Rückseite oben rechts
+* Rückseite Mitte links
+* Rückseite Mitte mittig
+* Rückseite Mitte rechts
+* Rand links
+* Rand rechts
+* Rand oben
+* Rand unten
+* Frontseite Ecke unten links
+* Frontseite Ecke unten rechts
+* Frontseite Ecke oben links
+* Frontseite Ecke oben rechts
+* Rückseite Ecke unten links
+* Rückseite Ecke unten rechts
+* Rückseite Ecke oben links
+* Rückseite Ecke oben rechts
+* Frontseite
+* Rückseite
+* Unterseite
+* Oberseite
+* Umschlag
+</div>
+
+== Publikationsbeziehungstypen ==
+'''Verwendet in:''' Publikationen ([[Field reference/Publications/de#In Beziehung stehende Publikationen|In Beziehung stehende Publikationen]]).
+
+9 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* ist Teil von
+* ist Kopie von
+* steht in Beziehung mit
+* ist Version von
+* ist ähnlich wie
+* basiert auf
+* ist die Vorbereitung für
+* abgeleitet von
+* Faksimile von
+</div>
+
+== Publikationsteile ==
+'''Verwendet in:''' Publikationen ([[Field reference/Publications/de#Beteiligte|Beteiligte]]).
+
+9 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Essay
+* Einleitung
+* Prolog
+* Motto
+* Text
+* Epilog
+* Nachwort
+* Schlusswort
+* Vorwort
+</div>
+
+== Publikationstypen ==
+'''Verwendet in:''' Publikationen ([[Field reference/Publications/de#Hauptdaten|Hauptdaten]]).
+
+23 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Buch
+* Artikel in Zeitschrift
+* Zeitungsartikel
+* Internet (Blog, Rezension usw.)
+* Video
+* Audio
+* Sonstige Medien
+* Werkverzeichnis
+* Ausstellungskatalog
+* Broschüre
+* Faltblatt
+* Artikel in Buch
+* Tagungsband
+* Eingangsbuch
+* Bestandskatalog
+* Buchreihe
+* Katalog
+* Artikel in Katalog
+* Zeitschrift
+* Supplement
+* Tagungsbeitrag
+* Hochschulschrift
+* Pressemitteilung
+</div>
+
+== Quellentypen ==
+'''Verwendet in:''' Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+
+Jede Art hat ihre eigenen Rollen und entscheidet, welche Felder das Quellenformular zeigt; siehe [[Sources and citations/de#Arten von Quellen|Arten von Quellen]].
+
+16 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Publikation
+* Brief / Korrespondenz
+* E-Mail
+* Zertifikat
+* Rechnung / Lieferschein
+* Manuskript / Notizen / Tagebuch
+* Gutachten
+* Archivakte
+* Interview
+* Persönliche Mitteilung
+* Physische Untersuchung des Objekts
+* Film / Video
+* Fotografie (als Beleg)
+* Website
+* Überlassenes Material
+* Sonstiges Dokument
+</div>
+
+== Redaktioneller Status ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]).
+
+Redaktioneller Status für Teams, die ihre Prüfschritte festhalten. Er zeigt und verbirgt nichts; das tut nur „Öffentlich“.
+
+5 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Nicht bereit zur Veröffentlichung
+* Bereit zur Veröffentlichung
+* Veröffentlichung genehmigt
+* NICHT zur Veröffentlichung genehmigt
+* Erfordert Überprüfung
+</div>
+
+== Rollen bei Ereignissen ==
+'''Verwendet in:''' Ereignisse ([[Field reference/Events/de#In Beziehung stehende Künstler|In Beziehung stehende Künstler]], [[Field reference/Events/de#In Beziehung stehende Beteiligte|In Beziehung stehende Beteiligte]]).
+
+„In Beziehung stehende Künstler“ und „In Beziehung stehende Beteiligte“ eines Ereignisses bieten jeweils nur die Rollen an, die zu ihnen passen; manche Rollen stehen in beiden Listen.
+
+19 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Beziehung
+* Ausstellender Künstler
+* Inspiriert
+* Gast
+* Veranstalter
+* Sponsor
+* Förderer
+* Handelnder
+* Autor
+* Co-Autor
+* Helfer
+* Erhält Preis
+* Teilnehmer
+* Eingeladener Künstler
+* Kurator
+* Moderator
+* Ausstellende Galerie
+* Wird geehrt
+* Leihgeber
+</div>
+
+== Sprachen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Weitere Titel|Weitere Titel]], [[Field reference/Objects/de#Texte einer Notiz|Texte einer Notiz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Über den Künstler|Über den Künstler]], [[Field reference/Artists/de#Künstler - ausgewählte Sprachen|Künstler - ausgewählte Sprachen]], [[Field reference/Artists/de#Übersetzungen|Übersetzungen]]); Publikationen ([[Field reference/Publications/de#Verwendete Sprachen|Verwendete Sprachen]]); Ereignisse ([[Field reference/Events/de#Beschreibung|Beschreibung]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Andere Sprachen|Andere Sprachen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]], [[Field reference/Sources/de#Beschreibung|Beschreibung]], [[Field reference/Sources/de#Quellenangaben|Quellenangaben]], [[Field reference/Sources/de#Kommentare zu einer Quellenangabe|Kommentare zu einer Quellenangabe]]).
+
+Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur die fünf Systemsprachen an (Deutsch, Englisch, Französisch, Italienisch, Spanisch); bei den Sprachen, in denen eine Publikation geschrieben ist, bei der Sprache einer Quelle und bei der Sprache eines Zitats ist jede Sprache möglich.
+
+109 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Akan
+* Amharisch
+* Assamesisch
+* Awadhi
+* Aserbaidschanisch
+* Belutschi
+* Belarussisch
+* Bengalisch
+* Bhojpuri
+* Birmanisch
+* Katalanisch
+* Cebuano
+* Khmer
+* Chhattisgarhi
+* Chittagonian
+* Tschechisch
+* Dänisch
+* Deccan
+* Deutsch
+* Dhundari
+* Niederländisch
+* Englisch
+* Spanisch
+* Finnisch
+* Französisch
+* Fulah
+* Gan-Chinesisch
+* Gujarati
+* Haitianisch
+* Hakka-Chinesisch
+* Haryanvi
+* Hausa
+* Hebräisch
+* Hiligaynon
+* Hindi
+* Hmong Daw
+* Hmong Dô
+* Hmong Njua
+* Hmong Shua
+* Ungarisch
+* Igbo
+* Ilokano
+* Italienisch
+* Japanisch
+* Javanisch
+* Jinyu-Chinesisch
+* Kannada
+* Kasachisch
+* Kinyarwanda
+* Konkani
+* Koreanisch
+* Kurdisch
+* Lasi
+* Maduresisch
+* Magahi
+* Maithili
+* Malagasy
+* Malayalam
+* Mandarin-Chinesisch
+* Marathi
+* Marwari
+* Min-Bei-Chinesisch
+* Min-Dong-Chinesisch
+* Min-Nan-Chinesisch
+* Neugriechisch
+* Mossi
+* Nepali
+* Chichewa oder Chinyanja
+* Oriya
+* Oromo
+* Panjabi
+* Persisch
+* Polnisch
+* Portugiesisch
+* Paschto
+* Quechua
+* Rumänisch
+* Rundi
+* Russisch
+* Seraiki
+* Serbokroatisch
+* Shona
+* Sindhi
+* Sindhi Bhil
+* Singhalesisch
+* Slowakisch
+* Somali
+* Sundanesisch
+* Suaheli
+* Schwedisch
+* Sylheti
+* Tabassaranisch
+* Tagalog
+* Tamil
+* Telugu
+* Thai
+* Türkisch
+* Uigurisch
+* Ukrainisch
+* Urdu
+* Usbekisch
+* Vietnamesisch
+* Wu-Chinesisch
+* Xhosa
+* Xiang-Chinesisch
+* Yoruba
+* Yue (Kantonesisch)
+* Zhuang
+* Zulu
+</div>
+
+== Stufen der Dublettenprüfung ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]).
+
+2 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Standard
+* Fein
+</div>
+
+== Tag-Typen ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]).
+
+5 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Kunstepoche
+* Stil
+* Periode
+* Thema
+* Ort
+</div>
+
+== Transaktionstypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Transaktionen|Transaktionen]]).
+
+7 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Atelierverkauf
+* Ausstellungs-/Messeverkauf
+* Privatverkauf
+* Auktion (klassisch)
+* Auktion (Internet)
+* Galerieverkauf
+* Verkauf durch Editeur
+</div>
+
+== Typen von Adressbucheinträgen ==
+'''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Hauptdaten|Hauptdaten]]).
+
+3 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Privatperson
+* Private Organisation
+* Öffentliche Organisation
+</div>
+
+== Veranstaltungstypen ==
+'''Verwendet in:''' Ereignisse ([[Field reference/Events/de#Hauptdaten|Hauptdaten]]).
+
+63 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Geburt
+* Tod
+* Heirat
+* Scheidung
+* Ausbildung
+* Ausstellung
+* Gruppenausstellung
+* Einzelausstellung
+* Geburt eines Kindes
+* Schicksalsschlag
+* Preis
+* Reise
+* Umzug/Auswanderung
+* Beruf
+* Krankheit
+* Zusammenarbeit
+* Religion
+* Anderes
+* Auftrag
+* Besuch
+* Lektüre
+* Etappe/Zeitabschnitt
+* Freundschaft/Bekanntschaft
+* Politik
+* Verkauf
+* Ausstellung auf Messe
+* Ausstellung (nur für Biographie)
+* Erwerb
+* Sammeln
+* Restaurierung
+* Transformation
+* Erschaffung des Musters
+* Gebrauch
+* Verlust
+* Typzuweisung
+* Schaffung
+* Entwerfen
+* Zerstörung
+* Ausgrabung
+* Fund
+* Modifizierung
+* Hinzufügen eines Teils
+* Entfernen eines Teils
+* Performance
+* Planung
+* Herstellung
+* Provenienz
+* Veröffentlichung
+* Druck
+* Gründung
+* Treffen
+* Stipendium
+* Dozententätigkeit
+* Illustration
+* Ehrung
+* Vortrag/Vorlesung
+* Jury-Teilnahme
+* Debatte
+* Vorstellung
+* Ausschreibung
+* Wettbewerb
+* Auflösung
+* Schließung
+</div>
+
+== Wasserzeichen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Einzelexemplare|Einzelexemplare]]).
+
+46 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Arches
+* BFK Rives
+* Hahnemuehle
+* Velin d'Arches
+* Velin BFK Rives
+* Velin Johannot
+* Zerkall
+* Cartiera Magnani
+* Japon
+* Somerset
+* Bockingford
+* Fabriano
+* Saunders
+* Ripple
+* Saint Armand
+* Stonehenge
+* Maidstone
+* Moulin du Gue
+* Canson
+* Michel
+* Guarro
+* V. PIERA
+* Creysse
+* Sala Gaspar
+* Rives
+* Tàpies
+* Tàpies-Sala Gaspar
+* Johannot
+* Edizioni del Cinquale
+* Grafica Uno
+* La Cometa
+* Piera
+* Maeght
+* Richard de Bas
+* Arte
+* CM Fabriano cotone
+* Tàpies-Foix-Taché
+* Aquari
+* Museu Paperer
+* F. Amatruda Amaldi
+* Les annonay Ancne Manufre Canson Montgolfier Vidalon
+* Asociacion de Bibliofilos de Barcelona
+* Miró
+* ME
+* Roca
+* Tricorne
+</div>
+
+== Werkbeziehungstypen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Verknüpfte Werke|Verknüpfte Werke]]).
+
+Jede Verknüpfung hat eine umgekehrte Formulierung, die das andere Werk zeigt. Die Liste enthält beide Formulierungen; eine Verknüpfung kann daher bei jedem der beiden Werke erfasst werden. Siehe [[Relations/de|Beziehungen]].
+
+43 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* ist Teil von
+* hat Teil
+* ist Modell für
+* hat Modell
+* ist vorbereitende Studie für
+* ist Visualisierung von
+* ist Kopie nach
+* hat Bezug zu
+* ist Version von
+* ist ähnlich wie
+* war früher Teil von
+* hatte früher Teil
+* basiert auf Vorarbeit
+* ist vorbereitend für
+* ist Plan von
+* hat Plan
+* ist Karton für
+* hat Karton
+* ist Druckform für
+* ist Abzug von Druckform
+* hat vorbereitende Studie
+* hat Kopie
+* hat Version
+* hat Visualisierung
+* hat Kontext
+* ist Kontext für
+* ist Pendant von
+* bildet ab
+* ist abgebildet in
+* ist abgeleitet von
+* ist Quelle für
+* ist Faksimile von
+* hat Faksimile
+* ist Replik von
+* hat Replik
+* basiert auf
+* ist Basis für
+* ist eine Überarbeitung von
+* wurde überarbeitet zu
+* ist Studie nach
+* hat Studie
+* ist Farbvariante von
+* hat Farbvariante
+</div>
+
+== Werkkategorien ==
+'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Kategoriendefinition|Kategoriendefinition]]).
+
+20 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Gemälde
+* Grafik
+* Skulptur
+* Zeichnung
+* Multimedia
+* Fotografie
+* Audio
+* Aquarell
+* Andere
+* Happening
+* Buch
+* Text
+* Installation
+* Papierarbeit
+* Grafik (Lithographie)
+* Grafik (Radierung)
+* Grafik (Serigraphie)
+* Grafik (Linolschnitt)
+* Grafik (Holzschnitt)
+* Multiple
+</div>
+
+== Werkzustände ==
+'''Verwendet in:''' Händler und Angebote ([[Field reference/Dealers and offers/de#Angebote|Angebote]]).
+
+8 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* makellos
+* fast makellos
+* sehr gut
+* gut
+* akzeptabel
+* schlecht
+* sehr schlecht
+* ausgezeichnet
+</div>
+
+== Währungen ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Transaktionen|Transaktionen]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Händler|Händler]], [[Field reference/Dealers and offers/de#Preise|Preise]]).
+
+7 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Australian Dollar
+* Canadian Dollar
+* Swiss Franc
+* Euro
+* British Pound
+* Japanese Yen
+* US Dollar
+</div>
+
+== Zuschreibung: Entscheidung ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Zuschreibung|Zuschreibung]]).
+
+Die Entscheidung gibt an, welche Ansicht das Werkverzeichnis vertritt oder die Person, deren Meinung es ist. Das Pop-up und die Seite des Werks erklären jeden Eintrag.
+
+4 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* anerkannt
+* unsicher
+* abgelehnt
+* in Prüfung
+</div>
+
+== Zuschreibung: Verhältnis zum Künstler ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Zuschreibung|Zuschreibung]]).
+
+Die Begriffe folgen den Kategorien von Getty für die Beschreibung von Kunstwerken. Ohne Eintrag stammt das Werk vom Künstler.
+
+13 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Zuschreibung an
+* wahrscheinlich von
+* möglicherweise von
+* Werkstatt von
+* Atelier von
+* Gehilfe von
+* Schüler von
+* Umkreis von
+* Schule von
+* Nachfolger von
+* Stil von
+* nach
+* Kopist von
+</div>
+
+== Zusätze ==
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]], [[Field reference/Objects/de#Daten|Daten]], [[Field reference/Objects/de#Provenienz|Provenienz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]], [[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+
+Datumsfelder bieten die Zusätze an, die zu einem Datum passen, etwa vor, nach und spätestens; Felder für Mengen, Maße und Auflagenhöhen die, die zu einer Zahl passen, etwa Maximum oder gerahmt. Einige, etwa ungefähr, gibt es in beiden. ''wahrscheinlich'' und ''möglicherweise'' gibt es nur für die Sicherheit eines Eigentümers in der Provenienz.
+
+31 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* ungefähr
+* Lichtmaß
+* Maximum
+* größter
+* kleinster
+* durchschnittlich
+* variabel
+* montiert
+* vor Restaurierung
+* an den Ecken
+* gerundet
+* gerahmt
+* mit Sockel
+* exakt
+* Schätzung
+* Minimum
+* unbekannt
+* einige
+* viele
+* unregelmäßig
+* frühestens
+* nach
+* vor
+* spätestens
+* wenige
+* sichtbar
+* nicht verifiziert
+* unbegrenzt
+* zum Teil
+* wahrscheinlich
+* möglicherweise
+</div>
+
+== Siehe auch ==
+* [[Field reference/de|Feldreferenz]]
+* [[How openCR is structured/de|Wie openCR aufgebaut ist]]
+
+{{Editor guide/de}}

@@ -1,0 +1,142 @@
+<!--T:Page display title-->
+Le schede e le loro sezioni
+
+<!--T:1-->
+Ogni scheda di openCR ha dei '''dati principali''', con le informazioni di base, e delle '''sezioni''' per le informazioni che possono ripetersi. Un’opera, per esempio, può avere più titoli, più misure (immagine, foglio, cornice) e una lunga storia della proprietà; ciascuno di questi gruppi di dati è un elenco di voci in una sezione propria.
+
+<!--T:2-->
+Questa pagina elenca le sezioni di ogni entità, con il nome che hanno nella pagina della scheda. In ''Modalità di modifica'', una matita in alto nella pagina apre i dati principali in una finestra pop-up; l’icona (+) accanto al titolo di una sezione aggiunge una voce, la matita prima di una voce la modifica e il cestino dopo la voce la elimina. La maggior parte delle pagine ha anche i blocchi ''Fonti'' e ''Note'' (si veda [[Sources and citations/it|Fonti e citazioni]]). Per il quadro generale si veda [[How openCR is structured/it|Com’è strutturato openCR]].
+
+<!--T:3-->
+== Opere ==
+{| class="wikitable"
+! Sezione !! Che cosa vi si inserisce
+|-
+| Materiali e tecniche || Di che cosa è fatta l’opera: olio, tela, carta, acrilico, incisione e così via
+|-
+| Colori || I colori dell’opera
+|-
+| Attributi || Segni e iscrizioni: firmato, datato, numerato, timbrato, con la posizione e il testo sull’opera
+|-
+| Dimensioni || Le dimensioni, una riga per ogni parte misurata (per esempio immagine, foglio, cornice)
+|-
+| Parti dell’opera || Le parti, ciascuna con il suo nome, di un’opera in più parti, come i pannelli di un trittico
+|-
+| Edizioni || Le edizioni di una stampa: edizione regolare, prove d’artista, prove di stato e così via
+|-
+| Esemplari || Le fusioni o gli esemplari di una scultura o di un multiplo
+|-
+| Singoli esemplari || Singoli esemplari fisici, come una fusione o un foglio stampato, ciascuno inserito in una pagina propria
+|-
+| Altri titoli || Ulteriori titoli dell’opera: alternativi, tradotti o usati in una determinata pubblicazione
+|-
+| Persone ed enti || Persone e istituzioni legate all’opera: stampatore, editore, fonderia, fotografo, coautore
+|-
+| Attribuzione || Le opinioni sulla paternità dell’opera
+|-
+| Date || Avvenimenti datati nella vita dell’opera, come la firma, la stampa o il restauro
+|-
+| Mostre || Le mostre in cui l’opera è stata esposta
+|-
+| Provenienza || La storia della proprietà, con prestiti e lacune
+|-
+| Transazioni || Vendite e aste
+|-
+| Riferimenti || La bibliografia che cita o riproduce l’opera
+|-
+| Tag || I tag dell’artista e i tag generali che si applicano a quest’opera
+|-
+| Opere correlate || Collegamenti ad altre opere: studio per, copia da, versione di e simili
+|-
+| Note || Osservazioni sull’opera, pubbliche o private
+|-
+| Correzioni e integrazioni || Schede con ciò che un’altra fonte corregge o aggiunge
+|}
+Le immagini compaiono nella colonna sinistra della pagina. In ''Modalità di modifica'', ''Carica un’immagine'' ne aggiunge una e ''Gestione delle immagini'' le elenca (si veda [[Objects/it#Immagini|Immagini]]).
+
+<!--T:4-->
+== Artisti ==
+La pagina iniziale dell’artista mostra i dati principali. Le sezioni si trovano nella pagina dei dettagli, ''Altri dettagli dell’artista'':
+{| class="wikitable"
+! Sezione !! Che cosa vi si inserisce
+|-
+| Recapiti || Numeri di telefono, indirizzi e-mail, siti web, social media
+|-
+| Alias dell’artista || I nomi alternativi: traduzioni, pseudonimi e altre grafie del nome dell’artista
+|-
+| Artista - Relazioni con la rubrica || Collegamenti a persone e istituzioni: gallerista, editore, famiglia, mentore, erede e altri
+|-
+| Pubblicazioni usate come riferimento || Le pagine in cui le pubblicazioni trattano dell’artista
+|-
+| Artista - lingue scelte || Le lingue in cui si prevede di pubblicare il catalogo dell’artista (visibile solo in ''Modalità di modifica'')
+|-
+| Gestione dei modelli || Modelli con materiali e tecniche per le nuove opere (visibile solo ai curatori dell’artista)
+|-
+| Definizione delle categorie || I tipi di opera che questo catalogo assegna a una categoria diversa dalla classificazione generale, usati per filtrare il catalogo
+|-
+| Tag specifici dell’artista || Le parole chiave proprie dell’artista per raggruppare le opere
+|-
+| Opere in collezioni || I musei, le istituzioni e i collezionisti che possiedono opere dell’artista
+|}
+Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per lingua e tipo (''Vita'' o ''Arte'').
+
+<!--T:5-->
+== Pubblicazioni ==
+{| class="wikitable"
+! Sezione !! Che cosa vi si inserisce
+|-
+| Persone ed enti || Autori, curatori, editori e altri collaboratori
+|-
+| Lingue utilizzate || Le lingue in cui è scritta la pubblicazione
+|-
+| Artisti correlati || Gli artisti di cui tratta la pubblicazione; la inseriscono nella loro bibliografia e determinano chi può modificarla
+|-
+| Riferimenti ad artisti || Le pagine in cui la pubblicazione tratta di ciascun artista
+|-
+| Eventi correlati || Gli eventi che la pubblicazione documenta, per esempio la mostra accompagnata da un catalogo
+|-
+| Pubblicazioni correlate || Collegamenti ad altre pubblicazioni: parte di, versione di, copia o facsimile di, basato su e simili
+|-
+| Opere citate || Le opere che rimandano a questa pubblicazione
+|-
+| Immagini della pubblicazione || Immagini della pubblicazione, come la copertina
+|}
+
+<!--T:6-->
+== Eventi ==
+{| class="wikitable"
+! Sezione !! Che cosa vi si inserisce
+|-
+| Artisti correlati || Gli artisti che hanno partecipato e la loro relazione con l’evento
+|-
+| Persone ed enti correlati || Le persone e le istituzioni coinvolte: organizzatore, curatore, galleria, sponsor
+|-
+| Luoghi e date || Dove e quando si è svolto l’evento; una mostra itinerante ne ha più di uno
+|-
+| Pubblicazioni correlate || Le pubblicazioni che documentano l’evento
+|-
+| Descrizione || Un testo sull’evento, uno per lingua
+|-
+| Opere correlate || Le opere esposte, con il riferimento, il prestatore e il titolo usato nella mostra
+|-
+| Immagini dell’evento || Immagini dell’evento, come vedute dell’allestimento o manifesti
+|}
+
+<!--T:7-->
+== Rubrica ==
+{| class="wikitable"
+! Sezione !! Che cosa vi si inserisce
+|-
+| Indirizzo || L’indirizzo principale; in ''Modalità di modifica'', un link alla pagina ''Indirizzi'' con tutti gli indirizzi, ciascuno con il suo tipo e il periodo di validità
+|-
+| Recapiti || Numeri di telefono, indirizzi e-mail, siti web
+|-
+| Attività || Che cosa fa la persona o l’istituzione: galleria, casa editrice, fotografo, curatore e così via
+|-
+| Persone e organizzazioni correlate || Collegamenti tra voci della rubrica, per esempio tra una persona e un’istituzione
+|-
+| Eventi correlati || Gli eventi a cui la voce ha partecipato, con il suo ruolo
+|-
+| Descrizione || Un testo sulla voce
+|}
+La pagina elenca anche dove la voce compare in altre schede. Questi elenchi si riempiono a partire da quelle schede (''Artisti nella collezione'' si può compilare anche qui): ''Relazioni con l’artista'', ''Pubblicazioni (come editore)'', ''Pubblicazioni (come autore)'' e un elenco per ogni altro ruolo, come ''Pubblicazioni (come curatore)'', ''Artisti nella collezione'', ''Opere possedute'' (dalla storia della proprietà delle opere), ''Persona o ente'' e ''Menzioni su opere''.

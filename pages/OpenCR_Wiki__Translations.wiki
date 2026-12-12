@@ -1,80 +1,88 @@
-The English pages of this wiki are the reference version. The pages are being translated into '''Spanish''' and '''German''', the other two languages of the openCR interface.
+The English pages of this wiki are the reference version. The pages are translated into '''Spanish''', '''German''', '''French''' and '''Italian'''.
 
-Each translated page is a subpage of the English one, for example [[Glossary/es]] and [[Glossary/de]]. The language bar at the top of a page links its versions. When an English page changes, the passages concerned are marked as outdated in the translations until they are updated. The progress per language is shown on [[Special:LanguageStats/es]] and [[Special:LanguageStats/de]].
+Each translated page is a subpage of the English one, for example [[Glossary/es]], [[Glossary/de]], [[Glossary/fr]] and [[Glossary/it]]. The language bar at the top of a page links its versions. When an English page changes, the passages concerned are marked as outdated in the translations until they are updated. The progress per language is shown on [[Special:LanguageStats/es]], [[Special:LanguageStats/de]], [[Special:LanguageStats/fr]] and [[Special:LanguageStats/it]].
 
 == Status ==
-As of 7 December 2026:
+As of 13 December 2026:
 {| class="wikitable"
-! Part !! Spanish !! German
+! Part !! Spanish !! German !! French !! Italian
 |-
-| [[Features]] || translated || translated
+| Main Page, [[Features]], About and Copyrights || translated || translated || translated, to be reviewed || translated, to be reviewed
 |-
-| Visitor guide (8 pages) || translated || translated
+| Visitor guide (8 pages) || translated || translated || translated, to be reviewed || translated, to be reviewed
 |-
-| Editor guide (11 pages) || translated || translated
+| Editor guide (11 pages) || translated || translated || translated, to be reviewed || translated, to be reviewed
 |-
-| Navigation boxes and the draft notice || translated || translated
+| [[Field reference]] (9 pages) || translated || translated || translated, to be reviewed || translated, to be reviewed
 |-
-| Main Page, About and Copyrights || not yet || not yet
-|-
-| Side menu || not yet || not yet
-|-
-| [[Field reference]] || not yet || not yet
+| Side menu || not yet || not yet || not yet || not yet
 |}
 
 == Translated pages ==
 {| class="wikitable"
-! English !! Spanish !! German
+! English !! Spanish !! German !! French !! Italian
 |-
-| [[Features]] || [[Features/es|Funciones]] || [[Features/de|Funktionen]]
+| [[Main Page]] || [[Main Page/es|Página principal]] || [[Main Page/de|Hauptseite]] || [[Main Page/fr|Accueil]] || [[Main Page/it|Pagina principale]]
 |-
-| colspan="3" | '''Visitor guide'''
+| [[Features]] || [[Features/es|Funciones]] || [[Features/de|Funktionen]] || [[Features/fr|Fonctionnalités]] || [[Features/it|Funzionalità]]
 |-
-| [[Visiting openCR]] || [[Visiting openCR/es|Visitar openCR]] || [[Visiting openCR/de|openCR besuchen]]
+| colspan="5" | '''Visitor guide'''
 |-
-| [[Browsing a catalogue]] || [[Browsing a catalogue/es|Explorar un catálogo]] || [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]]
+| [[Visiting openCR]] || [[Visiting openCR/es|Visitar openCR]] || [[Visiting openCR/de|openCR besuchen]] || [[Visiting openCR/fr|Visiter openCR]] || [[Visiting openCR/it|Visitare openCR]]
 |-
-| [[Reading an artwork page]] || [[Reading an artwork page/es|Leer la página de una obra]] || [[Reading an artwork page/de|Eine Werkseite lesen]]
+| [[Browsing a catalogue]] || [[Browsing a catalogue/es|Explorar un catálogo]] || [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]] || [[Browsing a catalogue/fr|Parcourir un catalogue]] || [[Browsing a catalogue/it|Sfogliare un catalogo]]
 |-
-| [[Search by photo]] || [[Search by photo/es|Buscar por foto]] || [[Search by photo/de|Suche per Foto]]
+| [[Reading an artwork page]] || [[Reading an artwork page/es|Leer la página de una obra]] || [[Reading an artwork page/de|Eine Werkseite lesen]] || [[Reading an artwork page/fr|Lire la page d’une œuvre]] || [[Reading an artwork page/it|Leggere la pagina di un’opera]]
 |-
-| [[Biography, bibliography and exhibitions]] || [[Biography, bibliography and exhibitions/es|Biografía, bibliografía y exposiciones]] || [[Biography, bibliography and exhibitions/de|Biographie, Bibliographie und Ausstellungen]]
+| [[Search by photo]] || [[Search by photo/es|Buscar por foto]] || [[Search by photo/de|Suche per Foto]] || [[Search by photo/fr|Recherche par photo]] || [[Search by photo/it|Ricerca per foto]]
 |-
-| [[Your account]] || [[Your account/es|Su cuenta]] || [[Your account/de|Ihr Konto]]
+| [[Biography, bibliography and exhibitions]] || [[Biography, bibliography and exhibitions/es|Biografía, bibliografía y exposiciones]] || [[Biography, bibliography and exhibitions/de|Biographie, Bibliographie und Ausstellungen]] || [[Biography, bibliography and exhibitions/fr|Biographie, bibliographie et expositions]] || [[Biography, bibliography and exhibitions/it|Biografia, bibliografia e mostre]]
 |-
-| [[Glossary]] || [[Glossary/es|Glosario]] || [[Glossary/de|Glossar]]
+| [[Your account]] || [[Your account/es|Su cuenta]] || [[Your account/de|Ihr Konto]] || [[Your account/fr|Votre compte]] || [[Your account/it|Il suo account]]
 |-
-| [[FAQ]] || [[FAQ/es|Preguntas frecuentes]] || [[FAQ/de|Häufige Fragen]]
+| [[Glossary]] || [[Glossary/es|Glosario]] || [[Glossary/de|Glossar]] || [[Glossary/fr|Glossaire]] || [[Glossary/it|Glossario]]
 |-
-| colspan="3" | '''Editor guide'''
+| [[FAQ]] || [[FAQ/es|Preguntas frecuentes]] || [[FAQ/de|Häufige Fragen]] || [[FAQ/fr|FAQ]] || [[FAQ/it|Domande frequenti]]
 |-
-| [[How openCR is structured]] || [[How openCR is structured/es|Cómo está estructurado openCR]] || [[How openCR is structured/de|Wie openCR aufgebaut ist]]
+| colspan="5" | '''Editor guide'''
 |-
-| [[How openCR is structured/Records and their sections|Records and their sections]] || [[How openCR is structured/Records and their sections/es|Registros y sus secciones]] || [[How openCR is structured/Records and their sections/de|Datensätze und ihre Abschnitte]]
+| [[How openCR is structured]] || [[How openCR is structured/es|Cómo está estructurado openCR]] || [[How openCR is structured/de|Wie openCR aufgebaut ist]] || [[How openCR is structured/fr|La structure d’openCR]] || [[How openCR is structured/it|Com’è strutturato openCR]]
 |-
-| [[Building a catalogue raisonné]] || [[Building a catalogue raisonné/es|Elaborar un catálogo razonado]] || [[Building a catalogue raisonné/de|Ein Werkverzeichnis aufbauen]]
+| [[How openCR is structured/Records and their sections|Records and their sections]] || [[How openCR is structured/Records and their sections/es|Registros y sus secciones]] || [[How openCR is structured/Records and their sections/de|Datensätze und ihre Abschnitte]] || [[How openCR is structured/Records and their sections/fr|Les fiches et leurs sections]] || [[How openCR is structured/Records and their sections/it|Le schede e le loro sezioni]]
 |-
-| [[Artists]] || [[Artists/es|Artistas]] || [[Artists/de|Künstler]]
+| [[Building a catalogue raisonné]] || [[Building a catalogue raisonné/es|Elaborar un catálogo razonado]] || [[Building a catalogue raisonné/de|Ein Werkverzeichnis aufbauen]] || [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]] || [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]]
 |-
-| [[Objects]] || [[Objects/es|Obras]] || [[Objects/de|Werke]]
+| [[Artists]] || [[Artists/es|Artistas]] || [[Artists/de|Künstler]] || [[Artists/fr|Artistes]] || [[Artists/it|Artisti]]
 |-
-| [[Publications]] || [[Publications/es|Publicaciones]] || [[Publications/de|Publikationen]]
+| [[Objects]] || [[Objects/es|Obras]] || [[Objects/de|Werke]] || [[Objects/fr|Œuvres]] || [[Objects/it|Opere]]
 |-
-| [[Events]] || [[Events/es|Eventos]] || [[Events/de|Ereignisse]]
+| [[Publications]] || [[Publications/es|Publicaciones]] || [[Publications/de|Publikationen]] || [[Publications/fr|Publications]] || [[Publications/it|Pubblicazioni]]
 |-
-| [[Directory]] || [[Directory/es|Directorio]] || [[Directory/de|Adressbuch]]
+| [[Events]] || [[Events/es|Eventos]] || [[Events/de|Ereignisse]] || [[Events/fr|Événements]] || [[Events/it|Eventi]]
 |-
-| [[Dealers and offers]] || [[Dealers and offers/es|Marchantes y ofertas]] || [[Dealers and offers/de|Händler und Angebote]]
+| [[Directory]] || [[Directory/es|Directorio]] || [[Directory/de|Adressbuch]] || [[Directory/fr|Carnet d’adresses]] || [[Directory/it|Rubrica]]
 |-
-| [[Relations]] || [[Relations/es|Relaciones]] || [[Relations/de|Beziehungen]]
+| [[Dealers and offers]] || [[Dealers and offers/es|Marchantes y ofertas]] || [[Dealers and offers/de|Händler und Angebote]] || [[Dealers and offers/fr|Marchands et offres]] || [[Dealers and offers/it|Mercanti d’arte e offerte]]
 |-
-| [[Sources and citations]] || [[Sources and citations/es|Fuentes y citas]] || [[Sources and citations/de|Quellen und Quellenangaben]]
+| [[Relations]] || [[Relations/es|Relaciones]] || [[Relations/de|Beziehungen]] || [[Relations/fr|Relations]] || [[Relations/it|Relazioni]]
+|-
+| [[Sources and citations]] || [[Sources and citations/es|Fuentes y citas]] || [[Sources and citations/de|Quellen und Quellenangaben]] || [[Sources and citations/fr|Sources et citations]] || [[Sources and citations/it|Fonti e citazioni]]
+|-
+| [[Field reference]] || [[Field reference/es|Referencia de campos]] || [[Field reference/de|Feldreferenz]] || [[Field reference/fr|Référence des champs]] || [[Field reference/it|Guida ai campi]]
+|-
+| colspan="5" | '''About this wiki'''
+|-
+| [[OpenCR Wiki:About|About]] || [[OpenCR Wiki:About/es|Acerca del wiki de openCR]] || [[OpenCR Wiki:About/de|Über das openCR-Wiki]] || [[OpenCR Wiki:About/fr|À propos du wiki openCR]] || [[OpenCR Wiki:About/it|Informazioni su openCR Wiki]]
+|-
+| [[OpenCR Wiki:Copyrights|Copyrights]] || [[OpenCR Wiki:Copyrights/es|Derechos de autor y licencia]] || [[OpenCR Wiki:Copyrights/de|Urheberrecht und Lizenz]] || [[OpenCR Wiki:Copyrights/fr|Droits d’auteur et licence]] || [[OpenCR Wiki:Copyrights/it|Diritti d’autore]]
 |}
 
 == How the translations are made ==
-* The translations use the terms that openCR shows in Spanish and German: the names of menus, sections and fields as they appear on the site and in the forms, and the entries of the lists. The address is formal (''usted'', ''Sie'').
+* The translations use the terms that openCR shows in each language: the names of menus, sections and fields as they appear on the site and in the forms, and the entries of the lists. The address is formal (''usted'', ''Sie'', ''vous'', ''Lei'').
+* '''French and Italian:''' the menus of openCR are not offered in these two languages yet. The French and Italian pages use the names prepared for them; the English page gives the names shown today.
 * German follows the Duden spelling, for example ''Werkverzeichnis''.
-* Mistakes found in the Spanish and German interface while translating are being corrected in openCR itself. Until that correction is published, a few names in the translated pages can differ slightly from what the site shows.
 * Pages that exist only in English, such as ''My offerings'', are quoted with their English names.
+
+Corrections are welcome by email to info @ open.cr.
 
 [[Category:About this wiki]]

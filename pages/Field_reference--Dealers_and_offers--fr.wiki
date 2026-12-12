@@ -1,0 +1,94 @@
+{{Draft/fr}}
+<small>Autres langues : [[Field reference/Dealers and offers|English]] · [[Field reference/Dealers and offers/es|Español]] · [[Field reference/Dealers and offers/de|Deutsch]] · [[Field reference/Dealers and offers/it|Italiano]]</small>
+
+Tous les champs des formulaires « [[Dealers and offers/fr|Marchands et offres]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
+
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+== Marchands ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Compte utilisateur''' || Le compte openCR du marchand ; un seul marchand par compte. Le rôle du compte est Annonceur ou Annonceur sans limite. || lien vers un utilisateur<br />'''obligatoire''' || 
+|-
+| '''Entrée du carnet d’adresses''' || L’entrée du marchand dans le carnet d’adresses, sous laquelle les visiteurs le voient ; un seul marchand par entrée. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
+|-
+| '''Actif''' || Cochez tant que le marchand est actif. Les offres d’un marchand inactif ne sont pas montrées aux visiteurs. || case à cocher || 
+|-
+| '''Actif du''' || Début de l’accord avec le marchand ; ses offres ne sont affichées qu’à partir de ce jour. À laisser vide pour ne pas fixer de limite. || date || 
+|-
+| '''Actif: au''' || Fin de l’accord avec le marchand ; ses offres ne sont affichées que jusqu’à ce jour. À laisser vide pour ne pas fixer de limite. || date || 
+|-
+| '''Budget mensuel''' || Budget mensuel pour les annonces du marchand, s’il y en a un. || nombre || 
+|-
+| '''Devise''' || Devise du budget mensuel. || liste || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|}
+
+== Artistes ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Artistes autorisés''' || Un artiste pour lequel le marchand peut créer des offres. L’autorisation à elle seule ne crée aucune offre. || lien vers un artiste || 
+|}
+
+== Offres ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Vendeur''' || Le marchand, ou l’artiste qui vend ses propres œuvres. Seuls ceux qui peuvent vendre à plus d’un nom peuvent le choisir. || le marchand ou l’artiste || 
+|-
+| '''Ce qui est proposé''' || L’œuvre elle-même, l’une de ses éditions ou l’une de ses parties. Une annonce générale pour l’artiste n’en a pas. || l’œuvre, l’une de ses éditions ou de ses parties || 
+|-
+| '''Exemplaire (par exemple 12/50 ou A.P. 3/10)''' || L’exemplaire que vous proposez, par exemple 12/50 ou A.P. 3/10. || texte || 
+|-
+| '''Numéro de stock (le vôtre, affiché publiquement)''' || Votre propre numéro de stock pour cet exemplaire. Les visiteurs le voient, et il figure dans l’objet de l’e-mail qu’ils vous envoient. || texte || 
+|-
+| '''État de conservation''' || L’état de conservation de l’exemplaire proposé. Le formulaire explique le degré choisi. || liste || sans défaut, quasi sans défaut, très bon, bon, acceptable, mauvais, très mauvais, excellent
+|-
+| '''Note sur l’état (toutes les langues)''' || Avec vos propres mots, ce que le degré ne dit pas, par exemple « léger jaunissement dans la marge inférieure ». || texte || 
+|-
+| '''Prix sur demande''' || Cochez pour afficher « Prix sur demande » au lieu des prix. || case à cocher || 
+|-
+| '''Affiché à partir du (facultatif)''' || Premier jour où l’offre est affichée. À laisser vide pour ne pas fixer de limite. || date || 
+|-
+| '''Affiché jusqu’au (facultatif)''' || Dernier jour où l’offre est affichée. À laisser vide pour ne pas fixer de limite. || date || 
+|-
+| '''Texte (toutes les langues)''' || Texte de l’annonce, utilisé dans toutes les langues qui n’ont pas leur propre texte. || texte || 
+|-
+| '''Lien vers votre page de cette offre (toutes les langues)''' || Lien vers la page du vendeur consacrée à l’offre, utilisé dans toutes les langues qui n’ont pas leur propre lien. || texte || 
+|-
+| '''Publique : les visiteurs voient cette offre''' || Cochez pour montrer l’offre aux visiteurs. Une nouvelle offre reste cachée jusqu’à ce que vous cochiez la case. || case à cocher || 
+|}
+
+== Prix ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Pays''' || Le pays pour lequel vaut ce prix. « Union européenne » = tous les pays de l’UE ; « Tous les autres pays » = tous les pays qui n’ont pas leur propre ligne. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Devise''' || Devise du montant. || liste<br />'''obligatoire''' || Australian Dollar, Canadian Dollar, Swiss Franc, Euro, British Pound, Japanese Yen, US Dollar
+|-
+| '''Montant''' || Le prix demandé. || nombre<br />'''obligatoire''' || 
+|-
+| '''Le montant est''' || Hors TVA, TVA comprise, ou TVA comprise sous le régime de la marge, où la TVA n’est pas indiquée séparément. || liste<br />'''obligatoire''' || 
+|}
+
+== Autres langues ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || Langue de ce texte. || liste || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Texte dans cette langue''' || Texte de l’annonce dans cette langue. || texte || 
+|-
+| '''Lien dans cette langue''' || Lien pour les visiteurs qui lisent dans cette langue. || texte || 
+|-
+| '''Note sur l’état dans cette langue''' || La note sur l’état dans cette langue. || texte || 
+|}
+
+== Voir aussi ==
+* [[Dealers and offers/fr|Marchands et offres]] : comment utiliser ces formulaires
+* [[Field reference/Base tables/fr|Tables de base]] : les listes communes des menus déroulants
+* [[Field reference/fr|Référence des champs]]
+
+{{Editor guide/fr}}

@@ -19,7 +19,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |-
 | '''Attribute''' || Signaturen, Datierungen, Nummern, Stempel und andere Zeichen auf dem Werk, mit ihrem Wortlaut und ihrer Position, zum Beispiel ''signiert und datiert, Frontseite unten rechts''
 |-
-| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. Klassifikationen in Klammern wie ''Lichtmaß'' (innerhalb des Rahmens gemessen) oder ''ungefähr'' zeigen, wie sie ermittelt wurden.
+| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. Zusätze in Klammern wie ''Lichtmaß'' (innerhalb des Rahmens gemessen) oder ''ungefähr'' zeigen, wie sie ermittelt wurden.
 |-
 | '''Bestandteile des Objektes''' || Bei Werken aus mehreren Stücken, etwa einem Triptychon: jeder Teil mit eigenen Angaben
 |-

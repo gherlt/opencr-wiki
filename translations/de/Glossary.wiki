@@ -101,7 +101,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 : Die Geschichte der Eigentümer eines Werks, vom Künstler bis zum heutigen Eigentümer. Eine Lücke, bei der niemand weiß, wer das Werk hatte, erscheint als ''[...]''.
 
 <!--T:23-->
-; Klassifikation (''qualifier'')
+; Zusatz (''qualifier'')
 : Ein Wort, das angibt, wie sicher oder genau ein Wert ist: ''ungefähr'', ''vor'', ''nach'', ''frühestens'', ''spätestens'' bei Datumsangaben; ''Lichtmaß'', ''Maximum'', ''gerahmt'' und andere bei Maßen; ''wahrscheinlich'' und ''möglicherweise'' bei Eigentümern.
 
 <!--T:24-->

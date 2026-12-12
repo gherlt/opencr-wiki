@@ -14,7 +14,7 @@ Para las piezas básicas en sí, véase [[How openCR is structured/es|Cómo est�
 
 <!--T:4-->
 == Dos reglas para todos los enlaces ==
-'''Introduzca cada enlace una sola vez.''' Un enlace entre dos registros se guarda una vez, y openCR lo muestra desde ambos lados. Cuando un enlace tiene dirección, el otro lado muestra automáticamente la formulación inversa: si un dibujo ''es estudio preparatorio para'' un cuadro, el cuadro muestra la formulación inversa, ''tiene como estudio preparatorio''. Si se introduce también el enlace inverso, aparece dos veces.
+'''Introduzca cada enlace una sola vez.''' Un enlace entre dos registros se guarda una vez, y openCR lo muestra desde ambos lados. Cuando un enlace tiene dirección, el otro lado muestra automáticamente la formulación inversa: si un dibujo ''es estudio preparatorio para'' un cuadro, el cuadro muestra la formulación inversa, ''tiene como estudio preparatorio''. Las ventanas emergentes rechazan el mismo enlace por segunda vez, desde cualquiera de los dos lados.
 
 <!--T:5-->
 '''Atención a la dirección.''' «A ''es estudio preparatorio para'' B» significa que A es el estudio. Si se introduce al revés, cada frase mostrada queda invertida. En los enlaces simétricos, como ''es similar a'', la dirección no importa, pero también se introducen una sola vez.

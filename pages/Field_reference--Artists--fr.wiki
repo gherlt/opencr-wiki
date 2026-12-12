@@ -1,0 +1,226 @@
+{{Draft/fr}}
+<small>Autres langues : [[Field reference/Artists|English]] · [[Field reference/Artists/es|Español]] · [[Field reference/Artists/de|Deutsch]] · [[Field reference/Artists/it|Italiano]]</small>
+
+Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
+
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+== Données principales ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Nom de famille''' || Le nom de famille de l’artiste tel qu’il est utilisé dans le catalogue. || texte || 
+|-
+| '''Prénom''' || Le ou les prénoms de l’artiste tels qu’ils sont utilisés dans le catalogue. || texte || 
+|-
+| '''Alias''' || Nom court de l’artiste, affiché dans les listes et les menus déroulants. Les autres formes de son nom vont dans les autres noms. || texte<br />'''obligatoire''' || 
+|-
+| '''Sexe''' || Le sexe de l’artiste. || liste<br />'''obligatoire''' || féminin, masculin, autre genre, femme trans, homme trans, intersexe, non-binaire, inconnu, non applicable
+|-
+| '''Nationalité''' || La nationalité de l’artiste. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Naissance: Précision''' || Degré de certitude de la date de naissance, par exemple approximatif ou avant. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Naissance: Jour''' || Jour de naissance, si on le connaît. || nombre || 
+|-
+| '''Naissance: Mois''' || Mois de naissance, si on le connaît. || mois (1 à 12) || 
+|-
+| '''Naissance: Année''' || Année de naissance. || nombre || 
+|-
+| '''Naissance: Ville''' || Lieu de naissance. || texte || 
+|-
+| '''Naissance: Pays''' || Pays de naissance. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Décès: Précision''' || Degré de certitude de la date de décès, par exemple approximatif ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Décès: Jour''' || Jour de décès, si on le connaît. || nombre || 
+|-
+| '''Décès: Mois''' || Mois de décès, si on le connaît. || mois (1 à 12) || 
+|-
+| '''Décès: Année''' || Année de décès. || nombre || 
+|-
+| '''Décès: Ville''' || Lieu de décès. À laisser vide pour un artiste vivant. || texte || 
+|-
+| '''Décès: Pays''' || Pays de décès. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Adresse, ligne 1''' || Première ligne de l’adresse postale de l’artiste. Publiée seulement si Adresse publique est coché. || texte || 
+|-
+| '''Adresse, ligne 2''' || Deuxième ligne de l’adresse postale. || texte || 
+|-
+| '''Adresse: Rue''' || Rue et numéro. || texte || 
+|-
+| '''Adresse: Code postal''' || Code postal. || texte || 
+|-
+| '''Adresse: Ville''' || Ville de l’adresse postale. || texte || 
+|-
+| '''Adresse: État / Province''' || État, province ou région. || texte || 
+|-
+| '''Adresse: Pays''' || Pays de l’adresse postale. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
+|-
+| '''Adresse publique''' || Cochez pour publier l’adresse postale. Cette case est indépendante de la case Public ; l’adresse d’un artiste publié peut donc rester privée. || case à cocher || 
+|-
+| '''Public (affiché sur open.cr)''' || Cochez pour publier l’artiste. Tant que la case n’est pas cochée, open.cr n’affiche ni les pages de l’artiste ni ses œuvres. Seul l’administrateur de la plateforme peut la modifier. || case à cocher || 
+|-
+| '''Catalogue web''' || Note rédactionnelle sur l’état du catalogue pour le web. Elle ne masque et ne déclenche rien. Laissez la valeur par défaut, sauf si votre équipe en assure le suivi. || liste || Pas prêt pour la publication, Prêt pour publication, Approuvé pour publication, NON approuvé pour publication, Nécessite une vérification
+|-
+| '''Catalogue imprimé''' || Note rédactionnelle sur l’état du catalogue imprimé. Elle ne masque et ne déclenche rien. Laissez la valeur par défaut, sauf si votre équipe en assure le suivi. || liste || Pas prêt pour la publication, Prêt pour publication, Approuvé pour publication, NON approuvé pour publication, Nécessite une vérification
+|-
+| '''Catalogueurs''' || Les personnes qui établissent le catalogue, y compris les anciennes, séparées par des virgules. Les visiteurs les voient après le copyright, sur la page de chaque œuvre. || texte || 
+|-
+| '''Langue par défaut''' || La langue principale du catalogue de l’artiste. || liste || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Contrôle des doublons d’images''' || Avec quelle précision une nouvelle image est comparée aux images de cet artiste lors du contrôle des doublons : « Standard », ou « Fin » pour des œuvres abstraites qui ne diffèrent que par de petits détails. Seul l’administrateur de la plateforme peut modifier ce réglage. || liste || Standard, Fin
+|-
+| '''Membre d’une société de gestion collective''' || Cochez si les droits de l’artiste sont gérés par une société de gestion collective, comme VG Bild-Kunst ou la SIAE. Les images des œuvres de l’artiste ne sont alors pas affichées sur open.cr. || case à cocher || 
+|-
+| '''Société de gestion collective''' || La société de gestion collective, en tant qu’entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses || 
+|-
+| '''Entrée propre du carnet d’adresses''' || L’entrée du carnet d’adresses qui est cet artiste, pour que l’artiste puisse être nommé comme intervenant, comme toute autre personne. || lien vers une entrée du carnet d’adresses || 
+|-
+| '''Dossier des images''' || Le dossier des fichiers image de l’artiste. Il n’est jamais renommé. || texte<br />'''obligatoire''' || 
+|}
+
+== À propos de l’artiste ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type de texte''' || « Vie » pour le récit de la vie de l’artiste (vita), « Art » pour la biographie artistique, du point de vue de l’histoire de l’art. || liste<br />'''obligatoire''' || Vie, Art
+|-
+| '''Langue''' || Langue de la biographie ; une entrée par langue et par type. || un texte par langue<br />'''obligatoire''' || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Texte''' || Texte simple ; les sauts de ligne sont conservés. La page principale de l’artiste en affiche le début. || texte long || 
+|}
+
+== Alias de l’artiste ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Alias''' || L’autre nom. || texte<br />'''obligatoire''' || 
+|-
+| '''Type de nom''' || Le type de nom : traduit, pseudonyme, une graphie utilisée par l’artiste, ou une graphie utilisée par d’autres. || liste<br />'''obligatoire''' || Traduit, Pseudonyme, Alternative (par l'artiste), Alternative (par des tiers)
+|-
+| '''Public''' || Cochez pour publier ce nom. || case à cocher || 
+|}
+
+== Coordonnées ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type''' || Le type de contact : téléphone, e-mail, site web, réseaux sociaux, etc. || liste<br />'''obligatoire''' || Téléphone, Fax, Email, Web, Portable, Skype, IM, Twitter, Autre, Facebook
+|-
+| '''Valeur''' || Le numéro de téléphone, l’adresse e-mail, l’adresse web ou le nom du compte. || texte<br />'''obligatoire''' || 
+|-
+| '''Public''' || Cochez pour publier ce contact. || case à cocher || 
+|}
+
+== Artiste - Relations avec le carnet d’adresses ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Entrée du carnet d’adresses''' || La personne ou l’institution. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
+|-
+| '''Relation''' || La relation de la personne ou de l’institution avec l’artiste : galeriste, éditeur, collectionneur, ami, mentor, famille, héritier, etc. || liste<br />'''obligatoire''' || Éditeur, Galeriste, Famille, Descendant, Collectionneur, Ami, Mentor, Disciple, Propriétaire, Employé, Mère/Père, Famille (proche), Amant, Client, Commanditaire, Partenaire/conjoint, Représentant, Mécène, Galeriste (coop.), Héritier, a une collection publique, Catalogueur
+|-
+| '''Événement''' || Un événement lié à la relation, s’il y en a un. || lien vers un événement || 
+|-
+| '''Publique''' || Cochez pour publier cette relation. || case à cocher || 
+|}
+
+== Publications utilisées comme référence ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Publication''' || La publication citée. || lien vers une publication<br />'''obligatoire''' || 
+|-
+| '''Page''' || La ou les pages où il est question de l’artiste. || texte || 
+|-
+| '''Illustration''' || Numéro de la figure ou de la planche, s’il s’agit d’une illustration. || texte || 
+|-
+| '''Référence''' || Une clé de citation pour ce passage. || texte || 
+|-
+| '''Commentaire''' || Autres détails. || texte || 
+|}
+
+== Artiste - langues choisies ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || Une langue dans laquelle le catalogue de l’artiste doit être publié. Enregistre ce qui est prévu ; les textes restent à rédiger dans chaque langue. || liste || Allemand, Anglais, Espagnol, Français, Italien
+|}
+
+== Définition des catégories ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Type d’œuvre''' || Un type d’œuvre que l’artiste utilise. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimedia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
+|-
+| '''Catégorie''' || Une catégorie proposée pour filtrer les œuvres de l’artiste de ce type. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimedia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Estampe (lithographie), Estampe (gravure), Estampe (sérigraphie), Estampe (linogravure), Estampe (gravure sur bois), Multiple
+|}
+
+== Mots-clés propres à l’artiste ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Mot-clé''' || Nom interne du mot-clé, pour les rédacteurs. Le nom que voient les visiteurs se saisit pour chaque langue sous Traductions. || texte || 
+|-
+| '''Type de mot-clé''' || Le type de mot-clé : époque artistique, style, période, thème ou lieu. || liste<br />'''obligatoire''' || Époque artistique, Style, Période, Thème, Lieu
+|-
+| '''Année de début: Précision''' || Degré de certitude de la première année, par exemple approximatif, avant ou après. Peut figurer sans année : inconnu. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Année de début''' || Première année à laquelle s’applique le mot-clé, pour les périodes et les époques. Sinon, à laisser vide. || nombre || 
+|-
+| '''Année de fin: Précision''' || Degré de certitude de la dernière année, par exemple approximatif, avant ou après. Peut figurer sans année : inconnu. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''Année de fin''' || Dernière année à laquelle s’applique le mot-clé. || nombre || 
+|}
+
+== Traductions ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Langue''' || Langue du nom. || liste || Allemand, Anglais, Espagnol, Français, Italien
+|-
+| '''Mot-clé''' || Le nom du mot-clé tel que les visiteurs le voient dans cette langue. || texte || 
+|}
+
+== Gestion des modèles ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Nom du modèle''' || Nom du modèle, par exemple « Gravure sur Arches 300 g ». || texte<br />'''obligatoire''' || 
+|-
+| '''Type d’œuvre''' || Le type d’œuvre auquel est destiné le modèle. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimedia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
+|}
+
+== Lignes d’un modèle ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Composant''' || Un matériau, un support ou une technique que le modèle ajoute aux nouvelles œuvres. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
+|-
+| '''Ordre''' || Ordre des composants. || nombre || 
+|-
+| '''Quantité''' || Combien. || nombre || 
+|-
+| '''Unité''' || Unité de la quantité. || liste || unité, kg, g, cm, pouce, m, pied, cm², m², pouce carré, pied carré, sec., min., h., m:s, h:m:s, litre, cm³, mm³, m³, mm
+|-
+| '''Marque''' || Fabricant ou marque. || texte || 
+|-
+| '''Commentaire''' || Autres détails. || texte || 
+|}
+
+== Œuvres dans des collections ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Collection (entrée du carnet d’adresses)''' || Le musée, l’institution ou le collectionneur qui détient des œuvres de l’artiste : toutes les entrées publiques du carnet d’adresses et les entrées privées de l’artiste. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
+|-
+| '''Publique''' || Cochez pour publier cette entrée. Les visiteurs ne la voient que si l’entrée du carnet d’adresses est publique elle aussi et ne garde pas sa collection privée. || case à cocher || 
+|}
+
+== Voir aussi ==
+* [[Artists/fr|Artistes]] : comment utiliser ces formulaires
+* [[Field reference/Base tables/fr|Tables de base]] : les listes communes des menus déroulants
+* [[Field reference/fr|Référence des champs]]
+
+{{Editor guide/fr}}

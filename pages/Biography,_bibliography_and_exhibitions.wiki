@@ -16,7 +16,7 @@ The written texts about the artist are not shown here: the artist's main page sh
 The '''Bibliography''' lists the publications about the artist: books, exhibition catalogues, catalogues raisonnés, articles in magazines and newspapers, interviews and more, ordered by date.
 
 <!--T:5-->
-The page of a publication (''Publication details'') shows its bibliographic data, the '''Agents''' (authors, editors, publisher), the '''Used Languages''', the '''Related artists''' and the '''Reference objects''': the works of the catalogue that the publication mentions or illustrates, with page and illustration number.
+The page of a publication (''Publication details'') shows its bibliographic data, the '''Agents''' (authors, editors, publisher), the '''Used Languages''', the '''Related artists''' and the '''Referenced Objects''': the works of the catalogue that the publication mentions or illustrates, with page and illustration number.
 
 <!--T:6-->
 == Exhibitions ==

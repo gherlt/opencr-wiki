@@ -1,0 +1,68 @@
+<!--T:Page display title-->
+Visiter openCR
+
+<!--T:1-->
+[https://open.cr openCR] publie les catalogues raisonnés de plusieurs artistes : des inventaires complets et documentés de leurs œuvres, avec images, matériaux, dimensions, provenance, expositions et bibliographie. Tout ce que vous voyez sur le site se consulte gratuitement ; vous n’avez pas besoin de compte.
+
+<!--T:2-->
+Cette page est un petit tour du site. Les pages suivantes entrent dans les détails : [[Browsing a catalogue/fr|Parcourir un catalogue]], [[Reading an artwork page/fr|Lire la page d’une œuvre]] et [[Biography, bibliography and exhibitions/fr|Biographie, bibliographie et expositions]].
+
+<!--T:3-->
+== La page d’accueil ==
+La page d’accueil présente tous les artistes dont le catalogue est publié, avec leurs années de naissance et de décès, et indique le nombre total d’œuvres que contient le site. Cliquez sur un artiste pour ouvrir son catalogue.
+
+<!--T:4-->
+Le menu du haut mène à :
+* '''Accueil''' : la page d’accueil ;
+* '''À propos du projet''' : ce qu’est openCR et à qui il s’adresse ;
+* '''Artistes''' : la liste de tous les artistes ;
+* '''Contact''' : comment joindre l’équipe openCR par e-mail ;
+* '''Se connecter''' et '''S’inscrire''' : voir [[Your account/fr|Votre compte]] ;
+* la '''langue''' du site.
+La ligne au bas de chaque page mène à la politique de confidentialité, aux conditions d’utilisation, aux mentions légales et à ce wiki.
+
+<!--T:5-->
+== Langues ==
+Le site peut être affiché en '''anglais''', en '''espagnol''' ou en '''allemand''' ; changez de langue avec l’entrée du menu prévue à cet effet. L’interface, les noms des types d’œuvres et des matériaux et la plupart des autres termes courants changent avec la langue. Les textes rédigés par les auteurs du catalogue, comme les titres, les biographies et les descriptions, apparaissent dans les langues dans lesquelles ils ont été écrits. Un texte sur l’artiste qui n’a pas été écrit dans votre langue s’affiche en anglais ou, à défaut, dans une autre langue.
+
+<!--T:6-->
+== Le catalogue d’un artiste ==
+La page de chaque artiste s’ouvre sur un menu qui mène aux différentes parties de son catalogue :
+
+<!--T:7-->
+{| class="wikitable"
+! Entrée du menu !! Ce qu’elle montre
+|-
+| '''Biographie''' || La chronologie de l’artiste : les événements datés de sa vie et de sa carrière, comme les bourses, les commandes, les conférences et les fondations
+|-
+| '''Œuvres''' || Les œuvres, avec un formulaire de recherche pour les filtrer et les trier (voir [[Browsing a catalogue/fr|Parcourir un catalogue]])
+|-
+| '''Bibliographie''' || Les publications sur l’artiste et sur ses œuvres
+|-
+| '''Expositions''' || Les expositions auxquelles l’artiste a participé
+|-
+| '''Prix et distinctions''' || Les prix et les distinctions
+|-
+| '''Recherche par photo''' || Trouve une œuvre à partir d’une photo de celle-ci (voir [[Search by photo/fr|Recherche par photo]])
+|-
+| '''Œuvres en vente''' || Les œuvres de l’artiste que des galeries, des marchands ou l’artiste lui-même proposent à la vente (voir [[Reading an artwork page/fr#Œuvres en vente|Œuvres en vente]])
+|-
+| '''Menu PRO''' || D’autres listes et filtres pour les utilisateurs connectés ; pour les rédacteurs du catalogue, leur espace de travail. Visible seulement lorsque vous êtes connecté.
+|}
+
+<!--T:8-->
+Une entrée du menu affichée en '''gris''' signifie que le catalogue ne contient encore rien de ce genre.
+
+<!--T:9-->
+Sous le menu, la page de l’artiste montre les données de base et, sous '''À propos de l’artiste''', le début d’un texte à son sujet (''Lire la suite'' l’ouvre en entier). Elle propose aussi des accès rapides aux œuvres : '''Découvrir par type d’œuvre''', '''Découvrir par année''' et '''Découvrir par mot-clé''', les dernières œuvres ajoutées et la liste '''Modifiées récemment''' (voir [[Browsing a catalogue/fr#Raccourcis depuis la page de l’artiste|Raccourcis depuis la page de l’artiste]]). '''Plus de détails sur l’artiste''' mène à une page plus complète avec les coordonnées, les autres noms et les relations de l’artiste, dans la mesure où ils sont publiés.
+
+<!--T:10-->
+== Rechercher ==
+Le champ de '''recherche''' en haut de la page (une loupe sur la page d’accueil) interroge tous les catalogues publiés à la fois. Saisissez un mot, par exemple une partie d’un titre, un nom ou un lieu. Les résultats sont regroupés par type (artistes, œuvres, événements, publications et entrées du carnet d’adresses, comme les galeries ou les collectionneurs), avec le nombre de résultats pour chacun ; ouvrez un groupe pour en voir les entrées.
+
+<!--T:11-->
+Pour chercher parmi les œuvres d’un seul artiste, avec des filtres par type, par année et par mots-clés, utilisez plutôt la page '''Œuvres''' de l’artiste (voir [[Browsing a catalogue/fr|Parcourir un catalogue]]).
+
+<!--T:12-->
+== Ce que vous voyez et ce que vous ne voyez pas ==
+Un catalogue se construit peu à peu, et ce sont ses auteurs qui décident de ce qui est publié. Certaines informations ne sont volontairement pas affichées, par exemple les propriétaires privés qui souhaitent rester anonymes ou les prix des ventes. Si une œuvre ne figure pas sur le site, il se peut simplement qu’elle ne soit pas encore publiée. Si vous avez des informations sur une œuvre, vous pouvez écrire à l’artiste ou aux auteurs du catalogue (voir la [[FAQ/fr|FAQ]]).

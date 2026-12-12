@@ -1,0 +1,139 @@
+<!--T:Page display title-->
+Artistes
+
+<!--T:1-->
+La fiche de l’'''artiste''' est le point de départ de tout catalogue. Elle contient les noms, les dates de vie et les biographies de l’artiste, ainsi que les réglages qui déterminent tout le catalogue : ses langues, ses catégories, ses mots-clés et ses modèles pour les nouvelles œuvres. Les œuvres, les événements et les mots-clés de l’artiste lui sont tous rattachés.
+
+<!--T:2-->
+Cette page explique ce que contient la fiche de l’artiste et comment la configurer. Pour la liste des sections, voir [[How openCR is structured/Records and their sections/fr#Artistes|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
+
+<!--T:3-->
+== Qui travaille sur un artiste ==
+Chaque rédacteur est rattaché à un ou plusieurs artistes, comme '''administrateur de l’artiste''' ou comme '''rédacteur de l’artiste'''. Les deux rôles ont les mêmes droits dans les catalogues de leurs artistes, à ceci près que seuls les administrateurs de l’artiste peuvent proposer des œuvres à la vente au nom de l’artiste (voir [[Dealers and offers/fr|Marchands et offres]]). Un '''lecteur de l’artiste''' voit tout le catalogue, avec ce qui n’est pas encore publié, mais ne peut rien modifier (voir [[Building a catalogue raisonné/fr#Qui peut faire quoi|Qui peut faire quoi]]). Pour ajouter ou retirer une personne pour un artiste, adressez-vous à l’administrateur de la plateforme.
+
+<!--T:4-->
+Les nouveaux artistes sont créés par l’administrateur de la plateforme. C’est aussi à ce moment qu’est fixé le nom du dossier destiné aux fichiers image de l’artiste. Il est géré en arrière-plan et n’est jamais renommé, pour que les images existantes continuent de fonctionner ; les données principales l’affichent sous ''Dossier des images'', qui ne peut pas être modifié.
+
+<!--T:25-->
+== Les pages de l’artiste ==
+Un artiste a trois pages. La page principale montre les données principales : les noms, les dates de vie et l’adresse. ''Plus de détails sur l’artiste'' mène à la page de détail, avec les autres sections. ''À propos de l’artiste'' contient les textes sur l’artiste. Chaque page a son propre bouton ''Mode édition''. En ''Mode édition'', la plupart des sections ont une icône « + » à côté de leur titre, qui ajoute une entrée dans une fenêtre contextuelle, un crayon devant chaque entrée et une corbeille derrière elle. Les mots-clés et les modèles se modifient sur leurs propres pages (voir plus bas).
+
+<!--T:5-->
+== Les données principales ==
+Les données principales d’un artiste se modifient dans une fenêtre contextuelle : sur la page principale de l’artiste, en ''Mode édition'', le crayon devant l’ID de l’artiste ouvre ''Données principales de l’artiste''. Les champs sont répartis en groupes.
+=== Nom et personne ===
+* '''Nom de famille''' et '''Prénom''' sont les noms de l’artiste tels qu’ils sont utilisés dans le catalogue. Le nom de famille est obligatoire.
+* '''Sexe''' (obligatoire) et '''Nationalité''' proviennent de listes communes.
+* Les autres formes du nom, comme les pseudonymes, les traductions et les autres graphies, ne se saisissent '''pas''' ici, mais dans les autres noms (voir [[#Autres noms|plus bas]]).
+
+<!--T:6-->
+=== Naissance et décès ===
+* La naissance et le décès ont chacun un jour, un mois, une année et une précision, ainsi qu’une ville et un pays. Saisissez ce que l’on sait et nuancez les dates incertaines (approximatif, avant, après, etc.) au lieu de les laisser vides.
+* Un mois a besoin d’une année, et un jour a besoin d’un mois. Une précision peut figurer sans année. La date de décès ne peut pas être antérieure à la date de naissance.
+
+<!--T:8-->
+=== Adresse ===
+* L’adresse postale a sa propre case, '''Adresse publique'''. Elle est volontairement distincte de ''Public'' : un artiste vivant peut vouloir que son catalogue soit public, mais pas son adresse. Tant que la case n’est pas cochée, la page principale affiche ''données privées'' au lieu de l’adresse, sauf en ''Mode édition''.
+
+<!--T:26-->
+=== État de publication ===
+* '''Catalogue web''' et '''Catalogue imprimé''', sous ''État de publication du catalogue'', sont des notes pour l’équipe sur l’avancement du catalogue. Elles ne masquent rien et ne changent rien sur les pages.
+
+<!--T:28-->
+=== Catalogueurs ===
+* '''Catalogueurs''' nomme les personnes qui établissent le catalogue, y compris les anciennes, séparées par des virgules. Les visiteurs voient ces noms sur la page de chaque œuvre, après le copyright, sous ''Catalogage''. Laissez le champ vide si personne ne doit être nommé.
+
+<!--T:7-->
+=== Paramètres du catalogue ===
+Seul l’administrateur de la plateforme peut modifier ces paramètres ; les autres rédacteurs les voient sous forme de texte.
+* '''Public (affiché sur open.cr)''' publie l’artiste. Tant que la case n’est pas cochée, open.cr n’affiche ni les pages de l’artiste, ni les pages et les images de ses œuvres ; dans la vue des rédacteurs, les rédacteurs de l’artiste voient toujours tout.
+* '''Alias''' est le nom court de l’artiste dans les listes et les menus déroulants. Chaque artiste a le sien : la fenêtre contextuelle refuse un alias qu’un autre artiste a déjà.
+* '''Langue par défaut''' est la langue principale du catalogue de l’artiste. Aucune page ne l’utilise actuellement.
+* '''Contrôle des doublons d’images''' détermine avec quelle rigueur les nouvelles images sont comparées aux autres images de l’artiste.
+* '''Membre d’une société de gestion collective''' et '''Société de gestion collective''' enregistrent si les droits de l’artiste sont gérés par une société, et par laquelle (par exemple VG Bild-Kunst). La société est une entrée du [[Directory/fr|carnet d’adresses]] avec l’activité ''Société de gestion collective''. Les images des œuvres d’un membre ne sont pas affichées sur open.cr.
+* '''Entrée propre du carnet d’adresses''' est la personne du [[Directory/fr|carnet d’adresses]] qui est l’artiste.
+
+<!--T:9-->
+== Biographies ==
+Les textes sur l’artiste se trouvent sur la page '''À propos de l’artiste''', un par langue et par type :
+* '''Vie''' : le récit de sa vie (vita) ;
+* '''Art''' : la biographie artistique, du point de vue de l’histoire de l’art.
+Dans l’encadré ''À propos de l’artiste'', la page principale montre le début du texte sur la vie ou, s’il n’y en a pas, celui du texte sur l’art ; ''Lire la suite'' ouvre la page. Là, en ''Mode édition'', l’icône « + » à côté de ''Vie'' ou de ''Art'' ajoute un texte dans une langue qui n’en a pas encore, le crayon modifie un texte et la corbeille le supprime.
+
+<!--T:10-->
+Rédigez une biographie pour chaque langue dans laquelle le catalogue est publié. S’il en manque une, les visiteurs voient le texte anglais ou, à défaut, celui d’une autre langue, avec le nom de cette langue. Les textes sont du texte simple ; les sauts de ligne sont conservés.
+
+<!--T:11-->
+== Autres noms ==
+Toute autre forme connue du nom de l’artiste s’enregistre comme '''autre nom''', dans la section ''Alias de l’artiste'' de la page de détail. Chacune a son ''Type de nom'' :
+* ''Traduit'' : le nom dans une autre langue ou une autre écriture ;
+* ''Pseudonyme'' ;
+* ''Alternative (par l’artiste)'' : une graphie que l’artiste a utilisée ;
+* ''Alternative (par des tiers)'' : une graphie utilisée par d’autres, par exemple dans des publications.
+
+<!--T:12-->
+Chaque autre nom a sa propre case ''Public'', cochée au départ pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le bouton ''Ajouter une source'' après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
+
+<!--T:13-->
+== Contacts, relations et collections ==
+* '''Coordonnées''' : numéros de téléphone, adresses e-mail, sites web, réseaux sociaux, etc. Chaque contact a sa propre case ''Public'', qui n’est pas cochée pour un nouveau contact ; en général, seuls le site web ou une adresse professionnelle sont publiés. Les adresses e-mail et web sont vérifiées, et le même contact ne peut pas être saisi deux fois.
+* '''Artiste - Relations avec le carnet d’adresses''' : les personnes et les institutions de l’entourage de l’artiste, par exemple galeriste, éditeur, collectionneur, ami, mentor, disciple, mécène, représentant, famille et héritier. Chaque relation renvoie à une entrée du [[Directory/fr|carnet d’adresses]] et peut aussi nommer l’un des événements de l’artiste. Elle a sa propre case ''Publique'', cochée pour une nouvelle relation ; la page publique ne montre la relation que si l’entrée du carnet d’adresses est publique elle aussi. La même entrée ne peut pas être saisie deux fois avec la même relation.
+* '''Œuvres dans des collections''' : les musées, les institutions et les collectionneurs qui possèdent des œuvres de l’artiste. Chacun est une entrée du carnet d’adresses, qui montre le même lien de l’autre côté, sous ''Artistes de la collection'' ; on peut l’ajouter sur l’une ou l’autre page. Chaque collection a sa propre case ''Publique'' ; les visiteurs ne la voient que si l’entrée du carnet d’adresses est publique elle aussi et ne garde pas sa collection privée.
+
+<!--T:14-->
+Pour relier une personne ou une institution à l’artiste, utilisez ''Artiste - Relations avec le carnet d’adresses''. Associer une entrée du carnet d’adresses au catalogue de l’artiste est autre chose : cela permet aux rédacteurs de l’artiste de modifier l’entrée, et de la voir et de l’utiliser même tant qu’elle n’est pas publique (voir [[Directory/fr#Partage entre les catalogues|Carnet d’adresses]]). Cela ne dit rien d’une relation.
+
+<!--T:27-->
+== Publications utilisées comme référence ==
+'''Publications utilisées comme référence''' énumère les publications qui traitent de l’artiste. Chaque entrée enregistre la page, l’illustration, la référence et un commentaire ; ceux-ci s’affichent sur la publication, sous ''Références à des artistes'' : c’est la même liste, vue de l’autre côté. La vue publique ne montre que les publications publiques pour lesquelles l’artiste figure sous ''Artistes liés'' avec ''Utilisation sur le web'' ou ''Utilisation dans le CR'' coché ; voir [[Publications/fr#Artistes liés|Publications]].
+
+<!--T:15-->
+== Configurer le catalogue ==
+Ces sections déterminent la façon dont les œuvres sont saisies et présentées. Configurez-les avant de saisir des œuvres en grand nombre ; ensuite, elles changent rarement.
+
+<!--T:16-->
+=== Langues choisies ===
+Les langues dans lesquelles le catalogue de l’artiste doit être publié, énumérées sous ''Artiste - langues choisies'', en ''Mode édition'' seulement. La fenêtre contextuelle ajoute une langue à la fois, parmi les langues de catalogue allemand, anglais, français, italien et espagnol ; la corbeille en retire une. C’est une déclaration d’intention : elle enregistre ce qui est prévu, mais chaque texte reste à rédiger dans chaque langue.
+
+<!--T:17-->
+=== Définition des catégories ===
+Le classement des œuvres propre à l’artiste, qui sert à filtrer le catalogue. Chaque [[Objects/fr#Classification|type d’œuvre]] appartient à une catégorie. Un classement général vaut pour tous les catalogues ; pour le catalogue de l’artiste, un type d’œuvre peut recevoir une autre catégorie. La fenêtre contextuelle ''Définition des catégories'' énumère tous les types d’œuvres, avec le nombre d’œuvres de l’artiste de ce type et une catégorie pour chacun ; ''Classement général'' conserve la catégorie générale. Les catégories sont Tableau, Estampe, Sculpture, Dessin, Aquarelle, Œuvre sur papier, Photographie, Multimédia, Installation, Livre, Multiple, Audio, Happening, Texte, Autre et les techniques de l’estampe (lithographie, gravure, sérigraphie, linogravure, gravure sur bois). La section ne montre que les catégories propres à l’artiste.
+
+<!--T:18-->
+=== Mots-clés ===
+Les mots-clés de l’artiste pour regrouper les œuvres, dans la section ''Mots-clés propres à l’artiste''. L’icône « + » y ouvre une page pour un nouveau mot-clé, et le crayon devant un mot-clé, la page pour le modifier. Chaque mot-clé a un ''Type de mot-clé'' :
+* ''Époque artistique'' (histoire de l’art) ;
+* ''Style'' ;
+* ''Période'' ;
+* ''Thème'' ;
+* ''Lieu''.
+
+<!--T:19-->
+Un mot-clé peut avoir une période de validité (''Année de début'', ''Année de fin'', chacune avec une précision), ce qui est utile pour les périodes et les époques. Le nom saisi sous ''Mot-clé'' est le nom interne ; celui que voient les visiteurs se saisit pour chaque langue, comme traduction. Les mots-clés appartiennent à un seul artiste ; seuls les mots-clés généraux, créés par l’administrateur de la plateforme, sont proposés dans tous les catalogues. Un mot-clé ne peut être supprimé que si aucune œuvre ni aucun téléversement en attente ne l’utilise. Les mots-clés s’attribuent aux œuvres dans la section ''Mots-clés'' de l’œuvre.
+
+<!--T:20-->
+=== Modèles ===
+Les modèles pour les nouvelles œuvres se trouvent dans la section ''Gestion des modèles'', que seuls les rédacteurs de l’artiste voient. Un modèle a un nom, un type d’œuvre et des lignes de matériaux et de techniques, par exemple « Gravure sur Arches 300 g ». Lorsque des œuvres sont téléversées avec un modèle, ses lignes sont copiées dans chaque nouvelle œuvre. Les modèles évitent beaucoup de saisie pour les séries d’estampes. Les modèles généraux, sans artiste, sont proposés à tous les artistes.
+
+<!--T:22-->
+== Avant de publier ==
+* Les noms, les dates de vie et la nationalité sont complets, dans la mesure où on les connaît.
+* Une biographie existe dans chaque langue dans laquelle le catalogue est publié.
+* ''Public'' ou ''Publique'' n’est coché que pour les coordonnées, les autres noms et les relations qui peuvent être publics.
+* ''Adresse publique'' n’est coché que si l’adresse peut vraiment être publiée.
+Demandez ensuite à l’administrateur de la plateforme de cocher ''Public (affiché sur open.cr)''.
+
+<!--T:23-->
+== Pièges fréquents ==
+* '''Alias et autres noms.''' L’''Alias'' des données principales est le nom court utilisé dans le catalogue. Les pseudonymes et les autres noms ont leur place dans les autres noms, même si leur section s’intitule ''Alias de l’artiste''.
+* '''Adresse publiée avec l’artiste.''' ''Public (affiché sur open.cr)'' et ''Adresse publique'' sont deux cases distinctes ; vérifiez les deux.
+* '''Relations et liens avec le catalogue.''' Une relation (galeriste, éditeur, etc.) se saisit sous ''Artiste - Relations avec le carnet d’adresses''. Associer une entrée du carnet d’adresses au catalogue permet seulement aux rédacteurs de l’artiste de la modifier et de l’utiliser.
+* '''Des biographies dans une seule langue.''' Sans traduction, les visiteurs qui lisent le catalogue dans une autre langue voient un texte en langue étrangère.
+* '''Supprimer un artiste.''' Seul l’administrateur de la plateforme peut supprimer un artiste, et seulement si aucune œuvre ni aucune autre fiche n’y renvoie. Pour retirer un catalogue d’open.cr, demandez plutôt à l’administrateur de la plateforme de décocher ''Public (affiché sur open.cr)''.
+
+<!--T:24-->
+== Voir aussi ==
+* [[Objects/fr|Œuvres]]
+* [[Directory/fr|Carnet d’adresses]]
+* [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]]
+* [[Field reference/fr|Référence des champs]]

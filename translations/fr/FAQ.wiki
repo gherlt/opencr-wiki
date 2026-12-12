@@ -1,0 +1,70 @@
+<!--T:Page display title-->
+FAQ
+
+<!--T:1-->
+== À propos d’openCR ==
+; Qu’est-ce qu’openCR ?
+: Une plateforme sur laquelle les artistes, leurs héritiers et les rédacteurs de catalogues élaborent et publient des catalogues raisonnés. Voir [[Features/fr|Fonctionnalités]] pour savoir ce qu’elle permet de faire, [[Visiting openCR/fr|Visiter openCR]] pour un tour du site, et ''À propos du projet'' sur [https://open.cr open.cr].
+
+<!--T:2-->
+; Est-ce gratuit ?
+: La consultation des catalogues est gratuite, et vous n’avez pas besoin de compte.
+
+<!--T:3-->
+; Ai-je besoin d’un compte ?
+: Seulement pour les outils personnels, comme les favoris, et pour travailler sur un catalogue. Voir [[Your account/fr|Votre compte]].
+
+<!--T:4-->
+; openCR est-il une boutique ?
+: Non. openCR documente des œuvres ; il n’en vend pas. Les galeries, les marchands ou l’artiste peuvent y présenter des œuvres à vendre, qui apparaissent alors sur la page de l’œuvre, sur la page ''Œuvres en vente'' de l’artiste ou sur sa page principale, avec un lien vers le vendeur. Les offres viennent du vendeur ; openCR n’examine pas les objets proposés.
+
+<!--T:5-->
+== Utiliser les catalogues ==
+; Dans quelles langues puis-je utiliser openCR ?
+: Le site peut être affiché en anglais, en espagnol et en allemand. Les termes courants, comme les types d’œuvres et les matériaux, suivent la langue que vous choisissez ; les textes rédigés par les auteurs du catalogue apparaissent dans les langues dans lesquelles ils ont été écrits.
+
+<!--T:6-->
+; Pourquoi certaines entrées du menu d’un artiste sont-elles grises ?
+: Le catalogue ne contient encore rien de ce genre, par exemple aucune exposition.
+
+<!--T:7-->
+; Pourquoi est-ce que je ne trouve pas une œuvre précise ?
+: Vérifiez les filtres sur la page ''Œuvres'' de l’artiste ; les œuvres sans année connue n’apparaissent qu’avec ''avec Date inconnue''. Les catalogues se construisent peu à peu ; il se peut donc que l’œuvre ne soit pas encore publiée. Voir [[Browsing a catalogue/fr|Parcourir un catalogue]].
+; Pourquoi une œuvre n’a-t-elle pas d’image ?
+: L’image n’est peut-être pas encore publiée. ''Non affichée pour des raisons de droit d’auteur'' signifie que les droits de l’artiste sont gérés par une société de gestion collective ; les images de ces artistes ne sont pas affichées sur open.cr.
+
+<!--T:8-->
+; D’où viennent les informations, et sont-elles fiables ?
+: Elles viennent de l’artiste, des héritiers ou des rédacteurs du catalogue, qui décident de ce qui est publié. Une petite icône de livre signale les informations dont les sources sont enregistrées. Au bas de la page d’une œuvre, vous trouvez les catalogueurs, si le catalogue les nomme, et le jour de la dernière mise à jour. Les informations incertaines sont signalées comme telles, par exemple par ''approximatif'', ''avant'' ou ''probablement''.
+
+<!--T:9-->
+; Pourquoi la provenance d’une œuvre n’indique-t-elle pas le nom des propriétaires ?
+: Les propriétaires ne sont nommés qu’avec leur accord. Beaucoup de collectionneurs préfèrent rester anonymes ; la page indique alors ''Collection privée''. ''[...]'' veut dire autre chose : il manque quelqu’un dans la provenance, et personne ne sait qui.
+; Comment être informé des nouvelles œuvres d’un artiste ?
+: Créez un compte et cliquez sur le cœur après le nom de l’artiste : openCR vous envoie alors un e-mail lorsqu’il y a du nouveau. Voir [[Your account/fr#Suivre des artistes et des œuvres|Suivre des artistes et des œuvres]]. Sans compte, la liste ''Modifiées récemment'' sur la page de l’artiste montre les dernières modifications.
+
+<!--T:10-->
+; Puis-je utiliser les images ?
+: Non. Les images des œuvres sont protégées par le droit d’auteur, qui appartient aux artistes ou à leurs héritiers. Les textes de ce wiki sont publiés sous une [[OpenCR Wiki:Copyrights/fr|licence distincte]] qui ne couvre pas les images d’œuvres.
+
+<!--T:11-->
+== Apporter des informations ==
+; Je possède une œuvre d’un artiste présent sur openCR. Que puis-je faire ?
+: Utilisez '''Contacter l’artiste''' sur la page d’une œuvre de cet artiste, ou écrivez à info @ open.cr. Les auteurs du catalogue décident si votre œuvre y figure et de quelle façon, et si votre nom est publié.
+
+<!--T:12-->
+; J’ai trouvé une erreur.
+: Écrivez à l’artiste ou aux auteurs du catalogue par '''Contacter l’artiste''' sur la page de l’œuvre, ou à info @ open.cr.
+
+<!--T:13-->
+== Pour les artistes et leurs héritiers ==
+; Puis-je avoir mon catalogue sur openCR ?
+: Oui, si vous êtes artiste ou héritier d’un artiste. Comme les images d’œuvres ne peuvent être publiées que par leurs ayants droit, l’identité des nouveaux rédacteurs de catalogues est vérifiée avant qu’ils puissent saisir des données, et ils acceptent les conditions d’utilisation. Écrivez à info @ open.cr.
+
+<!--T:14-->
+; J’ai déjà une liste d’œuvres dans un tableur ou une base de données. Est-ce utile ?
+: Oui. Les données structurées peuvent être importées ; décrivez votre cas dans un e-mail à info @ open.cr.
+
+<!--T:15-->
+; Où puis-je apprendre à élaborer un catalogue ?
+: Dans le guide des rédacteurs de ce wiki, en commençant par [[How openCR is structured/fr|La structure d’openCR]] et [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]].

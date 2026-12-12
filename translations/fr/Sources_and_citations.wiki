@@ -1,0 +1,201 @@
+<!--T:Page display title-->
+Sources et citations
+
+<!--T:1-->
+Chaque information d’un catalogue raisonné devrait être vérifiable : quel livre donne ce numéro de catalogue, qui a mesuré cette œuvre, d’où vient cette date ? openCR l’enregistre avec des '''sources''' et des '''citations''', les notes de bas de page du catalogue en ligne.
+
+<!--T:2-->
+* Une '''source''' est ce dont provient l’information : une publication, une lettre, un rapport d’expertise, un entretien, une conversation avec l’artiste, un site web. Elle est saisie une seule fois et réutilisée partout où elle est citée, dans n’importe quel catalogue.
+* Une '''citation''' relie une fiche, ou l’un de ses champs, à une source, avec l’endroit dans la source : « cette date vient de cette lettre, page 2 ».
+
+<!--T:3-->
+Une fiche ou un champ peut avoir autant de citations que l’on veut.
+
+<!--T:4-->
+== Sources ==
+Une source n’est pas une référence saisie sous forme de texte. Elle est enregistrée dans des champs séparés, à partir desquels openCR compose son titre dans la langue du lecteur. La même lettre apparaît ainsi :
+* ''Letter from A to B, Paris, 12 March 1974'' en anglais,
+* ''Brief von A an B, Paris, 12. März 1974'' en allemand,
+* ''Carta de A a B, Paris, 12 de marzo de 1974'' en espagnol.
+
+<!--T:5-->
+Le type, les rôles, le pays et la date sont traduits ; les noms, la ville et le titre original sont affichés tels qu’ils ont été saisis.
+
+<!--T:6-->
+Une source a les champs suivants. Ceux que propose le formulaire dépendent du type.
+{| class="wikitable"
+! Champ !! Contenu
+|-
+| '''Type''' || De quel type de source il s’agit ; voir [[#Types de sources|Types de sources]]. Obligatoire.
+|-
+| '''Personnes''' || Une ligne par rôle du type, par exemple ''Expéditeur'' et ''Destinataire'' d’une lettre. Chaque personne est une entrée du [[Directory/fr|carnet d’adresses]] ou un [[Artists/fr|artiste]], à trouver avec ''Rechercher un nom''. Si personne ne peut dire de qui il s’agit, choisissez '''Inconnu''' : examinateur inconnu, propriétaire inconnu.
+|-
+| '''Date''' || Jour, mois et année, tous facultatifs, avec une précision comme ''approximatif''. Les types qui couvrent une période ont ''Date (début)'' et ''Date (fin)''.
+|-
+| '''Ville''', '''Pays''' || L’endroit où la source a été écrite, établie ou conservée.
+|-
+| '''Langue''' || La langue de la source.
+|-
+| '''Numéro de référence''' || Un numéro de dossier, de certificat ou de facture, ou la cote d’un fonds d’archives.
+|-
+| '''Adresse web''', '''Consulté le''' || Pour les sites web : l’adresse et le jour de la consultation. Les deux sont obligatoires.
+|-
+| '''Titre original''' || Le titre propre de la source, tel qu’il est écrit, si elle en a un.
+|-
+| '''Description''' || Une courte description, un texte par langue de l’interface.
+|-
+| '''Nom dans les listes''' || Le nom sous lequel les rédacteurs trouvent la source lorsqu’ils la recherchent. Laissé vide, il est formé à partir du titre.
+|-
+| '''Publique''' || Détermine si les visiteurs voient la source ; voir [[#Qui voit quoi|Qui voit quoi]].
+|}
+
+<!--T:7-->
+Une source du type ''Publication'' ne fait que nommer une [[Publications/fr|publication]] de la bibliographie, que l’on trouve par son titre. Son titre est celui de la publication, suivi de l’année ; les auteurs et tous les autres détails figurent dans la bibliographie.
+
+<!--T:8-->
+=== Types de sources ===
+Chaque type a ses propres rôles. Un rôle marqué ''obligatoire'' doit nommer une personne ou être ''Inconnu''. Tous les types sauf ''Publication'' ont une date ; « date début–fin » signale les types qui couvrent une période.
+{| class="wikitable"
+! Type !! Rôles !! Autres champs
+|-
+| '''Publication''' || — || la publication
+|-
+| '''Lettre / correspondance''' || Expéditeur (obligatoire), Destinataire (obligatoire) || date début–fin, ville et pays, langue, numéro de référence
+|-
+| '''Courriel''' || Expéditeur (obligatoire), Destinataire (obligatoire) || date, langue
+|-
+| '''Certificat''' || Émetteur (obligatoire), Destinataire || date, ville et pays, numéro de référence
+|-
+| '''Facture / bon de livraison''' || Émetteur (obligatoire), Destinataire || date, numéro de référence
+|-
+| '''Manuscrit / notes / journal''' || Auteur (obligatoire) || date début–fin, langue, numéro de référence, titre original
+|-
+| '''Rapport d’expertise''' || Examinateur (obligatoire) || date, langue, numéro de référence, titre original
+|-
+| '''Dossier d’archives''' || Archives dépositaires (obligatoire) || date début–fin, ville et pays, numéro de référence (la cote), titre original
+|-
+| '''Entretien''' || Interviewé (obligatoire), Intervieweur || date, ville et pays, langue
+|-
+| '''Communication personnelle''' || Informateur (obligatoire), Destinataire || date
+|-
+| '''Examen physique de l’œuvre''' || Examinateur (obligatoire) || date, ville et pays
+|-
+| '''Film / vidéo''' || Réalisateur, Producteur || date début–fin, langue, numéro de référence, titre original
+|-
+| '''Photographie (à titre de preuve)''' || Photographe || date, ville et pays, numéro de référence
+|-
+| '''Site web''' || Auteur, Éditeur || date, adresse web et date de consultation (obligatoires), langue, titre original
+|-
+| '''Documentation fournie''' || Fournisseur (obligatoire), Destinataire || date
+|-
+| '''Autre document''' || Auteur, Émetteur || date début–fin, ville et pays, langue, numéro de référence, titre original
+|}
+
+<!--T:9-->
+=== Choisir le type ===
+* Une information donnée dans une conversation, par téléphone ou de manière informelle, par exemple par l’artiste, un héritier, un propriétaire ou un marchand, est une '''Communication personnelle''', avec cette personne comme ''Informateur''.
+* Un examen de l’œuvre elle-même, par exemple pour la mesurer, est un '''Examen physique de l’œuvre'''. L’avis écrit d’un expert est un '''Rapport d’expertise'''.
+* Les photographies, les scans ou les documents que quelqu’un vous a transmis sont une '''Documentation fournie''', avec cette personne ou cette institution comme ''Fournisseur''.
+* Les ouvrages imprimés et publiés ont leur place dans la bibliographie : saisissez-les comme [[Publications/fr|publications]] et citez-les avec une source du type '''Publication'''. Les lettres, les courriels, les certificats, les factures, les manuscrits et les journaux intimes inédits sont des sources d’un type à part, pas des publications.
+* N’utilisez '''Autre document''' que si aucun autre type ne convient.
+
+<!--T:10-->
+=== Qui peut créer et modifier des sources ===
+Tout rédacteur peut créer une source. Elle est enregistrée aussitôt (''Enregistrer la source et l’utiliser'' dans la fenêtre de citation, ''Enregistrer la source'' lors du téléversement d’images), indépendamment de la fiche en cours de modification, et elle peut dès lors être citée dans n’importe quel catalogue. Seuls le rédacteur qui l’a créée et l’administrateur de la plateforme peuvent modifier une source.
+
+<!--T:11-->
+Les scans ou les photographies d’une source, comme une lettre ou un certificat, s’ajoutent sur la page de la source avec ''Ajouter des scans'' ; seuls ceux qui peuvent modifier la source peuvent le faire.
+
+<!--T:12-->
+== Citations ==
+Une citation relie une fiche, ou l’un de ses champs, à une source. Elle comprend :
+{| class="wikitable"
+! Champ !! Contenu
+|-
+| '''Champ''' || Le champ que la citation justifie, ou ''Fiche entière''.
+|-
+| '''Source''' || Une source existante, que l’on trouve par son nom dans les listes, ou une nouvelle. Tant que rien n’est saisi, la liste propose les sources déjà citées dans le catalogue de l’artiste.
+|-
+| '''Endroit dans la source''' || Autant d’emplacements que l’on veut, chacun avec un type et une valeur ; voir plus bas.
+|-
+| '''Citation textuelle''' || Le passage qui justifie la valeur, mot pour mot, dans la langue de la source, avec sa ''Langue de la citation textuelle''. Les citations textuelles ne sont jamais traduites.
+|-
+| '''Commentaire''' || Une remarque sur la citation, un texte par langue de l’interface : par exemple pourquoi on doute de la source, ou comment une valeur en a été déduite.
+|-
+| '''Publique''' || Détermine si les visiteurs voient cette citation.
+|}
+
+<!--T:13-->
+Ceux qui peuvent modifier une fiche peuvent aussi en ajouter, modifier et retirer les citations. Les citations d’une mesure, ou de toute autre entrée sur la page d’une œuvre, suivent l’œuvre ; celles d’une image, la fiche à laquelle elle appartient ; celles d’une adresse, son entrée du carnet d’adresses ; celles d’une relation, l’une ou l’autre des deux entrées qu’elle relie ; et celles d’un autre nom, l’artiste. Les citations d’une source peuvent être modifiées par ceux qui peuvent modifier la source.
+
+<!--T:14-->
+=== Endroit dans la source ===
+''Ajouter page, figure …'' ajoute un emplacement. Sa valeur est un texte libre de 50 caractères au maximum, comme ''14'', ''12–14'' ou ''00:03:20''. L’abréviation est placée devant, dans la langue du lecteur : ''p. 14'', ''S. 14'', ''pág. 14''.
+{| class="wikitable"
+! Emplacement !! Anglais !! Allemand !! Espagnol
+|-
+| Page || p. || S. || pág.
+|-
+| Volume || vol. || Bd. || vol.
+|-
+| Figure || fig. || Abb. || fig.
+|-
+| Planche || pl. || Taf. || lám.
+|-
+| Numéro de catalogue || no. || Nr. || n.º
+|-
+| Folio || fol. || fol. || fol.
+|-
+| Feuille || sheet || Bl. || h.
+|-
+| Code temporel || colspan="3" | (pas d’abréviation)
+|-
+| Article || item || Pos. || part.
+|}
+
+<!--T:15-->
+=== Ajouter des citations ===
+Les citations s’ajoutent sur la page de la fiche elle-même, dans la vue des rédacteurs (''Mode édition'') : la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source. Les boutons apparaissent pour ceux qui peuvent modifier la fiche.
+* ''Ajouter une source'', un petit livre avec un signe « + » après une valeur, cite une source pour cette valeur. Les mesures, les adresses, les relations et les autres noms affichés sur la page ont chacun leur bouton. Il en va de même, sur la page d’une œuvre, pour chaque autre titre, intervenant, attribution, entrée de provenance, vente, partie, édition, exemplaire et exemplaire individuel, et pour chaque image d’une œuvre, d’un événement ou d’une publication. Les citations des adresses d’une entrée du carnet d’adresses s’ajoutent dans leur fenêtre contextuelle, sur la page ''Adresses'' de l’entrée (voir [[Directory/fr#Adresses|Adresses]]).
+* ''Ajouter une source pour la fiche entière'', sous '''Sources''' au bas de la page, cite une source pour la fiche dans son ensemble.
+* ''Modifier'' et ''Retirer'' se trouvent dans l’encadré qui énumère les sources d’une valeur et dans la liste ''Sources'' au bas de la page. ''Retirer'' demande une confirmation.
+Chaque bouton ouvre la '''fenêtre de citation'''. ''Enregistrer'' enregistre aussitôt la citation, indépendamment du reste, et la page se recharge pour l’afficher ; ''Annuler'' ferme la fenêtre sans enregistrer.
+
+<!--T:21-->
+Dans la fenêtre :
+* '''Champ''' n’apparaît que si le bouton vaut pour plusieurs champs, comme la date, le lieu et le pays de création : choisissez celui que la source justifie.
+* '''Source''' : sous la liste des types, le champ de recherche et ''Nouvelle source'', la fenêtre propose trois des sources déjà citées dans le catalogue de l’artiste (pour une fiche sans artiste, citées n’importe où), sous ''Utilisées récemment'', ''Les plus utilisées'' ou ''Créées récemment'' ; ''Créées récemment'' prend les sources les plus récentes de toutes. Choisir un type à la place de ''Tous les types'' limite ces propositions à ce type ; taper du texte recherche dans toutes les sources par leur nom dans les listes. Cliquez sur une source pour la choisir ; ''Changer de source'' ramène à la liste.
+* '''Nouvelle source''' transforme la fenêtre en formulaire de source. ''Enregistrer la source et l’utiliser'' enregistre la source et revient à la citation avec cette source choisie ; ''Retour'' revient sans elle. Une source choisie que vous pouvez modifier a le bouton ''Modifier la source''.
+* Les autres champs, de ''Endroit dans la source'' à ''Publique'', sont décrits sous [[#Citations|Citations]].
+
+<!--T:16-->
+Deux autres endroits permettent d’ajouter des sources :
+* '''Téléverser des images''' : ''Téléversement en masse de nouvelles œuvres'' et le téléversement d’une seule image ont le champ facultatif ''Source de ces images''. Chaque image du téléversement reçoit une citation de cette source, qui indique d’où viennent les fichiers. Il ne s’agit pas du photographe, qui est mentionné sur l’image elle-même.
+* '''Copier une œuvre''' : avec ''Copier les sources'' (coché par défaut), chaque section copiée garde les citations de son original.
+
+<!--T:17-->
+== Lire les sources ==
+* Une valeur qui a des sources est suivie d’une petite icône de livre, avec le nombre de ses citations s’il y en a plusieurs. Placez le pointeur dessus pour voir les titres de ses sources. Cliquez sur l’icône ou touchez-la, ou atteignez-la au clavier et appuyez sur Entrée : un encadré énumère les sources, avec le titre de chacune et l’endroit dans la source (''p. 14'', ''n° 25''), la citation textuelle dans sa langue originale et le commentaire. Échap, un clic ailleurs ou le bouton de fermeture ferme l’encadré.
+* Chaque titre est un lien. Une source ''Publication'' ouvre la page de la publication. Toute autre source ouvre sa propre '''page de source''' : type, personnes (avec un lien vers leur page dans le carnet d’adresses ou leur page d’artiste), date, lieu, langue, titre original, numéro de référence, adresse web et description, ainsi que les fiches qui la citent, sous ''Citations dans les fiches'', avec leur nombre.
+* Au bas de la page, '''Sources''' compte les citations, par exemple ''3 sources (2 sur des champs, 1 sur la fiche entière)'', et énumère celles de la fiche dans son ensemble, suivies des éventuelles citations d’un champ que la page n’affiche pas.
+* Les pages des œuvres, des entrées du carnet d’adresses, des publications, des événements, des artistes et des sources montrent les icônes de la même façon, par exemple près des titres, des noms, des dates, des adresses et des relations ; chaque mesure d’une œuvre a la sienne.
+* Le bouton '''Affichage accessible''', en haut de la page, met des mots à côté des icônes, agrandit les boutons et écrit les sources en entier sous leur valeur au lieu de les mettre dans un encadré. Le navigateur retient ce réglage.
+
+<!--T:18-->
+=== Qui voit quoi ===
+Les visiteurs ne voient une citation que si ''Publique'' est coché pour la citation et pour sa source. La vue des rédacteurs montre toutes les citations, et celles que les visiteurs ne voient pas portent la mention ''(non publique)''. Lorsqu’une entrée cache le nom d’une personne, par exemple sous ''Collection privée'' dans une provenance, les visiteurs n’en voient pas non plus les sources, car elles pourraient révéler le nom.
+
+<!--T:19-->
+== L’ancien champ pour la source des données ==
+Jusqu’en octobre 2026, les œuvres et leurs mesures avaient un seul champ, ''Type de source des données'', avec une ''Source des données''. Les sources et les citations l’ont remplacé. Ses valeurs sont devenues des citations de la fiche dans son ensemble :
+* une publication (un catalogue raisonné, un ouvrage) : une source ''Publication'', avec la ''Référence'' de l’œuvre comme ''numéro de catalogue'', si l’œuvre en avait une ;
+* l’artiste, les héritiers, un éditeur ou un propriétaire : une ''Communication personnelle'', avec cette personne comme ''Informateur'' ;
+* un examen physique : un ''Examen physique de l’œuvre''.
+Lorsque les anciennes données ne nommaient personne, l’informateur ou l’examinateur est ''Inconnu''. Si vous savez de qui il s’agissait, dites-le à l’administrateur de la plateforme, qui peut compléter la source.
+
+<!--T:20-->
+== Voir aussi ==
+* [[Publications/fr|Publications]] : la bibliographie
+* [[Objects/fr|Œuvres]] · [[Directory/fr|Carnet d’adresses]] · [[Artists/fr|Artistes]]
+* [[Reading an artwork page/fr|Lire la page d’une œuvre]]
+* [[Field reference/Sources/fr|Référence des champs : sources]] : tous les champs du formulaire de source et des citations

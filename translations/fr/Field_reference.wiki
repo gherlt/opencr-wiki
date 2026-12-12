@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Référence des champs
+
+<!--T:1-->
+La référence des champs explique chaque champ de chaque formulaire d’openCR : ce qu’il signifie, ce qu’il faut saisir et quelles valeurs sont admises. Elle complète les pages du guide, qui expliquent comment utiliser les formulaires.
+
+<!--T:2-->
+== Parties de la référence ==
+{| class="wikitable"
+! Page !! Contenu
+|-
+| '''[[Field reference/Objects/fr|Œuvres]]''' || Les formulaires d’une œuvre, des données principales, titres et matériaux à l’attribution, la provenance, les expositions, les images et les notes
+|-
+| '''[[Field reference/Artists/fr|Artistes]]''' || Les formulaires d’un artiste : noms, dates de naissance et de mort, adresse, paramètres du catalogue, biographies, autres noms, coordonnées, relations, mots-clés, langues, catégories, modèles et collections
+|-
+| '''[[Field reference/Publications/fr|Publications]]''' || Les formulaires d’une publication : données bibliographiques, intervenants, artistes liés, références à des artistes, événements liés, langues et publications liées
+|-
+| '''[[Field reference/Events/fr|Événements]]''' || Les formulaires d’un événement : données principales, descriptions, lieux et dates, artistes et entrées du carnet d’adresses participants, œuvres présentées
+|-
+| '''[[Field reference/Directory/fr|Carnet d’adresses]]''' || Les formulaires d’une entrée du carnet d’adresses : noms, réglages de confidentialité, activités, adresses, coordonnées et relations
+|-
+| '''[[Field reference/Dealers and offers/fr|Marchands et offres]]''' || Les formulaires des marchands et des offres : compte, artistes autorisés, offres, prix et textes
+|-
+| '''[[Field reference/Sources/fr|Sources]]''' || Le formulaire des sources et les citations : type, personnes, date, lieu, langue, numéro de référence, adresse web et description d’une source ; le champ cité, l’endroit dans la source, la citation textuelle et le commentaire d’une citation
+|-
+| '''[[Field reference/Base tables/fr|Tables de base]]''' || Les listes communes des menus déroulants, comme les types d’œuvres, les matériaux, les précisions et les pays, avec toutes leurs entrées
+|}
+
+<!--T:3-->
+== Comment la lire ==
+Chaque section d’une page a un tableau de quatre colonnes :
+* '''Champ''' : le nom tel qu’il apparaît dans le formulaire. Lorsqu’une date ou une adresse comporte plusieurs champs, le nom du groupe vient en premier, par exemple ''Naissance : Année''.
+* '''Signification''' : à quoi sert le champ et ce qu’il faut saisir.
+* '''Saisie''' : ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche, comme une œuvre ou une entrée du carnet d’adresses. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement.
+* '''Valeurs''' : pour les listes, les valeurs possibles. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+<!--T:4-->
+Les champs qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.

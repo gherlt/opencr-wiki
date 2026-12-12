@@ -1,0 +1,115 @@
+{{Draft/es}}
+<small>Otros idiomas: [[Field reference/Sources|English]] · [[Field reference/Sources/de|Deutsch]] · [[Field reference/Sources/fr|Français]] · [[Field reference/Sources/it|Italiano]]</small>
+
+Todos los campos de los formularios de [[Sources and citations/es|Fuentes y citas]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
+
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+== Fuente ==
+El formulario para una fuente. Los campos que muestra dependen del ''Tipo''; véase [[Sources and citations/es#Tipos de fuente|Tipos de fuente]]. Una fuente del tipo ''Publicación'' solo tiene ''Publicación'', ''Etiqueta en listas'' y ''Público''. Los tipos que abarcan un periodo muestran la fecha como ''Fecha (desde)'' y ''Fecha (hasta)''. El formulario se abre en la ventana emergente de citas, con ''Nueva fuente'' o, en la fuente elegida, ''Editar fuente'', y desde ''Fuente de estas imágenes'' al subir imágenes. La fuente se guarda en el acto, con independencia del registro: ''Guardar fuente y usarla'' en la ventana emergente, ''Guardar fuente'' al subir imágenes; en ambos casos pasa a ser la fuente elegida.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo''' || Qué clase de fuente es: una publicación, una carta, un correo electrónico, un informe pericial, una entrevista, un sitio web, etc. El tipo decide qué otros campos muestra el formulario y por qué personas pregunta. || lista<br />'''obligatorio''' || Publicación, Carta / correspondencia, Correo electrónico, Certificado, Factura / albarán, Manuscrito / notas / diario, Informe pericial, Expediente de archivo, Entrevista, Comunicación personal, Inspección física de la obra, Película / vídeo, Fotografía (como prueba), Sitio web, Material facilitado, Otro documento
+|-
+| '''Etiqueta en listas''' || El nombre con el que los editores encuentran la fuente al buscarla. Si se deja vacío, se forma a partir del título de la fuente en el idioma del editor. Los visitantes ven el título, no esta etiqueta. || texto || 
+|-
+| '''Título original''' || El título propio de la fuente, tal como está escrito, si lo tiene: el título de un manuscrito, un informe, un expediente, una película o una página web. Se muestra entre comillas y nunca se traduce. || texto || 
+|-
+| '''Publicación''' || Solo para el tipo Publicación, y obligatorio en él: la publicación de la bibliografía que es la fuente, que se busca por su título. La fuente toma su título y su año de la publicación; todos los demás datos están en la bibliografía. || enlace a una publicación || 
+|-
+| '''Fecha (desde): Calificador''' || Grado de certeza de la fecha, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Fecha (desde): Día''' || Día en que la fuente se escribió, se expidió o se hizo, si se conoce. En los tipos que abarcan un periodo, esta fecha se llama «Fecha (desde)». Las publicaciones no tienen fecha propia. || número || 
+|-
+| '''Fecha (desde): Mes''' || Mes de la fecha, como número de 1 a 12, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Fecha (desde): Año''' || Año de la fecha. || número || 
+|-
+| '''Fecha (hasta): Calificador''' || Grado de certeza del final del periodo, por ejemplo aproximado o como muy tarde. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Fecha (hasta): Día''' || Último día del periodo, solo para los tipos que abarcan uno: cartas y correspondencia, manuscritos, notas y diarios, expedientes de archivo, películas y vídeos, y otros documentos. || número || 
+|-
+| '''Fecha (hasta): Mes''' || Mes del final del periodo, como número de 1 a 12. || mes (de 1 a 12) || 
+|-
+| '''Fecha (hasta): Año''' || Año del final del periodo. || número || 
+|-
+| '''Idioma''' || El idioma en que está escrita o hablada la fuente; puede elegirse cualquier idioma. Para cartas, correos electrónicos, manuscritos, informes periciales, entrevistas, películas y vídeos, sitios web y otros documentos. || lista || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+|-
+| '''Ciudad''' || Dónde se escribió, se expidió o se conserva la fuente; se muestra tal como se introdujo. Para cartas, certificados, expedientes de archivo, entrevistas, inspecciones físicas, fotografías y otros documentos. || texto || 
+|-
+| '''País''' || El país de ese lugar, que se muestra en el idioma del lector. Para los mismos tipos que la ciudad. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
+|-
+| '''Número de referencia''' || Un número de expediente, de certificado o de factura, o la signatura de un archivo. Para cartas, certificados, facturas y albaranes, manuscritos, informes periciales, expedientes de archivo, películas y vídeos, fotografías y otros documentos. || texto || 
+|-
+| '''Dirección web''' || Para sitios web, y obligatorio en ellos: la dirección de la página usada. || texto || 
+|-
+| '''Consultado el''' || Para sitios web, y obligatorio en ellos: el día en que se consultó la página. || fecha || 
+|-
+| '''Público''' || Marque para que los visitantes vean la fuente. Una cita solo se muestra a los visitantes cuando tanto la cita como su fuente son públicas; los editores lo ven todo, con las entradas no públicas señaladas. || casilla || 
+|}
+
+== Personas ==
+Una línea por cada papel del tipo, por ejemplo ''Remitente'' y ''Destinatario'' de una carta; los papeles de cada tipo se enumeran en [[Sources and citations/es#Tipos de fuente|Tipos de fuente]]. Cada línea nombra una entrada del directorio o un artista, que se busca con ''Buscar nombre'', o indica ''Desconocido''. Un papel obligatorio lleva un asterisco.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Rol''' || El papel de la persona en la fuente, como Remitente y Destinatario de una carta o Examinador de un informe pericial. No se elige: el formulario muestra una línea por cada papel del tipo, rotulada con el papel. Un papel marcado con un asterisco es obligatorio y debe nombrar a una persona o indicar Desconocido. || fijado por el tipo || 
+|-
+| '''Buscar nombre''' || La persona o institución, como entrada del directorio, que se busca con Buscar nombre. || enlace a una entrada del directorio || 
+|-
+| '''Buscar nombre: artista''' || La persona, como artista de openCR, que se busca con Buscar nombre. || enlace a un artista || 
+|-
+| '''Desconocido''' || Elija Desconocido cuando nadie pueda decir quién fue, por ejemplo un examinador cuyo nombre no se anotó. La fuente indica entonces el papel como desconocido. || botón || 
+|}
+
+== Descripción ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Idioma''' || Idioma del texto; cada idioma una sola vez. || un texto por idioma || Alemán, Inglés, Español, Francés, Italiano
+|-
+| '''Descripción''' || Una descripción breve de la fuente en este idioma, si hace falta. Las publicaciones no tienen ninguna; sus datos están en la bibliografía. || texto largo || 
+|}
+
+== Citas ==
+Las citas se añaden en la ventana emergente de citas, en las páginas de obras, artistas, entradas del directorio, eventos, publicaciones y fuentes, en la vista de los editores: ''Añadir fuente'' detrás de un valor cita ese valor; ''Añadir fuente para el registro completo'', bajo ''Fuentes'' al pie de la página, cita el registro en su conjunto. Cada cita se guarda por sí sola con ''Guardar'', y la página se recarga para mostrarla; ''Editar'' y ''Quitar'' están en el recuadro que enumera las fuentes de un valor y en la lista ''Fuentes'' al pie de la página. Al subir imágenes, la ''Fuente de estas imágenes'', opcional, se cita en cada imagen subida, como cita de la imagen completa. Véase [[Sources and citations/es#Añadir citas|Añadir citas]].
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Fuente''' || La fuente citada. Antes de escribir nada, la ventana emergente ofrece tres de las fuentes ya citadas en el catálogo del artista (para un registro sin artista, citadas en cualquier lugar), como Usadas recientemente, Más usadas o Creadas recientemente; Creadas recientemente toma las fuentes más recientes de todas. La lista de tipos limita la oferta a un tipo, y la búsqueda encuentra cualquier fuente por su etiqueta en listas. Nueva fuente crea una en el acto. Cada fuente ofrecida muestra su título, su tipo y cuántas veces se cita, y debajo una publicación muestra lo que su título no puede recoger —la clase de publicación, quién la escribió o la publicó y el lugar—, mientras que cualquier otra fuente muestra su etiqueta en listas. La fuente elegida se muestra con su tipo y cuántas veces se cita; Cambiar fuente vuelve a la lista. || enlace a una fuente<br />'''obligatorio''' || 
+|-
+| '''Campo''' || El campo que la cita respalda. Lo decide el botón que abre la ventana emergente: el botón detrás de un valor cita ese valor; Añadir fuente para el registro completo, al pie de la página, cita el registro en su conjunto. Cuando un botón representa varios campos, como la fecha, el lugar y el país de creación, la ventana emergente pregunta cuál de ellos. || fijado por el botón, o una lista || 
+|-
+| '''Cita textual''' || El pasaje que respalda el valor, palabra por palabra, en el idioma de la fuente. Las citas textuales nunca se traducen. || texto largo || 
+|-
+| '''Idioma de la cita''' || El idioma de la cita textual; puede elegirse cualquier idioma. || lista || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+|-
+| '''Público''' || Marque para mostrar esta cita en la vista pública. Los visitantes solo la ven cuando su fuente también es pública. Cuando el propio registro no es público, la ventana emergente lo indica. || casilla || 
+|}
+
+== Lugar en la fuente ==
+Cualquier número de líneas por cita, que se añaden con ''Añadir página, figura…'' y se quitan con ''Quitar''. Cada línea consta de una lista y un cuadro de texto.
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Tipo de localización''' || A qué se refiere el lugar indicado al lado: una página, un volumen, una figura, una lámina, un número de catálogo, un folio, una hoja, un código de tiempo o una partida. Su abreviatura, como pág., fig. o n.º, se antepone al lugar en el idioma del lector. || lista<br />'''obligatorio''' || Página, Volumen, Figura, Lámina, Número de catálogo, Folio, Hoja, Código de tiempo, Partida
+|-
+| '''Página, número…''' || El lugar en la fuente, como texto libre de hasta 50 caracteres, por ejemplo 14, 12–14 o 00:03:20. Una línea que se deja vacía no se guarda. || texto || 
+|}
+
+== Comentarios de una cita ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Idioma''' || Se elige al añadir un comentario: un comentario por idioma. El idioma de la página está preseleccionado; un idioma que ya tiene un comentario no vuelve a ofrecerse. || un texto por idioma || Alemán, Inglés, Español, Francés, Italiano
+|-
+| '''Comentario''' || Una observación sobre la cita en este idioma, por ejemplo por qué se duda de la fuente o cómo se dedujo de ella un valor. Opcional. «Aplicar» la añade a la lista de la ventana emergente, donde puede editarse o quitarse; «Guardar» almacena la cita con sus comentarios. || texto largo || 
+|}
+
+== Véase también ==
+* [[Sources and citations/es|Fuentes y citas]]: cómo se usan estos formularios
+* [[Field reference/Base tables/es|Tablas base]]: las listas compartidas que hay detrás de los desplegables
+* [[Field reference/es|Referencia de campos]]
+
+{{Editor guide/es}}
