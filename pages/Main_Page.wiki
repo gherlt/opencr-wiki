@@ -1,27 +1,34 @@
+<languages/>
 __NOTOC__
 <div style="font-size:1.15em; margin-bottom:1em;">
-'''openCR''' is a platform for compiling, publishing and consulting '''catalogues raisonnés''': complete, scholarly records of an artist's work. For every artwork, a catalogue raisonné documents its images, materials, measurements, inscriptions, ownership history, exhibitions and the literature that mentions it.
+<translate><!--T:1--> '''openCR''' is a platform for compiling, publishing and consulting '''catalogues raisonnés''': complete, scholarly records of an artist's work. For every artwork, a catalogue raisonné documents its images, materials, measurements, inscriptions, ownership history, exhibitions and the literature that mentions it.</translate>
 </div>
 
-This wiki explains how openCR works. It is written for the people who build catalogues on openCR, the '''artist administrators''', and for the visitors who consult them. The page '''[[Features]]''' sums up what openCR can do.
+<translate><!--T:2--> This wiki explains how openCR works. It is written for the people who build catalogues on openCR, the '''artist administrators''', and for the visitors who consult them. The page '''[[Features]]''' sums up what openCR can do.</translate>
 
-<div style="border:1px solid #a2a9b1; background:#f8f9fa; color:#202122; padding:0.5em 1em; margin:1em 0;">The wiki is under construction. Pages marked as ''draft'' may still change.</div>
+<div style="border:1px solid #a2a9b1; background:#f8f9fa; color:#202122; padding:0.5em 1em; margin:1em 0;"><translate><!--T:3--> The wiki is under construction. Pages marked as ''draft'' may still change.</translate></div>
 
+<translate>
+<!--T:4-->
 == For catalogue editors ==
 * '''[[How openCR is structured]]''': the building blocks of a catalogue and how they fit together
 * '''[[Building a catalogue raisonné]]''': a recommended order of work, from planning to publishing
 * '''The entities:''' [[Artists]] · [[Objects]] (artworks) · [[Publications]] · [[Events]] · [[Directory]] · [[Dealers and offers]]
 * '''[[Relations]]''': how records connect, within one kind of record and across kinds
+* '''[[Sources and citations]]''': recording where each piece of information comes from
 * '''[[Field reference]]''': every field of every form, explained
 
+<!--T:5-->
 == For visitors ==
 * '''[[Visiting openCR]]''': a short tour of the site, its languages and the search
 * '''[[Browsing a catalogue]]''': finding, filtering and sorting an artist's works
 * '''[[Reading an artwork page]]''': what each section of a work's page tells you
 * '''[[Search by photo]]''': finding a work from a photo
 * '''[[Biography, bibliography and exhibitions]]''': the artist's chronology, literature, exhibitions and awards
-* '''[[Your account]]''': registering, favourites and the cart
+* '''[[Your account]]''': registering, favourites, following artists and the cart
 * '''[[Glossary]]''' and '''[[FAQ]]'''
 
+<!--T:6-->
 == About this wiki ==
-The English pages are the reference version. The visitor guide and the editor guide are also available in Spanish and German; see the [[OpenCR Wiki:Translations|translation status]]. See [[OpenCR Wiki:Copyrights|copyright and licence]] for how the content may be reused.
+The English pages are the reference version. The visitor guide and the editor guide are also available in Spanish, German, French and Italian; see the [[OpenCR Wiki:Translations|translation status]]. See [[OpenCR Wiki:Copyrights|copyright and licence]] for how the content may be reused.
+</translate>

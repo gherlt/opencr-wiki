@@ -6,13 +6,13 @@ You do not need an account to consult the catalogues on openCR. An account adds 
 
 <!--T:2-->
 == Registering and logging in ==
-'''Register''' in the top menu creates an account; you confirm it through a link sent to your email address. '''Log in''' opens the login window.
+'''Register''' in the top menu creates an account. To keep out spam, the openCR team activates every new account by hand; until then you cannot log in. '''Log in''' opens the login window: enter your email address or your alias, and your password. The alias cannot contain an @ sign.
 
 <!--T:3-->
 Once logged in, the top menu offers:
 * '''Dashboard''': your personal start page, with the link to your favourites;
 * '''Cart''': your selection of works (see below);
-* '''Settings''': your profile and password;
+* '''Settings''': your profile, your password and the emails you want to get;
 * '''Log out'''.
 
 <!--T:4-->
@@ -22,13 +22,21 @@ In the lists of works, logged-in visitors see a '''heart''' next to each work. C
 <!--T:5-->
 All your bookmarks are on the '''Favourites List''' page, reached through '''Favourites''' on your dashboard: each work with its picture, title, list and comment. There you can move a work to another list, change the comment or remove the bookmark. Your favourites are visible only to you.
 
+<!--T:9-->
+== Following artists and works ==
+openCR can send you an email when there is something new. After an artist's name, on the artist's pages on open.cr, logged-in visitors see a '''heart''': click it to follow the artist. The works on your favourites lists count as followed, too.
+* '''What the emails contain:''' new works, events and publications of the artists you follow, and changes in your favourite works. No advertising and no prices.
+* '''Subscribing:''' the first click on a heart shows the conditions. Once you have agreed, openCR sends a link to the address in your profile; the emails start only when you have confirmed with it. The link works for 7 days.
+* '''How often:''' once a day, or once a week on Mondays, and only if there is something new. Choose this under ''E-mails about what you follow'' in your ''Settings''.
+* '''Stopping:''' with the link in every email or in your ''Settings''. To stop following a single artist, click the filled heart again.
+
 <!--T:6-->
 == Cart ==
 The '''cart''' icon next to a work, in the lists and beside the title on the work's page, adds it to your selection; another click adds it once more. While the cart holds works, the top line shows the icon with their number. The cart lists the selected works, each with a link to its page; you can change the quantity, remove single works or empty the cart. It belongs to your account and is still there the next time you log in. It is a personal working list, for example to collect works you are interested in. It does not order or buy anything. Sellers can turn the works in their cart into offers (see [[Dealers and offers]]).
 
 <!--T:7-->
 == For artists and heirs ==
-Artists, and the heirs of an artist, can have their catalogue on openCR. Because images of works may only be published by their rightful owners, the identity of new catalogue editors is verified before they can enter data, and they accept the legal conditions. See ''About the project'' on [https://open.cr open.cr] and the [[FAQ]].
+Artists, and the heirs of an artist, can have their catalogue on openCR. Because images of works may only be published by their rightful owners, the identity of new catalogue editors is verified before they can enter data, and they accept the terms of use. See ''About the project'' on [https://open.cr open.cr] and the [[FAQ]].
 
 <!--T:8-->
 Once set up, catalogue editors work in the '''PRO menu'''; everything about that is in the [[How openCR is structured|editor guide]].

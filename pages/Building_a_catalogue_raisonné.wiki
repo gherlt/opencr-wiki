@@ -45,7 +45,7 @@ Within one artwork, this order works well:
 # '''Main data:''' title (or untick ''The work has a title'' for untitled works), ''Type of work'', creation date, ''Reference''. Untick ''Public'' in the creation form, where it is ticked at first, to keep the work a draft for now.
 # '''Parts of the object''', if the work consists of several parts. Other sections can refer to a single part, so the parts must exist first.
 # '''Physical description:''' ''Materials & Techniques'', ''Dimensions'', ''Attributes'' (signatures and inscriptions).
-# '''People and history:''' ''Agents'', ''Provenance'', ''Transactions'', ''Dates''.
+# '''People and history:''' ''Agents'', ''Attribution'', ''Provenance'', ''Transactions'', ''Dates''.
 # '''Literature and exhibitions:''' ''References'', ''Exhibitions''.
 # '''Images''', with one image set as the main image for web.
 # '''Editions''' for prints, '''Copies''' for sculptures and multiples.
@@ -70,7 +70,7 @@ Most projects combine both: they start from the images to get an overview of the
 
 <!--T:13-->
 == From draft to publication ==
-A record is a draft as long as ''Public'' is not ticked. Drafts are visible to editors only. New artworks start with ''Public'' ticked: untick it in the creation form if the work is to stay a draft.
+A record is a draft as long as ''Public'' is not ticked. Drafts are visible only to the artist's editors and readers. New artworks start with ''Public'' ticked: untick it in the creation form if the work is to stay a draft. A copy made with ''Duplicate record'' starts as a draft.
 
 <!--T:14-->
 # '''Enter''' the record with ''Public'' unticked and complete its sections.
@@ -81,13 +81,24 @@ A record is a draft as long as ''Public'' is not ticked. Drafts are visible to e
 
 <!--T:15-->
 == Correcting and deleting ==
-* '''Prefer hiding to deleting.''' Deleting is permanent, and records that refer to a deleted record are not cleaned up automatically. For anything other records refer to, untick ''Public'' instead.
+* '''Prefer hiding to deleting.''' To take a record off open.cr, untick ''Public''; nothing is lost, and the links to it stay.
+* '''Whole works''' are deleted on a page of their own, which lists what goes with the work and asks for a typed confirmation and your password. For 60 days the platform administrator can put the work back (see [[Objects#Deleting a work|Deleting a work]]). Everything else you delete, such as a single entry, an image or an event, is gone for good.
+* '''Works entered twice''' are merged, not deleted (see [[Objects#Finding and merging duplicates|Finding and merging duplicates]]).
 * '''Shared records''': a publication, event or directory entry used by several artists' catalogues can only be deleted by someone with editing rights for all of them. In practice, ask the platform administrator.
 * '''Images''' are removed through the image tools, so that the files and the catalogue stay in step.
 
+<!--T:18-->
+== Keeping track of changes ==
+* '''On the record:''' in ''Edit Mode'', the page of a work, an artist, a directory entry, an event, a publication or a source says when the record was created and last changed, and by whom.
+* '''For an artist:''' ''List of recently modified records'', on the start page of the ''PRO menu'', lists the works, events and publications that were changed last, newest first, with the time (in UTC) and the person. You can limit it to one kind of record and to a period.
+* '''By email:''' under ''E-mails about changes'' in your ''Settings'' on the editors' site, artist.open.cr, choose ''Daily'' to get a message in the morning if something has changed in your artists' catalogues. You choose the kinds of records, and whether your own changes count.
+
 <!--T:16-->
 == Who can do what ==
-Each editor is assigned to one or more artists. Within those catalogues, '''artist administrators''' and '''artist editors''' have the same rights, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
+The platform administrator assigns people to an artist, each with a role:
+* '''Artist administrators''' and '''artist editors''' have the same rights within the catalogue, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
+* '''Artist readers''' see the artist's whole catalogue on the editors' site, with the works, events and publications not published yet, but cannot change anything. Private names, private notes and images that are not public stay hidden from them. This role suits a curator or an heir who wants to look at the catalogue before it is published.
+One person can edit the catalogue of one artist and read that of another.
 
 <!--T:17-->
 == See also ==

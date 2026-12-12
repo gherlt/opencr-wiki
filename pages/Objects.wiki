@@ -14,10 +14,10 @@ There are several ways in, all leading to the same kind of record:
 * '''Easy object creation – step by step''' in the ''PRO menu'': the same, in a form that leads through the work's data one step at a time.
 * '''Mass New Objects Upload''' under ''Mass Upload'': creates one object per uploaded image, for a whole folder at once. A screen of default values applies to the whole batch, among them the object type, the year of creation, the title, the suite, a template, tags, the measurements, the photographer and the image settings, attributes, up to two agents, and a source that is cited on every uploaded image; everything else is added afterwards, work by work.
 * '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form. All editors of the artist see the open batches and can work on them together.
-* '''Duplicate record''', at the top of an artwork's page in ''Edit Mode'', opens a page in a new tab where you tick which sections to copy into a new work. The copy's title and reference start with "copy of".
+* '''Duplicate record''', at the top of an artwork's page in ''Edit Mode'', opens a page in a new tab. There you can give the copy a title and tick what to copy: the parts, editions and states; the data of the work and of each of them, such as materials, dimensions, attributes, agents, dates and notes; and what belongs to the work only, such as its place in a suite, other titles, tags, related objects, references and provenance. If you give no title, the copy's title starts with "copy of"; its reference always does. Attributions are not copied.
 
 <!--T:4-->
-A new object starts '''public''': ''Public'' is ticked in Easy object creation and in the step-by-step form, and ''Object Public'' among the values of both mass uploads. Untick it to keep the work a draft until you publish it. A duplicated record keeps the ''Public'' of the original.
+A new object starts '''public''': ''Public'' is ticked in Easy object creation and in the step-by-step form, and ''Object Public'' among the values of both mass uploads. Untick it to keep the work a draft until you publish it. ''Duplicate record'' is the exception: there ''Public'' is unticked at first, even if the original is public.
 
 <!--T:5-->
 == The main data ==
@@ -54,11 +54,11 @@ Monotypes, posters, works on paper, drafts, colour drawings and texts have no su
 
 <!--T:10-->
 === Notes ===
-Notes are not entered in the main data. On the artwork's page in edit mode, the '''Notes''' block has an add icon that opens the note pop-up; the pencil and the bin next to a note change or delete it. ''Add note'' after a single value adds a note on that value. A note has a '''Type''', is '''Public''' or not, and holds one text per language, each with an optional title. Private notes are seen only by the catalogue's editors. Public notes appear on the artwork page in the visitor's language; where a note has no text in that language, an automatic translation is shown. In edit mode each note lists all its texts and names a missing German, English or Spanish text, with a button that drafts the translation for checking. Each print edition and each entry of ''Copies'' has its own '''Notes''' block.
+Notes are not entered in the main data. On the artwork's page in edit mode, the '''Notes''' block has an add icon that opens the note pop-up; the pencil and the bin next to a note change or delete it. ''Add note'' after a single value adds a note on that value. A note has a '''Type''', is '''Public''' or not, and holds one text per language, each with an optional title. Private notes are seen only by the catalogue's editors. Public notes appear on the artwork page in the visitor's language; where a note has no text in that language, an automatic translation is shown, with a line that names the original language, or the original text if no translation is available at the moment. In edit mode each note lists all its texts and names a missing German, English or Spanish text; for a public note, a button drafts the translation for checking. Private notes are never sent to the translation service. Each print edition and each entry of ''Copies'' has its own '''Notes''' block.
 
 <!--T:25-->
 == Sections of the artwork's page ==
-In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a new entry, the pencil before an entry opens it, and the bin after it deletes it. In a pop-up, Ctrl+Enter saves. The page reloads after saving. Deleting an entry also deletes its notes and sources; the question before deleting names them. Next to its ID, the work shows its editors when the record was created and last changed, and by whom. The exceptions are the tags (coloured buttons, see [[#Tags|below]]), the individual copies (a page of their own) and the images (''Images management'').
+In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a new entry, the pencil before an entry opens it, and the bin after it deletes it. In a pop-up, Ctrl+Enter saves. The page reloads after saving. Deleting an entry also deletes its notes and sources; the question before deleting names them. Such questions can be answered with the keyboard: ''Y'' or Enter for yes, ''N'' or Escape for no. Next to its ID, the work shows its editors when the record was created and last changed, and by whom. The exceptions are the tags (coloured buttons, see [[#Tags|below]]), the individual copies (a page of their own) and the images (''Images management'').
 
 <!--T:11-->
 == Describing the work ==
@@ -89,12 +89,37 @@ Several structures describe works that consist of, or belong to, more than one p
 <!--T:14-->
 == People and history ==
 * '''Agents''': the people and institutions involved with the work: printer, publisher, foundry, photographer, co-author and others. A person can have several roles, each of them once.
-* '''Provenance''': the ownership history, one entry per owner with the period of ownership. Use ''Position'' to keep the sequence right when dates are incomplete.
+* '''Attribution''': the opinions on whether the work is by the artist (see [[#Attribution|below]]).
+* '''Provenance''': the ownership history, one entry per owner with the period of ownership (see [[#Provenance|below]]).
 * '''Transactions''': sales and auctions, with the type of sale, date, price and currency, seller, buyer and intermediary, and the event at which the sale took place, such as an art fair; for auctions also the lot number, the starting bid and the estimates. The available kinds are sale by the artist, sale at an exhibition or art fair, private sale, floor or internet auction, gallery sale and sale by the publisher.
 * '''Dates''': dated events in the life of the work: finished, printed, signed, exhibited, restored, destroyed and many more, each with its date or period, who acted, and the place.
 
 <!--T:15-->
 When the artist themselves was the owner or the one who acted, choose the artist instead of a directory entry: tick ''The artist (“by the author”)'' in ''Agents'' or ''Artist's own collection'' in ''Provenance'', or choose ''The artist (“by the author”)'' under ''Who'' in ''Dates''. The search for a directory entry then disappears. A sale has no such choice.
+
+<!--T:27-->
+=== Attribution ===
+Most works need no entry here. The section is for works whose authorship has been examined or is disputed. Each entry is one opinion:
+* '''Decision''' (required): ''accepted'', ''uncertain'', ''rejected'' or ''in review''.
+* '''Relation to the artist''': ''By the artist'', or one of the usual terms of art history: attributed to, probably by, possibly by, workshop of, studio of, assistant to, pupil of, circle of, school of, follower of, style of, after, copyist of. The pop-up explains the decision and the relation you choose; visitors find the same explanation behind a question mark.
+* '''Date of the opinion''': the year alone is enough.
+* '''Current opinion''': untick it when the opinion no longer holds. The page then adds ''former opinion''.
+* '''Show on public pages''' is unticked at first. Until you tick it, only editors see the entry, with its sources and notes.
+Whose opinion it is, and where it is written, are recorded as sources of the saved entry (see [[Sources and citations#Adding citations|Adding citations]]).
+
+<!--T:28-->
+=== Provenance ===
+Each entry of the ownership history has a '''Kind''':
+* '''Ownership''': someone who owned the work. Choose the owner from the directory, or tick ''Artist's own collection''. For an owner of whom only the country is known, such as "Private collection, Switzerland" in an auction catalogue, tick '''Private collection without a name''' and choose the country.
+* '''Loan''': someone who had the work for a time without owning it. A loan to a single exhibition is recorded with the exhibition instead.
+* '''Gap''': somebody is missing here, and nobody knows who or how many. The page shows ''[...]'', with the dates if you enter any. Mark gaps throughout or not at all: where some are marked, readers take the rest of the history as complete.
+
+<!--T:29-->
+Further fields, all of them optional:
+* '''Certainty''': ''probably'' or ''possibly'', when it is not certain that this is the right person. The reason goes into the sources or notes of the entry. Uncertain dates have a qualifier of their own.
+* '''How acquired''': purchase, auction, exchange, gift, donation, inheritance, bequest, commission, transfer, confiscation, looting, theft or restitution. Price and lot number belong to ''Transactions''.
+* '''City''' and '''Country''': where the work was during this time. A city needs its country. If you leave them empty, the page shows the address from the directory. For a private collection, visitors see the country only.
+* '''Position''': keeps the sequence right when dates are incomplete. Entries with a position come first, in that order; those without one follow, ordered by date.
 
 <!--T:16-->
 Ownership histories and sales are sensitive. A new owner starts with ''Show on public pages'' ticked, and a new sale with ''Public'' ticked: untick them, and publish them only with the owners' consent. A directory entry can also be hidden from ownership histories or sales as a whole (see [[Directory]]).
@@ -113,15 +138,24 @@ Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', o
 * '''Set as main image for web''' (public images only) makes it the work's only main image, the thumbnail in lists and galleries, and moves it to the front. Each work should have '''exactly one'''. The list ''Objects with several or no main image'' in ''Data maintenance'' finds works whose images include no main image, or several.
 * '''Use for web''' and '''Use for CR''' mark the images meant for the website and for the printed catalogue raisonné. Thumbnails in search results come only from images with ''Use for web'' ticked; the artwork's own page shows all its public images.
 * Choose the photographer in '''Photographer (directory)''' and tick ''Name the photographer under the image'' to show the credit. Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
-* '''Relationship to the work''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it empty for an ordinary picture.
-* Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own, on its page.
+* '''Relationship of the image to the work''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it at ''ordinary picture'' for a picture of the work as it is now.
+* Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own. The page ''Individual copies'' shows them under each copy; click one to enlarge it.
+* The arrows ▲ and ▼ in ''Images management'' change the order of the images.
 * Never rename an image file by hand, and remove images only through the image tools. Otherwise the catalogue and the stored files drift apart.
 
 <!--T:26-->
 == Finding and merging duplicates ==
 When you choose a photo in Easy object creation or in the step-by-step form, openCR compares it with the artist's catalogue images and shows possible duplicates before anything is saved. To check a whole catalogue, use '''Check for duplicate images''' in ''Data maintenance'', under ''Images''. It finds the same file, or pictures of the same work, under two records. For each pair of works:
 * '''Not a duplicate''' when they are two different works that look alike, or '''Two works, same image''' when the same file rightly belongs to both. The pair does not come back among the duplicates, and you can link the two works at the same time.
-* '''Merge records''' when one work was entered twice. A new page shows the two records, A and B, side by side, with the differences in yellow. Choose which main data to keep and, section by section, ''Use A'', ''Use B'' or ''Combine''; ''Proceed'' then merges them after a last question. Links from other records pass to the work that stays. The other record is deleted, and this cannot be undone.
+* '''Merge records''' when one work was entered twice. A new page shows the two records, A and B, side by side, with the differences in yellow. Choose which main data to keep and, section by section, ''Use A'', ''Use B'' or ''Combine''; ''Proceed'' then merges them after a last question. Links from other records pass to the work that stays. When both works have an [[Glossary#ArtObjectID|Art Object ID]], you also choose which number stays. The other record is deleted, and this cannot be undone. A private note on the work that stays records the merge, with the title, the date and the reference of the other work where they were different.
+
+<!--T:30-->
+== Deleting a work ==
+The bin at the main data of a work opens the page '''Delete the whole record'''. It shows the work, lists everything that is deleted with it, such as titles, dimensions, provenance and images, and names the links that disappear while the other record stays, such as an exhibition.
+* '''To delete''', type ''DELETE'' and the ID of the work, as the page shows it, and enter your password. The confirmation has to be typed; it cannot be pasted.
+* '''What has to be solved first:''' a work cannot be deleted while it is the head of a group that has members, or while it has correction or supplementary records, individual copies or offers. Uploads that are waiting to be added to its group have to be finished first as well. The page names what is in the way. A work with an Art Object ID can be deleted only by the platform administrator.
+* '''If it was a mistake:''' a copy of the work and its images stays in a bin for 60 days. Ask the platform administrator to put it back; it returns with its old ID and everything on it.
+* '''If the work was entered twice''', merge the two records instead: the page leads you there. The links from other records then pass to the work that stays.
 
 <!--T:20-->
 == Tags ==
@@ -145,7 +179,7 @@ The ''PRO menu'' leads to '''Data maintenance''', with lists that find gaps acro
 * '''Parts added late.''' Entries cannot be moved to a part afterwards. If the parts are created after the dimensions and attributes, those entries have to be entered again under each part and deleted from the work.
 * '''Mirror relations.''' A relation between two works is entered once, on one of them; the pop-up refuses the reverse.
 * '''Renumbering.''' Catalogue numbers and positions in a suite are cited by others. Fix the scheme early and avoid renumbering later.
-* '''Deleting instead of hiding.''' Deleting a work is permanent. If anything refers to it, untick ''Public'' instead.
+* '''Deleting instead of hiding.''' To take a work off open.cr, untick ''Public''; do not delete it. A deleted work can be put back for 60 days only (see [[#Deleting a work|above]]).
 
 <!--T:24-->
 == See also ==

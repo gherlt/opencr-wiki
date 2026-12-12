@@ -126,7 +126,7 @@ A citation connects a record, or one of its fields, to a source. It has:
 |}
 
 <!--T:13-->
-Whoever may edit a record may add, change and remove its citations. The citations of a measurement follow its artwork, those of an address its directory entry, those of a relation either of the two entries it connects, and those of an alternative name its artist. The citations of a source can be changed by those who may change the source.
+Whoever may edit a record may add, change and remove its citations. The citations of a measurement, or of any other entry on an artwork's page, follow the artwork, those of an image the record it belongs to, those of an address its directory entry, those of a relation either of the two entries it connects, and those of an alternative name its artist. The citations of a source can be changed by those who may change the source.
 
 <!--T:14-->
 === Where in the source ===
@@ -156,7 +156,7 @@ Whoever may edit a record may add, change and remove its citations. The citation
 <!--T:15-->
 === Adding citations ===
 Citations are added on the page of the record itself, in the editors' view (''Edit Mode''): the page of an artwork, an artist, a directory entry, an event, a publication or a source. The buttons appear for those who may edit the record.
-* ''Add source'', a small book with a plus sign after a value, cites that value. Measurements, addresses, relations and alternative names shown on the page have a button of their own. The addresses of a directory entry are cited in their pop-up on the entry's ''Addresses'' page (see [[Directory#Addresses|Addresses]]).
+* ''Add source'', a small book with a plus sign after a value, cites that value. Measurements, addresses, relations and alternative names shown on the page have a button of their own. So has, on an artwork's page, every further title, agent, attribution, provenance entry, sale, part, edition, copy and individual copy, and every image of an artwork, an event or a publication. The addresses of a directory entry are cited in their pop-up on the entry's ''Addresses'' page (see [[Directory#Addresses|Addresses]]).
 * ''Add source for the whole record'', under '''Sources''' at the bottom of the page, cites the record as a whole.
 * ''Edit'' and ''Remove'' are in the box that lists a value's sources and in the ''Sources'' list at the bottom of the page. ''Remove'' asks for confirmation.
 Each button opens the '''citation pop-up'''. ''Save'' stores the citation straight away, on its own, and the page reloads to show it; ''Cancel'' closes the pop-up without saving.
@@ -183,7 +183,7 @@ Two other places attach sources:
 
 <!--T:18-->
 === Who sees what ===
-Visitors see a citation only when both the citation and its source are ''Public''. In the editors' view all citations are shown, and those hidden from visitors are marked ''(not public)''.
+Visitors see a citation only when both the citation and its source are ''Public''. In the editors' view all citations are shown, and those hidden from visitors are marked ''(not public)''. Where an entry hides a person's name, for example as ''Private collection'' in an ownership history, visitors do not see its sources either, because they could give the name away.
 
 <!--T:19-->
 == The former data source field ==

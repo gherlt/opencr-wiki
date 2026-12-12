@@ -32,11 +32,13 @@ This page lists the sections of each entity, named as they appear on the record'
 |-
 | Agents || People and institutions involved with the work: printer, publisher, foundry, photographer, co-author
 |-
+| Attribution || The opinions on whether the work is by the artist
+|-
 | Dates || Dated events in the life of the work, such as signing, printing or restoration
 |-
 | Exhibitions || The exhibitions where the work was shown
 |-
-| Provenance || The ownership history
+| Provenance || The ownership history, with loans and gaps
 |-
 | Transactions || Sales and auctions
 |-
@@ -137,7 +139,7 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 |-
 | Description || A text about the entry
 |}
-The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' can also be filled here): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'', ''Artists in the collection'', ''Objects in property'' (from ownership histories), ''Agent'' and ''Named on works''.
+The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' can also be filled here): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'' and one list for every other role, such as ''Publications (as editor)'', ''Artists in the collection'', ''Objects in property'' (from ownership histories), ''Agent'' and ''Named on works''.
 </translate>
 
 {{Editor guide}}

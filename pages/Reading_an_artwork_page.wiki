@@ -19,7 +19,7 @@ The page of an artwork (''Object details'') brings together everything the catal
 |-
 | '''Attributes''' || Signatures, dates, numbers, stamps and other marks on the work, with what they say and where they are, for example ''signed and dated, front bottom right''
 |-
-| '''Dimensions''' || The measurements, for example height × width × depth in cm, often several: for the image, the sheet or the frame. Qualifiers such as ''sight'' (measured within the frame) or ''approximate'' say how they were taken.
+| '''Dimensions''' || The measurements, for example height × width × depth in cm, often several: for the image, the sheet or the frame. Qualifiers in brackets, such as ''sight'' (measured within the frame) or ''approximate'', say how they were taken.
 |-
 | '''Parts of the object''' || For works made of several pieces, such as a triptych: each part with its own data
 |-
@@ -29,7 +29,7 @@ The page of an artwork (''Object details'') brings together everything the catal
 |-
 | '''Other Titles''' || Further titles of the work: translations, alternative titles, or titles used in particular publications or by particular owners
 |-
-| '''Notes''' || Further information from the catalogue's authors
+| '''Notes''' || Further information from the catalogue's authors. A note without a text in your language is translated automatically; a line below the notes then names the original language.
 |}
 
 <!--T:4-->
@@ -39,11 +39,13 @@ The page of an artwork (''Object details'') brings together everything the catal
 |-
 | '''Agents''' || People and institutions involved in making the work: printer, publisher, foundry, collaborators
 |-
+| '''Attribution''' || Opinions on whether the work is by the artist: the decision (''accepted'', ''uncertain'', ''rejected'' or ''in review''), the relation to the artist, such as ''attributed to'' or ''workshop of'', and the date. ''former opinion'' marks an opinion that no longer holds. The question mark after an entry explains the terms.
+|-
 | '''Dates''' || Dated events in the work's life: when it was finished, printed, signed, restored and so on
 |-
 | '''Exhibitions''' || The exhibitions where the work was shown
 |-
-| '''Provenance''' || The previous and present owners, with their periods of ownership, as far as they may be published
+| '''Provenance''' || The previous and present owners, with their periods of ownership, as far as they may be published; where it is known, also where they were and how they came by the work, for example ''purchase'', ''gift'' or ''inheritance''. ''Probably'' or ''Possibly'' stands before an owner who is not certain, ''Loan'' before someone who had the work without owning it. ''[...]'' marks a gap: somebody is missing there, and nobody knows who.
 |-
 | '''References''' || The publications in which the work is mentioned or illustrated, with page and illustration number
 |-
@@ -53,18 +55,19 @@ The page of an artwork (''Object details'') brings together everything the catal
 |}
 
 <!--T:5-->
-Names of people, institutions, exhibitions and publications are usually links: they lead to the respective page, for example to everything the catalogue holds about a gallery. A small book icon after a value marks its sources: point at it to see their titles, or click or tap it to list them (see [[Sources and citations#Reading sources|Reading sources]]).
+Names of people, institutions, exhibitions and publications are usually links: they lead to the respective page, for example to everything the catalogue holds about a gallery. A small book icon after a value or an entry marks its sources: point at it to see their titles, or click or tap it to list them (see [[Sources and citations#Reading sources|Reading sources]]).
 
 <!--T:6-->
 == At the bottom ==
 * '''Sources''', if the work has any: the number of its citations and those of the work as a whole, which say where the information on the work comes from (see [[Sources and citations#Reading sources|Reading sources]]).
-* The '''copyright''' notice for the images.
+* The '''copyright''' notice for the images, followed by the people who compiled the catalogue (''Catalogued by''), where the catalogue names them.
 * '''Share with others''': links to share the page.
 * '''Contact the artist''': ways to contact the artist or the catalogue's authors, as far as they publish them. ''email through open.cr'' opens your own email program with a message to the artist's address at openCR. Use it to ask a question about the work or to share information, for example if you own the work or know of an exhibition that is missing.
+* '''Last updated''': the day of the last change to the work that visitors can see. A work that has not been changed since 7 December 2026 shows no date.
 
 <!--T:7-->
 == Works for sale ==
-If a work is for sale through a gallery, a dealer or the artist, the page shows the offer under '''Available for sale''': the seller (''Available from''), which copy is offered, the condition, the price or ''Price on request'', the seller's stock number and a short text. A seller can ask different prices in different countries; each price says whether VAT is included. '''See the seller's page''' leads to the seller's own page about the offer; where there is none, '''Ask the seller''' opens a page that names the work and lists the seller's published contact details. An offer can also be for one edition or one part of the work; it is then labelled with that edition or part.
+If a work is for sale through a gallery, a dealer or the artist, the page shows the offer under '''Available for sale''': the seller (''Available from''), which copy is offered, the condition, the price or ''Price on request'', the seller's stock number and a short text. A seller can ask different prices in different countries; each price says whether VAT is included. '''See the seller's page''' leads to the seller's own page about the offer; where there is none, '''Ask the seller''' opens a page that names the work and lists the seller's published contact details. An offer can also be for one edition or one part of the work; it is then labelled with that edition or part. Below each offer, a notice says that it comes from the seller and that open.cr has not examined the item offered. When the artist is the seller, it adds that the seller also edits this catalogue.
 
 <!--T:8-->
 '''Works for sale''' in the artist's menu lists all the artist's works that are on offer, with the offers under each work. You can filter them by type of work, seller and price. Prices are compared in one currency, as the sellers give them; nothing is converted. Works with ''Price on request'' come after the priced ones when you filter by price. The menu item is grey while nothing is for sale. Adverts for the artist's work in general appear under '''Works by this artist for sale''', on the artist's page and on the pages of the artist's works.

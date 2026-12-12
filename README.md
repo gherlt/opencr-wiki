@@ -32,14 +32,14 @@ ssh opencr-wiki -p 222 'cd ~/public_html/opencr_com/w && php84 maintenance/run.p
 
 ## Translations
 
-The guides are translated into Spanish and German with the Translate
-extension. A translatable English page carries `<languages/>` at the top and
+The guides are translated into Spanish, German, French and Italian with the
+Translate extension. A translatable English page carries `<languages/>` at the top and
 its text inside `<translate>` tags. Marking it for translation splits the text
 into units and numbers them with `<!--T:n-->` markers. The translations appear
-as `Page/es` and `Page/de`. `{{Draft}}` and the navigation templates are
+as `Page/es`, `Page/de`, `Page/fr` and `Page/it`. `{{Draft}}` and the navigation templates are
 translatable as well, and a translated page shows them in its own language.
 
-- `translations/es/`, `translations/de/` — one file per page, named like the
+- `translations/es/`, `de/`, `fr/`, `it/` — one file per page, named like the
   English file. Each unit starts with a marker line `<!--T:n-->`;
   `<!--T:Page display title-->` holds the translated title. Links point to
   the translated page (`[[Glossary/es|Glosario]]`).
@@ -56,7 +56,7 @@ python tools/translations.py status
 When an English page changes: publish it with its markers, mark it again
 (changed units become outdated), pull it, update the translations, and push
 them. Push with `--clear-fuzzy` to keep an outdated translation that needs no
-change. Only Spanish and German are open for translation.
+change. Only these four languages are open for translation.
 
 The navigation templates put translated pages into language categories
 (`[[Category:Visitor guide{{#translation:}}]]` gives `Category:Visitor guide/es`).

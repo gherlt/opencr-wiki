@@ -19,6 +19,7 @@ The menu at the top leads to:
 * '''Contact''': how to reach the openCR team by email;
 * '''Log in''' and '''Register''': see [[Your account]];
 * the '''language''' of the site.
+The line at the bottom of every page leads to the privacy policy, the terms of use, the imprint and this wiki.
 
 <!--T:5-->
 == Languages ==
@@ -53,7 +54,7 @@ Each artist's page opens with a menu that leads through their catalogue:
 A menu item shown in '''grey''' means that the catalogue has no entries of that kind yet.
 
 <!--T:9-->
-Below the menu, the artist's page shows the basic data and, under '''About the artist''', the beginning of a text about them (''Continue reading'' opens all of it), and offers quick ways into the works: '''Discover by object type''', '''Discover by years''' and '''Discover by tags''', and the '''Last added objects'''. '''More artist details''' leads to a fuller page with contact details, other names and relations of the artist, as far as they are published.
+Below the menu, the artist's page shows the basic data and, under '''About the artist''', the beginning of a text about them (''Continue reading'' opens all of it), and offers quick ways into the works: '''Discover by object type''', '''Discover by years''' and '''Discover by tags''', the works added last, and the list '''Recently modified''' (see [[Browsing a catalogue#Shortcuts from the artist's page|Shortcuts from the artist's page]]). '''More artist details''' leads to a fuller page with contact details, other names and relations of the artist, as far as they are published.
 
 <!--T:10-->
 == Searching ==

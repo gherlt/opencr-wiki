@@ -73,11 +73,12 @@ Publications, events and directory entries are linked to each other in the same 
 The editors decide what is published. Several settings decide what a visitor sees:
 
 <!--T:16-->
-* '''Public''' in the main data of every record: as long as it is not ticked, only editors see the record. This is the everyday switch between draft and published.
+* '''Public''' in the main data of every record: as long as it is not ticked, only the artist's editors and readers see the record (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). This is the everyday switch between draft and published.
 * '''Public''' in many sections: single entries can stay hidden while the record itself is published. An artwork can be public while one entry of its ownership history stays private.
-* '''Privacy settings in the directory''': three separate settings of a directory entry. ''Provenance private'' shows it as "Private collection" in ownership histories; ''Transactions private'' hides its name in sales; ''Collection private'' hides the list of artists it collects. This lets a collector appear in the catalogue without their purchases becoming public.
+* '''Privacy settings in the directory''': three separate settings of a directory entry. ''Provenance private'' shows it as "Private collection", with the country only, in ownership histories; ''Transactions private'' hides its name in sales; ''Collection private'' hides the list of artists it collects. This lets a collector appear in the catalogue without their purchases becoming public.
 * '''Record type''' on artworks: ''main data'' are the artworks themselves. ''Correction data'' and ''supplementary data'' are additional records attached to a main record and shown below it; they never appear as artworks of their own in lists and reports.
 * '''Private notes''': every note has its own '''Public''' switch. A private note is seen only by the catalogue's editors, even on a public record.
+* '''Show on public pages''' on an attribution starts unticked, so that an opinion such as ''rejected'' or ''in review'' is never published by accident.
 
 <!--T:17-->
 == Languages ==

@@ -7,7 +7,7 @@
     python tools/translations.py setlang LANG TITLE...
 
 mark     marks the English source page for translation (priority languages
-         Spanish and German, others disallowed). --transclusion lets the page
+         Spanish, German, French and Italian, others disallowed). --transclusion lets the page
          be transcluded in the language of the including page (templates);
          --no-title leaves the page title untranslated (templates).
 pull     writes the current wikitext of the source pages, including the unit
@@ -36,8 +36,8 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["es", "de"]
-PRIORITY_REASON = "openCR is published in English, Spanish and German"
+LANGS = ["es", "de", "fr", "it"]
+PRIORITY_REASON = "The openCR wiki is published in English, Spanish, German, French and Italian"
 FUZZY = "!!FUZZY!!"
 MARKER_RE = re.compile(r"^<!--T:([^>]+?)-->[ \t]*$")
 

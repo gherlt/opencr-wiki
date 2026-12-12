@@ -37,7 +37,8 @@ The artist's page offers direct links into the works, without filling in the for
 * '''Discover by object type''': all works of one type, with the number of works per type;
 * '''Discover by years''': all works of one year;
 * '''Discover by tags''': all works with one of the artist's keywords;
-* '''Last added objects''': the works most recently added to the catalogue.
+* '''Last 5 added objects''': the works most recently added to the catalogue; ''Show last 50 added objects'' opens a longer list;
+* '''Recently modified''': the artist's works, events and publications that were changed last, newest first, with the date of the change. You can limit the list to one kind of record and to a period, from the last 7 days to the last year. It covers changes since 7 December 2026, and only those that visitors can see.
 
 <!--T:7-->
 == In the list ==

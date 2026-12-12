@@ -9,7 +9,7 @@ This page explains what the artist record holds and how to set it up. For the li
 
 <!--T:3-->
 == Who works on an artist ==
-Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). To add or remove editors for an artist, contact the platform administrator.
+Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). To add or remove someone for an artist, contact the platform administrator.
 
 <!--T:4-->
 New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the main data show it as ''Image folder'', which cannot be changed.
@@ -38,6 +38,10 @@ The main data of an artist are edited in a pop-up: on the artist's home page in 
 <!--T:26-->
 === Publication state ===
 * '''Web catalogue''' and '''Printed catalogue''' under ''Publication state of the catalogue'' are notes for the team on how far the catalogue has got. They hide nothing and change nothing on the pages.
+
+<!--T:28-->
+=== Cataloguers ===
+* '''Cataloguers''' names the people who compile the catalogue, past ones too, separated by commas. Visitors see the names on the page of every work, after the copyright, as ''Catalogued by''. Leave the field empty if nobody should be named.
 
 <!--T:7-->
 === Catalogue settings ===

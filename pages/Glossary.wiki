@@ -8,6 +8,10 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 ; Agent
 : A person or institution involved in making or publishing a work: printer, publisher, foundry, photographer, collaborator. On openCR, agents are [[#Directory|directory]] entries.
 
+<!--T:32-->
+; <span id="ArtObjectID"></span>Art Object ID
+: A number that belongs to one work, edition or part only. It is shown on the page of the work, and the permanent link of the work (''open.cr permalink'') contains it.
+
 <!--T:3-->
 ; Artist's proof (A.P., E.A., P.A.)
 : Impressions of a print set aside for the artist, outside the numbered edition. Marked ''A.P.'' (artist's proof), ''E.A.'' (épreuve d'artiste) or ''P.A.'' (prueba de artista).
@@ -15,6 +19,10 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 <!--T:4-->
 ; Attribute
 : On openCR, any mark on a work: signature, monogram, date, number, stamp, die stamp, watermark, inscription. Recorded with its position on the work and, where possible, a transcription.
+
+<!--T:33-->
+; Attribution
+: The opinion on whether a work is by the artist. On openCR it has two parts: a decision (''accepted'', ''uncertain'', ''rejected'' or ''in review'') and, where the work is not simply by the artist, its relation to the artist, such as ''attributed to'', ''workshop of'', ''circle of'' or ''after''.
 
 <!--T:5-->
 ; Bon à tirer (BAT)
@@ -90,11 +98,11 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:22-->
 ; Provenance
-: The history of a work's ownership, from the artist to the present owner.
+: The history of a work's ownership, from the artist to the present owner. A gap, where nobody knows who had the work, is shown as ''[...]''.
 
 <!--T:23-->
 ; Qualifier
-: A word that states how certain or how exact a value is: ''approximate'', ''before'', ''after'', ''at the earliest'', ''at latest'' for dates; ''sight'', ''maximum'', ''framed'' and others for measurements.
+: A word that states how certain or how exact a value is: ''approximate'', ''before'', ''after'', ''at the earliest'', ''at latest'' for dates; ''sight'', ''maximum'', ''framed'' and others for measurements; ''probably'' and ''possibly'' for owners.
 
 <!--T:24-->
 ; Recto, verso

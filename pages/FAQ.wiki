@@ -16,7 +16,7 @@
 
 <!--T:4-->
 ; Is openCR a shop?
-: No. openCR documents works; it does not sell them. Galleries, dealers or the artist can show works for sale, which then appear on the work's page, on the artist's page ''Works for sale'' or on the artist's main page, with a link to the seller.
+: No. openCR documents works; it does not sell them. Galleries, dealers or the artist can show works for sale, which then appear on the work's page, on the artist's page ''Works for sale'' or on the artist's main page, with a link to the seller. Offers come from the seller; openCR does not examine the items offered.
 
 <!--T:5-->
 == Using the catalogues ==
@@ -35,11 +35,13 @@
 
 <!--T:8-->
 ; Where does the information come from, and how reliable is it?
-: From the artist, the heirs or the catalogue's editors, who decide what is published. Each work's page says who provided the data. Uncertain information is marked as such, for example with ''approximate'' or ''before''.
+: From the artist, the heirs or the catalogue's editors, who decide what is published. A small book icon marks the facts whose sources are recorded. At the bottom of a work's page you find the cataloguers, where the catalogue names them, and the day of the last update. Uncertain information is marked as such, for example with ''approximate'', ''before'' or ''probably''.
 
 <!--T:9-->
 ; Why does a work's history show no owner names?
-: Owners are named only with their consent. Many collectors prefer to remain anonymous.
+: Owners are named only with their consent. Many collectors prefer to remain anonymous; the page then says ''Private collection''. ''[...]'' means something else: somebody is missing in the history, and nobody knows who.
+; How do I learn about new works by an artist?
+: Create an account and click the heart after the artist's name: openCR then sends you an email when there is something new. See [[Your account#Following artists and works|Following artists and works]]. Without an account, the list ''Recently modified'' on the artist's page shows the latest changes.
 
 <!--T:10-->
 ; Can I use the images?
@@ -57,7 +59,7 @@
 <!--T:13-->
 == For artists and heirs ==
 ; Can I have my catalogue on openCR?
-: Artists and the heirs of an artist can. Because images of works may only be published by their rightful owners, new catalogue editors are verified before they can enter data, and they accept the legal conditions. Write to info @ open.cr.
+: Artists and the heirs of an artist can. Because images of works may only be published by their rightful owners, new catalogue editors are verified before they can enter data, and they accept the terms of use. Write to info @ open.cr.
 
 <!--T:14-->
 ; I already have a list of works in a spreadsheet or a database. Does that help?

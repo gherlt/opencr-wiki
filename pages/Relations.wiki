@@ -162,7 +162,7 @@ The table lists, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Directory]] || ''Agents'' || Printer, publisher, foundry, photographer, co-author and other people involved
 |-
-| Directory || ''Provenance'' || The owners
+| Directory || ''Provenance'' || The owners, and those who had the work on loan
 |-
 | Directory || ''Transactions'' || Seller, buyer and intermediary of a sale
 |-
