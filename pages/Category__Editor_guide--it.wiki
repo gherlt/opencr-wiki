@@ -1,0 +1,1 @@
+Pagine della guida per chi cura i cataloghi (amministratori e curatori dell’artista). Si comincia da [[How openCR is structured/it|Com’è strutturato openCR]] e [[Building a catalogue raisonné/it|Realizzare un catalogo ragionato]].

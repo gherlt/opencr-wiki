@@ -85,7 +85,7 @@ Cuando una publicación trata de varios artistas en páginas distintas, las pág
 == Eventos, idiomas y publicaciones relacionadas ==
 * '''Eventos relacionados''': los eventos que documenta la publicación, por ejemplo la exposición a la que acompaña un catálogo de exposición, con referencias de página e ilustración cuando sean útiles. La ventana emergente busca los eventos por nombre, sede, ciudad, año o número.
 * '''Idiomas empleados''': los idiomas en los que está escrita la publicación, cada uno una sola vez. La ventana emergente muestra primero los idiomas del sitio web y después todos los idiomas. Describe la publicación misma y no tiene nada que ver con los idiomas del catálogo de openCR.
-* '''Publicaciones relacionadas''': enlaces a otras publicaciones: parte de, versión de, copia de, facsímil de, basada en, preparación para, derivada de, similar a, relacionada con. Introduzca cada enlace una sola vez, en una de las dos publicaciones; la página de cada una muestra el enlace desde su propio lado. openCR rechaza el mismo enlace por segunda vez, en cualquier dirección, y una publicación no puede relacionarse consigo misma.
+* '''Publicaciones relacionadas''': enlaces a otras publicaciones: es parte de, es versión de, es copia de, facsímil de, está basado en, es la preparación para, derivado de, es similar a, está relacionado con. Introduzca cada enlace una sola vez, en una de las dos publicaciones; la página de cada una muestra el enlace desde su propio lado. openCR rechaza el mismo enlace por segunda vez, en cualquier dirección, y una publicación no puede relacionarse consigo misma.
 
 <!--T:13-->
 == Obras citadas ==

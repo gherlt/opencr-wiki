@@ -17,7 +17,7 @@ Das Wiki ist im Aufbau. Seiten, die als ''Entwurf'' gekennzeichnet sind, können
 * '''Die Arten von Datensätzen:''' [[Artists/de|Künstler]] · [[Objects/de|Werke]] · [[Publications/de|Publikationen]] · [[Events/de|Ereignisse]] · [[Directory/de|Adressbuch]] · [[Dealers and offers/de|Händler und Angebote]]
 * '''[[Relations/de|Beziehungen]]''': wie Datensätze verknüpft sind, innerhalb einer Art und zwischen verschiedenen Arten
 * '''[[Sources and citations/de|Quellen und Quellenangaben]]''': festhalten, woher jede Angabe stammt
-* '''[[Field reference|Feldreferenz]]''': jedes Feld jedes Formulars, erklärt (auf Englisch)
+* '''[[Field reference/de|Feldreferenz]]''': jedes Feld jedes Formulars, erklärt
 
 <!--T:5-->
 == Für Besucher ==

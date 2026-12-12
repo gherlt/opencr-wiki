@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Referencia de campos
+
+<!--T:1-->
+La referencia de campos explica todos los campos de todos los formularios de openCR: qué significan, qué hay que introducir y qué valores se admiten. Complementa las páginas de la guía, que explican cómo se usan los formularios.
+
+<!--T:2-->
+== Partes de la referencia ==
+{| class="wikitable"
+! Página !! Contenido
+|-
+| '''[[Field reference/Objects/es|Obras]]''' || Los formularios de una obra: desde los datos principales, los títulos y los materiales hasta la atribución, la proveniencia, las exposiciones, las imágenes y las observaciones
+|-
+| '''[[Field reference/Artists/es|Artistas]]''' || Los formularios de un artista: nombres, fechas de vida, dirección, ajustes del catálogo, biografías, nombres alternativos, contactos, relaciones, marcadores, idiomas, categorías, plantillas y colecciones
+|-
+| '''[[Field reference/Publications/es|Publicaciones]]''' || Los formularios de una publicación: datos bibliográficos, partícipes, artistas relacionados, referencias a artistas, eventos relacionados, idiomas y publicaciones relacionadas
+|-
+| '''[[Field reference/Events/es|Eventos]]''' || Los formularios de un evento: datos principales, descripciones, lugares y fechas, artistas y entradas del directorio participantes, obras mostradas
+|-
+| '''[[Field reference/Directory/es|Directorio]]''' || Los formularios de una entrada del directorio: nombres, ajustes de privacidad, actividades, direcciones, contactos y relaciones
+|-
+| '''[[Field reference/Dealers and offers/es|Marchantes y ofertas]]''' || Los formularios de marchantes y ofertas: cuenta, artistas autorizados, ofertas, precios y textos
+|-
+| '''[[Field reference/Sources/es|Fuentes]]''' || El formulario de las fuentes y las citas: tipo, personas, fecha, lugar, idioma, número de referencia, dirección web y descripción de una fuente; el campo citado, el lugar en la fuente, la cita textual y el comentario de una cita
+|-
+| '''[[Field reference/Base tables/es|Tablas base]]''' || Las listas comunes de los menús desplegables, como tipos de obra, materiales, clasificaciones y países, con todas sus entradas
+|}
+
+<!--T:3-->
+== Cómo leerla ==
+Cada sección de una página tiene una tabla con cuatro columnas:
+* '''Campo''': el nombre tal como aparece en el formulario. Cuando una fecha o una dirección tiene varios campos, primero va el nombre del grupo, por ejemplo ''Nacimiento: Año''.
+* '''Significado''': para qué sirve el campo y qué hay que introducir.
+* '''Entrada''': ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro, como una obra o una entrada del directorio. Los campos '''obligatorios''' deben rellenarse antes de guardar.
+* '''Valores''': en las listas, los valores posibles. Las listas largas están en la página [[Field reference/Base tables/es|Tablas base]].
+
+<!--T:4-->
+No se enumeran los campos que openCR rellena por sí mismo (quién creó o modificó una entrada y cuándo).

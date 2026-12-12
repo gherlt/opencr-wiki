@@ -61,8 +61,8 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 : Una estampa individual obtenida de una plancha, piedra o taco.
 
 <!--T:13-->
-; Referencia interna (''internal reference'')
-: El número de una obra en el catálogo razonado.
+; Referencia, referencia interna (''reference'')
+: El número de una obra en el catálogo razonado. Los formularios y la página de la obra la llaman ''Referencia''; las listas de obras pueden ordenarse ''por referencia interna''.
 
 <!--T:14-->
 ; LIDO

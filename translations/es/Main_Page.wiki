@@ -17,7 +17,7 @@ El wiki está en construcción. Las páginas marcadas como ''borrador'' aún pue
 * '''Las entidades:''' [[Artists/es|Artistas]] · [[Objects/es|Obras]] · [[Publications/es|Publicaciones]] · [[Events/es|Eventos]] · [[Directory/es|Directorio]] · [[Dealers and offers/es|Marchantes y ofertas]]
 * '''[[Relations/es|Relaciones]]''': cómo se enlazan los registros, dentro de un mismo tipo y entre tipos distintos
 * '''[[Sources and citations/es|Fuentes y citas]]''': registrar de dónde procede cada dato
-* '''[[Field reference|Referencia de campos]]''': todos los campos de todos los formularios, explicados (en inglés)
+* '''[[Field reference/es|Referencia de campos]]''': todos los campos de todos los formularios, explicados
 
 <!--T:5-->
 == Para visitantes ==

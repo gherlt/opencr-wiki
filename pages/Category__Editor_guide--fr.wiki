@@ -1,0 +1,1 @@
+Pages du guide pour les rédacteurs de catalogues (administrateurs et rédacteurs d’artiste). Commencez par [[How openCR is structured/fr|La structure d’openCR]] et [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]].

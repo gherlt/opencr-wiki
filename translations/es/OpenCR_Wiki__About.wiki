@@ -3,7 +3,7 @@ Acerca del wiki de openCR
 
 <!--T:1-->
 El '''wiki de openCR''' explica [https://open.cr/spa/index openCR], la plataforma para catálogos razonados. Tiene dos partes:
-* la '''guía para editores''', para quienes elaboran catálogos en openCR, que empieza por [[How openCR is structured/es|Cómo está estructurado openCR]], y la [[Field reference|referencia de campos]] (en inglés);
+* la '''guía para editores''', para quienes elaboran catálogos en openCR, que empieza por [[How openCR is structured/es|Cómo está estructurado openCR]], y la [[Field reference/es|referencia de campos]];
 * la '''guía para visitantes''', para todos los que consultan los catálogos, que empieza por [[Visiting openCR/es|Visitar openCR]].
 
 <!--T:2-->
@@ -11,7 +11,7 @@ El '''wiki de openCR''' explica [https://open.cr/spa/index openCR], la plataform
 El equipo de openCR mantiene el wiki. Solo los editores autorizados pueden cambiar las páginas. Las páginas en inglés son la versión de referencia; sobre las traducciones al español, alemán, francés e italiano, véase [[OpenCR Wiki:Translations|Traducciones]].
 
 <!--T:3-->
-Las descripciones se comprueban con el programa de openCR y sus formularios. La [[Field reference|referencia de campos]] se genera a partir de los formularios y de las notas sobre los campos del programa, para que siempre concuerde con ellos. Las páginas marcadas como ''borrador'' todavía se están revisando.
+Las descripciones se comprueban con el programa de openCR y sus formularios. La [[Field reference/es|referencia de campos]] se genera a partir de los formularios y de las notas sobre los campos del programa, para que siempre concuerde con ellos. Las páginas marcadas como ''borrador'' todavía se están revisando.
 
 <!--T:4-->
 == Comentarios ==

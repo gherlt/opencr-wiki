@@ -61,8 +61,8 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 : Ein einzelner Druck von einer Platte, einem Stein oder einem Stock.
 
 <!--T:13-->
-; Interne Referenz (''internal reference'')
-: Die Nummer eines Werks im Werkverzeichnis.
+; Referenz, interne Referenz (''reference'')
+: Die Nummer eines Werks im Werkverzeichnis. In den Formularen und auf der Seite des Werks heißt sie ''Referenz''; Werklisten lassen sich ''nach Referenz'' sortieren.
 
 <!--T:14-->
 ; LIDO

@@ -1,0 +1,38 @@
+<!--T:Page display title-->
+Feldreferenz
+
+<!--T:1-->
+Die Feldreferenz erklärt jedes Feld jedes Formulars in openCR: was es bedeutet, was einzutragen ist und welche Werte möglich sind. Sie ergänzt die Seiten des Leitfadens, die erklären, wie die Formulare benutzt werden.
+
+<!--T:2-->
+== Teile der Referenz ==
+{| class="wikitable"
+! Seite !! Inhalt
+|-
+| '''[[Field reference/Objects/de|Werke]]''' || Die Formulare eines Werks, von den Hauptdaten, Titeln und Materialien bis zu Zuschreibung, Provenienz, Ausstellungen, Abbildungen und Anmerkungen
+|-
+| '''[[Field reference/Artists/de|Künstler]]''' || Die Formulare eines Künstlers: Namen, Lebensdaten, Adresse, Einstellungen des Werkverzeichnisses, Biographien, alternative Namen, Kontakte, Beziehungen, Tags, Sprachen, Kategorien, Vorlagen und Sammlungen
+|-
+| '''[[Field reference/Publications/de|Publikationen]]''' || Die Formulare einer Publikation: bibliographische Angaben, Beteiligte, Künstler, Referenzen zu Künstlern, Ereignisse, Sprachen und verknüpfte Publikationen
+|-
+| '''[[Field reference/Events/de|Ereignisse]]''' || Die Formulare eines Ereignisses: Hauptdaten, Beschreibungen, Orte und Daten, teilnehmende Künstler und Adressbucheinträge, gezeigte Werke
+|-
+| '''[[Field reference/Directory/de|Adressbuch]]''' || Die Formulare eines Adressbucheintrags: Namen, Datenschutzeinstellungen, Aktivitäten, Adressen, Kontakte und Beziehungen
+|-
+| '''[[Field reference/Dealers and offers/de|Händler und Angebote]]''' || Die Formulare für Händler und Angebote: Konto, freigegebene Künstler, Angebote, Preise und Texte
+|-
+| '''[[Field reference/Sources/de|Quellen]]''' || Das Formular der Quellen und die Quellenangaben: Art, Personen, Datum, Ort, Sprache, Referenznummer, Webadresse und Beschreibung einer Quelle; das belegte Feld, die Fundstelle, das Zitat und der Kommentar einer Quellenangabe
+|-
+| '''[[Field reference/Base tables/de|Basistabellen]]''' || Die gemeinsamen Listen hinter den Auswahlfeldern, etwa Objekttypen, Materialien, Klassifikationen und Länder, mit allen Einträgen
+|}
+
+<!--T:3-->
+== So lesen Sie die Referenz ==
+Jeder Abschnitt einer Seite hat eine Tabelle mit vier Spalten:
+* '''Feld''': der Name, wie er im Formular steht. Hat ein Datum oder eine Adresse mehrere Felder, steht der Name der Gruppe voran, zum Beispiel ''Geburt: Jahr''.
+* '''Bedeutung''': wozu das Feld dient und was einzutragen ist.
+* '''Eingabe''': ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Kontrollkästchen'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz, etwa einem Werk oder einem Adressbucheintrag. '''Pflichtfelder''' müssen vor dem Speichern ausgefüllt sein.
+* '''Werte''': bei Listen die möglichen Werte. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basistabellen]].
+
+<!--T:4-->
+Felder, die openCR selbst ausfüllt (wer einen Eintrag wann angelegt oder geändert hat), sind nicht aufgeführt.

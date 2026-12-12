@@ -61,8 +61,8 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 : A single print taken from a plate, stone or block.
 
 <!--T:13-->
-; Internal reference
-: The number of a work in the catalogue raisonné.
+; Reference, internal reference
+: The number of a work in the catalogue raisonné. The forms and the page of the work call it ''Reference''; lists of works can be sorted ''by internal reference''.
 
 <!--T:14-->
 ; LIDO

@@ -85,7 +85,7 @@ When a publication discusses several artists on different pages, the pages per a
 == Events, languages and related publications ==
 * '''Related events''': the events the publication documents, for example the exhibition an exhibition catalogue accompanies, with page and illustration references where useful. The pop-up searches events by name, venue, city, year or number.
 * '''Used Languages''': the languages the publication is written in, each once. The pop-up lists the website languages first, then all languages. This describes the publication itself and has nothing to do with the languages of the openCR catalogue.
-* '''Related Publications''': links to other publications: part of, version of, copy of, facsimile of, based on, preparatory for, derived from, similar to, related to. Enter each link once, on one of the two publications; the page of each shows the link from its own side. openCR refuses the same link a second time, in either direction, and a publication cannot be related to itself.
+* '''Related Publications''': links to other publications: is part of, is a version of, is copy of, facsimile of, is based on, is preparatory for, derived from, is similar to, is related to. Enter each link once, on one of the two publications; the page of each shows the link from its own side. openCR refuses the same link a second time, in either direction, and a publication cannot be related to itself.
 
 <!--T:13-->
 == Artworks cited ==
