@@ -70,6 +70,13 @@ Those category pages are ordinary pages in `pages/`
 language with `python tools/translations.py setlang es "Category:Visitor guide/es"`.
 The wiki allows about 90 edits a minute; `push` waits when it hits the limit.
 
+After a large push some translated pages can lag behind their units, although
+`status` says complete. The wiki's own script rebuilds them all in 15 seconds:
+
+```bash
+ssh opencr-wiki -p 222 'cd ~/public_html/opencr_com/w && php85 maintenance/run.php ./extensions/Translate/scripts/refresh-translatable-pages.php'
+```
+
 ## Field reference
 
 The pages `Field reference/…` are generated, not written by hand. Their
