@@ -9,7 +9,7 @@ Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type de publication''' || Le type de publication : livre, article, catalogue d’exposition, catalogue raisonné, etc. Dans le Menu PRO, la bibliographie peut être filtrée et triée par type. || liste<br />'''obligatoire''' || Livre, Article dans un magazine, Article de presse, Internet (blog, critique, etc.), Vidéo, Audio, Autres médias, Catalogue raisonné, Catalogue de l'exposition, Brochure, Prospectus, Article dans un livre, Actes de colloque, Registre d'entrée, Inventaire, Collection, Catalogue, Article dans un catalogue, Magazine, Supplément, Communication dans un colloque, Thèse, Communiqué de presse
+| '''Type de publication''' || Le type de publication : livre, article, catalogue d’exposition, catalogue raisonné, etc. Dans le Menu PRO, la bibliographie peut être filtrée et triée par type. || liste<br />'''obligatoire''' || Livre, Article dans un magazine, Article de presse, Internet (blog, critique, etc.), Vidéo, Audio, Autres médias, Catalogue raisonné, Catalogue de l’exposition, Brochure, Prospectus, Article dans un livre, Actes de colloque, Registre d’entrée, Inventaire, Collection, Catalogue, Article dans un catalogue, Magazine, Supplément, Communication dans un colloque, Thèse, Communiqué de presse
 |-
 | '''Titre''' || Titre de la publication ; pour un article, le titre de l’article. || texte<br />'''obligatoire''' || 
 |-

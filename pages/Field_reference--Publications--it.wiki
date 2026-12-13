@@ -9,7 +9,7 @@ Tutti i campi dei moduli «[[Publications/it|Pubblicazioni]]», sotto i titoli d
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo di pubblicazione''' || Il tipo di pubblicazione: libro, articolo, catalogo della mostra, catalogo ragionato e così via. Nel Menu PRO la bibliografia si può filtrare e ordinare in base a esso. || elenco<br />'''obbligatorio''' || Libro, Articolo su rivista, Articolo di giornale, Internet (blog, recensione, etc.), Video, Audio, Altri media, Catalogo ragionato, Catalogo della mostra, Opuscolo, Volantino, Articolo in libro, Atti di convegno, Registro d'ingresso, Inventario, Collana, Catalogo, Articolo in catalogo, Rivista, Supplemento, Relazione a convegno, Tesi, Comunicato stampa
+| '''Tipo di pubblicazione''' || Il tipo di pubblicazione: libro, articolo, catalogo della mostra, catalogo ragionato e così via. Nel Menu PRO la bibliografia si può filtrare e ordinare in base a esso. || elenco<br />'''obbligatorio''' || Libro, Articolo su rivista, Articolo di giornale, Internet (blog, recensione, etc.), Video, Audio, Altri media, Catalogo ragionato, Catalogo della mostra, Opuscolo, Volantino, Articolo in libro, Atti di convegno, Registro d’ingresso, Inventario, Collana, Catalogo, Articolo in catalogo, Rivista, Supplemento, Relazione a convegno, Tesi, Comunicato stampa
 |-
 | '''Titolo''' || Titolo della pubblicazione; per un articolo, il titolo dell’articolo. || testo<br />'''obbligatorio''' || 
 |-

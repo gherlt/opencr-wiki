@@ -86,7 +86,7 @@ La finestra pop-up ''Correzioni e integrazioni'' crea una scheda che appartiene 
 |-
 | '''Lingua''' || Lingua di questo titolo. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
 |-
-| '''Tipo di titolo''' || In che rapporto sta questo titolo con il titolo principale, per esempio «preferito», «alternativo» o «tradotto». || elenco || preferito, alternativo, tradotto, del proprietario, dell'artista, iscrizione sull'opera, storico, descrittivo, obsoleto, errato
+| '''Tipo di titolo''' || In che rapporto sta questo titolo con il titolo principale, per esempio «preferito», «alternativo» o «tradotto». || elenco || preferito, alternativo, tradotto, del proprietario, dell’artista, iscrizione sull’opera, storico, descrittivo, obsoleto, errato
 |-
 | '''Pubblicazione''' || La pubblicazione in cui è usato questo titolo, se c’è. || collegamento a una pubblicazione || 
 |-
@@ -384,7 +384,7 @@ Le fusioni o gli esemplari di una scultura o di un multiplo, con le stesse sezio
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo di vendita''' || Il tipo di vendita. || elenco || vendita da parte dell'artista, vendita in mostra/fiera d'arte, vendita privata, asta (in sala), asta (online), vendita in galleria, vendita da parte dell'editore
+| '''Tipo di vendita''' || Il tipo di vendita. || elenco || vendita da parte dell’artista, vendita in mostra/fiera d’arte, vendita privata, asta (in sala), asta (online), vendita in galleria, vendita da parte dell’editore
 |-
 | '''Giorno''' || Data della vendita. || numero || 
 |-
@@ -476,7 +476,7 @@ Le fusioni o gli esemplari di una scultura o di un multiplo, con le stesse sezio
 |-
 | '''Imposta come immagine principale per il web''' || Selezionare per l’immagine usata come miniatura negli elenchi e nelle gallerie. Esattamente un’immagine per opera. || casella di spunta || 
 |-
-| '''Relazione dell’immagine con l’opera''' || Per un’immagine che non mostra l’opera nel suo stato attuale, per esempio una veduta storica o un’immagine comparativa. La didascalia la indica prima della descrizione. Altrimenti lasciare «immagine ordinaria». || elenco || Veduta storica, Immagine comparativa, Ricostruzione, Immagine di restauro, Immagine documentaria, Immagine di contesto, Veduta dell'allestimento
+| '''Relazione dell’immagine con l’opera''' || Per un’immagine che non mostra l’opera nel suo stato attuale, per esempio una veduta storica o un’immagine comparativa. La didascalia la indica prima della descrizione. Altrimenti lasciare «immagine ordinaria». || elenco || Veduta storica, Immagine comparativa, Ricostruzione, Immagine di restauro, Immagine documentaria, Immagine di contesto, Veduta dell’allestimento
 |-
 | '''Descrizione''' || Che cosa mostra l’immagine: recto, verso, dettaglio, firma e così via. || testo || 
 |-

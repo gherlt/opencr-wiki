@@ -66,7 +66,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 |-
 | '''Artiste''' || Un artiste qui a participé. || lien vers un artiste<br />'''obligatoire''' || 
 |-
-| '''Relation''' || Le rôle de l’artiste, par exemple artiste exposant, artiste invité, auteur ou lauréat d’un prix. || liste || Relation, Artiste exposant, Inspiré, Invité, Organisateur, Sponsor, Promoteur, Auteur de l'action, Auteur, Coauteur, Auxiliaire, Reçoit un prix, Participant, Artiste invité, Commissaire d'exposition, Modérateur, Est honoré, Prêteur
+| '''Relation''' || Le rôle de l’artiste, par exemple artiste exposant, artiste invité, auteur ou lauréat d’un prix. || liste || Relation, Artiste exposant, Inspiré, Invité, Organisateur, Sponsor, Promoteur, Auteur de l’action, Auteur, Coauteur, Auxiliaire, Reçoit un prix, Participant, Artiste invité, Commissaire d’exposition, Modérateur, Est honoré, Prêteur
 |}
 
 == Intervenants liés ==
@@ -75,7 +75,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 |-
 | '''Personne ou institution (carnet d’adresses)''' || Une personne ou une institution qui a participé, en tant qu’entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
 |-
-| '''Rôle''' || Son rôle, par exemple organisateur, commissaire d’exposition, galerie exposante, sponsor ou prêteur. || liste<br />'''obligatoire''' || Relation, Inspiré, Invité, Organisateur, Sponsor, Promoteur, Auteur de l'action, Participant, Commissaire d'exposition, Modérateur, Galerie exposante, Prêteur
+| '''Rôle''' || Son rôle, par exemple organisateur, commissaire d’exposition, galerie exposante, sponsor ou prêteur. || liste<br />'''obligatoire''' || Relation, Inspiré, Invité, Organisateur, Sponsor, Promoteur, Auteur de l’action, Participant, Commissaire d’exposition, Modérateur, Galerie exposante, Prêteur
 |-
 | '''Lieu''' || Pour une exposition itinérante : le seul lieu pour lequel vaut le rôle. À laisser vide pour l’événement entier. || lien vers un lieu de l’événement || 
 |}

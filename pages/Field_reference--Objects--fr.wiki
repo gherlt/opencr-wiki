@@ -35,7 +35,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Tête d’un groupe''' || À choisir si cette fiche représente le groupe entier, par exemple une suite ou un portfolio. Les œuvres du groupe en sont les membres et nomment cette fiche comme tête de leur groupe. || choix : tête ou membre || 
 |-
-| '''Type de groupe''' || Seulement pour la tête d’un groupe : de quel type de groupe il s’agit. Les pages l’affichent. || liste || Suite, Portfolio, Installation, Groupe d'œuvres, Livre, Série
+| '''Type de groupe''' || Seulement pour la tête d’un groupe : de quel type de groupe il s’agit. Les pages l’affichent. || liste || Suite, Portfolio, Installation, Groupe d’œuvres, Livre, Série
 |-
 | '''Tête du groupe''' || Pour un membre d’un groupe : la fiche qui représente le groupe entier. || lien vers une œuvre || 
 |-
@@ -86,7 +86,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |-
 | '''Langue''' || Langue de ce titre. || liste || Allemand, Anglais, Espagnol, Français, Italien
 |-
-| '''Type de titre''' || Rapport de ce titre avec le titre principal, par exemple préféré, alternatif ou traduit. || liste || préféré, alternatif, traduit, du propriétaire, de l'artiste, inscription sur l'œuvre, historique, descriptif, obsolète, erroné
+| '''Type de titre''' || Rapport de ce titre avec le titre principal, par exemple préféré, alternatif ou traduit. || liste || préféré, alternatif, traduit, du propriétaire, de l’artiste, inscription sur l’œuvre, historique, descriptif, obsolète, erroné
 |-
 | '''Publication''' || La publication dans laquelle ce titre est utilisé, s’il y en a une. || lien vers une publication || 
 |-
@@ -282,9 +282,9 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Décision''' || Indique si l’œuvre est acceptée comme étant de l’artiste. || liste<br />'''obligatoire''' || accepté, incertain, rejeté, en cours d'examen
+| '''Décision''' || Indique si l’œuvre est acceptée comme étant de l’artiste. || liste<br />'''obligatoire''' || accepté, incertain, rejeté, en cours d’examen
 |-
-| '''Relation avec l’artiste''' || Le rapport de l’œuvre avec l’artiste, si elle n’est pas simplement de l’artiste : attribué à, atelier de, entourage de, d’après ... || liste || attribué à, probablement de, peut-être de, atelier de, studio de, assistant de, élève de, entourage de, école de, suiveur de, style de, d'après, copiste de
+| '''Relation avec l’artiste''' || Le rapport de l’œuvre avec l’artiste, si elle n’est pas simplement de l’artiste : attribué à, atelier de, entourage de, d’après ... || liste || attribué à, probablement de, peut-être de, atelier de, studio de, assistant de, élève de, entourage de, école de, suiveur de, style de, d’après, copiste de
 |-
 | '''Jour''' || Date de l’opinion, autant que l’on sait : l’année seule, le mois et l’année, ou la date complète. || nombre || 
 |-
@@ -384,7 +384,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type de vente''' || Le type de vente. || liste || vente par l'artiste, vente en exposition/foire d'art, vente privée, vente aux enchères (en salle), vente aux enchères (en ligne), vente en galerie, vente par l'éditeur
+| '''Type de vente''' || Le type de vente. || liste || vente par l’artiste, vente en exposition/foire d’art, vente privée, vente aux enchères (en salle), vente aux enchères (en ligne), vente en galerie, vente par l’éditeur
 |-
 | '''Jour''' || Date de la vente. || nombre || 
 |-
@@ -476,7 +476,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Définir comme image principale pour le web''' || Cochez pour l’image utilisée comme vignette dans les listes et les galeries. Exactement une image par œuvre. || case à cocher || 
 |-
-| '''Relation entre l’image et l’œuvre''' || Pour une image qui ne montre pas l’œuvre telle qu’elle est aujourd’hui, par exemple une vue historique ou une image comparative. La légende l’indique avant la description. Sinon, laissez « image ordinaire ». || liste || Vue historique, Image comparative, Reconstitution, Image de conservation, Image documentaire, Image contextuelle, Vue d'installation
+| '''Relation entre l’image et l’œuvre''' || Pour une image qui ne montre pas l’œuvre telle qu’elle est aujourd’hui, par exemple une vue historique ou une image comparative. La légende l’indique avant la description. Sinon, laissez « image ordinaire ». || liste || Vue historique, Image comparative, Reconstitution, Image de conservation, Image documentaire, Image contextuelle, Vue d’installation
 |-
 | '''Description''' || Ce que montre l’image : recto, verso, détail, signature, etc. || texte || 
 |-

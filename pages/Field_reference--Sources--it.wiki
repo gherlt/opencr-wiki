@@ -10,7 +10,7 @@ Il modulo per una singola fonte. I campi che mostra dipendono dal ''Tipo''; si v
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo''' || Di che tipo di fonte si tratta: una pubblicazione, una lettera, un’e-mail, una perizia, un’intervista, un sito web e così via. Il tipo determina quali altri campi mostra il modulo e quali persone richiede. || elenco<br />'''obbligatorio''' || Pubblicazione, Lettera / corrispondenza, E-mail, Certificato, Fattura / bolla di consegna, Manoscritto / appunti / diario, Perizia, Fascicolo d'archivio, Intervista, Comunicazione personale, Esame diretto dell'opera, Film / video, Fotografia (come prova), Sito web, Materiale fornito, Altro documento
+| '''Tipo''' || Di che tipo di fonte si tratta: una pubblicazione, una lettera, un’e-mail, una perizia, un’intervista, un sito web e così via. Il tipo determina quali altri campi mostra il modulo e quali persone richiede. || elenco<br />'''obbligatorio''' || Pubblicazione, Lettera / corrispondenza, E-mail, Certificato, Fattura / bolla di consegna, Manoscritto / appunti / diario, Perizia, Fascicolo d’archivio, Intervista, Comunicazione personale, Esame diretto dell’opera, Film / video, Fotografia (come prova), Sito web, Materiale fornito, Altro documento
 |-
 | '''Nome negli elenchi''' || Il nome con cui i curatori trovano la fonte quando la cercano. Se lasciato vuoto, viene formato dal titolo della fonte nella lingua del curatore. I visitatori vedono il titolo, non questo nome. || testo || 
 |-

@@ -97,7 +97,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Alias''' || Il nome alternativo. || testo<br />'''obbligatorio''' || 
 |-
-| '''Tipo di nome''' || Il tipo di nome: tradotto, pseudonimo, una grafia usata dall’artista o una usata da altri. || elenco<br />'''obbligatorio''' || Tradotto, Pseudonimo, Alternativo (dell'artista), Alternativo (da terzi)
+| '''Tipo di nome''' || Il tipo di nome: tradotto, pseudonimo, una grafia usata dall’artista o una usata da altri. || elenco<br />'''obbligatorio''' || Tradotto, Pseudonimo, Alternativo (dell’artista), Alternativo (da terzi)
 |-
 | '''Pubblico''' || Selezionare per pubblicare questo nome. || casella di spunta || 
 |}

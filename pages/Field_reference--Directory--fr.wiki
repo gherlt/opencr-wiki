@@ -39,7 +39,7 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type''' || Le type d’adresse : siège social, adresse postale, domicile, atelier d’artiste, bureau, espace d’exposition, atelier de production ou entrepôt. || liste || Siège social, Adresse postale / Correspondance, Domicile, Atelier d'artiste, Bureau / Administration, Espace d'exposition / Showroom, Atelier de production, Entrepôt / Dépôt
+| '''Type''' || Le type d’adresse : siège social, adresse postale, domicile, atelier d’artiste, bureau, espace d’exposition, atelier de production ou entrepôt. || liste || Siège social, Adresse postale / Correspondance, Domicile, Atelier d’artiste, Bureau / Administration, Espace d’exposition / Showroom, Atelier de production, Entrepôt / Dépôt
 |-
 | '''Adresse, ligne 1''' || Première ligne de l’adresse. || texte || 
 |-
@@ -99,7 +99,7 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 |-
 | '''Autre entrée (carnet d’adresses)''' || L’autre entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
 |-
-| '''Relation''' || Le lien entre les deux, vu depuis cette entrée : travaille pour, est membre de, est professeur de, etc. Saisissez chaque relation une seule fois. || liste<br />'''obligatoire''' || a rencontré, est professeur de, est élève de, est apparenté (famille), est lié (abstrait), est lié (émotionnel), est le successeur de, est le prédécesseur de, a repris, a absorbé, est frère ou sœur de, est le sponsor de, est propriétaire de, est membre de, est l'enfant de, travaille pour, est le fondateur de, est le bailleur de fonds de, connaît, est collègue de
+| '''Relation''' || Le lien entre les deux, vu depuis cette entrée : travaille pour, est membre de, est professeur de, etc. Saisissez chaque relation une seule fois. || liste<br />'''obligatoire''' || a rencontré, est professeur de, est élève de, est apparenté (famille), est lié (abstrait), est lié (émotionnel), est le successeur de, est le prédécesseur de, a repris, a absorbé, est frère ou sœur de, est le sponsor de, est propriétaire de, est membre de, est l’enfant de, travaille pour, est le fondateur de, est le bailleur de fonds de, connaît, est collègue de
 |-
 | '''De: Précision''' || Degré de certitude de la date de début, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-

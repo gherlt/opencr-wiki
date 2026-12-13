@@ -82,7 +82,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * Governo
 * Enti / Istituzioni di diritto pubblico
 * Impresa privata
-* Mercante d'arte
+* Mercante d’arte
 * Erede
 * Associazione
 * Famiglia
@@ -94,8 +94,8 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * Scrittore
 * Giornalista
 * Collezionista
-* Critico d'arte
-* Casa d'aste
+* Critico d’arte
+* Casa d’aste
 * Sito web
 * Centro di cultura
 * Fotografo
@@ -108,7 +108,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * Prestatore
 * Aiutante
 * Tipografo
-* Club d'arte
+* Club d’arte
 * Traduttore
 * Società di gestione collettiva
 * Scuola
@@ -146,7 +146,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * Sceneggiatore
 * Cantante
 * Relatore
-* Titolare del diritto d'autore
+* Titolare del diritto d’autore
 * Creatore
 * Designer
 * Donatore
@@ -186,7 +186,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * firmato a mano a inchiostro
 * firmato in lastra
 * firma timbrata
-* postumo - timbro dell'eredità / degli eredi
+* postumo - timbro dell’eredità / degli eredi
 * postumo - firma timbrata
 * monogrammato a matita
 * monogrammato a inchiostro
@@ -203,7 +203,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * monocromatico
 * non limitato
 * numerato sul certificato
-* postumo - firma dell'eredità / degli eredi
+* postumo - firma dell’eredità / degli eredi
 * firmato sul certificato
 * timbrato sul certificato
 * datato sul certificato
@@ -511,7 +511,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * brownish black
 * brilliant orange
 * brownish pink
-* terra d'ombra naturale
+* terra d’ombra naturale
 * raw sienna
 * light grayish brown
 * deep reddish brown
@@ -869,7 +869,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * variable blue colors
 * permanent red
 * Naples yellow
-* terra d'ombra
+* terra d’ombra
 * Paris green
 * French blue
 * rose
@@ -963,7 +963,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * granito
 * bronzo
 * oro
-* colorato a mano dall'artista
+* colorato a mano dall’artista
 * acquerello
 * gouache
 * cotone
@@ -1212,7 +1212,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * carta da lettere
 * etichetta
 * scopa di legno
-* foglia d'argento
+* foglia d’argento
 * garza
 * zolfo
 * cliché di zinco
@@ -1524,7 +1524,7 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Rep. Centrafricana
 * Rep. del Congo
 * Svizzera
-* Costa d'Avorio
+* Costa d’Avorio
 * Isole Cook
 * Cile
 * Camerun
@@ -1593,7 +1593,7 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Israele
 * Isola di Man
 * India
-* Territorio britannico dell'Oceano Indiano
+* Territorio britannico dell’Oceano Indiano
 * Iraq
 * Iran
 * Islanda
@@ -1687,7 +1687,7 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Sudan
 * Svezia
 * Singapore
-* Sant'Elena
+* Sant’Elena
 * Slovenia
 * Svalbard e Jan Mayen
 * Slovacchia
@@ -1907,7 +1907,7 @@ Un’immagine senza voce è un’immagine ordinaria dell’opera nel suo stato a
 * Immagine di restauro
 * Immagine documentaria
 * Immagine di contesto
-* Veduta dell'allestimento
+* Veduta dell’allestimento
 </div>
 
 == Sessi ==
@@ -2003,10 +2003,10 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 
 57 voci:
 <div style="column-width:15em; column-gap:2em;">
-* Alias dell'artista
-* Biografia dell'artista
-* Contatto dell'artista
-* Collezione dell'artista
+* Alias dell’artista
+* Biografia dell’artista
+* Contatto dell’artista
+* Collezione dell’artista
 * Relazione artista-rubrica
 * Artista
 * Citazione
@@ -2018,40 +2018,40 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 * Descrizione
 * Rubrica
 * Relazione tra voci di rubrica
-* Persona/ente dell'evento
-* Artista dell'evento
-* Luogo dell'evento
+* Persona/ente dell’evento
+* Artista dell’evento
+* Luogo dell’evento
 * Oggetto esposto
 * Evento
 * File esterno
 * Immagine
 * Nota
 * Testo della nota
-* Data dell'oggetto
-* Attributo dell'oggetto
-* Persona/ente dell'oggetto
-* Attribuzione dell'oggetto
-* Bibliografia dell'oggetto
+* Data dell’oggetto
+* Attributo dell’oggetto
+* Persona/ente dell’oggetto
+* Attribuzione dell’oggetto
+* Bibliografia dell’oggetto
 * Oggetto
-* Certificato dell'oggetto
-* Colore dell'oggetto
-* Componente dell'oggetto
+* Certificato dell’oggetto
+* Colore dell’oggetto
+* Componente dell’oggetto
 * Tiratura
-* Misure dell'oggetto
-* Parte dell'oggetto
+* Misure dell’oggetto
+* Parte dell’oggetto
 * Edizione grafica
 * Edizione fotografica
-* Provenienza dell'oggetto
-* Attributo dell'esemplare
+* Provenienza dell’oggetto
+* Attributo dell’esemplare
 * Relazione tra oggetti
-* Esemplare dell'oggetto
+* Esemplare dell’oggetto
 * Edizione scultorea
-* Stato dell'oggetto
-* Tag dell'oggetto
-* Titolo dell'oggetto
-* Transazione dell'oggetto
+* Stato dell’oggetto
+* Tag dell’oggetto
+* Titolo dell’oggetto
+* Transazione dell’oggetto
 * Persona/ente pubblicazione
-* Bibliografia dell'artista
+* Bibliografia dell’artista
 * Artista della pubblicazione
 * Evento della pubblicazione
 * Lingua della pubblicazione
@@ -2233,10 +2233,10 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 * Fattura / bolla di consegna
 * Manoscritto / appunti / diario
 * Perizia
-* Fascicolo d'archivio
+* Fascicolo d’archivio
 * Intervista
 * Comunicazione personale
-* Esame diretto dell'opera
+* Esame diretto dell’opera
 * Film / video
 * Fotografia (come prova)
 * Sito web
@@ -2279,7 +2279,7 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 <div style="column-width:15em; column-gap:2em;">
 * Tradotto
 * Pseudonimo
-* Alternativo (dell'artista)
+* Alternativo (dell’artista)
 * Alternativo (da terzi)
 </div>
 
@@ -2356,7 +2356,7 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 * Volantino
 * Articolo in libro
 * Atti di convegno
-* Registro d'ingresso
+* Registro d’ingresso
 * Inventario
 * Collana
 * Catalogo
@@ -2506,7 +2506,7 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 * è simile a
 * faceva parte di
 * aveva come parte
-* si basa su un'opera preparatoria
+* si basa su un’opera preparatoria
 * è preparatoria per
 * è il piano di
 * ha come piano
@@ -2588,8 +2588,8 @@ Solo i dati principali compaiono come opere; i dati di correzione e quelli suppl
 * alternativo
 * tradotto
 * del proprietario
-* dell'artista
-* iscrizione sull'opera
+* dell’artista
+* iscrizione sull’opera
 * storico
 * descrittivo
 * obsoleto
@@ -2601,13 +2601,13 @@ Solo i dati principali compaiono come opere; i dati di correzione e quelli suppl
 
 7 voci:
 <div style="column-width:15em; column-gap:2em;">
-* vendita da parte dell'artista
-* vendita in mostra/fiera d'arte
+* vendita da parte dell’artista
+* vendita in mostra/fiera d’arte
 * vendita privata
 * asta (in sala)
 * asta (online)
 * vendita in galleria
-* vendita da parte dell'editore
+* vendita da parte dell’editore
 </div>
 
 == Tipi di voci della rubrica ==

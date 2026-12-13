@@ -10,7 +10,7 @@ Le formulaire d’une source. Les champs affichés dépendent du ''Type'' ; voir
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type''' || De quel type de source il s’agit : une publication, une lettre, un courriel, un rapport d’expertise, un entretien, un site web, etc. Le type détermine quels autres champs le formulaire affiche et quelles personnes il demande. || liste<br />'''obligatoire''' || Publication, Lettre / correspondance, Courriel, Certificat, Facture / bon de livraison, Manuscrit / notes / journal, Rapport d'expertise, Dossier d'archives, Entretien, Communication personnelle, Examen physique de l'œuvre, Film / vidéo, Photographie (à titre de preuve), Site web, Documentation fournie, Autre document
+| '''Type''' || De quel type de source il s’agit : une publication, une lettre, un courriel, un rapport d’expertise, un entretien, un site web, etc. Le type détermine quels autres champs le formulaire affiche et quelles personnes il demande. || liste<br />'''obligatoire''' || Publication, Lettre / correspondance, Courriel, Certificat, Facture / bon de livraison, Manuscrit / notes / journal, Rapport d’expertise, Dossier d’archives, Entretien, Communication personnelle, Examen physique de l’œuvre, Film / vidéo, Photographie (à titre de preuve), Site web, Documentation fournie, Autre document
 |-
 | '''Nom dans les listes''' || Le nom sous lequel les rédacteurs trouvent la source lorsqu’ils la recherchent. Laissé vide, il est formé à partir du titre de la source dans la langue du rédacteur. Les visiteurs voient le titre, pas ce nom. || texte || 
 |-

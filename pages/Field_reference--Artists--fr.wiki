@@ -97,7 +97,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Alias''' || L’autre nom. || texte<br />'''obligatoire''' || 
 |-
-| '''Type de nom''' || Le type de nom : traduit, pseudonyme, une graphie utilisée par l’artiste, ou une graphie utilisée par d’autres. || liste<br />'''obligatoire''' || Traduit, Pseudonyme, Alternatif (par l'artiste), Alternatif (par des tiers)
+| '''Type de nom''' || Le type de nom : traduit, pseudonyme, une graphie utilisée par l’artiste, ou une graphie utilisée par d’autres. || liste<br />'''obligatoire''' || Traduit, Pseudonyme, Alternatif (par l’artiste), Alternatif (par des tiers)
 |-
 | '''Public''' || Cochez pour publier ce nom. || case à cocher || 
 |}
