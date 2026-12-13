@@ -39,10 +39,10 @@ You can enter a work without knowing what kind of object the picture shows. Choo
 '''Many pictures at once.''' If you have a whole collection of pictures, openCR can create all the works in one go:
 # Upload the pictures with ''Mass upload with duplicate check'' and decide on the possible duplicates.
 # In step 4, ''New works'', click ''Create … works of unknown type''. openCR creates one work for each picture, without a title; photos marked as the same work go into one work. The works are public if ''Object Public'' was ticked in step 1. Leave the page open until it has finished.
-# The list '''Objects with unknown type''' opens. Tick the pictures that show the same type of work, choose the type and click ''Set type''. These works then leave the list. ''Undo'' in the message that appears makes them unknown again.
+# When no picture is left in the upload, the list '''Objects with unknown type''' opens. Otherwise step 4 opens again with a message; the works created so far are already in the list. There, tick the pictures that show the same type of work, choose the type and click ''Set type''. These works then leave the list. ''Undo'' in the message that appears makes them unknown again.
 
 <!--T:34-->
-You don't have to finish the list in one go, and works can stay in it. You find it in ''[[#Before publishing|Data maintenance]]'' under ''Objects'', with the number of works it contains. For a single work, you can also change the ''Type of work'' in the [[#The main data|main data]]. Nothing you have entered is deleted when you choose the type. Everything else, such as title, year and dimensions, is optional and can follow at any time.
+You don't have to finish the list in one go, and works can stay in it. You find it in ''[[#Before publishing|Data maintenance]]'' under ''Objects'', with the number of works it contains. For a single work, you can also change the ''Type of work'' in the [[#The main data|main data]]. Nothing you have entered is deleted when you choose the type. Data that the new type does not have, for example the paper if the work turns out to be a painting, no longer appears on the work's page, but stays in the main data. Everything else, such as title, year and dimensions, is optional and can follow at any time.
 
 <!--T:5-->
 == The main data ==

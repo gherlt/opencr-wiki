@@ -39,10 +39,10 @@ Può inserire un’opera senza sapere che genere di oggetto mostra l’immagine.
 '''Molte immagini in una volta.''' Se ha un’intera raccolta di immagini, openCR può creare tutte le opere in una volta:
 # Carichi le immagini con ''Caricamento in massa con controllo dei doppioni'' e decida sui possibili doppioni.
 # Nel passo 4, ''Nuove opere'', faccia clic su ''Crea … opere di tipo sconosciuto''. openCR crea un’opera per ogni immagine, senza titolo; le foto contrassegnate come la stessa opera vanno insieme in una sola. Le opere sono pubbliche se nel passo 1 era selezionato ''Opera pubblica''. Lasci aperta la pagina fino alla fine.
-# Si apre l’elenco '''Opere di tipo sconosciuto'''. Spunti le immagini che mostrano lo stesso tipo di opera, scelga il tipo e faccia clic su ''Assegna tipo''. Queste opere escono allora dall’elenco. ''Annulla'', nel messaggio che compare, le riporta al tipo sconosciuto.
+# Quando non resta nessuna immagine del caricamento, si apre l’elenco '''Opere di tipo sconosciuto'''. Altrimenti si riapre il passo 4 con un messaggio; le opere già create si trovano nell’elenco. Lì spunti le immagini che mostrano lo stesso tipo di opera, scelga il tipo e faccia clic su ''Assegna tipo''. Queste opere escono allora dall’elenco. ''Annulla'', nel messaggio che compare, le riporta al tipo sconosciuto.
 
 <!--T:34-->
-Non occorre completare l’elenco in una volta, e le opere possono anche restarvi. Lo trova in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'', in ''Opere'', con il numero di opere che contiene. Per una singola opera può anche cambiare il ''Tipo di opera'' nei [[#I dati principali|dati principali]]. Quando sceglie il tipo, non viene eliminato nulla di ciò che ha inserito. Tutto il resto, come titolo, anno e dimensioni, è facoltativo e può essere aggiunto in qualsiasi momento.
+Non occorre completare l’elenco in una volta, e le opere possono anche restarvi. Lo trova in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'', in ''Opere'', con il numero di opere che contiene. Per una singola opera può anche cambiare il ''Tipo di opera'' nei [[#I dati principali|dati principali]]. Quando sceglie il tipo, non viene eliminato nulla di ciò che ha inserito. I dati che il nuovo tipo non prevede, per esempio la carta se l’opera risulta essere un quadro, non compaiono più nella pagina dell’opera, ma restano nei dati principali. Tutto il resto, come titolo, anno e dimensioni, è facoltativo e può essere aggiunto in qualsiasi momento.
 
 <!--T:5-->
 == I dati principali ==

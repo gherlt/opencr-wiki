@@ -39,10 +39,10 @@ Puede introducir una obra sin saber qué clase de objeto muestra la imagen. Elij
 '''Muchas imágenes a la vez.''' Si tiene toda una colección de imágenes, openCR puede crear todas las obras de una vez:
 # Suba las imágenes con ''Carga masiva con comprobación de duplicados'' y decida sobre los posibles duplicados.
 # En el paso 4, ''Obras nuevas'', haga clic en ''Crear … obras de tipo desconocido''. openCR crea una obra por cada imagen, sin título; las fotos marcadas como la misma obra van juntas en una sola. Las obras son públicas si ''Objeto Público'' estaba marcado en el paso 1. Deje la página abierta hasta que termine.
-# Se abre el listado '''Obras de tipo desconocido'''. Marque las imágenes que muestran el mismo tipo de obra, elija el tipo y haga clic en ''Asignar tipo''. Esas obras desaparecen entonces del listado. ''Deshacer'', en el mensaje que aparece, las devuelve al tipo desconocido.
+# Cuando no queda ninguna imagen de la carga, se abre el listado '''Obras de tipo desconocido'''. Si queda alguna, se abre de nuevo el paso 4 con un mensaje; las obras creadas hasta entonces ya están en el listado. Marque allí las imágenes que muestran el mismo tipo de obra, elija el tipo y haga clic en ''Asignar tipo''. Esas obras desaparecen entonces del listado. ''Deshacer'', en el mensaje que aparece, las devuelve al tipo desconocido.
 
 <!--T:34-->
-No hace falta completar el listado de una vez, y las obras pueden quedarse en él. Lo encontrará en ''[[#Antes de publicar|Mantenimiento de datos]]'', en ''Obras'', con el número de obras que contiene. En una sola obra también puede cambiar el ''Tipo de obra'' en los [[#Los datos principales|datos principales]]. Al elegir el tipo no se borra nada de lo que haya introducido. Todo lo demás, como el título, el año y las dimensiones, es opcional y puede añadirse en cualquier momento.
+No hace falta completar el listado de una vez, y las obras pueden quedarse en él. Lo encontrará en ''[[#Antes de publicar|Mantenimiento de datos]]'', en ''Obras'', con el número de obras que contiene. En una sola obra también puede cambiar el ''Tipo de obra'' en los [[#Los datos principales|datos principales]]. Al elegir el tipo no se borra nada de lo que haya introducido. Los datos que el tipo nuevo no tiene, por ejemplo el papel si la obra resulta ser un cuadro, dejan de mostrarse en la página de la obra, pero se conservan en los datos principales. Todo lo demás, como el título, el año y las dimensiones, es opcional y puede añadirse en cualquier momento.
 
 <!--T:5-->
 == Los datos principales ==
