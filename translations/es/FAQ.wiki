@@ -61,6 +61,10 @@ Preguntas frecuentes
 ; ¿Puedo tener mi catálogo en openCR?
 : Los artistas y los herederos de un artista pueden tenerlo. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, los nuevos editores de catálogos se verifican antes de que puedan introducir datos, y aceptan las condiciones de uso. Escriba a info @ open.cr.
 
+<!--T:16-->
+; ¿Tengo que rellenarlo todo?
+: No. Una obra necesita un tipo de obra y un título, o se marca como obra sin título; todo lo demás puede quedar vacío, por ahora o para siempre. Fotos, años y dimensiones bastan para un catálogo sencillo. Véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]
+
 <!--T:14-->
 ; Ya tengo una lista de obras en una hoja de cálculo o en una base de datos. ¿Sirve de algo?
 : Sí. Los datos estructurados pueden importarse; describa su caso en un correo a info @ open.cr.

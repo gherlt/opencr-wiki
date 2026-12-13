@@ -1,11 +1,47 @@
 <!--T:Page display title-->
 Elaborar un catálogo razonado
 
+<!--T:19-->
+== ¿Cuánto detalle quiere? ==
+No todos los catálogos tienen que ser un trabajo científico. openCR puede usarse de tres maneras. Usted decide hasta dónde llega, y puede cambiar de idea en cualquier momento.
+
+<!--T:20-->
+'''La manera relajada: enseñar lo que ha hecho.''' Reúna sus fotos y añada lo que sabe: el año, si es una pintura o una obra gráfica, las dimensiones. Así todas sus obras están en un solo sitio y cualquiera puede recorrerlas. Esta manera le conviene si no le gusta el papeleo o si simplemente quiere empezar.
+
+<!--T:21-->
+'''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una biografía. Con ello tiene la base de un catálogo razonado impreso.
+
+<!--T:22-->
+'''La manera científica: documentarlo todo.''' Registre cada dato con el mayor detalle posible, y de dónde procede. Por ejemplo: quién midió la obra y obtuvo 294 × 122 cm, o qué factura y qué carta demuestran que un coleccionista fue su propietario desde diciembre de 1972 hasta enero de 1989. Véase [[Sources and citations/es|Fuentes y citas]].
+
+<!--T:23-->
+{| class="wikitable"
+! !! Relajada !! La organizada añade !! La científica añade
+|-
+| '''[[Objects/es|Obras]]''' || foto, tipo de obra, título o «sin título»; año y dimensiones, si se conocen || número de catálogo, materiales, firma, bibliografía, exposiciones || historial de propiedad, ediciones y pruebas, atribución
+|-
+| '''[[Artists/es|Artista]]''' || nombre || biografía || otras formas del nombre, relaciones con personas e instituciones
+|-
+| '''[[Directory/es|Personas e instituciones]]''' || no hace falta nada || galerías, museos, autores, editoriales || propietarios, con sus direcciones a lo largo del tiempo y los ajustes de privacidad
+|-
+| '''[[Publications/es|Publicaciones]]''' || no hace falta nada || título, tipo, año, autores || la página y la ilustración de cada obra
+|-
+| '''[[Events/es|Exposiciones]]''' || no hace falta nada || lugar, fechas, obras expuestas || cada sede de una exposición itinerante, prestadores, títulos utilizados
+|-
+| '''[[Sources and citations/es|Fuentes]]''' || no hace falta nada || una fuente para la obra en su conjunto || una fuente para cada dato, con página, cita textual y escaneos
+|}
+
+<!--T:24-->
+'''Puede combinarlas.''' Unas pocas obras importantes pueden documentarse por completo mientras que las demás solo tienen una foto y un año. Los visitantes no ven las secciones sin entradas, de modo que una obra con pocos datos no parece inacabada. No hay que introducir nada dos veces si más adelante quiere ir más lejos.
+
+<!--T:25-->
+== Planificar el trabajo ==
+
 <!--T:1-->
 openCR no impone un orden de trabajo: cada registro y cada sección pueden editarse en cualquier momento. Pero los registros se remiten unos a otros. Un historial de propiedad remite a coleccionistas del directorio, una entrada bibliográfica a una publicación, una entrada de exposición a un evento. Si esos registros ya existen, basta con elegirlos de una lista; si no, hay que interrumpir el trabajo para crearlos antes.
 
 <!--T:2-->
-Esta página describe un orden de trabajo que evita esas interrupciones, dos maneras de abordar el material y cómo pasar del borrador a la publicación. Presupone que conoce las piezas básicas descritas en [[How openCR is structured/es|Cómo está estructurado openCR]].
+El resto de esta página describe un orden de trabajo que evita esas interrupciones, dos maneras de abordar el material y cómo pasar del borrador a la publicación. Presupone que conoce las piezas básicas descritas en [[How openCR is structured/es|Cómo está estructurado openCR]].
 
 <!--T:3-->
 == Antes de empezar: decisiones ==
@@ -37,7 +73,7 @@ Algunas decisiones son difíciles de cambiar cuando ya existen cientos de regist
 |}
 
 <!--T:6-->
-El orden es una orientación, no una regla. En la práctica, el directorio crece a lo largo de todo el proyecto, y aparece bibliografía nueva constantemente. Se trata de tener listos los registros más usados antes de introducir el grueso de las obras.
+El orden es una orientación, no una regla. En la práctica, el directorio crece a lo largo de todo el proyecto, y aparece bibliografía nueva constantemente. Se trata de tener listos los registros más usados antes de introducir el grueso de las obras. El orden está pensado para la manera organizada y la científica. Si elige la relajada, empiece directamente con las fotos (véase [[#A partir de las imágenes|A partir de las imágenes]]).
 
 <!--T:7-->
 === Introducir una obra ===

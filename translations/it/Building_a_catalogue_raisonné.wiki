@@ -1,11 +1,47 @@
 <!--T:Page display title-->
 Realizzare un catalogo ragionato
 
+<!--T:19-->
+== Quanti dettagli vuole inserire? ==
+Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare in tre modi. È lei a scegliere fin dove arrivare, e può cambiare idea in qualsiasi momento.
+
+<!--T:20-->
+'''Il modo rilassato: mostrare ciò che ha fatto.''' Raccolga le sue foto e aggiunga ciò che sa: l’anno, se si tratta di un dipinto o di un’opera grafica, le dimensioni. Così tutte le sue opere si trovano in un unico posto, e chiunque può sfogliarle. Questo modo fa per lei se non ama le scartoffie o se vuole semplicemente cominciare.
+
+<!--T:21-->
+'''Il modo organizzato: preparare un catalogo a stampa.''' Aggiunga le pubblicazioni, le mostre e le persone legate alle opere, e una biografia. Avrà così la base per un catalogo ragionato a stampa.
+
+<!--T:22-->
+'''Il modo scientifico: documentare tutto.''' Registri ogni dato con il maggior dettaglio possibile, e anche da dove viene. Per esempio: chi ha misurato l’opera e rilevato 294 × 122 cm, o quale fattura e quale lettera dimostrano che un collezionista ne è stato il proprietario da dicembre 1972 a gennaio 1989. Si veda [[Sources and citations/it|Fonti e citazioni]].
+
+<!--T:23-->
+{| class="wikitable"
+! !! Rilassato !! Il modo organizzato aggiunge !! Il modo scientifico aggiunge
+|-
+| '''[[Objects/it|Opere]]''' || foto, tipo di opera, titolo o «senza titolo»; anno e dimensioni, se noti || numero di catalogo, materiali, firma, bibliografia, mostre || storia della proprietà, edizioni e prove, attribuzione
+|-
+| '''[[Artists/it|Artista]]''' || nome || biografia || altre forme del nome, relazioni con persone e istituzioni
+|-
+| '''[[Directory/it|Persone e istituzioni]]''' || non serve nulla || gallerie, musei, autori, editori || proprietari, con gli indirizzi nel corso del tempo e le impostazioni sulla privacy
+|-
+| '''[[Publications/it|Pubblicazioni]]''' || non serve nulla || titolo, tipo, anno, autori || la pagina e l’illustrazione per ogni opera
+|-
+| '''[[Events/it|Mostre]]''' || non serve nulla || luogo, date, opere esposte || ogni tappa di una mostra itinerante, prestatori, titoli usati
+|-
+| '''[[Sources and citations/it|Fonti]]''' || non serve nulla || una fonte per l’intera opera || una fonte per ogni singolo dato, con pagina, citazione e scansioni
+|}
+
+<!--T:24-->
+'''Si possono combinare.''' Alcune opere importanti possono essere documentate per intero, mentre le altre hanno solo una foto e un anno. I visitatori non vedono le sezioni senza voci: un’opera con pochi dati non sembra quindi incompiuta. Se in seguito vuole andare oltre, non deve inserire nulla due volte.
+
+<!--T:25-->
+== Pianificare il lavoro ==
+
 <!--T:1-->
 openCR non impone un ordine di lavoro: ogni scheda e ogni sezione si può modificare in qualsiasi momento. Le schede però rimandano l’una all’altra. La storia della proprietà rimanda ai collezionisti della rubrica, una voce bibliografica a una pubblicazione, una voce di mostra a un evento. Se queste schede esistono già, basta sceglierle da un elenco; altrimenti bisogna interrompere il lavoro per crearle prima.
 
 <!--T:2-->
-Questa pagina descrive un ordine di lavoro che evita queste interruzioni, due modi di affrontare il materiale e il passaggio dalla bozza alla pubblicazione. Presuppone che si conoscano gli elementi di base descritti in [[How openCR is structured/it|Com’è strutturato openCR]].
+Il resto di questa pagina descrive un ordine di lavoro che evita queste interruzioni, due modi di affrontare il materiale e il passaggio dalla bozza alla pubblicazione. Presuppone che si conoscano gli elementi di base descritti in [[How openCR is structured/it|Com’è strutturato openCR]].
 
 <!--T:3-->
 == Prima di iniziare: le decisioni ==
@@ -37,7 +73,7 @@ Alcune decisioni sono difficili da cambiare quando esistono già centinaia di sc
 |}
 
 <!--T:6-->
-L’ordine è un orientamento, non una regola. In pratica la rubrica cresce per tutta la durata del progetto, e nuova bibliografia emerge di continuo. L’importante è avere pronte le schede più usate prima di inserire il grosso delle opere.
+L’ordine è un orientamento, non una regola. In pratica la rubrica cresce per tutta la durata del progetto, e nuova bibliografia emerge di continuo. L’importante è avere pronte le schede più usate prima di inserire il grosso delle opere. L’ordine è pensato per il modo organizzato e per quello scientifico. Nel modo rilassato, cominci direttamente dalle foto (si veda [[#A partire dalle immagini|A partire dalle immagini]]).
 
 <!--T:7-->
 === Inserire un’opera ===

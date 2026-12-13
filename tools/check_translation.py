@@ -32,6 +32,8 @@ def english_units(title):
     if not path.exists():
         return None
     text = path.read_text(encoding="utf-8")
+    # The wiki writes the marker of a unit that is only a heading after it, on the same line.
+    text = re.sub(r"^(=+ .+ =+) (<!--T:\d+-->)$", r"\2\n\1", text, flags=re.M)
     units = {}
     for block in re.findall(r"<translate>(.*?)</translate>", text, re.S):
         for part in re.split(r"(?=<!--T:\d+-->)", block):

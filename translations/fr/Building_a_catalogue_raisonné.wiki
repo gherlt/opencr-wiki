@@ -1,11 +1,47 @@
 <!--T:Page display title-->
 Élaborer un catalogue raisonné
 
+<!--T:19-->
+== Jusqu’où voulez-vous aller dans le détail ? ==
+Un catalogue n’est pas forcément un travail scientifique. openCR peut s’utiliser de trois façons. Vous choisissez jusqu’où vous allez, et vous pouvez changer d’avis à tout moment.
+
+<!--T:20-->
+'''La voie décontractée : montrer ce que vous avez fait.''' Rassemblez vos photos et ajoutez ce que vous savez : l’année, s’il s’agit d’une peinture ou d’une estampe, les dimensions. Toutes vos œuvres sont alors réunies au même endroit, et chacun peut les parcourir. Cette voie vous convient si vous n’aimez pas la paperasse ou si vous voulez simplement commencer.
+
+<!--T:21-->
+'''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une biographie. Vous avez alors la base d’un catalogue raisonné imprimé.
+
+<!--T:22-->
+'''La voie scientifique : tout documenter.''' Enregistrez chaque information avec autant de détails que possible, et indiquez d’où elle vient. Par exemple : qui a mesuré l’œuvre et trouvé 294 × 122 cm, ou quelle facture et quelle lettre prouvent qu’un collectionneur l’a possédée de décembre 1972 à janvier 1989. Voir [[Sources and citations/fr|Sources et citations]].
+
+<!--T:23-->
+{| class="wikitable"
+! !! Décontractée !! La voie organisée ajoute !! La voie scientifique ajoute
+|-
+| '''[[Objects/fr|Œuvres]]''' || photo, type d’œuvre, titre ou « sans titre » ; année et dimensions, si elles sont connues || numéro de catalogue, matériaux, signature, bibliographie, expositions || provenance, éditions et épreuves, attribution
+|-
+| '''[[Artists/fr|Artiste]]''' || nom || biographie || autres formes du nom, relations avec des personnes et des institutions
+|-
+| '''[[Directory/fr|Personnes et institutions]]''' || rien n’est nécessaire || galeries, musées, auteurs, éditeurs || propriétaires, avec leurs adresses successives et les réglages de confidentialité
+|-
+| '''[[Publications/fr|Publications]]''' || rien n’est nécessaire || titre, type, année, auteurs || la page et l’illustration pour chaque œuvre
+|-
+| '''[[Events/fr|Expositions]]''' || rien n’est nécessaire || lieu, dates, œuvres exposées || chaque étape d’une exposition itinérante, prêteurs, titres utilisés
+|-
+| '''[[Sources and citations/fr|Sources]]''' || rien n’est nécessaire || une source pour l’œuvre dans son ensemble || une source pour chaque information, avec page, citation et scans
+|}
+
+<!--T:24-->
+'''Vous pouvez les combiner.''' Quelques œuvres importantes peuvent être entièrement documentées, tandis que les autres n’ont qu’une photo et une année. Les visiteurs ne voient pas les sections sans entrées : une œuvre avec peu de données ne paraît donc pas inachevée. Si vous voulez aller plus loin par la suite, rien n’est à saisir deux fois.
+
+<!--T:25-->
+== Planifier le travail ==
+
 <!--T:1-->
 openCR n’impose pas d’ordre de travail : chaque fiche et chaque section peut être modifiée à tout moment. Mais les fiches renvoient les unes aux autres. Une provenance renvoie à des collectionneurs du carnet d’adresses, une référence bibliographique à une publication, une exposition à un événement. Si ces fiches existent déjà, il suffit de les choisir dans une liste ; sinon, vous devez interrompre votre travail pour les créer d’abord.
 
 <!--T:2-->
-Cette page décrit un ordre de travail qui évite ces interruptions, deux façons d’aborder la documentation, et le passage du brouillon à la publication. Elle suppose que vous connaissez les éléments de base décrits dans [[How openCR is structured/fr|La structure d’openCR]].
+Le reste de cette page décrit un ordre de travail qui évite ces interruptions, deux façons d’aborder la documentation, et le passage du brouillon à la publication. Elle suppose que vous connaissez les éléments de base décrits dans [[How openCR is structured/fr|La structure d’openCR]].
 
 <!--T:3-->
 == Les décisions à prendre avant de commencer ==
@@ -37,7 +73,7 @@ Quelques décisions sont difficiles à changer une fois que des centaines de fic
 |}
 
 <!--T:6-->
-Cet ordre est un guide, pas une règle. Dans la pratique, le carnet d’adresses s’enrichit tout au long du projet, et de nouvelles publications apparaissent sans cesse. L’essentiel est que les fiches les plus utilisées soient prêtes avant la saisie du gros des œuvres.
+Cet ordre est un guide, pas une règle. Dans la pratique, le carnet d’adresses s’enrichit tout au long du projet, et de nouvelles publications apparaissent sans cesse. L’essentiel est que les fiches les plus utilisées soient prêtes avant la saisie du gros des œuvres. Cet ordre est destiné à la voie organisée et à la voie scientifique. Avec la voie décontractée, commencez directement par les photos (voir [[#À partir des images|À partir des images]]).
 
 <!--T:7-->
 === Saisir une œuvre ===

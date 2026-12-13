@@ -61,6 +61,10 @@ Häufige Fragen
 ; Kann ich mein Werkverzeichnis auf openCR führen?
 : Künstler und die Erben eines Künstlers können das. Da Abbildungen von Werken nur von den Rechteinhabern veröffentlicht werden dürfen, werden neue Bearbeiter geprüft, bevor sie Daten eingeben können, und sie akzeptieren die Nutzungsbedingungen. Schreiben Sie an info @ open.cr.
 
+<!--T:16-->
+; Muss ich alles ausfüllen?
+: Nein. Ein Werk braucht einen Objekttyp und einen Titel, oder es ist als Werk ohne Titel gekennzeichnet; alles andere darf leer bleiben, vorerst oder für immer. Fotos, Jahre und Maße genügen für ein einfaches Werkverzeichnis. Siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]
+
 <!--T:14-->
 ; Ich habe bereits eine Werkliste in einer Tabelle oder einer Datenbank. Hilft das?
 : Ja. Strukturierte Daten können importiert werden; beschreiben Sie Ihren Fall in einer E-Mail an info @ open.cr.

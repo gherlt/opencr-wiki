@@ -82,7 +82,7 @@ Sono i curatori a decidere che cosa viene pubblicato. Diverse impostazioni deter
 
 <!--T:17-->
 == Lingue ==
-L’interfaccia di openCR è disponibile in '''inglese''', '''spagnolo''' e '''tedesco'''. I contenuti dei cataloghi vengono tradotti in due modi diversi:
+L’interfaccia di openCR è disponibile in '''inglese''', '''spagnolo''', '''tedesco''', '''francese''' e '''italiano'''. I contenuti dei cataloghi vengono tradotti in due modi diversi:
 
 <!--T:18-->
 * I '''vocabolari''' vengono tradotti una sola volta, in modo centralizzato. Se manca una traduzione, i visitatori vedono il termine inglese invece di uno spazio vuoto.

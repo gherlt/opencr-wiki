@@ -82,7 +82,7 @@ Die Bearbeiter entscheiden, was veröffentlicht wird. Mehrere Einstellungen ents
 
 <!--T:17-->
 == Sprachen ==
-Die Oberfläche von openCR gibt es auf '''Englisch''', '''Spanisch''' und '''Deutsch'''. Die Inhalte der Werkverzeichnisse werden auf zwei verschiedene Arten übersetzt:
+Die Oberfläche von openCR gibt es auf '''Englisch''', '''Spanisch''', '''Deutsch''', '''Französisch''' und '''Italienisch'''. Die Inhalte der Werkverzeichnisse werden auf zwei verschiedene Arten übersetzt:
 
 <!--T:18-->
 * '''Vokabulare''' werden einmal zentral übersetzt. Fehlt eine Übersetzung, sehen Besucher den englischen Begriff statt einer leeren Stelle.

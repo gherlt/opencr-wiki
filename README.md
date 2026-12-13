@@ -136,6 +136,10 @@ in that language.
 
 - Field and section names are written as they appear in the forms, never as
   database column names.
+- Readers want different amounts of detail: some only show their works, some prepare a
+  printed catalogue, some document every fact with its source. Every text says what is
+  enough for a simple catalogue and what is extra; optional detail is never presented as
+  a duty (see "How much detail do you want?" in `Building a catalogue raisonné`).
 - Facts are checked against the code, the forms and the field notes in
   `docs/` of the openCR application repository (open.cr_reports); nothing is guessed.
 - `{{Draft}}` says that Claude wrote the page and that no person has reviewed it

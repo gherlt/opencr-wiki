@@ -1,11 +1,46 @@
 <languages/>
 {{Draft}}
 <translate>
+<!--T:19-->
+== How much detail do you want? ==
+Not every catalogue has to be a scholarly work. openCR can be used in three ways. You choose how far you go, and you can change your mind at any time.
+
+<!--T:20-->
+'''The relaxed way: show what you have made.''' Collect your photos and add what you know: the year, whether it is a painting or a print, the dimensions. All your works are then in one place, and anyone can look through them. This suits you if you don't enjoy paperwork, or just want to start.
+
+<!--T:21-->
+'''The organised way: prepare a printed catalogue.''' Add the publications, exhibitions and people that belong to the works, and a biography. This gives you the basis for a printed catalogue raisonné.
+
+<!--T:22-->
+'''The scholarly way: document everything.''' Record each fact in as much detail as possible, and where it comes from. For example: who measured the work at 294 × 122 cm, or which invoice and which letter prove that a collector owned it from December 1972 to January 1989. See [[Sources and citations]].
+
+<!--T:23-->
+{| class="wikitable"
+! !! Relaxed !! Organised adds !! Scholarly adds
+|-
+| '''[[Objects|Works]]''' || photo, type of work, title or "untitled"; year and dimensions if known || catalogue number, materials, signature, literature, exhibitions || ownership history, editions and proofs, attribution
+|-
+| '''[[Artists|Artist]]''' || name || biography || other forms of the name, relations with people and institutions
+|-
+| '''[[Directory|People and institutions]]''' || none needed || galleries, museums, authors, publishers || owners, with addresses over time and privacy settings
+|-
+| '''[[Publications]]''' || none needed || title, type, year, authors || the page and illustration for each work
+|-
+| '''[[Events|Exhibitions]]''' || none needed || place, dates, works shown || every stop of a tour, lenders, titles used
+|-
+| '''[[Sources and citations|Sources]]''' || none needed || one source for the whole work || a source for each single fact, with page, quote and scans
+|}
+
+<!--T:24-->
+'''You can mix them.''' A few important works can be documented in full while the rest have only a photo and a year. Visitors don't see sections without entries, so a work with little data doesn't look unfinished. Nothing has to be entered twice if you want to go further later.
+
+== Planning the work == <!--T:25-->
+
 <!--T:1-->
 openCR does not force an order of work: every record and every section can be edited at any time. But records refer to each other. An ownership history points to collectors in the directory, a literature entry points to a publication, an exhibition entry points to an event. If those records already exist, you simply pick them from a list; if not, you have to interrupt your work to create them first.
 
 <!--T:2-->
-This page describes an order of work that avoids those interruptions, two ways of approaching the material, and how to move from draft to publication. It assumes you know the building blocks described in [[How openCR is structured]].
+The rest of this page describes an order of work that avoids those interruptions, two ways of approaching the material, and how to move from draft to publication. It assumes you know the building blocks described in [[How openCR is structured]].
 
 <!--T:3-->
 == Before you start: decisions ==
@@ -37,7 +72,7 @@ A few decisions are hard to change once hundreds of records exist. Make them fir
 |}
 
 <!--T:6-->
-The order is a guide, not a rule. In practice the directory grows throughout the project, and new literature turns up all the time. The point is to have the most-used records ready before the bulk of the artworks is entered.
+The order is a guide, not a rule. In practice the directory grows throughout the project, and new literature turns up all the time. The point is to have the most-used records ready before the bulk of the artworks is entered. The order is meant for the organised and the scholarly way. In the relaxed way, start directly with the photos (see [[#From the images|From the images]]).
 
 <!--T:7-->
 === Entering an artwork ===

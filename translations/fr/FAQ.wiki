@@ -61,6 +61,10 @@ FAQ
 ; Puis-je avoir mon catalogue sur openCR ?
 : Oui, si vous êtes artiste ou héritier d’un artiste. Comme les images d’œuvres ne peuvent être publiées que par leurs ayants droit, l’identité des nouveaux rédacteurs de catalogues est vérifiée avant qu’ils puissent saisir des données, et ils acceptent les conditions d’utilisation. Écrivez à info @ open.cr.
 
+<!--T:16-->
+; Dois-je tout remplir ?
+: Non. Une œuvre a besoin d’un type d’œuvre et d’un titre, ou elle est marquée comme œuvre sans titre ; tout le reste peut rester vide, pour le moment ou pour toujours. Des photos, des années et des dimensions suffisent pour un catalogue simple. Voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]
+
 <!--T:14-->
 ; J’ai déjà une liste d’œuvres dans un tableur ou une base de données. Est-ce utile ?
 : Oui. Les données structurées peuvent être importées ; décrivez votre cas dans un e-mail à info @ open.cr.

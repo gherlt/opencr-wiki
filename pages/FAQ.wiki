@@ -61,6 +61,10 @@
 ; Can I have my catalogue on openCR?
 : Artists and the heirs of an artist can. Because images of works may only be published by their rightful owners, new catalogue editors are verified before they can enter data, and they accept the terms of use. Write to info @ open.cr.
 
+<!--T:16-->
+; Do I have to fill in everything?
+: No. A work needs a type of work and a title, or it is marked as untitled; everything else can stay empty, for now or for good. Photos, years and dimensions are enough for a simple catalogue. See [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]
+
 <!--T:14-->
 ; I already have a list of works in a spreadsheet or a database. Does that help?
 : Yes. Structured data can be imported; describe your case in an email to info @ open.cr.

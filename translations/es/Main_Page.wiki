@@ -5,7 +5,7 @@ Página principal
 '''openCR''' es una plataforma para elaborar, publicar y consultar '''catálogos razonados''': registros completos y rigurosos de la obra de un artista. De cada obra, un catálogo razonado documenta las imágenes, los materiales, las medidas, las inscripciones, el historial de propiedad, las exposiciones y la bibliografía que la menciona.
 
 <!--T:2-->
-Este wiki explica cómo funciona openCR. Está escrito para quienes elaboran catálogos en openCR, los '''administradores de artista''', y para los visitantes que los consultan. La página '''[[Features/es|Funciones]]''' resume lo que ofrece openCR.
+Este wiki explica cómo funciona openCR. Está escrito para quienes elaboran catálogos en openCR, los '''administradores de artista''', y para los visitantes que los consultan. La página '''[[Features/es|Funciones]]''' resume lo que ofrece openCR. Un catálogo no tiene que ser completo ni científico: también puede empezar de forma mucho más sencilla, con fotos y unos pocos datos. Véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]
 
 <!--T:3-->
 El wiki está en construcción. Las páginas marcadas como ''borrador'' aún pueden cambiar. Los textos de este wiki los escribe Claude, un modelo de IA. [[OpenCR Wiki:About/es|Más información]]

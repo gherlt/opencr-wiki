@@ -1,11 +1,47 @@
 <!--T:Page display title-->
 Ein Werkverzeichnis aufbauen
 
+<!--T:19-->
+== Wie ausführlich soll es sein? ==
+Nicht jedes Werkverzeichnis muss eine wissenschaftliche Arbeit sein. openCR lässt sich auf drei Arten nutzen. Sie entscheiden, wie weit Sie gehen, und können es sich jederzeit anders überlegen.
+
+<!--T:20-->
+'''Der lockere Weg: zeigen, was Sie geschaffen haben.''' Sammeln Sie Ihre Fotos und ergänzen Sie, was Sie wissen: das Jahr, ob es ein Gemälde oder eine Druckgrafik ist, die Maße. Dann sind alle Ihre Werke an einem Ort, und jeder kann sie durchsehen. Dieser Weg passt zu Ihnen, wenn Ihnen Papierkram nicht liegt oder Sie einfach anfangen möchten.
+
+<!--T:21-->
+'''Der geordnete Weg: ein gedrucktes Werkverzeichnis vorbereiten.''' Ergänzen Sie die Publikationen, Ausstellungen und Personen, die zu den Werken gehören, und eine Biographie. Damit haben Sie die Grundlage für ein gedrucktes Werkverzeichnis.
+
+<!--T:22-->
+'''Der wissenschaftliche Weg: alles belegen.''' Erfassen Sie jede Angabe so genau wie möglich, und auch, woher sie stammt. Zum Beispiel: wer das Werk mit 294 × 122 cm gemessen hat oder welche Rechnung und welcher Brief belegen, dass es von Dezember 1972 bis Januar 1989 einem Sammler gehörte. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+
+<!--T:23-->
+{| class="wikitable"
+! !! Locker !! Geordnet: zusätzlich !! Wissenschaftlich: zusätzlich
+|-
+| '''[[Objects/de|Werke]]''' || Foto, Objekttyp, Titel oder „ohne Titel“; Jahr und Maße, soweit bekannt || Werkverzeichnisnummer, Materialien, Signatur, Literatur, Ausstellungen || Provenienz, Auflagen mit Künstlerexemplaren und Zustandsdrucken, Zuschreibung
+|-
+| '''[[Artists/de|Künstler]]''' || Name || Biographie || weitere Namensformen, Beziehungen zu Personen und Institutionen
+|-
+| '''[[Directory/de|Personen und Institutionen]]''' || nicht nötig || Galerien, Museen, Autoren, Verlage || Eigentümer, mit früheren und heutigen Adressen und Einstellungen zum Datenschutz
+|-
+| '''[[Publications/de|Publikationen]]''' || nicht nötig || Titel, Art, Jahr, Autoren || Seite und Abbildung zu jedem Werk
+|-
+| '''[[Events/de|Ausstellungen]]''' || nicht nötig || Ort, Daten, gezeigte Werke || jede Station einer Wanderausstellung, Leihgeber, verwendete Titel
+|-
+| '''[[Sources and citations/de|Quellen]]''' || nicht nötig || eine Quelle für das ganze Werk || eine Quelle für jede einzelne Angabe, mit Seite, Zitat und Scans
+|}
+
+<!--T:24-->
+'''Sie können mischen.''' Einige wichtige Werke können vollständig dokumentiert sein, während die übrigen nur ein Foto und ein Jahr haben. Abschnitte ohne Einträge sehen die Besucher nicht; ein Werk mit wenigen Daten wirkt deshalb nicht unfertig. Sie müssen nichts zweimal erfassen, wenn Sie später weiter gehen möchten.
+
+<!--T:25-->
+== Die Arbeit planen ==
+
 <!--T:1-->
 openCR schreibt keine Arbeitsreihenfolge vor: Jeder Datensatz und jeder Abschnitt kann jederzeit bearbeitet werden. Aber Datensätze verweisen aufeinander. Eine Provenienz verweist auf Sammler im Adressbuch, ein Literatureintrag auf eine Publikation, ein Ausstellungseintrag auf ein Ereignis. Gibt es diese Datensätze schon, wählen Sie sie einfach aus einer Liste; wenn nicht, müssen Sie Ihre Arbeit unterbrechen, um sie zuerst anzulegen.
 
 <!--T:2-->
-Diese Seite beschreibt eine Arbeitsreihenfolge, die solche Unterbrechungen vermeidet, zwei Herangehensweisen an das Material und den Weg vom Entwurf zur Veröffentlichung. Sie setzt voraus, dass Sie die in [[How openCR is structured/de|Wie openCR aufgebaut ist]] beschriebenen Bausteine kennen.
+Der Rest dieser Seite beschreibt eine Arbeitsreihenfolge, die solche Unterbrechungen vermeidet, zwei Herangehensweisen an das Material und den Weg vom Entwurf zur Veröffentlichung. Sie setzt voraus, dass Sie die in [[How openCR is structured/de|Wie openCR aufgebaut ist]] beschriebenen Bausteine kennen.
 
 <!--T:3-->
 == Vor dem Start: Entscheidungen ==
@@ -37,7 +73,7 @@ Einige Entscheidungen lassen sich kaum noch ändern, wenn Hunderte von Datensät
 |}
 
 <!--T:6-->
-Die Reihenfolge ist eine Orientierung, keine Regel. In der Praxis wächst das Adressbuch während des ganzen Projekts, und neue Literatur taucht ständig auf. Entscheidend ist, die meistgenutzten Datensätze bereitzuhaben, bevor der Großteil der Werke erfasst wird.
+Die Reihenfolge ist eine Orientierung, keine Regel. In der Praxis wächst das Adressbuch während des ganzen Projekts, und neue Literatur taucht ständig auf. Entscheidend ist, die meistgenutzten Datensätze bereitzuhaben, bevor der Großteil der Werke erfasst wird. Die Reihenfolge ist für den geordneten und den wissenschaftlichen Weg gedacht. Auf dem lockeren Weg beginnen Sie direkt mit den Fotos (siehe [[#Von den Abbildungen aus|Von den Abbildungen aus]]).
 
 <!--T:7-->
 === Ein Werk erfassen ===

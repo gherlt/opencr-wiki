@@ -82,7 +82,7 @@ Ce sont les rédacteurs qui décident de ce qui est publié. Plusieurs réglages
 
 <!--T:17-->
 == Langues ==
-L’interface d’openCR existe en '''anglais''', en '''espagnol''' et en '''allemand'''. Le contenu des catalogues est traduit de deux façons différentes :
+L’interface d’openCR existe en '''anglais''', en '''espagnol''', en '''allemand''', en '''français''' et en '''italien'''. Le contenu des catalogues est traduit de deux façons différentes :
 
 <!--T:18-->
 * Les '''vocabulaires''' sont traduits une seule fois, de manière centralisée. Si une traduction manque, les visiteurs voient le terme anglais au lieu d’un espace vide.

@@ -82,7 +82,7 @@ The editors decide what is published. Several settings decide what a visitor see
 
 <!--T:17-->
 == Languages ==
-The openCR interface is available in '''English''', '''Spanish''' and '''German'''. Catalogue content is translated in two different ways:
+The openCR interface is available in '''English''', '''Spanish''', '''German''', '''French''' and '''Italian'''. Catalogue content is translated in two different ways:
 
 <!--T:18-->
 * '''Vocabularies''' are translated once, centrally. If a translation is missing, visitors see the English term instead of an empty space.

@@ -82,7 +82,7 @@ Los editores deciden qué se publica. Varios ajustes deciden lo que ve un visita
 
 <!--T:17-->
 == Idiomas ==
-La interfaz de openCR está disponible en '''inglés''', '''español''' y '''alemán'''. El contenido de los catálogos se traduce de dos maneras distintas:
+La interfaz de openCR está disponible en '''inglés''', '''español''', '''alemán''', '''francés''' e '''italiano'''. El contenido de los catálogos se traduce de dos maneras distintas:
 
 <!--T:18-->
 * Los '''vocabularios''' se traducen una vez, de forma centralizada. Si falta una traducción, los visitantes ven el término inglés en lugar de un espacio vacío.

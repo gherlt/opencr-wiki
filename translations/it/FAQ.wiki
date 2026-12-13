@@ -61,6 +61,10 @@ Domande frequenti
 ; Posso avere il mio catalogo su openCR?
 : Sì, se è un artista o l’erede di un artista. Poiché le immagini delle opere possono essere pubblicate solo dai legittimi titolari, l’identità dei nuovi curatori viene verificata prima che possano inserire dati; i nuovi curatori accettano inoltre le condizioni d’uso. Scriva a info @ open.cr.
 
+<!--T:16-->
+; Devo compilare tutto?
+: No. Un’opera ha bisogno di un tipo di opera e di un titolo, oppure viene contrassegnata come opera senza titolo; tutto il resto può restare vuoto, per ora o per sempre. Foto, anni e dimensioni bastano per un catalogo semplice. Si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]
+
 <!--T:14-->
 ; Ho già un elenco di opere in un foglio di calcolo o in una banca dati. È utile?
 : Sì. I dati strutturati si possono importare; descriva il suo caso in un’e-mail a info @ open.cr.
