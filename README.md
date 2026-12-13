@@ -41,8 +41,11 @@ in the same way as the menu, one `edit` per message.
 
 The footer line that names Claude as the author is the message
 `MediaWiki:Copyright-footer`, with `/es`, `/de`, `/fr` and `/it`
-(`pages/MediaWiki__Copyright-footer*.wiki`), saved in the same way. A reader
-whose interface is in any other language sees MediaWiki's own footer without it.
+(`pages/MediaWiki__Copyright-footer*.wiki`), saved in the same way. Readers
+with any other interface language get the English line of
+`MediaWiki:Opencr-ai-notice`, added by a `SkinAddFooterLinks` hook at the end of
+`LocalSettings.php` on the server. The hook looks for the word "Claude" in
+`Copyright-footer`, so keep the name in those five messages.
 
 ## Translations
 
