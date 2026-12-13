@@ -324,7 +324,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * Estampe
 * Sculpture
 * Dessin
-* Multimedia
+* Multimédia
 * Photographie
 * Audio
 * Aquarelle
