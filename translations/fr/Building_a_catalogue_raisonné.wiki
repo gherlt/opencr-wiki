@@ -50,7 +50,7 @@ Quelques décisions sont difficiles à changer une fois que des centaines de fic
 <!--T:4-->
 * '''La numérotation.''' Chaque œuvre a un champ ''Référence'', qui contient en général le numéro du catalogue raisonné. On peut le rechercher, et il est affiché bien en évidence. Choisissez un système de numérotation stable avant de saisir la première œuvre.
 * '''Les noms courts.''' Les artistes, les publications, les événements et les entrées du carnet d’adresses ont chacun un ''Alias'' : un nom court qui apparaît partout dans les listes déroulantes. Convenez d’une forme à respecter partout (par exemple ''Nom, Prénom'' pour les personnes, ''Auteur Année'' pour les publications).
-* '''Les langues.''' Décidez dans quelles langues le catalogue sera publié et qui rédige les textes dans chacune d’elles. Enregistrez cette décision sous ''Artiste - langues choisies''.
+* '''Les langues.''' En ligne, vos fiches s’affichent dans les langues actuelles d’openCR. Les notes publiques sur les œuvres sont traduites automatiquement la première fois qu’elles sont ouvertes dans une langue où elles n’existent pas encore. Vous pouvez indiquer les langues d’un catalogue raisonné imprimé et contrôler ainsi si vos textes sont complets. Enregistrez cette décision sous ''Artiste - langues choisies''.
 * '''Les dates incertaines.''' Enregistrez ce que l’on sait et nuancez-le (''approximatif'', ''avant'', ''après'', etc.) au lieu de laisser une date vide. Les visiteurs voient la précision ; un champ vide ne leur dit rien.
 * '''Ce qui sera public.''' Convenez avec l’artiste ou ses ayants droit des types d’informations qui peuvent être publiés, surtout pour les provenances et les ventes.
 

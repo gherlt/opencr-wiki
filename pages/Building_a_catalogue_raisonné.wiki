@@ -49,7 +49,7 @@ A few decisions are hard to change once hundreds of records exist. Make them fir
 <!--T:4-->
 * '''Numbering.''' Each artwork has a ''Reference'' field, typically used for the catalogue raisonné number. It is searchable and displayed prominently. Choose a stable numbering scheme before entering the first work.
 * '''Short names.''' Artists, publications, events and directory entries each have an ''Alias'': a short name that appears in the dropdown lists everywhere. Agree on a consistent pattern (for example ''Surname, First name'' for people, ''Author Year'' for publications).
-* '''Languages.''' Decide which languages the catalogue will be published in, and who writes the texts in each language. Record the decision in the artist's ''Artist - selected languages''.
+* '''Languages.''' Online, your records are shown in the current languages of openCR. Public notes on the artworks are translated automatically the first time they are opened in a language they do not exist in yet. You can specify the languages of a printed catalogue raisonné and so keep control over whether your texts are complete. Record the decision under ''Artist - selected languages''.
 * '''Uncertain dates.''' Record what is known and qualify it (''approximate'', ''before'', ''after'' and similar) instead of leaving a date empty. Visitors see the qualifier; an empty field tells them nothing.
 * '''What will be public.''' Agree with the artist or estate which kinds of information may be published, especially ownership histories and sales.
 

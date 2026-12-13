@@ -50,7 +50,7 @@ Einige Entscheidungen lassen sich kaum noch ändern, wenn Hunderte von Datensät
 <!--T:4-->
 * '''Nummerierung.''' Jedes Werk hat ein Feld ''Referenz'', das meist für die Werkverzeichnisnummer verwendet wird. Es ist durchsuchbar und wird gut sichtbar angezeigt. Wählen Sie ein stabiles Nummerierungsschema, bevor Sie das erste Werk erfassen.
 * '''Kurznamen.''' Künstler, Publikationen, Ereignisse und Adressbucheinträge haben jeweils einen ''Alias'': einen Kurznamen, der überall in den Auswahllisten erscheint. Einigen Sie sich auf ein einheitliches Muster (zum Beispiel ''Nachname, Vorname'' für Personen und ''Autor Jahr'' für Publikationen).
-* '''Sprachen.''' Legen Sie fest, in welchen Sprachen das Werkverzeichnis veröffentlicht wird und wer die Texte in jeder Sprache schreibt. Halten Sie die Entscheidung beim Künstler in ''Künstler - ausgewählte Sprachen'' fest.
+* '''Sprachen.''' Online werden Ihre Datensätze in den aktuellen Sprachen von openCR angezeigt. Öffentliche Anmerkungen zu den Werken werden automatisch übersetzt, wenn sie das erste Mal in einer Sprache aufgerufen werden, in der es sie noch nicht gibt. Sie können die Sprachen eines gedruckten Werkverzeichnisses angeben und hierbei Kontrolle über die Vollständigkeit Ihrer Texte ausüben. Die Entscheidung halten Sie unter ''Künstler - ausgewählte Sprachen'' fest.
 * '''Unsichere Datierungen.''' Erfassen Sie, was bekannt ist, und klassifizieren Sie es (''ungefähr'', ''vor'', ''nach'' und Ähnliches), statt ein Datum leer zu lassen. Besucher sehen die Klassifikation; ein leeres Feld sagt ihnen nichts.
 * '''Was öffentlich wird.''' Vereinbaren Sie mit dem Künstler oder dem Nachlass, welche Arten von Informationen veröffentlicht werden dürfen, besonders Provenienzen und Verkäufe.
 

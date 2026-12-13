@@ -50,7 +50,7 @@ Algunas decisiones son difíciles de cambiar cuando ya existen cientos de regist
 <!--T:4-->
 * '''Numeración.''' Cada obra tiene un campo ''Referencia'', que suele usarse para el número del catálogo razonado. Se puede buscar por él y se muestra de forma destacada. Elija un sistema de numeración estable antes de introducir la primera obra.
 * '''Nombres cortos.''' Los artistas, las publicaciones, los eventos y las entradas del directorio tienen un ''Alias'': un nombre corto que aparece en las listas desplegables de todas partes. Acuerden un patrón coherente (por ejemplo ''Apellido, Nombre'' para personas y ''Autor Año'' para publicaciones).
-* '''Idiomas.''' Decida en qué idiomas se publicará el catálogo y quién redacta los textos en cada idioma. Registre la decisión en la sección ''Artista - idiomas seleccionados'' del artista.
+* '''Idiomas.''' En línea, sus registros se muestran en los idiomas actuales de openCR. Las observaciones públicas sobre las obras se traducen automáticamente la primera vez que se abren en un idioma en el que todavía no existen. Puede indicar los idiomas de un catálogo razonado impreso y controlar así si sus textos están completos. Registre la decisión en ''Artista - idiomas seleccionados''.
 * '''Fechas inciertas.''' Registre lo que se sabe y califíquelo (''aproximado'', ''antes de'', ''después de'' y similares) en lugar de dejar una fecha vacía. Los visitantes ven el calificador; un campo vacío no les dice nada.
 * '''Qué será público.''' Acuerde con el artista o con la sucesión qué tipos de información pueden publicarse, sobre todo los historiales de propiedad y las ventas.
 

@@ -50,7 +50,7 @@ Alcune decisioni sono difficili da cambiare quando esistono già centinaia di sc
 <!--T:4-->
 * '''Numerazione.''' Ogni opera ha un campo ''Riferimento'', usato di norma per il numero del catalogo ragionato. Si può cercare ed è mostrato in evidenza. Scelga uno schema di numerazione stabile prima di inserire la prima opera.
 * '''Nomi brevi.''' Artisti, pubblicazioni, eventi e voci della rubrica hanno ciascuno un ''Alias'': un nome breve che compare ovunque negli elenchi a discesa. Concordi uno schema coerente (per esempio ''Cognome, Nome'' per le persone, ''Autore Anno'' per le pubblicazioni).
-* '''Lingue.''' Decida in quali lingue verrà pubblicato il catalogo e chi scrive i testi in ciascuna lingua. Registri la decisione in ''Artista - lingue scelte'' dell’artista.
+* '''Lingue.''' Online le schede sono mostrate nelle lingue attuali di openCR. Le note pubbliche sulle opere vengono tradotte automaticamente la prima volta che si aprono in una lingua in cui non esistono ancora. Può indicare le lingue di un catalogo ragionato a stampa e controllare così se i testi sono completi. Registri la decisione in ''Artista - lingue scelte''.
 * '''Date incerte.''' Registri ciò che è noto con una precisazione (''approssimativo'', ''prima'', ''dopo'' e simili) invece di lasciare vuota una data. I visitatori vedono la precisazione; un campo vuoto non dice loro nulla.
 * '''Che cosa sarà pubblico.''' Concordi con l’artista o con i suoi eredi quali tipi di informazioni si possono pubblicare, in particolare per la storia della proprietà e le vendite.
 
