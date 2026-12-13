@@ -43,7 +43,7 @@ Le funzionalità che seguono sono destinate a chi realizza un catalogo. Da dove 
 <!--T:6-->
 === Tenere in ordine i dati ===
 * '''Controllo dei doppioni.''' openCR confronta le nuove foto, o le immagini di un intero catalogo; due schede della stessa opera si possono unire. Si veda [[Objects/it#Trovare e unire i doppioni|Trovare e unire i doppioni]].
-* '''Manutenzione dei dati.''' Alcuni elenchi trovano le lacune dell’intero catalogo: opere senza immagine, titolo, dimensioni o anno, riferimenti doppi, traduzioni mancanti oppure opere che mancano in un catalogo ragionato a stampa. Si veda [[Objects/it#Prima della pubblicazione|Prima della pubblicazione]].
+* '''Manutenzione dei dati.''' Alcuni elenchi trovano le lacune dell’intero catalogo: opere senza immagine, titolo, dimensioni o anno, riferimenti doppi, note o descrizioni di eventi senza traduzione oppure opere che mancano in un catalogo ragionato a stampa. Si veda [[Objects/it#Prima della pubblicazione|Prima della pubblicazione]].
 * '''Chi ha modificato che cosa, e quando.''' I curatori vedono quando una scheda è stata creata e modificata l’ultima volta, e da chi; un elenco mostra le ultime schede dell’artista modificate, e un’e-mail quotidiana può segnalare le modifiche. Si veda [[Building a catalogue raisonné/it#Seguire le modifiche|Seguire le modifiche]].
 * '''Una rete di sicurezza per le opere eliminate.''' Un’opera viene eliminata solo dopo una conferma scritta e la password del curatore, e per 60 giorni può essere ripristinata. Si veda [[Objects/it#Eliminare un’opera|Eliminare un’opera]].
 

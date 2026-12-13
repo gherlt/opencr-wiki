@@ -43,7 +43,7 @@ Die folgenden Funktionen sind für alle, die ein Werkverzeichnis aufbauen. Womit
 <!--T:6-->
 === Die Daten in Ordnung halten ===
 * '''Dublettenprüfung.''' openCR vergleicht neue Fotos oder die Abbildungen eines ganzen Werkverzeichnisses, und zwei Datensätze desselben Werks lassen sich zusammenführen. Siehe [[Objects/de#Dubletten finden und zusammenführen|Dubletten finden und zusammenführen]].
-* '''Datenpflege.''' Listen finden Lücken im ganzen Werkverzeichnis: Werke ohne Abbildung, Titel, Maße oder Jahr, doppelte Referenzen, fehlende Übersetzungen oder Werke, die in einem gedruckten Werkverzeichnis fehlen. Siehe [[Objects/de#Vor dem Veröffentlichen|Vor dem Veröffentlichen]].
+* '''Datenpflege.''' Listen finden Lücken im ganzen Werkverzeichnis: Werke ohne Abbildung, Titel, Maße oder Jahr, doppelte Referenzen, Anmerkungen oder Ereignisbeschreibungen ohne Übersetzung oder Werke, die in einem gedruckten Werkverzeichnis fehlen. Siehe [[Objects/de#Vor dem Veröffentlichen|Vor dem Veröffentlichen]].
 * '''Wer es geändert hat und wann.''' Bearbeiter sehen, wann und von wem ein Datensatz angelegt und zuletzt geändert wurde; eine Liste zeigt die zuletzt geänderten Datensätze des Künstlers, und eine tägliche E-Mail kann die Änderungen melden. Siehe [[Building a catalogue raisonné/de#Änderungen verfolgen|Änderungen verfolgen]].
 * '''Ein Sicherheitsnetz für gelöschte Werke.''' Ein Werk wird erst nach einer eingetippten Bestätigung und dem Passwort des Bearbeiters gelöscht, und 60 Tage lang lässt es sich zurückholen. Siehe [[Objects/de#Ein Werk löschen|Ein Werk löschen]].
 

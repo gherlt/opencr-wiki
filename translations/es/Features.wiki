@@ -43,7 +43,7 @@ Las funciones siguientes son para quienes elaboran un catálogo. Por dónde empe
 <!--T:6-->
 === Mantener los datos en orden ===
 * '''Comprobación de duplicados.''' openCR compara las fotos nuevas, o las imágenes de un catálogo entero, y dos registros de la misma obra pueden fusionarse. Véase [[Objects/es#Encontrar y fusionar duplicados|Encontrar y fusionar duplicados]].
-* '''Mantenimiento de datos.''' Unos listados detectan lagunas en todo el catálogo: obras sin imagen, título, dimensiones o año, referencias duplicadas, traducciones que faltan u obras que faltan en un catálogo razonado impreso. Véase [[Objects/es#Antes de publicar|Antes de publicar]].
+* '''Mantenimiento de datos.''' Unos listados detectan lagunas en todo el catálogo: obras sin imagen, título, dimensiones o año, referencias duplicadas, observaciones o descripciones de eventos sin traducción u obras que faltan en un catálogo razonado impreso. Véase [[Objects/es#Antes de publicar|Antes de publicar]].
 * '''Quién lo cambió y cuándo.''' Los editores ven cuándo y por quién se creó y se modificó por última vez un registro; una lista muestra los registros del artista modificados por última vez, y un correo diario puede informar de los cambios. Véase [[Building a catalogue raisonné/es#Seguir los cambios|Seguir los cambios]].
 * '''Una red de seguridad para las obras eliminadas.''' Una obra solo se elimina tras una confirmación escrita y la contraseña del editor, y durante 60 días puede recuperarse. Véase [[Objects/es#Eliminar una obra|Eliminar una obra]].
 
