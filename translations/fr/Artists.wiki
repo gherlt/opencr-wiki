@@ -9,11 +9,15 @@ Cette page explique ce que contient la fiche de l’artiste et comment la config
 
 <!--T:29-->
 == Ce qui suffit, ce qui est en plus ==
-C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
-* '''Cela suffit :''' le nom et le sexe, qui sont obligatoires. L’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] les saisit quand il crée l’artiste, et vous pouvez commencer par les œuvres.
-* '''Pour un catalogue imprimé, en plus :''' les dates de naissance et de décès, la nationalité et une [[#Biographies|biographie]].
-* '''Pour tout documenter, en plus :''' les autres formes du nom dans ''Alias de l’artiste'', ''Artiste - Relations avec le carnet d’adresses'', ''Œuvres dans des collections'' et ''Publications utilisées comme référence''.
-Les [[#Mots-clés|mots-clés]], les [[#Modèles|modèles]] et les catégories personnelles font gagner du temps, mais aucun catalogue n’est obligé de les utiliser.
+Ce sont deux questions distinctes : ce que vous saisissez sur un artiste, et pour combien d’artistes vous constituez un catalogue. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient la fiche de l’artiste !! Quels artistes ont une fiche
+|-
+| '''Minimum''' || le nom et le sexe, qui sont obligatoires ; l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] les saisit quand il crée l’artiste, et vous pouvez commencer par les œuvres || un seul : l’artiste dont vous cataloguez les œuvres
+|-
+| '''Maximum''' || en plus, les dates et les lieux de naissance et de décès, la nationalité, des [[#Biographies|biographies]] dans chaque langue, les coordonnées, les autres formes du nom dans ''Alias de l’artiste'', ''Artiste - Relations avec le carnet d’adresses'', ''Œuvres dans des collections'', ''Publications utilisées comme référence'' et une [[Sources and citations/fr|source]] pour chaque information || plusieurs : tous les artistes dont vous voulez cataloguer les œuvres, par exemple ceux d’une même famille ou d’une même galerie
+|}
+Un autre artiste qui n’a pas de catalogue ici, par exemple un ami ou un professeur, se saisit plutôt dans le [[Directory/fr|carnet d’adresses]]. Les [[#Mots-clés|mots-clés]], les [[#Modèles|modèles]] et les catégories personnelles font gagner du temps, mais aucun catalogue n’est obligé de les utiliser.
 
 <!--T:3-->
 == Qui travaille sur un artiste ==

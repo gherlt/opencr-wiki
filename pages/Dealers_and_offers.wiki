@@ -7,6 +7,18 @@
 <!--T:2-->
 This area is separate from the catalogue itself: offers never change the catalogue data of an artwork, and a work can be in the catalogue without ever being offered.
 
+<!--T:11-->
+== What is enough, what is extra ==
+There are two separate questions: what you enter in each offer, and what you offer at all. For both, you can choose the minimum, the maximum or anything in between (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+{| class="wikitable"
+! !! What each offer holds !! What you offer
+|-
+| '''Minimum''' || what is offered, and a price or ''Price on request'' || nothing, or a single work
+|-
+| '''Maximum''' || also the copy, the stock number, the condition, prices for several countries and currencies, the period in which the offer is shown, and a text and a link in each language || every work that is for sale, with one offer for each copy of a print, and a general advert for the artist
+|}
+The two questions are independent, and no catalogue needs offers.
+
 <!--T:3-->
 == Dealers ==
 A dealer is a seller with their own openCR login, linked to one [[Directory|directory]] entry, which is how the dealer appears to visitors. Dealers are set up and managed by the '''[[Glossary#PlatformAdministrator|platform administrator]]''':

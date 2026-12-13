@@ -9,10 +9,15 @@ Publications are shared: one book about three artists is a single [[Glossary#Rec
 
 <!--T:22-->
 == What is enough, what is extra ==
-How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]). A simple catalogue needs no publications at all.
-* '''Enough:''' for a publication, the ''Type of publication'', the ''Title'' and the ''[[Glossary#Alias|Alias]]''. These three are required.
-* '''For a printed catalogue, also:''' the year, the city, and the authors and the publisher under ''Agents''. Tick ''Use in CR'' under [[#Related artists|Related artists]]; the drafts of the printed catalogue leave out publications without it.
-* '''To document everything, also:''' for each work, the page and the illustration; the edition, the volume and the ISBN; everyone who contributed to a part of the publication; the related publications and events.
+There are two separate questions: what you enter about each publication, and which publications you enter at all. For both, you can choose the minimum, the maximum or anything in between (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+{| class="wikitable"
+! !! What each publication holds !! Which publications you enter
+|-
+| '''Minimum''' || ''Type of publication'', ''Title'' and ''[[Glossary#Alias|Alias]]''; these three are required || the most important books and exhibition catalogues about the artist
+|-
+| '''Maximum''' || also the year and the city, the authors, the publisher and everyone else who contributed under ''Agents'', the edition, the volume and the ISBN, the languages, a picture of the cover, the related events and publications, and for each work the page and the illustration || everything that mentions the artist or shows a work: also articles, reviews, brochures, theses, press releases, videos and websites
+|}
+The two questions are independent: you can list every newspaper article with only the minimum, and record one important catalogue in full. A catalogue that only shows works needs no publications. For a printed catalogue, tick ''Use in CR'' under [[#Related artists|Related artists]]; its drafts leave out publications without it.
 
 <!--T:3-->
 == Before creating a publication ==

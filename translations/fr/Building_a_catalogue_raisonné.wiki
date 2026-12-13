@@ -15,20 +15,34 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 '''La voie scientifique : tout documenter.''' Enregistrez chaque information avec autant de détails que possible, et indiquez d’où elle vient. Par exemple : qui a mesuré l’œuvre et trouvé 294 × 122 cm, ou quelle facture et quelle lettre prouvent qu’un collectionneur l’a possédée de décembre 1972 à janvier 1989. Voir [[Sources and citations/fr|Sources et citations]].
 
 <!--T:23-->
+'''Deux questions distinctes :''' ce que vous saisissez sur chaque œuvre, personne ou exposition, et lesquelles vous saisissez. Vous pouvez y répondre différemment : beaucoup de fiches avec peu de données, ou quelques fiches avec toutes leurs données.
 {| class="wikitable"
+|+ Ce que contient chaque fiche
 ! !! Décontractée !! La voie organisée ajoute !! La voie scientifique ajoute
 |-
 | '''[[Objects/fr|Œuvres]]''' || photo, type d’œuvre, titre ou « sans titre » ; année et dimensions, si elles sont connues || numéro de catalogue, matériaux, signature, bibliographie, expositions || [[Objects/fr#Provenance|provenance]], [[Glossary/fr#Edition|éditions]] et épreuves, [[Objects/fr#Attribution|attribution]]
 |-
-| '''[[Artists/fr|Artiste]]''' || nom || biographie || autres formes du nom, relations avec des personnes et des institutions
+| '''[[Artists/fr|Artiste]]''' || nom || dates de naissance et de décès, biographie || autres formes du nom, relations avec des personnes et des institutions
 |-
-| '''[[Directory/fr|Personnes et institutions]]''' || rien n’est nécessaire || galeries, musées, auteurs, éditeurs || propriétaires, avec leurs adresses successives et les réglages de confidentialité
+| '''[[Directory/fr|Personnes et institutions]]''' || type, nom, nom court, une activité || ville et pays || coordonnées, anciennes adresses, relations, événements
 |-
-| '''[[Publications/fr|Publications]]''' || rien n’est nécessaire || titre, type, année, auteurs || la page et l’illustration pour chaque œuvre
+| '''[[Publications/fr|Publications]]''' || type, titre, nom court || année, ville, auteurs, éditeur || édition, ISBN, la page et l’illustration pour chaque œuvre
 |-
-| '''[[Events/fr|Expositions]]''' || rien n’est nécessaire || lieu, dates, œuvres exposées || chaque étape d’une exposition itinérante, prêteurs, titres utilisés
+| '''[[Events/fr|Expositions]]''' || type, nom court, année || nom, lieu, dates, œuvres exposées || chaque étape d’une exposition itinérante, prêteurs, titres utilisés
 |-
 | '''[[Sources and citations/fr|Sources]]''' || rien n’est nécessaire || une source pour l’œuvre dans son ensemble || une source pour chaque information, avec page, citation et scans
+|}
+{| class="wikitable"
+|+ Quelles fiches vous créez
+! !! Décontractée !! La voie organisée ajoute !! La voie scientifique ajoute
+|-
+| '''[[Objects/fr|Œuvres]]''' || celles dont vous avez une photo, ou une sélection || toutes les œuvres du catalogue imprimé || études et esquisses, œuvres perdues, œuvres dont la paternité est contestée
+|-
+| '''[[Directory/fr|Personnes et institutions]]''' || rien n’est nécessaire || auteurs, éditeurs, musées, galeries, peut-être les propriétaires actuels || anciens propriétaires, imprimeurs, photographes, les personnes qui vous ont donné des informations
+|-
+| '''[[Publications/fr|Publications]]''' || rien n’est nécessaire || les livres et les catalogues d’exposition les plus importants || articles, comptes rendus, brochures, vidéos
+|-
+| '''[[Events/fr|Expositions]]''' || rien n’est nécessaire || les expositions les plus importantes || toutes les autres expositions, prix, commandes, voyages
 |}
 
 <!--T:24-->

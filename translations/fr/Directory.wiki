@@ -9,11 +9,15 @@ Le carnet d’adresses est commun à tous les catalogues. Un musée qui possède
 
 <!--T:18-->
 == Ce qui suffit, ce qui est en plus ==
-C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]). Un catalogue simple n’a besoin d’aucune entrée ici. Il en faut une dès qu’une autre fiche mentionne une personne ou une institution, par exemple l’auteur d’un livre.
-* '''Cela suffit :''' le ''Type'', ''Nom 1'', l’''[[Glossary/fr#Alias|Alias]]'' et une activité. Ces quatre champs sont obligatoires à la création d’une entrée.
-* '''Pour un catalogue imprimé, en plus :''' la ville et le pays des musées, des galeries et des éditeurs.
-* '''Pour tout documenter, en plus :''' les propriétaires des œuvres, les anciennes adresses avec leurs dates, les coordonnées, les relations avec d’autres entrées et une source pour chaque information.
-Même si vous saisissez peu de choses sur une personne privée, vérifiez les trois cases de confidentialité (voir [[#Ce que voit le public|Ce que voit le public]]).
+Ce sont deux questions distinctes : ce que vous saisissez sur une personne ou une institution, et quelles personnes et institutions vous saisissez. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient chaque entrée !! Quelles entrées vous créez
+|-
+| '''Minimum''' || ''Type'', ''Nom 1'', ''[[Glossary/fr#Alias|Alias]]'' et une activité ; ces quatre champs sont obligatoires || les auteurs de vos publications, les musées et les galeries, peut-être les propriétaires actuels des œuvres
+|-
+| '''Maximum''' || en plus, les coordonnées, les [[#Adresses|adresses]] actuelles et anciennes avec leurs dates, toutes les activités, les relations avec d’autres personnes et institutions, les événements auxquels l’entrée a participé, une description et une [[Sources and citations/fr|source]] pour chaque information || en plus, tous les anciens propriétaires, tous ceux qui ont participé aux œuvres, comme les imprimeurs et les photographes, et les personnes qui vous ont donné des informations
+|}
+Les deux questions sont indépendantes : vous pouvez saisir de nombreux anciens propriétaires avec le seul minimum, et un musée avec tout ce que vous en savez. Un catalogue qui ne montre que des œuvres n’a besoin d’aucune entrée ici. Même si vous saisissez peu de choses sur une personne privée, vérifiez les trois cases de confidentialité (voir [[#Ce que voit le public|Ce que voit le public]]).
 
 <!--T:3-->
 == Avant de créer une entrée ==

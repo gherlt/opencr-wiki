@@ -9,11 +9,15 @@ Cette page explique comment la fiche d’une œuvre est construite et à quoi il
 
 <!--T:31-->
 == Ce qui suffit, ce qui est en plus ==
-C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
-* '''Cela suffit :''' une photo, le ''Type d’œuvre'' et un titre. Pour une œuvre sans titre, décochez plutôt ''L’œuvre a un titre''. Ajoutez l’année et les dimensions si vous les connaissez.
-* '''Pour un catalogue imprimé, en plus :''' le numéro de catalogue dans ''Référence'', ''Matériaux et techniques'', la signature dans ''Attributs'', la bibliographie dans ''Références'', et ''Expositions''.
-* '''Pour tout documenter, en plus :''' les propriétaires dans ''[[#Provenance|Provenance]]'', ''[[#Attribution|Attribution]]'', ''Dates'', les épreuves de chaque édition et une [[Sources and citations/fr|source]] pour chaque information.
-Les visiteurs ne voient que les sections qui ont des entrées.
+Ce sont deux questions distinctes : ce que vous saisissez sur chaque œuvre, et quelles œuvres vous saisissez. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient chaque œuvre !! Quelles œuvres vous saisissez
+|-
+| '''Minimum''' || une photo, le ''Type d’œuvre'' et un titre (pour une œuvre sans titre, décochez plutôt ''L’œuvre a un titre'') ; l’année et les dimensions si vous les connaissez || les œuvres dont vous avez une photo, ou une sélection
+|-
+| '''Maximum''' || en plus, le numéro de catalogue dans ''Référence'', ''Matériaux et techniques'', la signature et toutes les autres marques dans ''Attributs'', la bibliographie dans ''Références'', ''Expositions'', tous les propriétaires dans ''[[#Provenance|Provenance]]'', ''Transactions'', ''[[#Attribution|Attribution]]'', ''Dates'', les épreuves de chaque [[Glossary/fr#Edition|édition]] et une [[Sources and citations/fr|source]] pour chaque information || toutes les œuvres connues : aussi les études et les esquisses, chaque estampe d’une [[Glossary/fr#Suite|suite]], les œuvres perdues ou détruites et celles dont la paternité est contestée
+|}
+Les deux questions sont indépendantes : vous pouvez saisir toutes les œuvres avec seulement une photo et une année, et en documenter entièrement quelques-unes, les plus importantes. Les visiteurs ne voient que les sections qui ont des entrées.
 
 <!--T:3-->
 == Créer une œuvre ==

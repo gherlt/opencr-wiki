@@ -7,6 +7,18 @@ Marchands et offres
 <!--T:2-->
 Cet espace est séparé du catalogue lui-même : les offres ne modifient jamais les données d’une œuvre dans le catalogue, et une œuvre peut figurer dans le catalogue sans jamais être proposée à la vente.
 
+<!--T:11-->
+== Ce qui suffit, ce qui est en plus ==
+Ce sont deux questions distinctes : ce que vous saisissez dans chaque offre, et ce que vous proposez à la vente. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient chaque offre !! Ce que vous proposez
+|-
+| '''Minimum''' || ce qui est proposé, et un prix ou ''Prix sur demande'' || rien, ou une seule œuvre
+|-
+| '''Maximum''' || en plus, l’exemplaire, le numéro de stock, l’état de conservation, des prix pour plusieurs pays et devises, la période pendant laquelle l’offre est affichée, et un texte et un lien dans chaque langue || toutes les œuvres à vendre, avec une offre pour chaque exemplaire d’une estampe, et une annonce générale pour l’artiste
+|}
+Les deux questions sont indépendantes, et aucun catalogue n’a besoin d’offres.
+
 <!--T:3-->
 == Marchands ==
 Un marchand est un vendeur qui a son propre compte openCR, relié à une entrée du [[Directory/fr|carnet d’adresses]] ; c’est sous cette entrée que les visiteurs voient le marchand. Les marchands sont créés et gérés par l’'''[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]]''' :

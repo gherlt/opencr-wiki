@@ -9,11 +9,15 @@ The directory is shared by all catalogues. A museum holding works by several art
 
 <!--T:18-->
 == What is enough, what is extra ==
-How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]). A simple catalogue needs no entries here. You need one as soon as another record names a person or an institution, such as the author of a book.
-* '''Enough:''' the ''Type'', ''Name 1'', the ''[[Glossary#Alias|Alias]]'' and one activity. These four are required when you create an entry.
-* '''For a printed catalogue, also:''' the city and the country of museums, galleries and publishers.
-* '''To document everything, also:''' the owners of the works, earlier addresses with their dates, contact details, relations with other entries, and a source for each single fact.
-However little you enter about a private person, check the three privacy ticks (see [[#What the public sees|What the public sees]]).
+There are two separate questions: what you enter about a person or an institution, and which people and institutions you enter at all. For both, you can choose the minimum, the maximum or anything in between (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+{| class="wikitable"
+! !! What each entry holds !! Which entries you create
+|-
+| '''Minimum''' || ''Type'', ''Name 1'', ''[[Glossary#Alias|Alias]]'' and one activity; these four are required || the authors of your publications, museums and galleries, perhaps the current owners of the works
+|-
+| '''Maximum''' || also contact details, present and earlier [[#Addresses|addresses]] with their dates, all activities, relations with other people and institutions, the events in which the entry took part, a description, and a [[Sources and citations|source]] for each single fact || also all earlier owners, everyone involved in the works, such as printers and photographers, and the people who gave you information
+|}
+The two questions are independent: you can enter many earlier owners with only the minimum, and one museum with everything you know about it. A catalogue that only shows works needs no entries here. However little you enter about a private person, check the three privacy ticks (see [[#What the public sees|What the public sees]]).
 
 <!--T:3-->
 == Before creating an entry ==

@@ -9,11 +9,15 @@ Questa pagina spiega com’è composta la scheda di un’opera e a che cosa fare
 
 <!--T:31-->
 == Che cosa basta, che cosa è in più ==
-È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
-* '''Basta questo:''' una foto, il ''Tipo di opera'' e un titolo. Per un’opera senza titolo, deselezioni invece ''L’opera ha un titolo''. Aggiunga l’anno e le dimensioni, se li conosce.
-* '''Per un catalogo a stampa, inoltre:''' il numero di catalogo in ''Riferimento'', ''Materiali e tecniche'', la firma in ''Attributi'', la bibliografia in ''Riferimenti'' e ''Mostre''.
-* '''Per documentare tutto, inoltre:''' i proprietari in ''[[#Provenienza|Provenienza]]'', ''[[#Attribuzione|Attribuzione]]'', ''Date'', le prove di ogni edizione e una [[Sources and citations/it|fonte]] per ogni singolo dato.
-I visitatori vedono solo le sezioni che hanno voci.
+Sono due domande distinte: che cosa inserisce su ogni opera, e quali opere inserisce. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene ogni opera !! Quali opere inserisce
+|-
+| '''Minimo''' || una foto, il ''Tipo di opera'' e un titolo (per un’opera senza titolo, deselezioni invece ''L’opera ha un titolo''); l’anno e le dimensioni, se li conosce || le opere di cui ha una foto, o una loro selezione
+|-
+| '''Massimo''' || inoltre il numero di catalogo in ''Riferimento'', ''Materiali e tecniche'', la firma e ogni altro segno in ''Attributi'', la bibliografia in ''Riferimenti'', ''Mostre'', tutti i proprietari in ''[[#Provenienza|Provenienza]]'', ''Transazioni'', ''[[#Attribuzione|Attribuzione]]'', ''Date'', le prove di ogni [[Glossary/it#Edition|edizione]] e una [[Sources and citations/it|fonte]] per ogni singolo dato || tutte le opere conosciute: anche studi e schizzi, ogni stampa di una [[Glossary/it#Suite|suite]], opere perdute e distrutte e opere di paternità discussa
+|}
+Le due domande sono indipendenti: può inserire tutte le opere solo con una foto e un anno, e documentarne per intero alcune importanti. I visitatori vedono solo le sezioni che hanno voci.
 
 <!--T:3-->
 == Creare un’opera ==

@@ -9,10 +9,15 @@ Un evento se crea para un artista; otros artistas pueden participar en él. Esta
 
 <!--T:20-->
 == Qué basta y qué es adicional ==
-Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita ningún evento.
-* '''Basta con:''' para una exposición, el ''Tipo de evento'', el ''[[Glossary/es#Alias|Alias]]'' y el año en que empezó. Estos tres son obligatorios.
-* '''Para un catálogo impreso, además:''' el nombre, el lugar con sus fechas y las obras expuestas.
-* '''Para documentarlo todo, además:''' cada sede de una exposición itinerante, los organizadores y comisarios, el prestador de cada obra y el título utilizado allí, y el catálogo de la exposición.
+Son dos preguntas distintas: qué introduce sobre cada evento, y qué eventos introduce. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene cada evento !! Qué eventos introduce
+|-
+| '''Mínimo''' || ''Tipo de evento'', ''[[Glossary/es#Alias|Alias]]'' y el año en que empezó; estos tres son obligatorios || las exposiciones más importantes
+|-
+| '''Máximo''' || además, el nombre, el lugar y las fechas exactas, cada sede de una exposición itinerante, una descripción en cada idioma, los organizadores y comisarios, las obras expuestas, con sus prestadores y los títulos utilizados allí, el catálogo de la exposición, imágenes y una [[Sources and citations/es|fuente]] para cada dato || todas las exposiciones, también las colectivas y las ferias; además, premios, encargos, conferencias y los acontecimientos de la vida del artista, como viajes y mudanzas
+|}
+Las dos preguntas son independientes: puede registrar cada exposición colectiva solo con el mínimo, y una gran retrospectiva por completo, con todas las obras expuestas. Un catálogo que solo muestra obras no necesita ningún evento.
 
 <!--T:3-->
 == Antes de crear un evento ==

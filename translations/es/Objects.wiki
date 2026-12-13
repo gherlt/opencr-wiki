@@ -9,11 +9,15 @@ Esta página explica cómo se compone una obra y a qué hay que prestar atenció
 
 <!--T:31-->
 == Qué basta y qué es adicional ==
-Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
-* '''Basta con:''' una foto, el ''Tipo de obra'' y un título. En una obra sin título, desmarque en su lugar ''La obra tiene título''. Añada el año y las dimensiones si los conoce.
-* '''Para un catálogo impreso, además:''' el número de catálogo en ''Referencia'', ''Materiales & Técnicas'', la firma en ''Atributos'', la bibliografía en ''Referencias'' y ''Exposiciones''.
-* '''Para documentarlo todo, además:''' los propietarios en ''[[#Proveniencia|Proveniencia]]'', ''[[#Atribución|Atribución]]'', ''Fechas'', las pruebas de cada edición y una [[Sources and citations/es|fuente]] para cada dato.
-Los visitantes solo ven las secciones que tienen entradas.
+Son dos preguntas distintas: qué introduce sobre cada obra, y qué obras introduce. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene cada obra !! Qué obras introduce
+|-
+| '''Mínimo''' || una foto, el ''Tipo de obra'' y un título (en una obra sin título, desmarque en su lugar ''La obra tiene título''); el año y las dimensiones, si los conoce || las obras de las que tiene una foto, o una selección de ellas
+|-
+| '''Máximo''' || además, el número de catálogo en ''Referencia'', ''Materiales & Técnicas'', la firma y todas las demás marcas en ''Atributos'', la bibliografía en ''Referencias'', ''Exposiciones'', todos los propietarios en ''[[#Proveniencia|Proveniencia]]'', ''Transacciones'', ''[[#Atribución|Atribución]]'', ''Fechas'', las pruebas de cada [[Glossary/es#Edition|edición]] y una [[Sources and citations/es|fuente]] para cada dato || todas las obras conocidas: también estudios y bocetos, cada estampa de una [[Glossary/es#Suite|suite]], obras perdidas y destruidas, y obras cuya autoría se discute
+|}
+Las dos preguntas son independientes: puede introducir todas las obras solo con una foto y un año, y documentar por completo unas pocas importantes. Los visitantes solo ven las secciones que tienen entradas.
 
 <!--T:3-->
 == Crear una obra ==

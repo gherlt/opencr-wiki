@@ -15,20 +15,34 @@ Not every catalogue has to be a scholarly work. openCR can be used in three ways
 '''The scholarly way: document everything.''' Record each fact in as much detail as possible, and where it comes from. For example: who measured the work at 294 × 122 cm, or which invoice and which letter prove that a collector owned it from December 1972 to January 1989. See [[Sources and citations]].
 
 <!--T:23-->
+'''Two separate questions:''' how much you enter about each work, person or exhibition, and which of them you enter at all. You can answer them differently: many records with little data, or a few records with all their data.
 {| class="wikitable"
+|+ What each record holds
 ! !! Relaxed !! Organised adds !! Scholarly adds
 |-
 | '''[[Objects|Works]]''' || photo, type of work, title or "untitled"; year and dimensions if known || catalogue number, materials, signature, literature, exhibitions || [[Objects#Provenance|ownership history]], [[Glossary#Edition|editions]] and proofs, [[Objects#Attribution|attribution]]
 |-
-| '''[[Artists|Artist]]''' || name || biography || other forms of the name, relations with people and institutions
+| '''[[Artists|Artist]]''' || name || life dates, biography || other forms of the name, relations with people and institutions
 |-
-| '''[[Directory|People and institutions]]''' || none needed || galleries, museums, authors, publishers || owners, with addresses over time and privacy settings
+| '''[[Directory|People and institutions]]''' || type, name, short name, one activity || city and country || contact details, earlier addresses, relations, events
 |-
-| '''[[Publications]]''' || none needed || title, type, year, authors || the page and illustration for each work
+| '''[[Publications|Publications]]''' || type, title, short name || year, city, authors, publisher || edition, ISBN, the page and illustration for each work
 |-
-| '''[[Events|Exhibitions]]''' || none needed || place, dates, works shown || every stop of a tour, lenders, titles used
+| '''[[Events|Exhibitions]]''' || kind, short name, year || name, place, dates, works shown || every stop of a tour, lenders, titles used
 |-
 | '''[[Sources and citations|Sources]]''' || none needed || one source for the whole work || a source for each single fact, with page, quote and scans
+|}
+{| class="wikitable"
+|+ Which records you create
+! !! Relaxed !! Organised adds !! Scholarly adds
+|-
+| '''[[Objects|Works]]''' || those you have a photo of, or a selection || all the works for the printed catalogue || studies and sketches, lost works, works whose authorship is disputed
+|-
+| '''[[Directory|People and institutions]]''' || none needed || authors, publishers, museums, galleries, perhaps the current owners || earlier owners, printers, photographers, the people who gave you information
+|-
+| '''[[Publications|Publications]]''' || none needed || the most important books and exhibition catalogues || articles, reviews, brochures, videos
+|-
+| '''[[Events|Exhibitions]]''' || none needed || the most important exhibitions || all other exhibitions, awards, commissions, travels
 |}
 
 <!--T:24-->

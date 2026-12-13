@@ -15,20 +15,34 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 '''La manera científica: documentarlo todo.''' Registre cada dato con el mayor detalle posible, y de dónde procede. Por ejemplo: quién midió la obra y obtuvo 294 × 122 cm, o qué factura y qué carta demuestran que un coleccionista fue su propietario desde diciembre de 1972 hasta enero de 1989. Véase [[Sources and citations/es|Fuentes y citas]].
 
 <!--T:23-->
+'''Dos preguntas distintas:''' cuánto introduce sobre cada obra, persona o exposición, y cuáles de ellas introduce. Puede responderlas de manera diferente: muchos registros con pocos datos, o unos pocos registros con todos sus datos.
 {| class="wikitable"
+|+ Qué contiene cada registro
 ! !! Relajada !! La organizada añade !! La científica añade
 |-
 | '''[[Objects/es|Obras]]''' || foto, tipo de obra, título o «sin título»; año y dimensiones, si se conocen || número de catálogo, materiales, firma, bibliografía, exposiciones || [[Objects/es#Proveniencia|historial de propiedad]], [[Glossary/es#Edition|ediciones]] y pruebas, [[Objects/es#Atribución|atribución]]
 |-
-| '''[[Artists/es|Artista]]''' || nombre || biografía || otras formas del nombre, relaciones con personas e instituciones
+| '''[[Artists/es|Artista]]''' || nombre || fechas de nacimiento y muerte, biografía || otras formas del nombre, relaciones con personas e instituciones
 |-
-| '''[[Directory/es|Personas e instituciones]]''' || no hace falta nada || galerías, museos, autores, editoriales || propietarios, con sus direcciones a lo largo del tiempo y los ajustes de privacidad
+| '''[[Directory/es|Personas e instituciones]]''' || tipo, nombre, nombre corto, una actividad || ciudad y país || datos de contacto, direcciones anteriores, relaciones, eventos
 |-
-| '''[[Publications/es|Publicaciones]]''' || no hace falta nada || título, tipo, año, autores || la página y la ilustración de cada obra
+| '''[[Publications/es|Publicaciones]]''' || tipo, título, nombre corto || año, ciudad, autores, editorial || edición, ISBN, la página y la ilustración de cada obra
 |-
-| '''[[Events/es|Exposiciones]]''' || no hace falta nada || lugar, fechas, obras expuestas || cada sede de una exposición itinerante, prestadores, títulos utilizados
+| '''[[Events/es|Exposiciones]]''' || tipo, nombre corto, año || nombre, lugar, fechas, obras expuestas || cada sede de una exposición itinerante, prestadores, títulos utilizados
 |-
 | '''[[Sources and citations/es|Fuentes]]''' || no hace falta nada || una fuente para la obra en su conjunto || una fuente para cada dato, con página, cita textual y escaneos
+|}
+{| class="wikitable"
+|+ Qué registros crea
+! !! Relajada !! La organizada añade !! La científica añade
+|-
+| '''[[Objects/es|Obras]]''' || aquellas de las que tiene una foto, o una selección || todas las obras del catálogo impreso || estudios y bocetos, obras perdidas, obras cuya autoría se discute
+|-
+| '''[[Directory/es|Personas e instituciones]]''' || no hace falta nada || autores, editoriales, museos, galerías, quizá los propietarios actuales || propietarios anteriores, impresores, fotógrafos, las personas que le han dado información
+|-
+| '''[[Publications/es|Publicaciones]]''' || no hace falta nada || los libros y catálogos de exposición más importantes || artículos, reseñas, folletos, vídeos
+|-
+| '''[[Events/es|Exposiciones]]''' || no hace falta nada || las exposiciones más importantes || todas las demás exposiciones, premios, encargos, viajes
 |}
 
 <!--T:24-->

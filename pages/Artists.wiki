@@ -9,11 +9,15 @@ This page explains what the artist record holds and how to set it up. For the li
 
 <!--T:29-->
 == What is enough, what is extra ==
-How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
-* '''Enough:''' the name and the gender, which are required. The [[Glossary#PlatformAdministrator|platform administrator]] enters them when setting up the artist, and you can start with the works.
-* '''For a printed catalogue, also:''' the dates of birth and death, the nationality and a [[#Biographies|biography]].
-* '''To document everything, also:''' other forms of the name in ''Alias of the artist'', ''Artist - Relations with the directory'', ''Works in collections'' and ''Publications used as reference''.
-[[#Tags|Tags]], [[#Templates|templates]] and categories of your own save work, but no catalogue has to use them.
+There are two separate questions: what you enter about an artist, and for how many artists you build a catalogue. For both, you can choose the minimum, the maximum or anything in between (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+{| class="wikitable"
+! !! What the artist's record holds !! Which artists have a record
+|-
+| '''Minimum''' || the name and the gender, which are required; the [[Glossary#PlatformAdministrator|platform administrator]] enters them when setting up the artist, and you can start with the works || one: the artist whose works you catalogue
+|-
+| '''Maximum''' || also the dates and places of birth and death, the nationality, [[#Biographies|biographies]] in each language, contact details, other forms of the name in ''Alias of the artist'', ''Artist - Relations with the directory'', ''Works in collections'', ''Publications used as reference'', and a [[Sources and citations|source]] for each single fact || several: every artist whose works you want to catalogue, for example those of one family or one gallery
+|}
+A fellow artist without a catalogue here, such as a friend or a teacher, is entered in the [[Directory|directory]] instead. [[#Tags|Tags]], [[#Templates|templates]] and categories of your own save work, but no catalogue has to use them.
 
 <!--T:3-->
 == Who works on an artist ==

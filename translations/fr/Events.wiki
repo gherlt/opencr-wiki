@@ -9,10 +9,15 @@ Un événement est créé pour un artiste ; d’autres artistes peuvent y partic
 
 <!--T:20-->
 == Ce qui suffit, ce qui est en plus ==
-C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]). Un catalogue simple n’a besoin d’aucun événement.
-* '''Cela suffit :''' pour une exposition, le ''Type d’événement'', l’''[[Glossary/fr#Alias|Alias]]'' et l’année où elle a commencé. Ces trois champs sont obligatoires.
-* '''Pour un catalogue imprimé, en plus :''' le nom, le lieu avec ses dates et les œuvres exposées.
-* '''Pour tout documenter, en plus :''' chaque étape d’une exposition itinérante, les organisateurs et les commissaires, le prêteur de chaque œuvre et le titre utilisé, ainsi que le catalogue de l’exposition.
+Ce sont deux questions distinctes : ce que vous saisissez sur chaque événement, et quels événements vous saisissez. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient chaque événement !! Quels événements vous saisissez
+|-
+| '''Minimum''' || ''Type d’événement'', ''[[Glossary/fr#Alias|Alias]]'' et l’année où il a commencé ; ces trois champs sont obligatoires || les expositions les plus importantes
+|-
+| '''Maximum''' || en plus, le nom, le lieu et les dates exactes, chaque étape d’une exposition itinérante, une description dans chaque langue, les organisateurs et les commissaires, les œuvres exposées, avec leurs prêteurs et les titres utilisés, le catalogue de l’exposition, des images et une [[Sources and citations/fr|source]] pour chaque information || toutes les expositions, y compris les expositions collectives et les foires ; en plus, les prix, les commandes, les conférences et les événements de la vie de l’artiste, comme les voyages et les déménagements
+|}
+Les deux questions sont indépendantes : vous pouvez enregistrer chaque exposition collective avec le seul minimum, et une grande rétrospective dans tous ses détails, avec toutes les œuvres exposées. Un catalogue qui ne montre que des œuvres n’a besoin d’aucun événement.
 
 <!--T:3-->
 == Avant de créer un événement ==

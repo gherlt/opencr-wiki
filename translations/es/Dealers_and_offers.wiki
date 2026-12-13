@@ -7,6 +7,18 @@ Los '''marchantes y ofertas''' permiten ofrecer en venta obras de un catálogo. 
 <!--T:2-->
 Esta área es independiente del catálogo: las ofertas nunca modifican los datos de catálogo de una obra, y una obra puede estar en el catálogo sin haberse ofrecido nunca.
 
+<!--T:11-->
+== Qué basta y qué es adicional ==
+Son dos preguntas distintas: qué introduce en cada oferta, y qué ofrece. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene cada oferta !! Qué ofrece
+|-
+| '''Mínimo''' || qué se ofrece, y un precio o ''Precio a consultar'' || nada, o una sola obra
+|-
+| '''Máximo''' || además, el ejemplar, el número de inventario, el estado de conservación, precios para varios países y monedas, el periodo en que se muestra la oferta, y un texto y un enlace en cada idioma || todas las obras que están en venta, con una oferta por cada ejemplar de una estampa, y un anuncio general del artista
+|}
+Las dos preguntas son independientes, y ningún catálogo necesita ofertas.
+
 <!--T:3-->
 == Marchantes ==
 Un marchante es un vendedor con acceso propio a openCR, vinculado a una entrada del [[Directory/es|directorio]], que es como lo ven los visitantes. Los marchantes los da de alta y los gestiona el '''[[Glossary/es#PlatformAdministrator|administrador de la plataforma]]''':

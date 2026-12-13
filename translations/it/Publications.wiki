@@ -9,10 +9,15 @@ Le pubblicazioni sono comuni: un libro su tre artisti è un’unica [[Glossary/i
 
 <!--T:22-->
 == Che cosa basta, che cosa è in più ==
-È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di alcuna pubblicazione.
-* '''Basta questo:''' per una pubblicazione, il ''Tipo di pubblicazione'', il ''Titolo'' e l’''[[Glossary/it#Alias|Alias]]''. Questi tre sono obbligatori.
-* '''Per un catalogo a stampa, inoltre:''' l’anno, la città, gli autori e l’editore in ''Persone ed enti''. Selezioni ''Utilizzo nel CR'' in [[#Artisti correlati|Artisti correlati]]; le bozze del catalogo a stampa tralasciano le pubblicazioni senza questa spunta.
-* '''Per documentare tutto, inoltre:''' per ogni opera, la pagina e l’illustrazione; l’edizione, il volume e l’ISBN; tutti coloro che hanno contribuito a una parte della pubblicazione; le pubblicazioni e gli eventi correlati.
+Sono due domande distinte: che cosa inserisce su ogni pubblicazione, e quali pubblicazioni inserisce. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene ogni pubblicazione !! Quali pubblicazioni inserisce
+|-
+| '''Minimo''' || ''Tipo di pubblicazione'', ''Titolo'' e ''[[Glossary/it#Alias|Alias]]''; questi tre sono obbligatori || i libri e i cataloghi di mostre più importanti sull’artista
+|-
+| '''Massimo''' || inoltre l’anno e la città, gli autori, l’editore e tutti gli altri collaboratori in ''Persone ed enti'', l’edizione, il volume e l’ISBN, le lingue, un’immagine della copertina, gli eventi e le pubblicazioni correlati e, per ogni opera, la pagina e l’illustrazione || tutto ciò che cita l’artista o mostra un’opera: anche articoli, recensioni, opuscoli, tesi, comunicati stampa, video e siti web
+|}
+Le due domande sono indipendenti: può registrare ogni articolo di giornale solo con il minimo, e un catalogo importante per intero. Un catalogo che mostra soltanto opere non ha bisogno di alcuna pubblicazione. Per un catalogo a stampa, selezioni ''Utilizzo nel CR'' in [[#Artisti correlati|Artisti correlati]]; le sue bozze tralasciano le pubblicazioni senza questa spunta.
 
 <!--T:3-->
 == Prima di creare una pubblicazione ==

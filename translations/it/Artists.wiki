@@ -9,11 +9,15 @@ Questa pagina spiega che cosa contiene la scheda dell’artista e come si impost
 
 <!--T:29-->
 == Che cosa basta, che cosa è in più ==
-È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
-* '''Basta questo:''' il nome e il sesso, che sono obbligatori. Li inserisce l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] quando crea l’artista, e lei può cominciare dalle opere.
-* '''Per un catalogo a stampa, inoltre:''' le date di nascita e di morte, la nazionalità e una [[#Biografie|biografia]].
-* '''Per documentare tutto, inoltre:''' altre forme del nome in ''Alias dell’artista'', ''Artista - Relazioni con la rubrica'', ''Opere in collezioni'' e ''Pubblicazioni usate come riferimento''.
-I [[#Tag|tag]], i [[#Modelli|modelli]] e le categorie proprie fanno risparmiare lavoro, ma nessun catalogo è obbligato a usarli.
+Sono due domande distinte: che cosa inserisce su un artista, e per quanti artisti realizza un catalogo. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene la scheda dell’artista !! Quali artisti hanno una scheda
+|-
+| '''Minimo''' || il nome e il sesso, che sono obbligatori; li inserisce l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] quando crea l’artista, e lei può cominciare dalle opere || uno solo: l’artista di cui cataloga le opere
+|-
+| '''Massimo''' || inoltre le date e i luoghi di nascita e di morte, la nazionalità, [[#Biografie|biografie]] in ogni lingua, i recapiti, altre forme del nome in ''Alias dell’artista'', ''Artista - Relazioni con la rubrica'', ''Opere in collezioni'', ''Pubblicazioni usate come riferimento'' e una [[Sources and citations/it|fonte]] per ogni singolo dato || più di uno: tutti gli artisti di cui vuole catalogare le opere, per esempio quelli di una famiglia o di una galleria
+|}
+Un altro artista che qui non ha un catalogo, per esempio un amico o un insegnante, si inserisce invece nella [[Directory/it|rubrica]]. I [[#Tag|tag]], i [[#Modelli|modelli]] e le categorie proprie fanno risparmiare lavoro, ma nessun catalogo è obbligato a usarli.
 
 <!--T:3-->
 == Chi lavora su un artista ==

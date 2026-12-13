@@ -9,10 +9,15 @@ Un evento viene creato per un artista; altri artisti possono parteciparvi. Quest
 
 <!--T:20-->
 == Che cosa basta, che cosa è in più ==
-È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di alcun evento.
-* '''Basta questo:''' per una mostra, il ''Tipo di evento'', l’''[[Glossary/it#Alias|Alias]]'' e l’anno in cui è iniziata. Questi tre sono obbligatori.
-* '''Per un catalogo a stampa, inoltre:''' il nome, il luogo con le date e le opere esposte.
-* '''Per documentare tutto, inoltre:''' ogni tappa di una mostra itinerante, gli organizzatori e i curatori, il prestatore di ogni opera e il titolo usato in quell’occasione, e il catalogo della mostra.
+Sono due domande distinte: che cosa inserisce su ogni evento, e quali eventi inserisce. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene ogni evento !! Quali eventi inserisce
+|-
+| '''Minimo''' || ''Tipo di evento'', ''[[Glossary/it#Alias|Alias]]'' e l’anno in cui è iniziato; questi tre sono obbligatori || le mostre più importanti
+|-
+| '''Massimo''' || inoltre il nome, il luogo e le date esatte, ogni tappa di una mostra itinerante, una descrizione in ogni lingua, gli organizzatori e i curatori, le opere esposte, con i prestatori e i titoli usati in quell’occasione, il catalogo della mostra, immagini e una [[Sources and citations/it|fonte]] per ogni singolo dato || tutte le mostre, anche le collettive e le fiere; inoltre premi, commissioni, conferenze e gli avvenimenti della vita dell’artista, come viaggi e traslochi
+|}
+Le due domande sono indipendenti: può registrare ogni mostra collettiva solo con il minimo, e una grande retrospettiva per intero, con tutte le opere esposte. Un catalogo che mostra soltanto opere non ha bisogno di alcun evento.
 
 <!--T:3-->
 == Prima di creare un evento ==

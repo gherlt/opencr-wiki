@@ -7,6 +7,18 @@ L’area '''Mercanti d’arte e offerte''' permette di mettere in vendita opere 
 <!--T:2-->
 Quest’area è separata dal catalogo vero e proprio: le offerte non modificano mai i dati di catalogo di un’opera, e un’opera può trovarsi nel catalogo senza essere mai messa in vendita.
 
+<!--T:11-->
+== Che cosa basta, che cosa è in più ==
+Sono due domande distinte: che cosa inserisce in ogni offerta, e che cosa offre. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene ogni offerta !! Che cosa offre
+|-
+| '''Minimo''' || che cosa si offre, e un prezzo o ''Prezzo su richiesta'' || nulla, oppure una sola opera
+|-
+| '''Massimo''' || inoltre l’esemplare, il numero di magazzino, lo stato di conservazione, prezzi per più paesi e valute, il periodo in cui l’offerta viene mostrata, e un testo e un link in ogni lingua || tutte le opere in vendita, con un’offerta per ogni esemplare di una stampa, e un annuncio generale per l’artista
+|}
+Le due domande sono indipendenti, e nessun catalogo ha bisogno di offerte.
+
 <!--T:3-->
 == Mercanti d’arte ==
 Un mercante d’arte è un venditore con un proprio accesso a openCR, collegato a una sola voce della [[Directory/it|rubrica]], con la quale appare ai visitatori. I mercanti d’arte vengono creati e gestiti dall’'''[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]''', che stabilisce:

@@ -9,11 +9,15 @@ Esta página explica qué contiene el registro del artista y cómo configurarlo.
 
 <!--T:29-->
 == Qué basta y qué es adicional ==
-Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
-* '''Basta con:''' el nombre y el género, que son obligatorios. El [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] los introduce al dar de alta al artista, y usted puede empezar con las obras.
-* '''Para un catálogo impreso, además:''' las fechas de nacimiento y muerte, la nacionalidad y una [[#Biografías|biografía]].
-* '''Para documentarlo todo, además:''' otras formas del nombre en ''Alias del artista'', ''Artista - Relaciones con el directorio'', ''Obras en colecciones'' y ''Publicaciones usadas como referencia''.
-Los [[#Marcadores de contenido|marcadores de contenido]], las [[#Plantillas|plantillas]] y las categorías propias ahorran trabajo, pero ningún catálogo está obligado a usarlos.
+Son dos preguntas distintas: qué introduce sobre un artista, y para cuántos artistas elabora un catálogo. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene el registro del artista !! Qué artistas tienen un registro
+|-
+| '''Mínimo''' || el nombre y el género, que son obligatorios; el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] los introduce al dar de alta al artista, y usted puede empezar con las obras || uno: el artista cuyas obras cataloga
+|-
+| '''Máximo''' || además, las fechas y los lugares de nacimiento y muerte, la nacionalidad, [[#Biografías|biografías]] en cada idioma, los datos de contacto, otras formas del nombre en ''Alias del artista'', ''Artista - Relaciones con el directorio'', ''Obras en colecciones'', ''Publicaciones usadas como referencia'' y una [[Sources and citations/es|fuente]] para cada dato || varios: todos los artistas cuyas obras quiere catalogar, por ejemplo los de una familia o una galería
+|}
+Otro artista que no tiene catálogo aquí, como un amigo o un profesor, se introduce en cambio en el [[Directory/es|directorio]]. Los [[#Marcadores de contenido|marcadores de contenido]], las [[#Plantillas|plantillas]] y las categorías propias ahorran trabajo, pero ningún catálogo está obligado a usarlos.
 
 <!--T:3-->
 == Quién trabaja en un artista ==

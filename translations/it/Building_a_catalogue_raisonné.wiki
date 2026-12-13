@@ -15,20 +15,34 @@ Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare 
 '''Il modo scientifico: documentare tutto.''' Registri ogni dato con il maggior dettaglio possibile, e anche da dove viene. Per esempio: chi ha misurato l’opera e rilevato 294 × 122 cm, o quale fattura e quale lettera dimostrano che un collezionista ne è stato il proprietario da dicembre 1972 a gennaio 1989. Si veda [[Sources and citations/it|Fonti e citazioni]].
 
 <!--T:23-->
+'''Due domande distinte:''' quanto inserisce su ogni opera, persona o mostra, e quali di esse inserisce. Può rispondere in modo diverso: molte schede con pochi dati, o poche schede con tutti i dati.
 {| class="wikitable"
+|+ Che cosa contiene ogni scheda
 ! !! Rilassato !! Il modo organizzato aggiunge !! Il modo scientifico aggiunge
 |-
 | '''[[Objects/it|Opere]]''' || foto, tipo di opera, titolo o «senza titolo»; anno e dimensioni, se noti || numero di catalogo, materiali, firma, bibliografia, mostre || [[Objects/it#Provenienza|storia della proprietà]], [[Glossary/it#Edition|edizioni]] e prove, [[Objects/it#Attribuzione|attribuzione]]
 |-
-| '''[[Artists/it|Artista]]''' || nome || biografia || altre forme del nome, relazioni con persone e istituzioni
+| '''[[Artists/it|Artista]]''' || nome || date di nascita e di morte, biografia || altre forme del nome, relazioni con persone e istituzioni
 |-
-| '''[[Directory/it|Persone e istituzioni]]''' || non serve nulla || gallerie, musei, autori, editori || proprietari, con gli indirizzi nel corso del tempo e le impostazioni sulla privacy
+| '''[[Directory/it|Persone e istituzioni]]''' || tipo, nome, nome breve, un’attività || città e paese || recapiti, indirizzi precedenti, relazioni, eventi
 |-
-| '''[[Publications/it|Pubblicazioni]]''' || non serve nulla || titolo, tipo, anno, autori || la pagina e l’illustrazione per ogni opera
+| '''[[Publications/it|Pubblicazioni]]''' || tipo, titolo, nome breve || anno, città, autori, editore || edizione, ISBN, la pagina e l’illustrazione per ogni opera
 |-
-| '''[[Events/it|Mostre]]''' || non serve nulla || luogo, date, opere esposte || ogni tappa di una mostra itinerante, prestatori, titoli usati
+| '''[[Events/it|Mostre]]''' || tipo, nome breve, anno || nome, luogo, date, opere esposte || ogni tappa di una mostra itinerante, prestatori, titoli usati
 |-
 | '''[[Sources and citations/it|Fonti]]''' || non serve nulla || una fonte per l’intera opera || una fonte per ogni singolo dato, con pagina, citazione e scansioni
+|}
+{| class="wikitable"
+|+ Quali schede crea
+! !! Rilassato !! Il modo organizzato aggiunge !! Il modo scientifico aggiunge
+|-
+| '''[[Objects/it|Opere]]''' || quelle di cui ha una foto, o una selezione || tutte le opere del catalogo a stampa || studi e schizzi, opere perdute, opere di paternità discussa
+|-
+| '''[[Directory/it|Persone e istituzioni]]''' || non serve nulla || autori, editori, musei, gallerie, forse i proprietari attuali || proprietari precedenti, stampatori, fotografi, le persone che le hanno dato informazioni
+|-
+| '''[[Publications/it|Pubblicazioni]]''' || non serve nulla || i libri e i cataloghi di mostre più importanti || articoli, recensioni, opuscoli, video
+|-
+| '''[[Events/it|Mostre]]''' || non serve nulla || le mostre più importanti || tutte le altre mostre, premi, commissioni, viaggi
 |}
 
 <!--T:24-->

@@ -140,6 +140,10 @@ in that language.
   printed catalogue, some document every fact with its source. Every text says what is
   enough for a simple catalogue and what is extra; optional detail is never presented as
   a duty (see "How much detail do you want?" in `Building a catalogue raisonné`).
+- The sections "What is enough, what is extra" keep two questions apart: what a record
+  holds, and which records to create. Each has a minimum and a maximum, in a table with one
+  column per question. Never mix them: "city and country" is data of a record, "all earlier
+  owners" is a choice of records.
 - Many readers do not know words such as "template", "alias" or "bon à tirer". The first
   mention of such a term on a page links to the section that explains it, or to the
   Glossary. `python tools/link_terms.py` lists the terms that still lack their link, and

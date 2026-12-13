@@ -9,11 +9,15 @@ La rubrica è comune a tutti i cataloghi. Un museo che possiede opere di più ar
 
 <!--T:18-->
 == Che cosa basta, che cosa è in più ==
-È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di voci qui. Ne serve una non appena un’altra scheda nomina una persona o un’istituzione, per esempio l’autore di un libro.
-* '''Basta questo:''' il ''Tipo'', ''Nome 1'', l’''[[Glossary/it#Alias|Alias]]'' e un’attività. Questi quattro sono obbligatori quando si crea una voce.
-* '''Per un catalogo a stampa, inoltre:''' la città e il paese di musei, gallerie ed editori.
-* '''Per documentare tutto, inoltre:''' i proprietari delle opere, gli indirizzi precedenti con le relative date, i recapiti, le relazioni con altre voci e una fonte per ogni singolo dato.
-Anche se inserisce poco su una persona privata, controlli le tre caselle sulla privacy (si veda [[#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
+Sono due domande distinte: che cosa inserisce su una persona o un’istituzione, e quali persone e istituzioni inserisce. Per entrambe può scegliere il minimo, il massimo o una via di mezzo (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+{| class="wikitable"
+! !! Che cosa contiene ogni voce !! Quali voci crea
+|-
+| '''Minimo''' || ''Tipo'', ''Nome 1'', ''[[Glossary/it#Alias|Alias]]'' e un’attività; questi quattro sono obbligatori || gli autori delle sue pubblicazioni, musei e gallerie, forse i proprietari attuali delle opere
+|-
+| '''Massimo''' || inoltre i recapiti, gli [[#Indirizzi|indirizzi]] attuali e precedenti con le relative date, tutte le attività, le relazioni con altre persone e istituzioni, gli eventi a cui la voce ha partecipato, una descrizione e una [[Sources and citations/it|fonte]] per ogni singolo dato || inoltre tutti i proprietari precedenti, tutti coloro che hanno contribuito alle opere, come stampatori e fotografi, e le persone che le hanno dato informazioni
+|}
+Le due domande sono indipendenti: può inserire molti proprietari precedenti solo con il minimo, e un unico museo con tutto ciò che ne sa. Un catalogo che mostra soltanto opere non ha bisogno di voci qui. Anche se inserisce poco su una persona privata, controlli le tre caselle sulla privacy (si veda [[#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
 
 <!--T:3-->
 == Prima di creare una voce ==

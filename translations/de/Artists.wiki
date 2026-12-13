@@ -9,11 +9,15 @@ Diese Seite erklärt, was der Künstler-Datensatz enthält und wie man ihn einri
 
 <!--T:29-->
 == Was genügt, was zusätzlich möglich ist ==
-Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]).
-* '''Das genügt:''' der Name und das Geschlecht; beides ist Pflicht. Der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]] trägt sie ein, wenn er den Künstler anlegt, und Sie können mit den Werken beginnen.
-* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' Geburts- und Sterbedatum, die Staatsangehörigkeit und eine [[#Biographien|Biographie]].
-* '''Um alles zu belegen, zusätzlich:''' weitere Namensformen in ''Alias des Künstlers'', ''Künstler - Beziehungen Adressbuch'', ''Werke in Sammlungen'' und ''Als Referenz benutzte Publikationen''.
-[[#Tags|Tags]], [[#Vorlagen|Vorlagen]] und eigene Kategorien sparen Arbeit, aber kein Werkverzeichnis muss sie verwenden.
+Das sind zwei getrennte Fragen: was Sie über einen Künstler erfassen, und für wie viele Künstler Sie ein Werkverzeichnis aufbauen. Bei beiden können Sie das Minimum, das Maximum oder etwas dazwischen wählen (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]).
+{| class="wikitable"
+! !! Was im Datensatz des Künstlers steht !! Welche Künstler einen Datensatz haben
+|-
+| '''Minimum''' || der Name und das Geschlecht, beides Pflicht; der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]] trägt sie ein, wenn er den Künstler anlegt, und Sie können mit den Werken beginnen || einer: der Künstler, dessen Werke Sie verzeichnen
+|-
+| '''Maximum''' || außerdem Daten und Orte von Geburt und Tod, die Staatsangehörigkeit, [[#Biographien|Biographien]] in jeder Sprache, Kontaktdaten, weitere Namensformen in ''Alias des Künstlers'', ''Künstler - Beziehungen Adressbuch'', ''Werke in Sammlungen'', ''Als Referenz benutzte Publikationen'' und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || mehrere: jeder Künstler, dessen Werke Sie verzeichnen möchten, zum Beispiel die Künstler einer Familie oder einer Galerie
+|}
+Ein anderer Künstler, der hier kein Werkverzeichnis hat, etwa ein Freund oder Lehrer, kommt stattdessen ins [[Directory/de|Adressbuch]]. [[#Tags|Tags]], [[#Vorlagen|Vorlagen]] und eigene Kategorien sparen Arbeit, aber kein Werkverzeichnis muss sie verwenden.
 
 <!--T:3-->
 == Wer an einem Künstler arbeitet ==

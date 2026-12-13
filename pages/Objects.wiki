@@ -9,11 +9,15 @@ This page explains how an object is built up and what to watch for. For the list
 
 <!--T:31-->
 == What is enough, what is extra ==
-How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
-* '''Enough:''' a photo, the ''Type of work'' and a title. For an untitled work, untick ''The work has a title'' instead. Add the year and the dimensions if you know them.
-* '''For a printed catalogue, also:''' the catalogue number in ''Reference'', ''Materials & Techniques'', the signature in ''Attributes'', the literature in ''References'', and ''Exhibitions''.
-* '''To document everything, also:''' the owners in ''[[#Provenance|Provenance]]'', ''[[#Attribution|Attribution]]'', ''Dates'', the proofs of each edition, and a [[Sources and citations|source]] for each single fact.
-Visitors see only the sections that have entries.
+There are two separate questions: what you enter about each work, and which works you enter at all. For both, you can choose the minimum, the maximum or anything in between (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+{| class="wikitable"
+! !! What each work holds !! Which works you enter
+|-
+| '''Minimum''' || a photo, the ''Type of work'' and a title (for an untitled work, untick ''The work has a title'' instead); the year and the dimensions if you know them || the works of which you have a photo, or a selection of them
+|-
+| '''Maximum''' || also the catalogue number in ''Reference'', ''Materials & Techniques'', the signature and every other mark in ''Attributes'', the literature in ''References'', ''Exhibitions'', all owners in ''[[#Provenance|Provenance]]'', ''Transactions'', ''[[#Attribution|Attribution]]'', ''Dates'', the proofs of each [[Glossary#Edition|edition]], and a [[Sources and citations|source]] for each single fact || every known work: also studies and sketches, each print of a [[Glossary#Suite|suite]], lost and destroyed works, and works whose authorship is disputed
+|}
+The two questions are independent: you can enter all the works with just a photo and a year, and document a few important ones in full. Visitors see only the sections that have entries.
 
 <!--T:3-->
 == Creating an object ==

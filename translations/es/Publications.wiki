@@ -9,10 +9,15 @@ Las publicaciones son compartidas: un libro sobre tres artistas es un único [[G
 
 <!--T:22-->
 == Qué basta y qué es adicional ==
-Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita ninguna publicación.
-* '''Basta con:''' para una publicación, el ''Tipo de publicación'', el ''Título'' y el ''[[Glossary/es#Alias|Alias]]''. Estos tres son obligatorios.
-* '''Para un catálogo impreso, además:''' el año, la ciudad, y los autores y la editorial en ''Partícipes''. Marque ''Usar en el CR'' en [[#Artistas relacionados|Artistas relacionados]]; los borradores del catálogo impreso omiten las publicaciones que no lo tienen marcado.
-* '''Para documentarlo todo, además:''' para cada obra, la página y la ilustración; la edición, el volumen y el ISBN; todas las personas que contribuyeron a una parte de la publicación; las publicaciones y los eventos relacionados.
+Son dos preguntas distintas: qué introduce sobre cada publicación, y qué publicaciones introduce. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene cada publicación !! Qué publicaciones introduce
+|-
+| '''Mínimo''' || ''Tipo de publicación'', ''Título'' y ''[[Glossary/es#Alias|Alias]]''; estos tres son obligatorios || los libros y catálogos de exposición más importantes sobre el artista
+|-
+| '''Máximo''' || además, el año y la ciudad, los autores, la editorial y todos los demás colaboradores en ''Partícipes'', la edición, el volumen y el ISBN, los idiomas, una imagen de la cubierta, los eventos y las publicaciones relacionados y, para cada obra, la página y la ilustración || todo lo que menciona al artista o muestra una obra: también artículos, reseñas, folletos, tesis, notas de prensa, vídeos y sitios web
+|}
+Las dos preguntas son independientes: puede registrar cada artículo de periódico solo con el mínimo, y un catálogo importante por completo. Un catálogo que solo muestra obras no necesita ninguna publicación. Para un catálogo impreso, marque ''Usar en el CR'' en [[#Artistas relacionados|Artistas relacionados]]; sus borradores omiten las publicaciones que no lo tienen marcado.
 
 <!--T:3-->
 == Antes de crear una publicación ==

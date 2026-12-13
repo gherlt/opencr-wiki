@@ -9,11 +9,15 @@ El directorio lo comparten todos los catálogos. Un museo que posee obras de var
 
 <!--T:18-->
 == Qué basta y qué es adicional ==
-Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita entradas aquí. Hace falta una en cuanto otro registro menciona a una persona o una institución, como el autor de un libro.
-* '''Basta con:''' el ''Tipo'', el ''Nombre 1'', el ''[[Glossary/es#Alias|Alias]]'' y una actividad. Estos cuatro son obligatorios al crear una entrada.
-* '''Para un catálogo impreso, además:''' la ciudad y el país de los museos, las galerías y las editoriales.
-* '''Para documentarlo todo, además:''' los propietarios de las obras, las direcciones anteriores con sus fechas, los datos de contacto, las relaciones con otras entradas y una fuente para cada dato.
-Por poco que introduzca sobre una persona privada, compruebe las tres casillas de privacidad (véase [[#Lo que ve el público|Lo que ve el público]]).
+Son dos preguntas distintas: qué introduce sobre una persona o una institución, y qué personas e instituciones introduce. En ambas puede elegir el mínimo, el máximo o un punto intermedio (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+{| class="wikitable"
+! !! Qué contiene cada entrada !! Qué entradas crea
+|-
+| '''Mínimo''' || ''Tipo'', ''Nombre 1'', ''[[Glossary/es#Alias|Alias]]'' y una actividad; estos cuatro son obligatorios || los autores de sus publicaciones, museos y galerías, quizá los propietarios actuales de las obras
+|-
+| '''Máximo''' || además, los datos de contacto, las [[#Direcciones|direcciones]] actuales y anteriores con sus fechas, todas las actividades, las relaciones con otras personas e instituciones, los eventos en los que participó la entrada, una descripción y una [[Sources and citations/es|fuente]] para cada dato || además, todos los propietarios anteriores, todos los que intervinieron en las obras, como impresores y fotógrafos, y las personas que le han dado información
+|}
+Las dos preguntas son independientes: puede introducir muchos propietarios anteriores solo con el mínimo, y un único museo con todo lo que sabe de él. Un catálogo que solo muestra obras no necesita entradas aquí. Por poco que introduzca sobre una persona privada, compruebe las tres casillas de privacidad (véase [[#Lo que ve el público|Lo que ve el público]]).
 
 <!--T:3-->
 == Antes de crear una entrada ==

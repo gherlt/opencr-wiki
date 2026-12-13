@@ -9,10 +9,15 @@ Les publications sont communes à tous les catalogues : un livre sur trois artis
 
 <!--T:22-->
 == Ce qui suffit, ce qui est en plus ==
-C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]). Un catalogue simple n’a besoin d’aucune publication.
-* '''Cela suffit :''' pour une publication, le ''Type de publication'', le ''Titre'' et l’''[[Glossary/fr#Alias|Alias]]''. Ces trois champs sont obligatoires.
-* '''Pour un catalogue imprimé, en plus :''' l’année, la ville, ainsi que les auteurs et l’éditeur sous ''Intervenants''. Cochez ''Utilisation dans le CR'' sous [[#Artistes liés|Artistes liés]] ; les maquettes du catalogue imprimé omettent les publications pour lesquelles cette case n’est pas cochée.
-* '''Pour tout documenter, en plus :''' pour chaque œuvre, la page et l’illustration ; l’édition, le volume et l’ISBN ; toutes les personnes qui ont contribué à une partie de la publication ; les publications et les événements liés.
+Ce sont deux questions distinctes : ce que vous saisissez sur chaque publication, et quelles publications vous saisissez. Pour chacune, vous pouvez choisir le minimum, le maximum ou un niveau intermédiaire (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+{| class="wikitable"
+! !! Ce que contient chaque publication !! Quelles publications vous saisissez
+|-
+| '''Minimum''' || ''Type de publication'', ''Titre'' et ''[[Glossary/fr#Alias|Alias]]'' ; ces trois champs sont obligatoires || les livres et les catalogues d’exposition les plus importants sur l’artiste
+|-
+| '''Maximum''' || en plus, l’année et la ville, les auteurs, l’éditeur et tous les autres contributeurs sous ''Intervenants'', l’édition, le volume et l’ISBN, les langues, une image de la couverture, les événements et les publications liés et, pour chaque œuvre, la page et l’illustration || tout ce qui mentionne l’artiste ou montre une œuvre : aussi les articles, les comptes rendus, les brochures, les thèses, les communiqués de presse, les vidéos et les sites web
+|}
+Les deux questions sont indépendantes : vous pouvez enregistrer chaque article de journal avec le seul minimum, et un catalogue important dans tous ses détails. Un catalogue qui ne montre que des œuvres n’a besoin d’aucune publication. Pour un catalogue imprimé, cochez ''Utilisation dans le CR'' sous [[#Artistes liés|Artistes liés]] ; ses maquettes omettent les publications pour lesquelles cette case n’est pas cochée.
 
 <!--T:3-->
 == Avant de créer une publication ==

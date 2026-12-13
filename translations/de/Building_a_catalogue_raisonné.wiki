@@ -15,20 +15,34 @@ Nicht jedes Werkverzeichnis muss eine wissenschaftliche Arbeit sein. openCR läs
 '''Der wissenschaftliche Weg: alles belegen.''' Erfassen Sie jede Angabe so genau wie möglich, und auch, woher sie stammt. Zum Beispiel: wer das Werk mit 294 × 122 cm gemessen hat oder welche Rechnung und welcher Brief belegen, dass es von Dezember 1972 bis Januar 1989 einem Sammler gehörte. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
 
 <!--T:23-->
+'''Zwei getrennte Fragen:''' wie viel Sie über jedes Werk, jede Person oder jede Ausstellung erfassen, und welche davon Sie überhaupt erfassen. Sie können sie verschieden beantworten: viele Datensätze mit wenigen Daten oder wenige Datensätze mit allen Daten.
 {| class="wikitable"
+|+ Was in jedem Datensatz steht
 ! !! Locker !! Geordnet: zusätzlich !! Wissenschaftlich: zusätzlich
 |-
 | '''[[Objects/de|Werke]]''' || Foto, Objekttyp, Titel oder „ohne Titel“; Jahr und Maße, soweit bekannt || Werkverzeichnisnummer, Materialien, Signatur, Literatur, Ausstellungen || [[Objects/de#Provenienz|Provenienz]], [[Glossary/de#Edition|Auflagen]] mit Künstlerexemplaren und Zustandsdrucken, [[Objects/de#Zuschreibung|Zuschreibung]]
 |-
-| '''[[Artists/de|Künstler]]''' || Name || Biographie || weitere Namensformen, Beziehungen zu Personen und Institutionen
+| '''[[Artists/de|Künstler]]''' || Name || Lebensdaten, Biographie || weitere Namensformen, Beziehungen zu Personen und Institutionen
 |-
-| '''[[Directory/de|Personen und Institutionen]]''' || nicht nötig || Galerien, Museen, Autoren, Verlage || Eigentümer, mit früheren und heutigen Adressen und Einstellungen zum Datenschutz
+| '''[[Directory/de|Personen und Institutionen]]''' || Typ, Name, Kurzname, eine Aktivität || Stadt und Land || Kontaktdaten, frühere Adressen, Beziehungen, Ereignisse
 |-
-| '''[[Publications/de|Publikationen]]''' || nicht nötig || Titel, Art, Jahr, Autoren || Seite und Abbildung zu jedem Werk
+| '''[[Publications/de|Publikationen]]''' || Art, Titel, Kurzname || Jahr, Stadt, Autoren, Verlag || Ausgabe, ISBN, Seite und Abbildung zu jedem Werk
 |-
-| '''[[Events/de|Ausstellungen]]''' || nicht nötig || Ort, Daten, gezeigte Werke || jede Station einer Wanderausstellung, Leihgeber, verwendete Titel
+| '''[[Events/de|Ausstellungen]]''' || Art, Kurzname, Jahr || Name, Ort, Daten, gezeigte Werke || jede Station einer Wanderausstellung, Leihgeber, verwendete Titel
 |-
 | '''[[Sources and citations/de|Quellen]]''' || nicht nötig || eine Quelle für das ganze Werk || eine Quelle für jede einzelne Angabe, mit Seite, Zitat und Scans
+|}
+{| class="wikitable"
+|+ Welche Datensätze Sie anlegen
+! !! Locker !! Geordnet: zusätzlich !! Wissenschaftlich: zusätzlich
+|-
+| '''[[Objects/de|Werke]]''' || die, von denen Sie ein Foto haben, oder eine Auswahl || alle Werke für das gedruckte Werkverzeichnis || Studien und Skizzen, verlorene Werke, Werke mit umstrittener Urheberschaft
+|-
+| '''[[Directory/de|Personen und Institutionen]]''' || nicht nötig || Autoren, Verlage, Museen, Galerien, vielleicht die heutigen Eigentümer || frühere Eigentümer, Drucker, Fotografen, die Personen, von denen Sie Auskünfte haben
+|-
+| '''[[Publications/de|Publikationen]]''' || nicht nötig || die wichtigsten Bücher und Ausstellungskataloge || Artikel, Rezensionen, Broschüren, Videos
+|-
+| '''[[Events/de|Ausstellungen]]''' || nicht nötig || die wichtigsten Ausstellungen || alle übrigen Ausstellungen, Auszeichnungen, Aufträge, Reisen
 |}
 
 <!--T:24-->
