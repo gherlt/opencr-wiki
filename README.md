@@ -3,6 +3,10 @@
 Source of the pages on https://opencr.com/wiki/ (MediaWiki). The English
 pages here are the reference version; the wiki is published from them.
 
+The texts of this wiki are written and translated by Claude, an AI model made by
+Anthropic, for the openCR team. The wiki says so on its About page, in the footer
+of every page and in the `{{Draft}}` box.
+
 ## Layout
 
 - `pages/` — one file per wiki page, in wikitext. The file name is the page
@@ -34,6 +38,11 @@ The side menu links to `Special:MyLanguage/…`, so it leads to the pages in the
 reader's interface language. Its labels are messages of their own, such as
 `MediaWiki:Glossary/fr`; `translations/sidebar.tsv` has them all. They are saved
 in the same way as the menu, one `edit` per message.
+
+The footer line that names Claude as the author is the message
+`MediaWiki:Copyright-footer`, with `/es`, `/de`, `/fr` and `/it`
+(`pages/MediaWiki__Copyright-footer*.wiki`), saved in the same way. A reader
+whose interface is in any other language sees MediaWiki's own footer without it.
 
 ## Translations
 
@@ -126,5 +135,7 @@ in that language.
   database column names.
 - Facts are checked against the code, the forms and the field notes in
   `docs/` of the openCR application repository (open.cr_reports); nothing is guessed.
+- `{{Draft}}` says that Claude wrote the page and that no person has reviewed it
+  in full. Remove it only when a person has reviewed the whole page.
 - New pages start with `{{Draft}}` and end with `{{Editor guide}}` (editor
   guide pages).

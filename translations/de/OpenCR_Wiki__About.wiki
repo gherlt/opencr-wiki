@@ -8,10 +8,10 @@ Das '''openCR-Wiki''' erklärt [https://open.cr/deu/index openCR], die Plattform
 
 <!--T:2-->
 == Wie das Wiki entsteht ==
-Das openCR-Team pflegt das Wiki. Nur berechtigte Bearbeiter können Seiten ändern. Die englischen Seiten sind die maßgebliche Fassung; zu den Übersetzungen ins Spanische, Deutsche, Französische und Italienische siehe [[OpenCR Wiki:Translations|Übersetzungen]].
+Die Texte dieses Wikis, auch die Übersetzungen, werden von Claude geschrieben, einem KI-Modell von Anthropic, das sie über das Konto [[User:OpenCR Claude|OpenCR Claude]] auch veröffentlicht. Das openCR-Team entscheidet, was das Wiki behandelt, und ist dafür verantwortlich. Nur berechtigte Bearbeiter können Seiten ändern. Die englischen Seiten sind die maßgebliche Fassung; zu den Übersetzungen ins Spanische, Deutsche, Französische und Italienische siehe [[OpenCR Wiki:Translations|Übersetzungen]].
 
 <!--T:3-->
-Die Beschreibungen werden an der Software von openCR und ihren Formularen geprüft. Die [[Field reference/de|Feldreferenz]] wird aus den Formularen und den Feldnotizen der Software erzeugt, damit sie mit ihnen Schritt hält. Seiten, die als ''Entwurf'' gekennzeichnet sind, werden noch durchgesehen.
+Claude prüft die Beschreibungen an der Software von openCR und ihren Formularen; die Durchsicht durch einen Menschen ersetzt das nicht. Seiten, die als ''Entwurf'' gekennzeichnet sind, hat noch kein Mensch vollständig durchgesehen. Die [[Field reference/de|Feldreferenz]] wird aus den Formularen und den Feldnotizen der Software erzeugt, damit sie mit ihnen Schritt hält.
 
 <!--T:4-->
 == Rückmeldungen ==

@@ -8,10 +8,10 @@ Le '''wiki openCR''' explique [https://open.cr openCR], la plateforme de catalog
 
 <!--T:2-->
 == Comment le wiki est rédigé ==
-Le wiki est tenu par l’équipe openCR. Seuls les rédacteurs autorisés peuvent modifier les pages. Les pages en anglais sont la version de référence ; pour les traductions en espagnol, en allemand, en français et en italien, voir [[OpenCR Wiki:Translations|Traductions]].
+Les textes de ce wiki, y compris les traductions, sont rédigés par Claude, un modèle d’IA d’Anthropic, qui les publie aussi avec le compte [[User:OpenCR Claude|OpenCR Claude]]. L’équipe openCR décide du contenu du wiki et en est responsable. Seuls les rédacteurs autorisés peuvent modifier les pages. Les pages en anglais sont la version de référence ; pour les traductions en espagnol, en allemand, en français et en italien, voir [[OpenCR Wiki:Translations|Traductions]].
 
 <!--T:3-->
-Les descriptions sont vérifiées à l’aide du logiciel openCR et de ses formulaires. La [[Field reference/fr|Référence des champs]] est générée à partir des formulaires et des notes sur les champs du logiciel, afin de rester en accord avec eux. Les pages portant la mention ''Brouillon'' sont encore en cours de relecture.
+Claude vérifie les descriptions à l’aide du logiciel openCR et de ses formulaires, mais cela ne remplace pas une relecture par une personne. Les pages portant la mention ''Brouillon'' n’ont pas encore été relues en entier par une personne. La [[Field reference/fr|Référence des champs]] est générée à partir des formulaires et des notes sur les champs du logiciel, afin de rester en accord avec eux.
 
 <!--T:4-->
 == Vos remarques ==

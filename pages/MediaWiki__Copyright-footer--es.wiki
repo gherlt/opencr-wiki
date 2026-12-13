@@ -1,0 +1,1 @@
+Los textos de este wiki los escribe y traduce Claude, un modelo de IA de Anthropic, para el equipo de openCR. [[OpenCR Wiki:About/es|Más información]]<br />El contenido está disponible bajo la licencia $1 a menos que se indique lo contrario.

@@ -8,7 +8,7 @@ Hauptseite
 Dieses Wiki erklärt, wie openCR funktioniert. Es richtet sich an alle, die auf openCR Werkverzeichnisse aufbauen, die '''Künstler-Admins''', und an die Besucher, die sie nutzen. Die Seite '''[[Features/de|Funktionen]]''' fasst zusammen, was openCR kann.
 
 <!--T:3-->
-Das Wiki ist im Aufbau. Seiten, die als ''Entwurf'' gekennzeichnet sind, können sich noch ändern.
+Das Wiki ist im Aufbau. Seiten, die als ''Entwurf'' gekennzeichnet sind, können sich noch ändern. Die Texte dieses Wikis werden von Claude geschrieben, einem KI-Modell. [[OpenCR Wiki:About/de|Mehr dazu]]
 
 <!--T:4-->
 == Für Bearbeiter von Werkverzeichnissen ==

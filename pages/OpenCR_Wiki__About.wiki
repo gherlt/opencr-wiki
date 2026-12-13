@@ -7,10 +7,10 @@ The '''openCR Wiki''' explains [https://open.cr openCR], the platform for catalo
 
 <!--T:2-->
 == How the wiki is written ==
-The wiki is maintained by the openCR team. Only authorised editors can change pages. The English pages are the reference version; for the translations into Spanish, German, French and Italian, see [[OpenCR Wiki:Translations|Translations]].
+The texts of this wiki, including the translations, are written by Claude, an AI model made by Anthropic, which also publishes them through the account [[User:OpenCR Claude|OpenCR Claude]]. The openCR team decides what the wiki covers and is responsible for it. Only authorised editors can change pages. The English pages are the reference version; for the translations into Spanish, German, French and Italian, see [[OpenCR Wiki:Translations|Translations]].
 
 <!--T:3-->
-The descriptions are checked against the openCR software and its forms. The [[Field reference]] is generated from the forms and the field notes of the software, so that it stays in step with them. Pages marked as ''draft'' are still being reviewed.
+Claude checks the descriptions against the openCR software and its forms, but this does not replace a review by a person. Pages marked as ''draft'' have not had one in full. The [[Field reference]] is generated from the forms and the field notes of the software, so that it stays in step with them.
 
 <!--T:4-->
 == Feedback ==

@@ -8,10 +8,10 @@ Informazioni su openCR Wiki
 
 <!--T:2-->
 == Come viene scritto il wiki ==
-Il wiki è curato dal team di openCR. Solo i redattori autorizzati possono modificare le pagine. Le pagine in inglese sono la versione di riferimento; per le traduzioni in spagnolo, tedesco, francese e italiano si veda [[OpenCR Wiki:Translations|Traduzioni]].
+I testi di questo wiki, comprese le traduzioni, sono scritti da Claude, un modello di IA di Anthropic, che li pubblica anche con l’account [[User:OpenCR Claude|OpenCR Claude]]. Il team di openCR decide che cosa contiene il wiki e ne è responsabile. Solo i redattori autorizzati possono modificare le pagine. Le pagine in inglese sono la versione di riferimento; per le traduzioni in spagnolo, tedesco, francese e italiano si veda [[OpenCR Wiki:Translations|Traduzioni]].
 
 <!--T:3-->
-Le descrizioni vengono verificate sul software di openCR e sui suoi moduli. La [[Field reference/it|Guida ai campi]] è generata dai moduli e dalle note ai campi del software, così da restare sempre allineata. Le pagine contrassegnate come ''bozza'' sono ancora in revisione.
+Claude verifica le descrizioni sul software di openCR e sui suoi moduli, ma questo non sostituisce la revisione di una persona. Le pagine contrassegnate come ''bozza'' non sono ancora state rivedute per intero da una persona. La [[Field reference/it|Guida ai campi]] è generata dai moduli e dalle note ai campi del software, così da restare sempre allineata.
 
 <!--T:4-->
 == Commenti ==

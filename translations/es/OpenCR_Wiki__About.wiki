@@ -8,10 +8,10 @@ El '''wiki de openCR''' explica [https://open.cr/spa/index openCR], la plataform
 
 <!--T:2-->
 == Cómo se escribe el wiki ==
-El equipo de openCR mantiene el wiki. Solo los editores autorizados pueden cambiar las páginas. Las páginas en inglés son la versión de referencia; sobre las traducciones al español, alemán, francés e italiano, véase [[OpenCR Wiki:Translations|Traducciones]].
+Los textos de este wiki, incluidas las traducciones, los escribe Claude, un modelo de IA de Anthropic, que también los publica con la cuenta [[User:OpenCR Claude|OpenCR Claude]]. El equipo de openCR decide qué contiene el wiki y es responsable de él. Solo los editores autorizados pueden cambiar las páginas. Las páginas en inglés son la versión de referencia; sobre las traducciones al español, alemán, francés e italiano, véase [[OpenCR Wiki:Translations|Traducciones]].
 
 <!--T:3-->
-Las descripciones se comprueban con el programa de openCR y sus formularios. La [[Field reference/es|referencia de campos]] se genera a partir de los formularios y de las notas sobre los campos del programa, para que siempre concuerde con ellos. Las páginas marcadas como ''borrador'' todavía se están revisando.
+Claude comprueba las descripciones con el programa de openCR y sus formularios, pero eso no sustituye la revisión por una persona. Las páginas marcadas como ''borrador'' no las ha revisado todavía por completo ninguna persona. La [[Field reference/es|referencia de campos]] se genera a partir de los formularios y de las notas sobre los campos del programa, para que siempre concuerde con ellos.
 
 <!--T:4-->
 == Comentarios ==

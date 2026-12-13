@@ -8,7 +8,7 @@ Accueil
 Ce wiki explique le fonctionnement d’openCR. Il s’adresse à ceux qui élaborent des catalogues sur openCR, les '''administrateurs d’artistes''', et aux visiteurs qui les consultent. La page '''[[Features/fr|Fonctionnalités]]''' résume ce qu’openCR permet de faire.
 
 <!--T:3-->
-Le wiki est en cours d’élaboration. Les pages portant la mention ''Brouillon'' peuvent encore changer.
+Le wiki est en cours d’élaboration. Les pages portant la mention ''Brouillon'' peuvent encore changer. Les textes de ce wiki sont rédigés par Claude, un modèle d’IA. [[OpenCR Wiki:About/fr|En savoir plus]]
 
 <!--T:4-->
 == Pour les rédacteurs de catalogues ==

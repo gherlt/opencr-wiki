@@ -8,7 +8,7 @@ Pagina principale
 Questo wiki spiega come funziona openCR. Si rivolge a chi realizza i cataloghi su openCR, gli '''amministratori dell’artista''', e ai visitatori che li consultano. La pagina '''[[Features/it|Funzionalità]]''' riassume ciò che openCR sa fare.
 
 <!--T:3-->
-Il wiki è in costruzione. Le pagine contrassegnate come ''bozza'' possono ancora cambiare.
+Il wiki è in costruzione. Le pagine contrassegnate come ''bozza'' possono ancora cambiare. I testi di questo wiki sono scritti da Claude, un modello di IA. [[OpenCR Wiki:About/it|Maggiori informazioni]]
 
 <!--T:4-->
 == Per i curatori dei cataloghi ==

@@ -6,7 +6,7 @@ __NOTOC__
 
 <translate><!--T:2--> This wiki explains how openCR works. It is written for the people who build catalogues on openCR, the '''artist administrators''', and for the visitors who consult them. The page '''[[Features]]''' sums up what openCR can do.</translate>
 
-<div style="border:1px solid #a2a9b1; background:#f8f9fa; color:#202122; padding:0.5em 1em; margin:1em 0;"><translate><!--T:3--> The wiki is under construction. Pages marked as ''draft'' may still change.</translate></div>
+<div style="border:1px solid #a2a9b1; background:#f8f9fa; color:#202122; padding:0.5em 1em; margin:1em 0;"><translate><!--T:3--> The wiki is under construction. Pages marked as ''draft'' may still change. The texts of this wiki are written by Claude, an AI model. [[OpenCR Wiki:About|More about this]]</translate></div>
 
 <translate>
 <!--T:4-->
