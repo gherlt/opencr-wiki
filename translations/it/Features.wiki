@@ -37,7 +37,8 @@ Le funzionalità che seguono sono destinate a chi realizza un catalogo. Da dove 
 * '''Attribuzione.''' Può registrare le opinioni sul fatto che un’opera sia dell’artista, della bottega o non dell’artista. Si veda [[Objects/it#Attribuzione|Attribuzione]].
 * '''La storia della proprietà nei dettagli.''' Per ogni proprietario: in che modo è entrato in possesso dell’opera, dove si trovava e quanto è certo; i prestiti e le lacune nella storia hanno voci proprie. Si veda [[Objects/it#Provenienza|Provenienza]].
 * '''Vocabolari comuni.''' Materiali, tipi, paesi e molti altri termini si scelgono da elenchi tradotti da openCR; i colori provengono dall’[[Glossary/it#AAT|Art & Architecture Thesaurus]] del Getty. Si veda [[Objects/it#Descrivere l’opera|Descrivere l’opera]].
-* '''Fonti per ogni affermazione.''' Può citare lettere, perizie, conversazioni o libri per una scheda, un singolo campo o una singola voce, come un proprietario o un’edizione. Si veda [[Sources and citations/it|Fonti e citazioni]].
+* '''Fonti per ogni affermazione.''' Può citare lettere, perizie, conversazioni o libri per una scheda, un singolo campo, una singola voce, come un proprietario o un’edizione, o un’intera sezione di un’opera. Si veda [[Sources and citations/it|Fonti e citazioni]].
+* '''Note al posto giusto.''' Può scrivere un’osservazione su un’intera scheda, su una delle sezioni di un’opera o su una singola voce, per i visitatori o solo per i curatori. Si veda [[Objects/it#Note|Note]].
 * '''Correzioni e integrazioni.''' Può registrare ciò che un’altra fonte dice della stessa opera, accanto ai suoi dati. Si veda [[Objects/it#Classificazione|Classificazione]].
 
 <!--T:6-->

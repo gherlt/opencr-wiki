@@ -502,7 +502,7 @@ Notes can be added to works, artists, directory entries, events, publications an
 |-
 | '''Type''' || What kind of note it is. || list || Comment, Context, Reception history, Description, Revision request
 |-
-| '''Field''' || The field the note belongs to, or the whole record. The button that opens the pop-up decides it; where it stands for several fields, choose one of them. || set by the button, or a list || 
+| '''Field''' || What the note belongs to: a field, an entry, a section or the whole record. The icon that opens the pop-up decides it; where it stands for several fields, choose one of them. || set by the button, or a list || 
 |-
 | '''Public''' || Tick to show the note to visitors. A private note is seen only by the catalogue's editors. || tick box || 
 |-

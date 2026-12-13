@@ -5,7 +5,7 @@
 Every [[Glossary#Record|record]] in openCR has '''main data''' with its basic information, and '''sections''' for information that can occur more than once. An artwork, for example, can have several titles, several measurements (image, sheet, frame) and a long [[Objects#Provenance|ownership history]]; each of these is a list of entries in its own section.
 
 <!--T:2-->
-This page lists the sections of each entity, named as they appear on the record's page. In ''[[Glossary#EditMode|Edit Mode]]'', a pencil at the top of the page opens the main data in a pop-up; the plus icon next to a section's heading adds an entry, the pencil before an entry changes it, and the bin after it deletes it. Most pages also have the blocks ''Sources'' and ''Notes'' (see [[Sources and citations]]). For the overall picture, see [[How openCR is structured]].
+This page lists the sections of each entity, named as they appear on the record's page. In ''[[Glossary#EditMode|Edit Mode]]'', a pencil at the top of the page opens the main data in a pop-up; the plus icon next to a section's heading adds an entry, the pencil before an entry changes it, and the bin after it deletes it. Behind many values and entries, a book adds a source, a speech bubble a note and a warning triangle a [[Building a catalogue raisonné#Revision requests|revision request]] (see [[Objects#Sections of the artwork's page|Sections of the artwork's page]]). Most pages also have the blocks ''Sources'' and ''Notes'' (see [[Sources and citations]]). For the overall picture, see [[How openCR is structured]].
 
 <!--T:3-->
 == Objects (artworks) ==

@@ -84,7 +84,7 @@ Ogni altra forma conosciuta del nome dell’artista si registra come '''nome alt
 * ''Alternativo (da terzi)'': una grafia usata da altri, per esempio nella bibliografia.
 
 <!--T:12-->
-Ogni nome alternativo ha la propria casella ''Pubblico'', già selezionata per un nome nuovo. Lo stesso nome non si può inserire due volte. La fonte in cui è stato trovato un nome si registra come citazione, che la pagina dell’artista mostra con un segno dopo il nome. Nella vista dei curatori, il pulsante ''Aggiungi una fonte'' dopo il nome ne aggiunge una; si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
+Ogni nome alternativo ha la propria casella ''Pubblico'', già selezionata per un nome nuovo. Lo stesso nome non si può inserire due volte. La fonte in cui è stato trovato un nome si registra come citazione, che la pagina dell’artista mostra con un segno dopo il nome. Nella vista dei curatori, il libro dopo il nome ne aggiunge una; si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
 
 <!--T:13-->
 == Recapiti, relazioni e collezioni ==

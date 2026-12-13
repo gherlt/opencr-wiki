@@ -79,11 +79,39 @@ Monotipi, manifesti, opere su carta, bozzetti, disegni a colori e testi non hann
 
 <!--T:10-->
 === Note ===
-Le note non si inseriscono nei dati principali. Nella pagina dell’opera, in Modalità di modifica, il blocco '''Note''' ha un’icona (+) che apre la finestra delle note; la matita e il cestino accanto a una nota la modificano o la eliminano. ''Aggiungi una nota'' dopo un singolo valore aggiunge una nota a quel valore. Una nota ha un '''Tipo''', è '''Pubblica''' oppure no e contiene un testo per lingua, ciascuno con un titolo facoltativo. Le note private sono visibili solo ai curatori del catalogo. Le note pubbliche compaiono nella pagina dell’opera nella lingua del visitatore; se una nota non ha un testo in quella lingua, viene mostrata una traduzione automatica, con una riga che indica la lingua originale, oppure il testo originale se al momento non è disponibile nessuna traduzione. In Modalità di modifica ogni nota elenca tutti i suoi testi e segnala se manca il testo tedesco, inglese o spagnolo; per una nota pubblica, un pulsante prepara una bozza di traduzione da controllare. Le note private non vengono mai inviate al servizio di traduzione. Ogni edizione grafica e ogni voce di ''Esemplari'' ha il proprio blocco '''Note'''. Se qualcosa va controllato di nuovo, scelga ''Richiesta di verifica'' come ''Tipo''. Una nota di questo tipo è sempre privata e resta aperta finché qualcuno non la risolve (si veda [[Building a catalogue raisonné/it#Richieste di verifica|Richieste di verifica]]).
+Le note non si inseriscono nei dati principali, ma nella pagina dell’opera, in Modalità di modifica. Per una nota sull’opera nel suo insieme, faccia clic sul segno (+) verde accanto al titolo '''Note'''; ogni edizione grafica, ogni voce di ''Esemplari'' e ogni parte ha il proprio blocco '''Note'''. Per una nota su un singolo valore, una voce o una sezione, faccia clic sul fumetto accanto (si veda [[#Sezioni della pagina dell’opera|Sezioni della pagina dell’opera]]). Una nota ha un '''Tipo''', è '''Pubblica''' oppure no e contiene un testo per lingua, ciascuno con un titolo facoltativo. La matita e il cestino accanto a una nota la modificano o la eliminano. Se qualcosa va controllato di nuovo, scelga ''Richiesta di verifica'' come ''Tipo''. Una nota di questo tipo è sempre privata e resta aperta finché qualcuno non la risolve (si veda [[Building a catalogue raisonné/it#Richieste di verifica|Richieste di verifica]]).
+
+<!--T:35-->
+Chi vede una nota, e in quale lingua:
+* '''Le note private''' sono visibili solo ai curatori del catalogo. Non vengono mai inviate al servizio di traduzione.
+* '''Le note pubbliche di un blocco Note''' compaiono nella lingua del visitatore. Se una nota non ha un testo in quella lingua, viene mostrata una traduzione automatica, con una riga che indica la lingua originale, oppure il testo originale se al momento non è disponibile nessuna traduzione. In Modalità di modifica ognuna di queste note elenca tutti i suoi testi e segnala se manca il testo tedesco, inglese o spagnolo; per una nota pubblica, un pulsante prepara una bozza di traduzione da controllare.
+* '''Le note pubbliche su un valore, una voce o una sezione''' compaiono in quel punto come un piccolo fumetto. Non vengono tradotte automaticamente: se manca il testo nella lingua del visitatore, viene mostrato quello inglese o, se manca anche questo, quello in un’altra lingua. Se i visitatori non vedono il titolo della sezione, per esempio perché la sezione è vuota, la nota si trova nel blocco Note, con il nome della sezione.
+* '''Voci nascoste:''' i visitatori non vedono note su una voce che non è pubblica o il cui nome è nascosto, come ''Collezione privata''. Vedono invece una nota pubblica sull’intera sezione. Perciò non nomini mai un proprietario nascosto in una nota pubblica sulla ''Provenienza''.
 
 <!--T:25-->
 == Sezioni della pagina dell’opera ==
 In ''Modalità di modifica'', l’icona (+) accanto al titolo di una sezione apre una finestra pop-up per una nuova voce, la matita prima di una voce la apre e il cestino dopo la voce la elimina. In una finestra, Ctrl+Invio salva. Dopo il salvataggio la pagina si ricarica. Se si elimina una voce, si eliminano anche le sue note e le sue fonti; la domanda che precede l’eliminazione le nomina. A queste domande si può rispondere con la tastiera: ''S'' o Invio per sì, ''N'' o Esc per no. Accanto all’ID, l’opera mostra ai suoi curatori quando la scheda è stata creata e modificata l’ultima volta, e da chi. Fanno eccezione i tag (pulsanti colorati, si veda [[#Tag|sotto]]), i singoli esemplari (in una pagina propria) e le immagini (''Gestione delle immagini'').
+
+<!--T:36-->
+'''Le icone per fonti, note e richieste.''' In ''Modalità di modifica'', dopo i titoli delle sezioni, le voci e molti valori ci sono fino a tre icone in più:
+{| class="wikitable"
+! Icona !! A che cosa serve
+|-
+| Libro || [[Sources and citations/it|Fonti]]: da dove proviene l’informazione
+|-
+| Fumetto || [[#Note|Note]]: un’osservazione, per i visitatori o solo per i curatori
+|-
+| Triangolo di avviso || [[Building a catalogue raisonné/it#Richieste di verifica|Richieste di verifica]]: qualcosa va controllato di nuovo
+|}
+Un’icona pallida significa che non c’è ancora nulla: vi faccia clic per aggiungere qualcosa. Un libro o un fumetto scuro contiene già fonti o note; se sono più di una, un numero indica quante. Vi faccia clic per leggerle, modificarle, eliminarle o aggiungerne un’altra. Il triangolo diventa invece arancione o rosso. Può ignorare tutte e tre le icone; un catalogo è completo anche senza.
+
+<!--T:37-->
+'''Al titolo o alla voce?''' Le icone accanto a un titolo valgono per la sezione nel suo insieme. Le usi per qualcosa che riguarda tutte le voci, come «Tutte le misure sono state prese senza la cornice», oppure per una sezione vuota: «Dei proprietari precedenti non si sa nulla». Le icone accanto a una voce valgono solo per quella voce. Alcune voci non le hanno tutte e tre:
+* '''Materiali e tecniche, Attributi, Date:''' le loro voci hanno solo il triangolo. Fonti e note vanno accanto al titolo.
+* '''Dimensioni:''' ogni voce ha un libro e un triangolo. Le note vanno accanto al titolo.
+* '''Colori e Tag''' hanno le icone solo accanto al titolo.
+* '''Riferimenti:''' una voce non ha il libro, perché la pubblicazione è essa stessa la fonte.
+* '''Edizioni, Esemplari e Parti dell’opera:''' al posto del fumetto, ciascuna di queste voci ha il proprio blocco ''Note''.
 
 <!--T:11-->
 == Descrivere l’opera ==

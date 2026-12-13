@@ -6,10 +6,10 @@ Jede Angabe in einem Werkverzeichnis sollte nachprüfbar sein: Welches Buch nenn
 
 <!--T:2-->
 * Eine '''Quelle''' ist das, woher eine Information stammt: eine Publikation, ein Brief, ein Gutachten, ein Interview, ein Gespräch mit dem Künstler, eine Website. Sie wird einmal erfasst und überall wiederverwendet, wo sie angeführt wird, in jedem Werkverzeichnis.
-* Eine '''Quellenangabe''' verknüpft einen [[Glossary/de#Record|Datensatz]] oder eines seiner Felder mit einer Quelle, zusammen mit der Stelle in der Quelle: „dieses Datum stammt aus jenem Brief, Seite 2“.
+* Eine '''Quellenangabe''' verknüpft einen [[Glossary/de#Record|Datensatz]] oder einen Teil davon mit einer Quelle, zusammen mit der Stelle in der Quelle: „dieses Datum stammt aus jenem Brief, Seite 2“. Der Teil kann ein einzelner Wert sein, ein Eintrag, etwa ein Eigentümer, oder bei einem Werk ein ganzer Abschnitt.
 
 <!--T:3-->
-Ein Datensatz oder ein Feld kann beliebig viele Quellenangaben haben.
+Sie alle können beliebig viele Quellenangaben haben.
 
 <!--T:4-->
 == Quellen ==
@@ -108,11 +108,11 @@ Scans oder Fotos einer Quelle, etwa eines Briefs oder eines Zertifikats, werden 
 
 <!--T:12-->
 == Quellenangaben ==
-Eine Quellenangabe verbindet einen Datensatz oder eines seiner Felder mit einer Quelle. Sie hat:
+Eine Quellenangabe verbindet einen Datensatz oder einen Teil davon mit einer Quelle. Sie hat:
 {| class="wikitable"
 ! Feld !! Inhalt
 |-
-| '''Feld''' || Das Feld, das die Quellenangabe belegt, oder ''Ganzer Datensatz''.
+| '''Feld''' || Was die Quellenangabe belegt: einen Wert, einen Eintrag, einen Abschnitt oder den ganzen Datensatz (''Ganzer Datensatz''). Darüber entscheidet das Symbol, das Sie anklicken.
 |-
 | '''Quelle''' || Eine vorhandene Quelle, gesucht über ihre Bezeichnung, oder eine neue. Bevor etwas eingegeben wird, bietet die Liste die Quellen an, die im Werkverzeichnis des Künstlers bereits angeführt sind.
 |-
@@ -155,11 +155,13 @@ Wer einen Datensatz bearbeiten darf, darf auch seine Quellenangaben hinzufügen,
 
 <!--T:15-->
 === Quellenangaben hinzufügen ===
-Quellenangaben werden auf der Seite des Datensatzes selbst hinzugefügt, in der Ansicht der Bearbeiter (''[[Glossary/de#EditMode|Bearbeitungsmodus]]''): auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle. Die Schaltflächen werden denjenigen angezeigt, die den Datensatz bearbeiten dürfen.
-* ''Quelle hinzufügen'', ein kleines Buch mit einem Pluszeichen hinter einem Wert, belegt diesen Wert. Maße, Adressen, Beziehungen und alternative Namen, die auf der Seite stehen, haben eine eigene Schaltfläche. Ebenso auf der Seite eines Werks jeder weitere Titel, Beteiligte, jede [[Objects/de#Zuschreibung|Zuschreibung]], jeder Eintrag der [[Objects/de#Provenienz|Provenienz]], jeder Verkauf, jeder Bestandteil, jede Auflage, jedes Exemplar und Einzelexemplar sowie jede Abbildung eines Werks, eines Ereignisses oder einer Publikation. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
-* ''Quelle für den ganzen Datensatz hinzufügen'', unter '''Quellen''' am Ende der Seite, belegt den Datensatz als Ganzes.
-* ''Bearbeiten'' und ''Entfernen'' stehen im Kasten, der die Quellen eines Werts auflistet, und in der Liste ''Quellen'' am Ende der Seite. ''Entfernen'' fragt vorher nach.
-Jede Schaltfläche öffnet das '''Quellenangaben-Fenster'''. ''Speichern'' speichert die Quellenangabe sofort und für sich allein, und die Seite wird neu geladen, um sie zu zeigen; ''Abbrechen'' schließt das Fenster, ohne zu speichern.
+Quellenangaben werden auf der Seite des Datensatzes selbst hinzugefügt, in der Ansicht der Bearbeiter (''[[Glossary/de#EditMode|Bearbeitungsmodus]]''): auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle. Die Symbole werden denjenigen angezeigt, die den Datensatz bearbeiten dürfen.
+* '''Das Buch''' hinter einem Wert belegt diesen Wert. Solange es blass ist, gibt es noch keine Quelle, und ein Klick öffnet das Pop-up für eine neue (''Quelle hinzufügen''). Ein dunkles Buch hat bereits Quellen; sind es mehrere, nennt eine Zahl ihre Anzahl. Ein Klick listet sie auf, mit ''Weitere Quelle hinzufügen'' am Ende.
+* '''Auf der Seite eines Werks''' steht ein Buch außerdem an jeder Abschnittsüberschrift, für den Abschnitt als Ganzes, und an den meisten Einträgen: an Titeln, Beteiligten, [[Objects/de#Zuschreibung|Zuschreibungen]], Eigentümern in der [[Objects/de#Provenienz|Provenienz]], Ausstellungen, Verkäufen, Maßen, Bestandteilen, Auflagen, Exemplaren, Einzelexemplaren, verknüpften Werken und Abbildungen. Materialien, Attribute und Daten werden an der Überschrift ihres Abschnitts belegt.
+* '''Auf den übrigen Seiten''' steht ein Buch außerdem an Adressen, Beziehungen, alternativen Namen, den gezeigten Werken eines Ereignisses und den Abbildungen eines Ereignisses oder einer Publikation. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
+* '''Für den Datensatz als Ganzes''' klicken Sie auf das grüne Pluszeichen neben der Überschrift '''Quellen''' am Ende der Seite (''Quelle für den ganzen Datensatz hinzufügen'').
+* ''Bearbeiten'' und ''Entfernen'' stehen in der Liste, die ein dunkles Buch öffnet, und in der Liste ''Quellen'' am Ende der Seite. ''Entfernen'' fragt vorher nach.
+In allen Fällen öffnet sich das '''Quellenangaben-Fenster'''. ''Speichern'' speichert die Quellenangabe sofort und für sich allein, und die Seite wird neu geladen, um sie zu zeigen; ''Abbrechen'' schließt das Fenster, ohne zu speichern.
 
 <!--T:21-->
 Im Fenster:
@@ -175,15 +177,15 @@ An zwei weiteren Stellen lassen sich Quellen zuordnen:
 
 <!--T:17-->
 == Quellen lesen ==
-* Hinter einem Wert mit Quellen steht ein kleines Buchsymbol, bei mehreren Quellenangaben mit deren Anzahl. Zeigen Sie mit dem Mauszeiger darauf, um die Titel seiner Quellen zu sehen. Wenn Sie es anklicken, antippen oder mit der Tastatur ansteuern und die Eingabetaste drücken, öffnet sich ein Kasten, der sie auflistet: den Titel jeder Quelle mit der Stelle darin (''S. 14'', ''Nr. 25''), das Zitat in seiner Originalsprache und den Kommentar. Die Escape-Taste, ein Klick daneben oder die Schließen-Schaltfläche des Kastens schließt ihn.
+* Hinter einem Wert, einem Eintrag oder einer Abschnittsüberschrift mit Quellen steht ein kleines Buchsymbol, bei mehreren Quellenangaben mit deren Anzahl. Zeigen Sie mit dem Mauszeiger darauf, um die Titel der Quellen zu sehen. Wenn Sie es anklicken, antippen oder mit der Tastatur ansteuern und die Eingabetaste drücken, öffnet sich ein Kasten, der sie auflistet: den Titel jeder Quelle mit der Stelle darin (''S. 14'', ''Nr. 25''), das Zitat in seiner Originalsprache und den Kommentar. Die Escape-Taste, ein Klick daneben oder die Schließen-Schaltfläche des Kastens schließt ihn.
 * Jeder Titel ist ein Link. Eine Quelle der Art ''Publikation'' öffnet die Seite der Publikation. Jede andere Quelle öffnet ihre eigene '''Quellenseite''': Art, Personen (verlinkt mit ihrer Adressbuch- oder Künstlerseite), Datum, Ort, Sprache, Originaltitel, Referenznummer, Webadresse und Beschreibung sowie die Datensätze, die sie anführen, unter ''Zitate in Datensätzen'' mit ihrer Anzahl.
-* Am Ende der Seite zählt '''Quellen''' die Quellenangaben, zum Beispiel ''3 Quellen (2 bei Feldern, 1 zum ganzen Datensatz)'', und listet die zum Datensatz als Ganzem auf, gefolgt von Quellenangaben zu Feldern, die die Seite nicht zeigt.
+* Am Ende der Seite zählt '''Quellen''' die Quellenangaben, zum Beispiel ''10 Quellen (6 bei Feldern, 3 bei Abschnitten, 1 zum ganzen Datensatz)'', und listet die zum Datensatz als Ganzem auf, gefolgt von Quellenangaben zu Feldern oder Abschnitten, die die Seite nicht zeigt.
 * Die Seiten von Werken, Adressbucheinträgen, Publikationen, Ereignissen, Künstlern und Quellen zeigen Markierungen auf dieselbe Weise, zum Beispiel bei Titeln, Namen, Daten, Adressen und Beziehungen; jedes Maß eines Werks hat seine eigene.
 * Der Schalter '''Barrierearme Ansicht''' oben auf der Seite setzt Wörter neben die Symbole, vergrößert die Schaltflächen und schreibt die Quellen unter ihrem Wert aus statt in einem Kasten. Der Browser merkt sich die Einstellung.
 
 <!--T:18-->
 === Wer was sieht ===
-Besucher sehen eine Quellenangabe nur, wenn sowohl die Quellenangabe als auch ihre Quelle ''Öffentlich'' sind. In der Ansicht der Bearbeiter werden alle Quellenangaben gezeigt; die für Besucher verborgenen sind mit ''(nicht öffentlich)'' gekennzeichnet. Verbirgt ein Eintrag den Namen einer Person, zum Beispiel als ''Privatsammlung'' in einer Provenienz, sehen Besucher auch seine Quellen nicht, denn sie könnten den Namen verraten.
+Besucher sehen eine Quellenangabe nur, wenn sowohl die Quellenangabe als auch ihre Quelle ''Öffentlich'' sind. In der Ansicht der Bearbeiter werden alle Quellenangaben gezeigt; die für Besucher verborgenen sind mit ''(nicht öffentlich)'' gekennzeichnet. Verbirgt ein Eintrag den Namen einer Person, zum Beispiel als ''Privatsammlung'' in einer Provenienz, sehen Besucher auch seine Quellen nicht, denn sie könnten den Namen verraten. Eine öffentliche Quellenangabe zu einem ganzen Abschnitt ist dagegen auch dann sichtbar, wenn Besucher keinen seiner Einträge sehen.
 
 <!--T:19-->
 == Das frühere Feld für die Datenquelle ==

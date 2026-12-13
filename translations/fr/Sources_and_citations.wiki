@@ -6,10 +6,10 @@ Chaque information d’un catalogue raisonné devrait être vérifiable : quel l
 
 <!--T:2-->
 * Une '''source''' est ce dont provient l’information : une publication, une lettre, un rapport d’expertise, un entretien, une conversation avec l’artiste, un site web. Elle est saisie une seule fois et réutilisée partout où elle est citée, dans n’importe quel catalogue.
-* Une '''citation''' relie une [[Glossary/fr#Record|fiche]], ou l’un de ses champs, à une source, avec l’endroit dans la source : « cette date vient de cette lettre, page 2 ».
+* Une '''citation''' relie une [[Glossary/fr#Record|fiche]], ou une partie de celle-ci, à une source, avec l’endroit dans la source : « cette date vient de cette lettre, page 2 ». Cette partie peut être une seule valeur, une entrée, comme un propriétaire, ou, pour une œuvre, une section entière.
 
 <!--T:3-->
-Une fiche ou un champ peut avoir autant de citations que l’on veut.
+Toutes peuvent avoir autant de citations que l’on veut.
 
 <!--T:4-->
 == Sources ==
@@ -108,11 +108,11 @@ Les scans ou les photographies d’une source, comme une lettre ou un certificat
 
 <!--T:12-->
 == Citations ==
-Une citation relie une fiche, ou l’un de ses champs, à une source. Elle comprend :
+Une citation relie une fiche, ou une partie de celle-ci, à une source. Elle comprend :
 {| class="wikitable"
 ! Champ !! Contenu
 |-
-| '''Champ''' || Le champ que la citation justifie, ou ''Fiche entière''.
+| '''Champ''' || Ce que la citation justifie : une valeur, une entrée, une section ou la ''Fiche entière''. C’est l’icône sur laquelle vous cliquez qui en décide.
 |-
 | '''Source''' || Une source existante, que l’on trouve par son nom dans les listes, ou une nouvelle. Tant que rien n’est saisi, la liste propose les sources déjà citées dans le catalogue de l’artiste.
 |-
@@ -155,11 +155,13 @@ Ceux qui peuvent modifier une fiche peuvent aussi en ajouter, modifier et retire
 
 <!--T:15-->
 === Ajouter des citations ===
-Les citations s’ajoutent sur la page de la fiche elle-même, dans la vue des rédacteurs (''[[Glossary/fr#EditMode|Mode édition]]'') : la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source. Les boutons apparaissent pour ceux qui peuvent modifier la fiche.
-* ''Ajouter une source'', un petit livre avec un signe « + » après une valeur, cite une source pour cette valeur. Les mesures, les adresses, les relations et les autres noms affichés sur la page ont chacun leur bouton. Il en va de même, sur la page d’une œuvre, pour chaque autre titre, intervenant, [[Objects/fr#Attribution|attribution]], entrée de [[Objects/fr#Provenance|provenance]], vente, partie, édition, exemplaire et exemplaire individuel, et pour chaque image d’une œuvre, d’un événement ou d’une publication. Les citations des adresses d’une entrée du carnet d’adresses s’ajoutent dans leur fenêtre contextuelle, sur la page ''Adresses'' de l’entrée (voir [[Directory/fr#Adresses|Adresses]]).
-* ''Ajouter une source pour la fiche entière'', sous '''Sources''' au bas de la page, cite une source pour la fiche dans son ensemble.
-* ''Modifier'' et ''Retirer'' se trouvent dans l’encadré qui énumère les sources d’une valeur et dans la liste ''Sources'' au bas de la page. ''Retirer'' demande une confirmation.
-Chaque bouton ouvre la '''fenêtre de citation'''. ''Enregistrer'' enregistre aussitôt la citation, indépendamment du reste, et la page se recharge pour l’afficher ; ''Annuler'' ferme la fenêtre sans enregistrer.
+Les citations s’ajoutent sur la page de la fiche elle-même, dans la vue des rédacteurs (''[[Glossary/fr#EditMode|Mode édition]]'') : la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source. Les icônes apparaissent pour ceux qui peuvent modifier la fiche.
+* '''Le livre''' après une valeur sert à citer une source pour cette valeur. Tant qu’il est pâle, il n’y a pas encore de source, et un clic ouvre la fenêtre contextuelle pour en ajouter une (''Ajouter une source''). Un livre foncé a déjà des sources ; s’il y en a plusieurs, un nombre indique combien. Un clic les énumère, avec ''Ajouter une autre source'' à la fin.
+* '''Sur la page d’une œuvre''', il y a aussi un livre à chaque titre de section, pour la section dans son ensemble, et à la plupart des entrées : titres, intervenants, [[Objects/fr#Attribution|attributions]], propriétaires dans la [[Objects/fr#Provenance|provenance]], expositions, ventes, mesures, parties, éditions, exemplaires, exemplaires individuels, œuvres liées et images. Pour les matériaux, les attributs et les dates, les citations s’ajoutent au titre de leur section.
+* '''Sur les autres pages''', il y a aussi un livre à côté des adresses, des relations, des autres noms, des œuvres présentées dans un événement et des images d’un événement ou d’une publication. Les citations des adresses d’une entrée du carnet d’adresses s’ajoutent dans leur fenêtre contextuelle, sur la page ''Adresses'' de l’entrée (voir [[Directory/fr#Adresses|Adresses]]).
+* '''Pour la fiche dans son ensemble''', cliquez sur le signe « + » vert à côté du titre '''Sources''' au bas de la page (''Ajouter une source pour la fiche entière'').
+* ''Modifier'' et ''Retirer'' se trouvent dans la liste qu’ouvre un livre foncé et dans la liste ''Sources'' au bas de la page. ''Retirer'' demande une confirmation.
+Dans tous les cas, la '''fenêtre de citation''' s’ouvre. ''Enregistrer'' enregistre aussitôt la citation, indépendamment du reste, et la page se recharge pour l’afficher ; ''Annuler'' ferme la fenêtre sans enregistrer.
 
 <!--T:21-->
 Dans la fenêtre :
@@ -175,15 +177,15 @@ Deux autres endroits permettent d’ajouter des sources :
 
 <!--T:17-->
 == Lire les sources ==
-* Une valeur qui a des sources est suivie d’une petite icône de livre, avec le nombre de ses citations s’il y en a plusieurs. Placez le pointeur dessus pour voir les titres de ses sources. Cliquez sur l’icône ou touchez-la, ou atteignez-la au clavier et appuyez sur Entrée : un encadré énumère les sources, avec le titre de chacune et l’endroit dans la source (''p. 14'', ''n° 25''), la citation textuelle dans sa langue originale et le commentaire. Échap, un clic ailleurs ou le bouton de fermeture ferme l’encadré.
+* Une valeur, une entrée ou un titre de section qui a des sources est suivi d’une petite icône de livre, avec le nombre de ses citations s’il y en a plusieurs. Placez le pointeur dessus pour voir les titres des sources. Cliquez sur l’icône ou touchez-la, ou atteignez-la au clavier et appuyez sur Entrée : un encadré énumère les sources, avec le titre de chacune et l’endroit dans la source (''p. 14'', ''n° 25''), la citation textuelle dans sa langue originale et le commentaire. Échap, un clic ailleurs ou le bouton de fermeture ferme l’encadré.
 * Chaque titre est un lien. Une source ''Publication'' ouvre la page de la publication. Toute autre source ouvre sa propre '''page de source''' : type, personnes (avec un lien vers leur page dans le carnet d’adresses ou leur page d’artiste), date, lieu, langue, titre original, numéro de référence, adresse web et description, ainsi que les fiches qui la citent, sous ''Citations dans les fiches'', avec leur nombre.
-* Au bas de la page, '''Sources''' compte les citations, par exemple ''3 sources (2 sur des champs, 1 sur la fiche entière)'', et énumère celles de la fiche dans son ensemble, suivies des éventuelles citations d’un champ que la page n’affiche pas.
+* Au bas de la page, '''Sources''' compte les citations, par exemple ''10 sources (6 sur des champs, 3 sur des sections, 1 sur la fiche entière)'', et énumère celles de la fiche dans son ensemble, suivies des éventuelles citations d’un champ ou d’une section que la page n’affiche pas.
 * Les pages des œuvres, des entrées du carnet d’adresses, des publications, des événements, des artistes et des sources montrent les icônes de la même façon, par exemple près des titres, des noms, des dates, des adresses et des relations ; chaque mesure d’une œuvre a la sienne.
 * Le bouton '''Affichage accessible''', en haut de la page, met des mots à côté des icônes, agrandit les boutons et écrit les sources en entier sous leur valeur au lieu de les mettre dans un encadré. Le navigateur retient ce réglage.
 
 <!--T:18-->
 === Qui voit quoi ===
-Les visiteurs ne voient une citation que si ''Publique'' est coché pour la citation et pour sa source. La vue des rédacteurs montre toutes les citations, et celles que les visiteurs ne voient pas portent la mention ''(non publique)''. Lorsqu’une entrée cache le nom d’une personne, par exemple sous ''Collection privée'' dans une provenance, les visiteurs n’en voient pas non plus les sources, car elles pourraient révéler le nom.
+Les visiteurs ne voient une citation que si ''Publique'' est coché pour la citation et pour sa source. La vue des rédacteurs montre toutes les citations, et celles que les visiteurs ne voient pas portent la mention ''(non publique)''. Lorsqu’une entrée cache le nom d’une personne, par exemple sous ''Collection privée'' dans une provenance, les visiteurs n’en voient pas non plus les sources, car elles pourraient révéler le nom. En revanche, une citation publique sur une section entière est visible même si les visiteurs n’en voient aucune entrée.
 
 <!--T:19-->
 == L’ancien champ pour la source des données ==

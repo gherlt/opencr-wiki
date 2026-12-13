@@ -50,7 +50,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:30-->
 ; <span id="Citation"></span>Citation
-: Sur openCR, le lien entre une valeur, ou une fiche entière, et la [[#Source|source]] dont elle provient, avec l’endroit dans la source, par exemple une page. Une petite icône de livre après une valeur signale ses citations ; s’il y en a plusieurs, elle en indique le nombre. Voir [[Sources and citations/fr|Sources et citations]].
+: Sur openCR, le lien entre une valeur, une entrée ou une fiche entière et la [[#Source|source]] dont elle provient, avec l’endroit dans la source, par exemple une page. Une petite icône de livre après une valeur signale ses citations ; s’il y en a plusieurs, elle en indique le nombre. Voir [[Sources and citations/fr|Sources et citations]].
 
 <!--T:37-->
 ; <span id="CollectingSociety"></span>Société de gestion collective (''collecting society'')
@@ -78,7 +78,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:41-->
 ; <span id="EditMode"></span>Mode édition (''Edit Mode'')
-: Sur openCR, l’affichage d’une page dans lequel ses rédacteurs peuvent la modifier. Le bouton ''Mode édition'', en haut de la page, l’active. Un signe plus ajoute alors une entrée, un crayon la modifie et une corbeille la supprime.
+: Sur openCR, l’affichage d’une page dans lequel ses rédacteurs peuvent la modifier. Le bouton ''Mode édition'', en haut de la page, l’active. Un signe plus ajoute alors une entrée, un crayon la modifie et une corbeille la supprime. Un livre ajoute une source, une bulle une note et un triangle d’avertissement une [[#RevisionRequest|demande de vérification]].
 
 <!--T:10-->
 ; <span id="Edition"></span>Édition (''edition'')

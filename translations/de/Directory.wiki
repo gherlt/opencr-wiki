@@ -65,7 +65,7 @@ Ein Eintrag kann mehrere Adressen haben, und sie ändern sich mit der Zeit; desh
 * '''Hauptadresse (standardmäßig angezeigt)''': die Hauptadresse des Eintrags, die seine Seite zeigt. Listen von Adressbucheinträgen zeigen ihren Ort und ihr Land. Die erste Adresse eines Eintrags ist seine Hauptadresse, und sie bleibt es, bis eine andere Adresse als Hauptadresse angehakt wird. Wird die Hauptadresse gelöscht, tritt die erste aktuelle Adresse an ihre Stelle;
 * '''Derzeit gültig''': ob die Adresse noch gilt. Die Liste kennzeichnet die übrigen als ''Nicht aktuell'';
 * einen eigenen Haken '''Öffentlich''', damit eine Adresse erfasst werden kann, ohne veröffentlicht zu werden;
-* ihre Quellen und Notizen (siehe [[Sources and citations/de|Quellen und Quellenangaben]]). Sobald eine Adresse gespeichert ist, hat ihr Pop-up Schaltflächen ''Quelle hinzufügen'' für Straße, Postleitzahl, Ort und Land sowie eine für die Adresse als Ganzes; Notizen werden auf dieselbe Weise hinzugefügt. Die Hauptadresse lässt sich auch auf der Seite des Eintrags belegen.
+* ihre Quellen und Notizen (siehe [[Sources and citations/de|Quellen und Quellenangaben]]). Sobald eine Adresse gespeichert ist, hat ihr Pop-up ein Buch und eine Sprechblase für Straße, Postleitzahl, Ort und Land sowie ein grünes Pluszeichen bei ''Quellen'' und bei ''Notizen'' für die Adresse als Ganzes. Die Hauptadresse lässt sich auch auf der Seite des Eintrags belegen.
 
 <!--T:9-->
 == Was die Öffentlichkeit sieht ==

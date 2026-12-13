@@ -502,7 +502,7 @@ Des notes peuvent être ajoutées aux œuvres, aux artistes, aux entrées du car
 |-
 | '''Type''' || De quel type de note il s’agit. || liste || Commentaire, Contexte, Histoire de la réception, Description, Demande de vérification
 |-
-| '''Champ''' || Le champ auquel se rapporte la note, ou la fiche entière. C’est le bouton qui ouvre la fenêtre contextuelle qui le détermine ; s’il vaut pour plusieurs champs, choisissez l’un d’eux. || fixé par le bouton, ou liste || 
+| '''Champ''' || Ce à quoi se rapporte la note : un champ, une entrée, une section ou la fiche entière. C’est l’icône qui ouvre la fenêtre contextuelle qui le détermine ; si elle vaut pour plusieurs champs, choisissez l’un d’eux. || fixé par le bouton, ou liste || 
 |-
 | '''Publique''' || Cochez pour montrer la note aux visiteurs. Seuls les rédacteurs du catalogue voient une note privée. || case à cocher || 
 |-

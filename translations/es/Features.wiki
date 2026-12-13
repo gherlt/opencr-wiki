@@ -37,7 +37,8 @@ Las funciones siguientes son para quienes elaboran un catálogo. Por dónde empe
 * '''Atribución.''' Registre las opiniones sobre si una obra es del artista, de su taller o no es suya. Véase [[Objects/es#Atribución|Atribución]].
 * '''Historial de propiedad en detalle.''' Para cada propietario: cómo adquirió la obra, dónde estaba y hasta qué punto es seguro; los préstamos y las lagunas de la historia tienen entradas propias. Véase [[Objects/es#Proveniencia|Proveniencia]].
 * '''Vocabularios comunes.''' Materiales, tipos, países y muchos otros términos se eligen de listas que openCR traduce; los colores proceden del [[Glossary/es#AAT|Art & Architecture Thesaurus]] de Getty. Véase [[Objects/es#Describir la obra|Describir la obra]].
-* '''Fuentes para cada afirmación.''' Cite cartas, informes, conversaciones o libros para un registro, para un solo campo o para una sola entrada, como un propietario o una edición. Véase [[Sources and citations/es|Fuentes y citas]].
+* '''Fuentes para cada afirmación.''' Cite cartas, informes, conversaciones o libros para un registro, para un solo campo, para una sola entrada, como un propietario o una edición, o para una sección entera de una obra. Véase [[Sources and citations/es|Fuentes y citas]].
+* '''Notas en su lugar.''' Escriba una observación sobre un registro entero, sobre una de las secciones de una obra o sobre una sola entrada, para los visitantes o solo para los editores. Véase [[Objects/es#Observaciones|Observaciones]].
 * '''Correcciones y suplementos.''' Registre lo que otra fuente dice de la misma obra, junto a sus propios datos. Véase [[Objects/es#Clasificación|Clasificación]].
 
 <!--T:6-->

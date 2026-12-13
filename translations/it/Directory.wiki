@@ -65,7 +65,7 @@ Una voce può avere più indirizzi, che cambiano nel tempo; per questo hanno una
 * '''Indirizzo principale (mostrato di norma)''': l’indirizzo principale della voce, quello mostrato nella sua pagina. Gli elenchi di voci della rubrica ne mostrano la città e il paese. Il primo indirizzo di una voce è il suo indirizzo principale e resta tale finché non se ne seleziona un altro. Se si elimina l’indirizzo principale, il suo posto viene preso dal primo indirizzo attuale;
 * '''Attualmente valido''': se l’indirizzo è ancora attuale. L’elenco segna gli altri come ''Non più attuale'';
 * la propria casella '''Pubblico''', così un indirizzo si può registrare senza pubblicarlo;
-* le sue fonti e le sue note (si veda [[Sources and citations/it|Fonti e citazioni]]). Una volta salvato un indirizzo, la sua finestra offre pulsanti ''Aggiungi una fonte'' per la via, il codice postale, la città e il paese, e uno per l’indirizzo nel suo insieme; le note si aggiungono allo stesso modo. Per l’indirizzo principale si possono aggiungere citazioni anche nella pagina della voce.
+* le sue fonti e le sue note (si veda [[Sources and citations/it|Fonti e citazioni]]). Una volta salvato un indirizzo, la sua finestra offre un libro e un fumetto per la via, il codice postale, la città e il paese, e un segno (+) verde accanto a ''Fonti'' e a ''Note'' per l’indirizzo nel suo insieme. Per l’indirizzo principale si possono aggiungere citazioni anche nella pagina della voce.
 
 <!--T:9-->
 == Che cosa vede il pubblico ==

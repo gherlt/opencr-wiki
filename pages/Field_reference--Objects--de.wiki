@@ -502,7 +502,7 @@ Notizen lassen sich zu Werken, Künstlern, Adressbucheinträgen, Ereignissen, Pu
 |-
 | '''Art''' || Um welche Art von Notiz es sich handelt. || Liste || Kommentar, Kontext, Wirkungsgeschichte, Beschreibung, Prüfanfrage
 |-
-| '''Feld''' || Das Feld, zu dem die Notiz gehört, oder der ganze Datensatz. Darüber entscheidet die Schaltfläche, die das Pop-up öffnet; steht sie für mehrere Felder, wählen Sie eines davon. || durch die Schaltfläche festgelegt oder eine Liste || 
+| '''Feld''' || Wozu die Notiz gehört: ein Feld, ein Eintrag, ein Abschnitt oder der ganze Datensatz. Darüber entscheidet das Symbol, das das Pop-up öffnet; steht es für mehrere Felder, wählen Sie eines davon. || durch die Schaltfläche festgelegt oder eine Liste || 
 |-
 | '''Öffentlich''' || Anhaken, um Besuchern die Notiz zu zeigen. Eine nicht öffentliche Notiz sehen nur die Bearbeiter des Werkverzeichnisses. || Ankreuzfeld || 
 |-

@@ -502,7 +502,7 @@ Se pueden añadir notas a obras, artistas, entradas del directorio, eventos, pub
 |-
 | '''Tipo''' || Qué clase de nota es. || lista || Comentario, Contexto, Historia de la recepción, Descripción, Solicitud de revisión
 |-
-| '''Campo''' || El campo al que pertenece la nota, o el registro completo. Lo decide el botón que abre la ventana emergente; cuando el botón representa varios campos, elija uno de ellos. || fijado por el botón, o una lista || 
+| '''Campo''' || A qué pertenece la nota: un campo, una entrada, una sección o el registro completo. Lo decide el icono que abre la ventana emergente; cuando el icono representa varios campos, elija uno de ellos. || fijado por el botón, o una lista || 
 |-
 | '''Público''' || Marque para mostrar la nota a los visitantes. Una nota privada solo la ven los editores del catálogo. || casilla || 
 |-

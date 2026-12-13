@@ -6,10 +6,10 @@ Ogni affermazione di un catalogo ragionato dovrebbe essere verificabile: quale l
 
 <!--T:2-->
 * Una '''fonte''' è ciò da cui proviene un’informazione: una pubblicazione, una lettera, una perizia, un’intervista, una conversazione con l’artista, un sito web. Si inserisce una sola volta e si riutilizza ovunque venga citata, in qualsiasi catalogo.
-* Una '''citazione''' collega una [[Glossary/it#Record|scheda]], o un suo campo, a una fonte, con l’indicazione del punto della fonte: «questa data proviene da quella lettera, pagina 2».
+* Una '''citazione''' collega una [[Glossary/it#Record|scheda]], o una sua parte, a una fonte, con l’indicazione del punto della fonte: «questa data proviene da quella lettera, pagina 2». La parte può essere un singolo valore, una voce, come un proprietario, oppure, per un’opera, un’intera sezione.
 
 <!--T:3-->
-Una scheda o un campo può avere un numero qualsiasi di citazioni.
+Tutti possono avere un numero qualsiasi di citazioni.
 
 <!--T:4-->
 == Fonti ==
@@ -108,11 +108,11 @@ Le scansioni o le fotografie di una fonte, per esempio di una lettera o di un ce
 
 <!--T:12-->
 == Citazioni ==
-Una citazione collega una scheda, o uno dei suoi campi, a una fonte. Contiene:
+Una citazione collega una scheda, o una sua parte, a una fonte. Contiene:
 {| class="wikitable"
 ! Campo !! Contenuto
 |-
-| '''Campo''' || Il campo che la citazione documenta, oppure ''Intera scheda''.
+| '''Campo''' || Ciò che la citazione documenta: un valore, una voce, una sezione oppure ''Intera scheda''. Lo decide l’icona su cui si fa clic.
 |-
 | '''Fonte''' || Una fonte esistente, da trovare tramite il suo nome negli elenchi, o una nuova. Prima che si scriva qualcosa, l’elenco propone le fonti già citate nel catalogo dell’artista.
 |-
@@ -155,11 +155,13 @@ Chi può modificare una scheda può aggiungerne, modificarne e rimuoverne le cit
 
 <!--T:15-->
 === Aggiungere citazioni ===
-Le citazioni si aggiungono nella pagina della scheda stessa, nella vista dei curatori (''[[Glossary/it#EditMode|Modalità di modifica]]''): la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte. I pulsanti compaiono per chi può modificare la scheda.
-* ''Aggiungi una fonte'', un piccolo libro con un segno (+) dopo un valore, aggiunge una citazione a quel valore. Le misure, gli indirizzi, le relazioni e i nomi alternativi mostrati nella pagina hanno un pulsante proprio. Lo stesso vale, nella pagina di un’opera, per ogni altro titolo, persona o ente, [[Objects/it#Attribuzione|attribuzione]], voce della [[Objects/it#Provenienza|provenienza]], vendita, parte, edizione, esemplare e singolo esemplare, e per ogni immagine di un’opera, di un evento o di una pubblicazione. Le citazioni degli indirizzi di una voce della rubrica si aggiungono nella loro finestra, nella pagina ''Indirizzi'' della voce (si veda [[Directory/it#Indirizzi|Indirizzi]]).
-* ''Aggiungi una fonte per l’intera scheda'', sotto '''Fonti''' in fondo alla pagina, aggiunge una citazione alla scheda nel suo insieme.
-* ''Modifica'' e ''Rimuovi'' si trovano nel riquadro che elenca le fonti di un valore e nell’elenco ''Fonti'' in fondo alla pagina. ''Rimuovi'' chiede una conferma.
-Ogni pulsante apre la '''finestra delle citazioni'''. ''Salva'' salva subito la citazione, da sola, e la pagina si ricarica per mostrarla; ''Annulla'' chiude la finestra senza salvare.
+Le citazioni si aggiungono nella pagina della scheda stessa, nella vista dei curatori (''[[Glossary/it#EditMode|Modalità di modifica]]''): la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte. Le icone compaiono per chi può modificare la scheda.
+* '''Il libro''' dopo un valore aggiunge una citazione a quel valore. Finché è pallido, non c’è ancora nessuna fonte, e un clic apre la finestra per inserirne una (''Aggiungi una fonte''). Un libro scuro ha già delle fonti; se sono più di una, un numero indica quante. Un clic le elenca, con ''Aggiungi un’altra fonte'' alla fine.
+* '''Nella pagina di un’opera''' c’è un libro anche accanto al titolo di ogni sezione, per la sezione nel suo insieme, e accanto alla maggior parte delle voci: titoli, persone ed enti, [[Objects/it#Attribuzione|attribuzioni]], proprietari nella [[Objects/it#Provenienza|provenienza]], mostre, vendite, misure, parti, edizioni, esemplari, singoli esemplari, opere correlate e immagini. Per i materiali, gli attributi e le date, le citazioni si aggiungono accanto al titolo della loro sezione.
+* '''Nelle altre pagine''' c’è un libro anche accanto a indirizzi, relazioni, nomi alternativi, opere esposte in un evento e immagini di un evento o di una pubblicazione. Le citazioni degli indirizzi di una voce della rubrica si aggiungono nella loro finestra, nella pagina ''Indirizzi'' della voce (si veda [[Directory/it#Indirizzi|Indirizzi]]).
+* '''Per la scheda nel suo insieme''', faccia clic sul segno (+) verde accanto al titolo '''Fonti''' in fondo alla pagina (''Aggiungi una fonte per l’intera scheda'').
+* ''Modifica'' e ''Rimuovi'' si trovano nell’elenco che si apre da un libro scuro e nell’elenco ''Fonti'' in fondo alla pagina. ''Rimuovi'' chiede una conferma.
+In tutti i casi si apre la '''finestra delle citazioni'''. ''Salva'' salva subito la citazione, da sola, e la pagina si ricarica per mostrarla; ''Annulla'' chiude la finestra senza salvare.
 
 <!--T:21-->
 Nella finestra:
@@ -175,15 +177,15 @@ Le fonti si collegano anche in altri due punti:
 
 <!--T:17-->
 == Leggere le fonti ==
-* Un valore con fonti è seguito da una piccola icona a forma di libro, con il numero delle citazioni se sono più di una. Vi passi sopra con il mouse per vedere i titoli delle fonti. Se vi fa clic o la tocca, oppure la raggiunge con la tastiera e preme Invio, un riquadro le elenca: il titolo di ogni fonte con il punto della fonte (''p. 14'', ''n. 25''), la citazione testuale nella lingua originale e il commento. Esc, un clic altrove o il pulsante di chiusura chiudono il riquadro.
+* Un valore, una voce o il titolo di una sezione con fonti è seguito da una piccola icona a forma di libro, con il numero delle citazioni se sono più di una. Vi passi sopra con il mouse per vedere i titoli delle fonti. Se vi fa clic o la tocca, oppure la raggiunge con la tastiera e preme Invio, un riquadro le elenca: il titolo di ogni fonte con il punto della fonte (''p. 14'', ''n. 25''), la citazione testuale nella lingua originale e il commento. Esc, un clic altrove o il pulsante di chiusura chiudono il riquadro.
 * Ogni titolo è un link. Una fonte ''Pubblicazione'' apre la pagina della pubblicazione. Qualsiasi altra fonte apre la propria '''pagina della fonte''': tipo, persone (con un link alla loro pagina della rubrica o dell’artista), data, luogo, lingua, titolo originale, numero di riferimento, indirizzo web e descrizione, e le schede che la citano, sotto ''Citazioni nelle schede'' con il loro numero.
-* In fondo alla pagina, '''Fonti''' conta le citazioni, per esempio ''3 fonti (2 su campi, 1 sull’intera scheda)'', ed elenca quelle della scheda nel suo insieme, seguite dalle eventuali citazioni di un campo che la pagina non mostra.
+* In fondo alla pagina, '''Fonti''' conta le citazioni, per esempio ''10 fonti (6 su campi, 3 su sezioni, 1 sull’intera scheda)'', ed elenca quelle della scheda nel suo insieme, seguite dalle eventuali citazioni di un campo o di una sezione che la pagina non mostra.
 * Le pagine di opere, voci della rubrica, pubblicazioni, eventi, artisti e fonti mostrano questi segni allo stesso modo, per esempio accanto a titoli, nomi, date, indirizzi e relazioni; ogni misura di un’opera ha il proprio.
 * L’interruttore '''Visualizzazione accessibile''' in alto nella pagina mette parole accanto alle icone, ingrandisce i pulsanti e scrive le fonti per intero sotto il loro valore invece che in un riquadro. Il browser ricorda l’impostazione.
 
 <!--T:18-->
 === Chi vede che cosa ===
-I visitatori vedono una citazione solo se sia la citazione sia la sua fonte sono impostate come ''Pubblica''. Nella vista dei curatori compaiono tutte le citazioni, e quelle nascoste ai visitatori sono contrassegnate con ''(non pubblica)''. Se una voce nasconde il nome di una persona, per esempio come ''Collezione privata'' nella storia della proprietà, i visitatori non ne vedono nemmeno le fonti, perché potrebbero rivelarne il nome.
+I visitatori vedono una citazione solo se sia la citazione sia la sua fonte sono impostate come ''Pubblica''. Nella vista dei curatori compaiono tutte le citazioni, e quelle nascoste ai visitatori sono contrassegnate con ''(non pubblica)''. Se una voce nasconde il nome di una persona, per esempio come ''Collezione privata'' nella storia della proprietà, i visitatori non ne vedono nemmeno le fonti, perché potrebbero rivelarne il nome. Una citazione pubblica su un’intera sezione è invece visibile anche se i visitatori non vedono nessuna delle sue voci.
 
 <!--T:19-->
 == Il vecchio campo per l’origine dei dati ==

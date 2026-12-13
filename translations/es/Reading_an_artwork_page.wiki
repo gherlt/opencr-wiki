@@ -55,7 +55,7 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |}
 
 <!--T:5-->
-Los nombres de personas, instituciones, exposiciones y publicaciones suelen ser enlaces: llevan a la página correspondiente, por ejemplo a todo lo que el catálogo contiene sobre una galería. Un pequeño icono de libro detrás de un valor o de una entrada indica sus fuentes: señálelo con el puntero para ver los títulos de las fuentes, o haga clic en él o tóquelo para enumerarlas (véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]]).
+Los nombres de personas, instituciones, exposiciones y publicaciones suelen ser enlaces: llevan a la página correspondiente, por ejemplo a todo lo que el catálogo contiene sobre una galería. Detrás de un valor, de una entrada o de un encabezado, un pequeño icono de libro indica sus fuentes, y un pequeño bocadillo, una nota de los autores del catálogo: señale el icono con el puntero para una vista previa, o haga clic en él o tóquelo para leerlo todo (véase [[Sources and citations/es#Leer las fuentes|Leer las fuentes]]).
 
 <!--T:6-->
 == En la parte inferior ==

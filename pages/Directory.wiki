@@ -65,7 +65,7 @@ An entry can have several addresses, and they change over time, so they have a p
 * '''Primary address (shown by default)''': the main address of the entry, the one its page shows. Lists of directory entries show its city and country. The first address of an entry is its primary address, and it stays primary until another address is ticked as primary. When the primary address is deleted, the first current address takes its place;
 * '''Currently valid''': whether the address is still current. The list marks the others as ''Not current'';
 * its own '''Public''' tick, so an address can be recorded without being published;
-* its sources and notes (see [[Sources and citations]]). Once an address is saved, its pop-up has ''Add source'' buttons for the street, the ZIP code, the city and the country, and one for the address as a whole; notes are added in the same way. The primary address can also be cited on the entry's page.
+* its sources and notes (see [[Sources and citations]]). Once an address is saved, its pop-up has a book and a speech bubble for the street, the ZIP code, the city and the country, and a green plus sign at ''Sources'' and at ''Notes'' for the address as a whole. The primary address can also be cited on the entry's page.
 
 <!--T:9-->
 == What the public sees ==

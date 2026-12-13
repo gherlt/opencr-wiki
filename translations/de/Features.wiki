@@ -37,7 +37,8 @@ Die folgenden Funktionen sind für alle, die ein Werkverzeichnis aufbauen. Womit
 * '''Zuschreibung.''' Halten Sie die Meinungen darüber fest, ob ein Werk vom Künstler, aus seiner Werkstatt oder nicht von ihm stammt. Siehe [[Objects/de#Zuschreibung|Zuschreibung]].
 * '''Provenienz im Einzelnen.''' Zu jedem Eigentümer: wie er das Werk erworben hat, wo er war und wie sicher das ist; Leihgaben und Lücken in der Geschichte haben eigene Einträge. Siehe [[Objects/de#Provenienz|Provenienz]].
 * '''Gemeinsame Vokabulare.''' Materialien, Typen, Länder und viele andere Begriffe werden aus Listen gewählt, die openCR übersetzt; die Farben stammen aus dem [[Glossary/de#AAT|Art & Architecture Thesaurus]] von Getty. Siehe [[Objects/de#Das Werk beschreiben|Das Werk beschreiben]].
-* '''Quellen für jede Aussage.''' Belegen Sie einen Datensatz, ein einzelnes Feld oder einen einzelnen Eintrag, etwa einen Eigentümer oder eine Auflage, mit Briefen, Gutachten, Gesprächen oder Büchern. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+* '''Quellen für jede Aussage.''' Belegen Sie einen Datensatz, ein einzelnes Feld, einen einzelnen Eintrag, etwa einen Eigentümer oder eine Auflage, oder einen ganzen Abschnitt eines Werks mit Briefen, Gutachten, Gesprächen oder Büchern. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+* '''Notizen dort, wo sie hingehören.''' Schreiben Sie eine Bemerkung zu einem ganzen Datensatz, zu einem Abschnitt eines Werks oder zu einem einzelnen Eintrag, für Besucher oder nur für die Bearbeiter. Siehe [[Objects/de#Anmerkungen|Anmerkungen]].
 * '''Korrekturen und Ergänzungen.''' Halten Sie fest, was eine andere Quelle über dasselbe Werk sagt, neben Ihren eigenen Daten. Siehe [[Objects/de#Klassifizierung|Klassifizierung]].
 
 <!--T:6-->

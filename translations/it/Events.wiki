@@ -82,7 +82,7 @@ Le immagini dell’evento, come vedute dell’allestimento, inviti o manifesti, 
 
 <!--T:19-->
 == Fonti e note ==
-I blocchi ''Fonti'' e ''Note'' della pagina dell’evento registrano da dove provengono le informazioni ed eventuali osservazioni sull’evento. Si possono documentare con citazioni, una per una, anche il nome, il tipo di evento e ogni opera esposta. Si veda [[Sources and citations/it|Fonti e citazioni]].
+I blocchi ''Fonti'' e ''Note'' della pagina dell’evento registrano da dove provengono le informazioni ed eventuali osservazioni sull’evento. Anche il nome, il tipo di evento e ogni opera esposta possono avere fonti e note proprie. Si veda [[Sources and citations/it|Fonti e citazioni]].
 
 <!--T:14-->
 == Prima della pubblicazione ==

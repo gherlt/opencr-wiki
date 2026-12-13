@@ -55,7 +55,7 @@ The page of an artwork (''Object details'') brings together everything the catal
 |}
 
 <!--T:5-->
-Names of people, institutions, exhibitions and publications are usually links: they lead to the respective page, for example to everything the catalogue holds about a gallery. A small book icon after a value or an entry marks its sources: point at it to see their titles, or click or tap it to list them (see [[Sources and citations#Reading sources|Reading sources]]).
+Names of people, institutions, exhibitions and publications are usually links: they lead to the respective page, for example to everything the catalogue holds about a gallery. After a value, an entry or a heading, a small book icon marks its sources, and a small speech bubble a note from the catalogue's authors: point at the icon for a preview, or click or tap it to read everything (see [[Sources and citations#Reading sources|Reading sources]]).
 
 <!--T:6-->
 == At the bottom ==

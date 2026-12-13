@@ -55,7 +55,7 @@ La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catal
 |}
 
 <!--T:5-->
-Les noms de personnes, d’institutions, d’expositions et de publications sont généralement des liens : ils mènent à la page correspondante, par exemple à tout ce que le catalogue contient sur une galerie. Une petite icône de livre après une valeur ou une entrée signale ses sources : placez le pointeur dessus pour voir leurs titres, ou cliquez dessus ou touchez-la pour en afficher la liste (voir [[Sources and citations/fr#Lire les sources|Lire les sources]]).
+Les noms de personnes, d’institutions, d’expositions et de publications sont généralement des liens : ils mènent à la page correspondante, par exemple à tout ce que le catalogue contient sur une galerie. Après une valeur, une entrée ou un titre, une petite icône de livre signale les sources, et une petite bulle une note des auteurs du catalogue : placez le pointeur sur l’icône pour un aperçu, ou cliquez dessus ou touchez-la pour tout lire (voir [[Sources and citations/fr#Lire les sources|Lire les sources]]).
 
 <!--T:6-->
 == En bas de la page ==

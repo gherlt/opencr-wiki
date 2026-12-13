@@ -50,7 +50,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:30-->
 ; <span id="Citation"></span>Quellenangabe (''citation'')
-: In openCR die Verknüpfung eines Werts oder eines ganzen Datensatzes mit der [[#Source|Quelle]], aus der er stammt, samt der Stelle in der Quelle, etwa einer Seite. Ein kleines Buchsymbol hinter einem Wert kennzeichnet seine Quellenangaben; bei mehreren zeigt es ihre Anzahl. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+: In openCR die Verknüpfung eines Werts, eines Eintrags oder eines ganzen Datensatzes mit der [[#Source|Quelle]], aus der er stammt, samt der Stelle in der Quelle, etwa einer Seite. Ein kleines Buchsymbol hinter einem Wert kennzeichnet seine Quellenangaben; bei mehreren zeigt es ihre Anzahl. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
 
 <!--T:37-->
 ; <span id="CollectingSociety"></span>Verwertungsgesellschaft (''collecting society'')
@@ -78,7 +78,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:41-->
 ; <span id="EditMode"></span>Bearbeitungsmodus (''Edit Mode'')
-: In openCR die Ansicht einer Seite, in der ihre Bearbeiter sie ändern können. Die Schaltfläche ''Bearbeitungsmodus'' oben auf der Seite schaltet sie ein. Dann fügt ein Pluszeichen einen Eintrag hinzu, ein Stift ändert ihn, und ein Papierkorb löscht ihn.
+: In openCR die Ansicht einer Seite, in der ihre Bearbeiter sie ändern können. Die Schaltfläche ''Bearbeitungsmodus'' oben auf der Seite schaltet sie ein. Dann fügt ein Pluszeichen einen Eintrag hinzu, ein Stift ändert ihn, und ein Papierkorb löscht ihn. Ein Buch fügt eine Quelle hinzu, eine Sprechblase eine Notiz und ein Warndreieck eine [[#RevisionRequest|Prüfanfrage]].
 
 <!--T:10-->
 ; <span id="Edition"></span>Auflage (''edition'')

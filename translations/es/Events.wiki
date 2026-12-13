@@ -82,7 +82,7 @@ Las imágenes del evento, como vistas de la instalación, invitaciones o cartele
 
 <!--T:19-->
 == Fuentes y notas ==
-Los bloques ''Fuentes'' y ''Notas'' de la página del evento registran de dónde procede la información y cualquier observación sobre el evento. El nombre, el tipo de evento y cada obra mostrada también pueden citarse uno por uno. Véase [[Sources and citations/es|Fuentes y citas]].
+Los bloques ''Fuentes'' y ''Notas'' de la página del evento registran de dónde procede la información y cualquier observación sobre el evento. El nombre, el tipo de evento y cada obra mostrada también pueden tener sus propias fuentes y notas. Véase [[Sources and citations/es|Fuentes y citas]].
 
 <!--T:14-->
 == Antes de publicar ==

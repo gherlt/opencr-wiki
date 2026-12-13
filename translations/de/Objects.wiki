@@ -79,11 +79,39 @@ Monotypien, Plakate, Papierarbeiten, Entwürfe, Farbzeichnungen und Texte haben 
 
 <!--T:10-->
 === Anmerkungen ===
-Notizen werden nicht in den Hauptdaten erfasst. Auf der Seite des Werks hat der Block '''Anmerkungen''' im Bearbeitungsmodus ein Symbol zum Hinzufügen, das das Notiz-Pop-up öffnet; Stift und Papierkorb neben einer Notiz ändern oder löschen sie. ''Notiz hinzufügen'' hinter einem einzelnen Wert fügt eine Notiz zu diesem Wert hinzu. Eine Notiz hat eine '''Art''', ist '''Öffentlich''' oder nicht und enthält einen Text je Sprache, jeweils mit optionalem Titel. Nicht öffentliche Notizen sehen nur die Bearbeiter des Werkverzeichnisses. Öffentliche Notizen erscheinen auf der Werkseite in der Sprache des Besuchers; fehlt einer Notiz der Text in dieser Sprache, wird eine automatische Übersetzung angezeigt, mit einer Zeile, die die Originalsprache nennt, oder der Originaltext, wenn gerade keine Übersetzung verfügbar ist. Im Bearbeitungsmodus zeigt jede Notiz alle ihre Texte und nennt einen fehlenden deutschen, englischen oder spanischen Text; bei einer öffentlichen Notiz bereitet eine Schaltfläche die Übersetzung zur Prüfung vor. Nicht öffentliche Notizen werden nie an den Übersetzungsdienst geschickt. Jede Grafikauflage und jeder Eintrag unter ''Exemplare'' hat einen eigenen Block '''Anmerkungen'''. Muss etwas noch einmal geprüft werden, wählen Sie als ''Art'' die ''Prüfanfrage''. Eine solche Notiz ist immer privat und bleibt offen, bis jemand sie erledigt (siehe [[Building a catalogue raisonné/de#Prüfanfragen|Prüfanfragen]]).
+Notizen werden nicht in den Hauptdaten erfasst, sondern auf der Seite des Werks im Bearbeitungsmodus. Für eine Notiz zum ganzen Werk klicken Sie auf das grüne Pluszeichen neben der Überschrift '''Anmerkungen'''; jede Grafikauflage, jeder Eintrag unter ''Exemplare'' und jeder Bestandteil hat einen eigenen Block '''Anmerkungen'''. Für eine Notiz zu einem einzelnen Wert, einem Eintrag oder einem Abschnitt klicken Sie auf die Sprechblase dahinter (siehe [[#Abschnitte der Werkseite|Abschnitte der Werkseite]]). Eine Notiz hat eine '''Art''', ist '''Öffentlich''' oder nicht und enthält einen Text je Sprache, jeweils mit optionalem Titel. Stift und Papierkorb neben einer Notiz ändern oder löschen sie. Muss etwas noch einmal geprüft werden, wählen Sie als ''Art'' die ''Prüfanfrage''. Eine solche Notiz ist immer privat und bleibt offen, bis jemand sie erledigt (siehe [[Building a catalogue raisonné/de#Prüfanfragen|Prüfanfragen]]).
+
+<!--T:35-->
+Wer eine Notiz sieht, und in welcher Sprache:
+* '''Private Notizen''' sehen nur die Bearbeiter des Werkverzeichnisses. Sie werden nie an den Übersetzungsdienst geschickt.
+* '''Öffentliche Notizen in einem Block „Anmerkungen“''' erscheinen in der Sprache des Besuchers. Fehlt einer Notiz der Text in dieser Sprache, wird eine automatische Übersetzung angezeigt, mit einer Zeile, die die Originalsprache nennt, oder der Originaltext, wenn gerade keine Übersetzung verfügbar ist. Im Bearbeitungsmodus zeigt jede dieser Notizen alle ihre Texte und nennt einen fehlenden deutschen, englischen oder spanischen Text; bei einer öffentlichen Notiz bereitet eine Schaltfläche die Übersetzung zur Prüfung vor.
+* '''Öffentliche Notizen zu einem Wert, einem Eintrag oder einem Abschnitt''' erscheinen an dieser Stelle als kleine Sprechblase. Sie werden nicht automatisch übersetzt: Gibt es keinen Text in der Sprache des Besuchers, wird der englische gezeigt oder, wenn auch dieser fehlt, einer in einer anderen Sprache. Sehen Besucher die Überschrift des Abschnitts nicht, etwa weil der Abschnitt leer ist, steht die Notiz im Block „Anmerkungen“, mit dem Namen des Abschnitts.
+* '''Verborgene Einträge:''' Besucher sehen keine Notizen zu einem Eintrag, der nicht öffentlich ist oder dessen Name verborgen wird, etwa als ''Privatsammlung''. Eine öffentliche Notiz zum ganzen Abschnitt sehen sie dagegen. Nennen Sie deshalb in einer öffentlichen Notiz zur ''Provenienz'' nie einen verborgenen Eigentümer.
 
 <!--T:25-->
 == Abschnitte der Werkseite ==
 Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Abschnitts ein Pop-up für einen neuen Eintrag, der Stift vor einem Eintrag öffnet diesen, und der Papierkorb dahinter löscht ihn. In einem Pop-up speichert Strg+Eingabe. Nach dem Speichern wird die Seite neu geladen. Mit einem Eintrag werden auch seine Anmerkungen und Quellenangaben gelöscht; die Rückfrage vor dem Löschen nennt sie. Solche Fragen lassen sich mit der Tastatur beantworten: ''J'' oder Eingabe für Ja, ''N'' oder Escape für Nein. Neben seiner ID zeigt das Werk seinen Bearbeitern, wann und von wem der Datensatz angelegt und zuletzt geändert wurde. Ausnahmen sind die Tags (farbige Schaltflächen, siehe [[#Tags|unten]]), die Einzelexemplare (eine eigene Seite) und die Abbildungen (''Bildermanagement'').
+
+<!--T:36-->
+'''Die Symbole für Quellen, Notizen und Anfragen.''' Im ''Bearbeitungsmodus'' stehen hinter Abschnittsüberschriften, Einträgen und vielen Werten bis zu drei weitere Symbole:
+{| class="wikitable"
+! Symbol !! Wofür es da ist
+|-
+| Buch || [[Sources and citations/de|Quellen]]: woher die Angabe stammt
+|-
+| Sprechblase || [[#Anmerkungen|Notizen]]: eine Bemerkung, für Besucher oder nur für die Bearbeiter
+|-
+| Warndreieck || [[Building a catalogue raisonné/de#Prüfanfragen|Prüfanfragen]]: etwas muss noch einmal geprüft werden
+|}
+Ein blasses Symbol bedeutet, dass es dort noch nichts gibt: Klicken Sie es an, um etwas hinzuzufügen. Ein dunkles Buch oder eine dunkle Sprechblase enthält bereits Quellen oder Notizen; sind es mehrere, nennt eine Zahl ihre Anzahl. Klicken Sie darauf, um sie zu lesen, zu ändern, zu löschen oder weitere hinzuzufügen. Das Dreieck wird stattdessen orange oder rot. Sie können alle drei unbeachtet lassen; ein Werkverzeichnis ist auch ohne sie vollständig.
+
+<!--T:37-->
+'''An der Überschrift oder am Eintrag?''' Die Symbole an einer Überschrift gelten für den Abschnitt als Ganzes. Verwenden Sie sie für etwas, das auf alle seine Einträge zutrifft, etwa „Alle Maße wurden ohne Rahmen genommen“, oder für einen leeren Abschnitt: „Über die früheren Eigentümer ist nichts bekannt.“ Die Symbole an einem Eintrag gelten nur für diesen Eintrag. Manche Einträge haben nicht alle drei:
+* '''Materialien & Techniken, Attribute, Daten/Dauer:''' Ihre Einträge haben nur das Dreieck. Quellen und Notizen gehören an die Überschrift.
+* '''Maße:''' Jeder Eintrag hat ein Buch und ein Dreieck. Notizen gehören an die Überschrift.
+* '''Farben und Tags (Inhaltsmarkierungen)''' haben die Symbole nur an der Überschrift.
+* '''Referenzen:''' Ein Eintrag hat kein Buch, denn die Publikation ist selbst die Quelle.
+* '''Auflagen, Exemplare und Bestandteile des Objektes:''' Statt einer Sprechblase hat jeder dieser Einträge einen eigenen Block ''Anmerkungen''.
 
 <!--T:11-->
 == Das Werk beschreiben ==

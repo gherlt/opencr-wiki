@@ -502,7 +502,7 @@ Si possono aggiungere note a opere, artisti, voci della rubrica, eventi, pubblic
 |-
 | '''Tipo''' || Di che tipo di nota si tratta. || elenco || Commento, Contesto, Storia della ricezione, Descrizione, Richiesta di verifica
 |-
-| '''Campo''' || Il campo a cui appartiene la nota, oppure l’intera scheda. Lo determina il pulsante che apre la finestra pop-up; se il pulsante vale per più campi, sceglierne uno. || stabilito dal pulsante, oppure un elenco || 
+| '''Campo''' || A che cosa appartiene la nota: un campo, una voce, una sezione o l’intera scheda. Lo determina l’icona che apre la finestra pop-up; se l’icona vale per più campi, sceglierne uno. || stabilito dal pulsante, oppure un elenco || 
 |-
 | '''Pubblica''' || Selezionare per mostrare la nota ai visitatori. Una nota privata è visibile solo ai curatori del catalogo. || casella di spunta || 
 |-

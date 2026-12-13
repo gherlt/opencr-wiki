@@ -55,7 +55,7 @@ La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il c
 |}
 
 <!--T:5-->
-I nomi di persone, istituzioni, mostre e pubblicazioni sono di solito link: portano alla pagina corrispondente, per esempio a tutto ciò che il catalogo contiene su una galleria. Una piccola icona a forma di libro dopo un valore o una voce ne segnala le fonti: vi passi sopra con il mouse per vederne i titoli, oppure faccia clic o la tocchi per elencarle (si veda [[Sources and citations/it#Leggere le fonti|Leggere le fonti]]).
+I nomi di persone, istituzioni, mostre e pubblicazioni sono di solito link: portano alla pagina corrispondente, per esempio a tutto ciò che il catalogo contiene su una galleria. Dopo un valore, una voce o un titolo, una piccola icona a forma di libro segnala le fonti e un piccolo fumetto una nota degli autori del catalogo: passi con il mouse sull’icona per un’anteprima, oppure vi faccia clic o la tocchi per leggere tutto (si veda [[Sources and citations/it#Leggere le fonti|Leggere le fonti]]).
 
 <!--T:6-->
 == In fondo ==

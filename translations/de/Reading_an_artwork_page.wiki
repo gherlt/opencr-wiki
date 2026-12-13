@@ -55,7 +55,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |}
 
 <!--T:5-->
-Namen von Personen, Institutionen, Ausstellungen und Publikationen sind meist Links: Sie führen zur jeweiligen Seite, zum Beispiel zu allem, was das Werkverzeichnis über eine Galerie enthält. Ein kleines Buchsymbol hinter einem Wert oder einem Eintrag kennzeichnet seine Quellen: Zeigen Sie mit dem Mauszeiger darauf, um ihre Titel zu sehen, oder klicken oder tippen Sie es an, um sie aufzulisten (siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]]).
+Namen von Personen, Institutionen, Ausstellungen und Publikationen sind meist Links: Sie führen zur jeweiligen Seite, zum Beispiel zu allem, was das Werkverzeichnis über eine Galerie enthält. Hinter einem Wert, einem Eintrag oder einer Überschrift kennzeichnet ein kleines Buchsymbol die Quellen und eine kleine Sprechblase eine Notiz der Autoren des Werkverzeichnisses: Zeigen Sie mit dem Mauszeiger auf das Symbol, um eine Vorschau zu sehen, oder klicken oder tippen Sie es an, um alles zu lesen (siehe [[Sources and citations/de#Quellen lesen|Quellen lesen]]).
 
 <!--T:6-->
 == Unten ==

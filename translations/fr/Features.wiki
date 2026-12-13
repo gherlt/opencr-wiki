@@ -37,7 +37,8 @@ Les fonctionnalités ci-dessous s’adressent à ceux qui élaborent un catalogu
 * '''Attribution.''' Enregistrez les opinions sur la question de savoir si une œuvre est de l’artiste, de son atelier ou d’une autre main. Voir [[Objects/fr#Attribution|Attribution]].
 * '''La provenance en détail.''' Pour chaque propriétaire : comment il a acquis l’œuvre, où il se trouvait et avec quelle certitude on le sait ; les prêts et les lacunes de la provenance ont leurs propres entrées. Voir [[Objects/fr#Provenance|Provenance]].
 * '''Des vocabulaires communs.''' Les matériaux, les types, les pays et beaucoup d’autres termes se choisissent dans des listes qu’openCR traduit ; les couleurs viennent de l’[[Glossary/fr#AAT|Art & Architecture Thesaurus]] du Getty. Voir [[Objects/fr#Décrire l’œuvre|Décrire l’œuvre]].
-* '''Des sources pour chaque information.''' Citez des lettres, des rapports, des conversations ou des livres pour une fiche, pour un seul champ ou pour une seule entrée, comme un propriétaire ou une édition. Voir [[Sources and citations/fr|Sources et citations]].
+* '''Des sources pour chaque information.''' Citez des lettres, des rapports, des conversations ou des livres pour une fiche, pour un seul champ, pour une seule entrée, comme un propriétaire ou une édition, ou pour une section entière d’une œuvre. Voir [[Sources and citations/fr|Sources et citations]].
+* '''Des notes à leur place.''' Écrivez une remarque sur une fiche entière, sur une des sections d’une œuvre ou sur une seule entrée, pour les visiteurs ou pour les rédacteurs seulement. Voir [[Objects/fr#Notes|Notes]].
 * '''Corrections et compléments.''' Enregistrez ce qu’une autre source dit de la même œuvre, à côté de vos propres données. Voir [[Objects/fr#Classification|Classification]].
 
 <!--T:6-->

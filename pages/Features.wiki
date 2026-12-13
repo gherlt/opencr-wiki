@@ -37,7 +37,8 @@ The features below are for those who build a catalogue. Where to begin: [[Buildi
 * '''Attribution.''' Record the opinions on whether a work is by the artist, by the workshop or not by the artist. See [[Objects#Attribution|Attribution]].
 * '''Ownership history in detail.''' For each owner: how they came by the work, where they were and how certain it is; loans and gaps in the history have entries of their own. See [[Objects#Provenance|Provenance]].
 * '''Shared vocabularies.''' Materials, types, countries and many other terms are picked from lists that openCR translates; the colours come from the Getty [[Glossary#AAT|Art & Architecture Thesaurus]]. See [[Objects#Describing the work|Describing the work]].
-* '''Sources for every statement.''' Cite letters, reports, conversations or books for a record, a single field or a single entry, such as one owner or one edition. See [[Sources and citations]].
+* '''Sources for every statement.''' Cite letters, reports, conversations or books for a record, a single field, a single entry, such as one owner or one edition, or a whole section of a work. See [[Sources and citations]].
+* '''Notes where they belong.''' Write a remark on a whole record, on one of a work's sections or on a single entry, for visitors or for the editors only. See [[Objects#Notes|Notes]].
 * '''Corrections and supplements.''' Record what another source says about the same work, next to your own data. See [[Objects#Classification|Classification]].
 
 <!--T:6-->

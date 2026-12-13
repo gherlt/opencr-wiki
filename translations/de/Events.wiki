@@ -82,7 +82,7 @@ Abbildungen des Ereignisses, etwa Ausstellungsansichten, Einladungen oder Plakat
 
 <!--T:19-->
 == Quellen und Notizen ==
-Die Blöcke ''Quellen'' und ''Notizen'' auf der Seite des Ereignisses halten fest, woher die Angaben stammen, und nehmen Bemerkungen zum Ereignis auf. Der Name, die Art des Ereignisses und jedes gezeigte Werk lassen sich auch einzeln mit Quellenangaben belegen. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
+Die Blöcke ''Quellen'' und ''Notizen'' auf der Seite des Ereignisses halten fest, woher die Angaben stammen, und nehmen Bemerkungen zum Ereignis auf. Auch der Name, die Art des Ereignisses und jedes gezeigte Werk können eigene Quellen und Notizen haben. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
 
 <!--T:14-->
 == Vor dem Veröffentlichen ==

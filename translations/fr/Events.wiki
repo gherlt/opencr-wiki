@@ -82,7 +82,7 @@ Les images de l’événement, comme des vues d’installation, des cartons d’
 
 <!--T:19-->
 == Sources et notes ==
-Les blocs ''Sources'' et ''Notes'' de la page de l’événement enregistrent d’où viennent les informations et les remarques éventuelles sur l’événement. Le nom, le type d’événement et chaque œuvre présentée peuvent aussi recevoir leurs propres citations. Voir [[Sources and citations/fr|Sources et citations]].
+Les blocs ''Sources'' et ''Notes'' de la page de l’événement enregistrent d’où viennent les informations et les remarques éventuelles sur l’événement. Le nom, le type d’événement et chaque œuvre présentée peuvent aussi avoir leurs propres sources et notes. Voir [[Sources and citations/fr|Sources et citations]].
 
 <!--T:14-->
 == Avant de publier ==

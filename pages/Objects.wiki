@@ -79,11 +79,39 @@ Monotypes, posters, works on paper, drafts, colour drawings and texts have no su
 
 <!--T:10-->
 === Notes ===
-Notes are not entered in the main data. On the artwork's page in edit mode, the '''Notes''' block has an add icon that opens the note pop-up; the pencil and the bin next to a note change or delete it. ''Add note'' after a single value adds a note on that value. A note has a '''Type''', is '''Public''' or not, and holds one text per language, each with an optional title. Private notes are seen only by the catalogue's editors. Public notes appear on the artwork page in the visitor's language; where a note has no text in that language, an automatic translation is shown, with a line that names the original language, or the original text if no translation is available at the moment. In edit mode each note lists all its texts and names a missing German, English or Spanish text; for a public note, a button drafts the translation for checking. Private notes are never sent to the translation service. Each print edition and each entry of ''Copies'' has its own '''Notes''' block. If something has to be checked again, choose ''Revision request'' as the ''Type''. Such a note is always private and stays open until someone resolves it (see [[Building a catalogue raisonné#Revision requests|Revision requests]]).
+Notes are not entered in the main data, but on the artwork's page in edit mode. For a note on the whole work, click the green plus sign next to the heading '''Notes'''; each print edition, each entry of ''Copies'' and each part has a '''Notes''' block of its own. For a note on a single value, an entry or a section, click the speech bubble behind it (see [[#Sections of the artwork's page|Sections of the artwork's page]]). A note has a '''Type''', is '''Public''' or not, and holds one text per language, each with an optional title. The pencil and the bin next to a note change or delete it. If something has to be checked again, choose ''Revision request'' as the ''Type''. Such a note is always private and stays open until someone resolves it (see [[Building a catalogue raisonné#Revision requests|Revision requests]]).
+
+<!--T:35-->
+Who sees a note, and in which language:
+* '''Private notes''' are seen only by the catalogue's editors. They are never sent to the translation service.
+* '''Public notes in a Notes block''' appear in the visitor's language. Where a note has no text in that language, an automatic translation is shown, with a line that names the original language, or the original text if no translation is available at the moment. In edit mode, each of these notes lists all its texts and names a missing German, English or Spanish text; for a public note, a button drafts the translation for checking.
+* '''Public notes on a value, an entry or a section''' appear as a small speech bubble at that place. They are not translated automatically: if there is no text in the visitor's language, the English one is shown, or else one in another language. If visitors don't see the section's heading, for example because the section is empty, the note stands in the Notes block, with the name of the section.
+* '''Hidden entries:''' visitors see no notes on an entry that is not public, or whose name is withheld, such as ''Private collection''. But they do see a public note on the whole section. So never name a hidden owner in a public note on ''Provenance''.
 
 <!--T:25-->
 == Sections of the artwork's page ==
 In ''Edit Mode'', the plus icon next to a section's heading opens a pop-up for a new entry, the pencil before an entry opens it, and the bin after it deletes it. In a pop-up, Ctrl+Enter saves. The page reloads after saving. Deleting an entry also deletes its notes and sources; the question before deleting names them. Such questions can be answered with the keyboard: ''Y'' or Enter for yes, ''N'' or Escape for no. Next to its ID, the work shows its editors when the record was created and last changed, and by whom. The exceptions are the tags (coloured buttons, see [[#Tags|below]]), the individual copies (a page of their own) and the images (''Images management'').
+
+<!--T:36-->
+'''The icons for sources, notes and requests.''' In ''Edit Mode'', up to three more icons stand behind section headings, entries and many values:
+{| class="wikitable"
+! Icon !! What it is for
+|-
+| Book || [[Sources and citations|Sources]]: where the information comes from
+|-
+| Speech bubble || [[#Notes|Notes]]: a remark, for visitors or for the editors only
+|-
+| Warning triangle || [[Building a catalogue raisonné#Revision requests|Revision requests]]: something has to be checked again
+|}
+A pale icon means that there is nothing yet: click it to add something. A dark book or speech bubble already holds something, and a number tells you how many if there are several: click it to read, change or delete what is there, or to add another. The triangle turns orange or red instead. You can ignore all three; a catalogue is complete without them.
+
+<!--T:37-->
+'''At the heading or at the entry?''' The icons at a heading are for the section as a whole. Use them for something that applies to all its entries, such as "All dimensions were measured without the frame", or for an empty section: "Nothing is known about the earlier owners." The icons at an entry are for that entry only. Some entries don't have all three:
+* '''Materials & Techniques, Attributes, Dates:''' their entries have only the triangle. Sources and notes go to the heading.
+* '''Dimensions:''' each entry has a book and a triangle. Notes go to the heading.
+* '''Colours and Tags''' have the icons at the heading only.
+* '''References:''' an entry has no book, because the publication is itself the source.
+* '''Editions, Copies and Parts of the object:''' instead of a speech bubble, each of them has its own ''Notes'' block.
 
 <!--T:11-->
 == Describing the work ==

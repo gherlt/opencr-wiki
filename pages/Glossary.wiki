@@ -50,7 +50,7 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:30-->
 ; <span id="Citation"></span>Citation
-: On openCR, the link between a value, or a whole record, and the [[#Source|source]] it comes from, with the place in the source, such as a page. A small book icon after a value marks its citations; with several, it shows how many. See [[Sources and citations]].
+: On openCR, the link between a value, an entry or a whole record, and the [[#Source|source]] it comes from, with the place in the source, such as a page. A small book icon after a value marks its citations; with several, it shows how many. See [[Sources and citations]].
 
 <!--T:37-->
 ; <span id="CollectingSociety"></span>Collecting society
@@ -78,7 +78,7 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:41-->
 ; <span id="EditMode"></span>Edit Mode
-: On openCR, the view of a page in which its editors can change it. The button ''Edit Mode'' at the top of the page turns it on. Then a plus icon adds an entry, a pencil changes it and a bin deletes it.
+: On openCR, the view of a page in which its editors can change it. The button ''Edit Mode'' at the top of the page turns it on. Then a plus icon adds an entry, a pencil changes it and a bin deletes it. A book adds a source, a speech bubble a note, and a warning triangle a [[#RevisionRequest|revision request]].
 
 <!--T:10-->
 ; <span id="Edition"></span>Edition

@@ -50,7 +50,7 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 
 <!--T:30-->
 ; <span id="Citation"></span>Citazione (''citation'')
-: Su openCR, il collegamento tra un valore, o un’intera scheda, e la [[#Source|fonte]] da cui proviene, con l’indicazione del punto della fonte, per esempio una pagina. Una piccola icona a forma di libro dopo un valore ne segnala le citazioni; se sono più di una, indica quante. Si veda [[Sources and citations/it|Fonti e citazioni]].
+: Su openCR, il collegamento tra un valore, una voce o un’intera scheda e la [[#Source|fonte]] da cui proviene, con l’indicazione del punto della fonte, per esempio una pagina. Una piccola icona a forma di libro dopo un valore ne segnala le citazioni; se sono più di una, indica quante. Si veda [[Sources and citations/it|Fonti e citazioni]].
 
 <!--T:37-->
 ; <span id="CollectingSociety"></span>Società di gestione collettiva (''collecting society'')
@@ -78,7 +78,7 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 
 <!--T:41-->
 ; <span id="EditMode"></span>Modalità di modifica (''Edit Mode'')
-: Su openCR, la visualizzazione di una pagina in cui i suoi curatori possono modificarla. La attiva il pulsante ''Modalità di modifica'' in alto nella pagina. Allora un segno più aggiunge una voce, una matita la modifica e un cestino la elimina.
+: Su openCR, la visualizzazione di una pagina in cui i suoi curatori possono modificarla. La attiva il pulsante ''Modalità di modifica'' in alto nella pagina. Allora un segno più aggiunge una voce, una matita la modifica e un cestino la elimina. Un libro aggiunge una fonte, un fumetto una nota e un triangolo di avviso una [[#RevisionRequest|richiesta di verifica]].
 
 <!--T:10-->
 ; <span id="Edition"></span>Edizione (''edition'')

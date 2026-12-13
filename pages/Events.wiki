@@ -82,7 +82,7 @@ Images of the event, such as installation views, invitations or posters, belong 
 
 <!--T:19-->
 == Sources and notes ==
-The ''Sources'' and ''Notes'' blocks of the event's page record where the information comes from and any remarks on the event. The name, the kind of event and each work shown can also be cited one by one. See [[Sources and citations]].
+The ''Sources'' and ''Notes'' blocks of the event's page record where the information comes from and any remarks on the event. The name, the kind of event and each work shown can also have sources and notes of their own. See [[Sources and citations]].
 
 <!--T:14-->
 == Before publishing ==

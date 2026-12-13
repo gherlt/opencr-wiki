@@ -65,7 +65,7 @@ Une entrée peut avoir plusieurs adresses, et elles changent avec le temps ; ell
 * '''Adresse principale (affichée par défaut)''' : l’adresse principale de l’entrée, celle que montre sa page. Les listes d’entrées du carnet d’adresses en affichent la ville et le pays. La première adresse d’une entrée est son adresse principale, et elle le reste jusqu’à ce qu’une autre adresse soit cochée comme principale. Si l’adresse principale est supprimée, la première adresse actuelle prend sa place ;
 * '''Valable actuellement''' : si l’adresse est encore valable. La liste signale les autres par la mention ''Plus actuelle'' ;
 * sa propre case '''Publique''', de sorte qu’une adresse peut être enregistrée sans être publiée ;
-* ses sources et ses notes (voir [[Sources and citations/fr|Sources et citations]]). Une fois l’adresse enregistrée, sa fenêtre contextuelle a des boutons ''Ajouter une source'' pour la rue, le code postal, la ville et le pays, et un autre pour l’adresse entière ; les notes s’ajoutent de la même façon. L’adresse principale peut aussi recevoir des citations sur la page de l’entrée.
+* ses sources et ses notes (voir [[Sources and citations/fr|Sources et citations]]). Une fois l’adresse enregistrée, sa fenêtre contextuelle a un livre et une bulle pour la rue, le code postal, la ville et le pays, ainsi qu’un signe « + » vert à côté de ''Sources'' et de ''Notes'' pour l’adresse entière. L’adresse principale peut aussi recevoir des citations sur la page de l’entrée.
 
 <!--T:9-->
 == Ce que voit le public ==

@@ -84,7 +84,7 @@ Toute autre forme connue du nom de l’artiste s’enregistre comme '''autre nom
 * ''Alternatif (par des tiers)'' : une graphie utilisée par d’autres, par exemple dans des publications.
 
 <!--T:12-->
-Chaque autre nom a sa propre case ''Public'', cochée au départ pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le bouton ''Ajouter une source'' après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
+Chaque autre nom a sa propre case ''Public'', cochée au départ pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le livre après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
 
 <!--T:13-->
 == Contacts, relations et collections ==

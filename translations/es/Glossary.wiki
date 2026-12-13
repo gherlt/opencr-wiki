@@ -50,7 +50,7 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 
 <!--T:30-->
 ; <span id="Citation"></span>Cita (''citation'')
-: En openCR, el vínculo entre un dato, o un registro entero, y la [[#Source|fuente]] de la que procede, con el lugar dentro de la fuente, como una página. Un pequeño icono de libro detrás de un dato señala sus citas; si son varias, indica cuántas. Véase [[Sources and citations/es|Fuentes y citas]].
+: En openCR, el vínculo entre un dato, una entrada o un registro entero y la [[#Source|fuente]] de la que procede, con el lugar dentro de la fuente, como una página. Un pequeño icono de libro detrás de un dato señala sus citas; si son varias, indica cuántas. Véase [[Sources and citations/es|Fuentes y citas]].
 
 <!--T:37-->
 ; <span id="CollectingSociety"></span>Entidad de gestión (''collecting society'')
@@ -78,7 +78,7 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 
 <!--T:41-->
 ; <span id="EditMode"></span>Modo de edición (''Edit Mode'')
-: En openCR, la vista de una página en la que sus editores pueden modificarla. Se activa con el botón ''Modo de edición'', arriba en la página. Entonces un signo más añade una entrada, un lápiz la modifica y una papelera la elimina.
+: En openCR, la vista de una página en la que sus editores pueden modificarla. Se activa con el botón ''Modo de edición'', arriba en la página. Entonces un signo más añade una entrada, un lápiz la modifica y una papelera la elimina. Un libro añade una fuente, un bocadillo, una nota, y un triángulo de advertencia, una [[#RevisionRequest|solicitud de revisión]].
 
 <!--T:10-->
 ; <span id="Edition"></span>Edición (''edition'')

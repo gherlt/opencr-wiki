@@ -79,11 +79,39 @@ Les monotypes, les affiches, les œuvres sur papier, les ébauches, les dessins 
 
 <!--T:10-->
 === Notes ===
-Les notes ne se saisissent pas dans les données principales. Sur la page de l’œuvre, en mode édition, le bloc '''Notes''' a une icône d’ajout qui ouvre la fenêtre contextuelle de la note ; le crayon et la corbeille à côté d’une note la modifient ou la suppriment. ''Ajouter une note'' après une valeur ajoute une note sur cette valeur. Une note a un '''Type''', est '''Publique''' ou non, et contient un texte par langue, chacun avec un titre facultatif. Seuls les rédacteurs du catalogue voient les notes privées. Les notes publiques apparaissent sur la page de l’œuvre dans la langue du visiteur ; si une note n’a pas de texte dans cette langue, une traduction automatique s’affiche, avec une ligne qui indique la langue originale, ou bien le texte original si aucune traduction n’est disponible pour le moment. En mode édition, chaque note énumère tous ses textes et signale l’absence d’un texte allemand, anglais ou espagnol ; pour une note publique, un bouton prépare la traduction, à vérifier. Les notes privées ne sont jamais envoyées au service de traduction. Chaque édition d’estampes et chaque entrée sous ''Exemplaires'' a son propre bloc '''Notes'''. S’il faut vérifier quelque chose encore une fois, choisissez ''Demande de vérification'' comme ''Type''. Une telle note est toujours privée et reste ouverte jusqu’à ce que quelqu’un la résolve (voir [[Building a catalogue raisonné/fr#Demandes de vérification|Demandes de vérification]]).
+Les notes ne se saisissent pas dans les données principales, mais sur la page de l’œuvre, en mode édition. Pour une note sur l’œuvre entière, cliquez sur le signe « + » vert à côté du titre '''Notes''' ; chaque édition d’estampes, chaque entrée sous ''Exemplaires'' et chaque partie a son propre bloc '''Notes'''. Pour une note sur une seule valeur, une entrée ou une section, cliquez sur la bulle qui la suit (voir [[#Sections de la page de l’œuvre|Sections de la page de l’œuvre]]). Une note a un '''Type''', est '''Publique''' ou non, et contient un texte par langue, chacun avec un titre facultatif. Le crayon et la corbeille à côté d’une note la modifient ou la suppriment. S’il faut vérifier quelque chose encore une fois, choisissez ''Demande de vérification'' comme ''Type''. Une telle note est toujours privée et reste ouverte jusqu’à ce que quelqu’un la résolve (voir [[Building a catalogue raisonné/fr#Demandes de vérification|Demandes de vérification]]).
+
+<!--T:35-->
+Qui voit une note, et dans quelle langue :
+* '''Les notes privées''' ne sont vues que par les rédacteurs du catalogue. Elles ne sont jamais envoyées au service de traduction.
+* '''Les notes publiques d’un bloc Notes''' apparaissent dans la langue du visiteur. Si une note n’a pas de texte dans cette langue, une traduction automatique s’affiche, avec une ligne qui indique la langue originale, ou bien le texte original si aucune traduction n’est disponible pour le moment. En mode édition, chacune de ces notes énumère tous ses textes et signale l’absence d’un texte allemand, anglais ou espagnol ; pour une note publique, un bouton prépare la traduction, à vérifier.
+* '''Les notes publiques sur une valeur, une entrée ou une section''' apparaissent à cet endroit sous la forme d’une petite bulle. Elles ne sont pas traduites automatiquement : s’il n’y a pas de texte dans la langue du visiteur, c’est le texte anglais qui s’affiche ou, à défaut, celui d’une autre langue. Si les visiteurs ne voient pas le titre de la section, par exemple parce qu’elle est vide, la note se trouve dans le bloc Notes, avec le nom de la section.
+* '''Entrées cachées :''' les visiteurs ne voient aucune note sur une entrée qui n’est pas publique ou dont le nom est caché, comme ''Collection privée''. En revanche, ils voient une note publique sur la section entière. Ne nommez donc jamais un propriétaire caché dans une note publique sur la ''Provenance''.
 
 <!--T:25-->
 == Sections de la page de l’œuvre ==
 En ''Mode édition'', l’icône « + » à côté du titre d’une section ouvre une fenêtre contextuelle pour une nouvelle entrée, le crayon devant une entrée l’ouvre et la corbeille derrière elle la supprime. Dans une fenêtre contextuelle, Ctrl+Entrée enregistre. La page se recharge après l’enregistrement. Supprimer une entrée supprime aussi ses notes et ses sources ; la question posée avant la suppression les nomme. On peut répondre à ces questions au clavier : ''O'' ou Entrée pour oui, ''N'' ou Échap pour non. À côté de son ID, l’œuvre indique à ses rédacteurs quand la fiche a été créée et modifiée pour la dernière fois, et par qui. Les exceptions sont les mots-clés (des boutons de couleur, voir [[#Mots-clés|plus bas]]), les exemplaires individuels (une page à part) et les images (''Gestion des images'').
+
+<!--T:36-->
+'''Les icônes des sources, des notes et des demandes.''' En ''Mode édition'', jusqu’à trois icônes de plus suivent les titres de section, les entrées et beaucoup de valeurs :
+{| class="wikitable"
+! Icône !! À quoi elle sert
+|-
+| Livre || [[Sources and citations/fr|Sources]] : d’où vient l’information
+|-
+| Bulle || [[#Notes|Notes]] : une remarque, pour les visiteurs ou pour les rédacteurs seulement
+|-
+| Triangle d’avertissement || [[Building a catalogue raisonné/fr#Demandes de vérification|Demandes de vérification]] : il faut vérifier quelque chose encore une fois
+|}
+Une icône pâle signifie qu’il n’y a encore rien : cliquez dessus pour ajouter quelque chose. Un livre foncé ou une bulle foncée contient déjà des sources ou des notes ; s’il y en a plusieurs, un nombre indique combien. Cliquez dessus pour les lire, les modifier, les supprimer ou en ajouter une autre. Le triangle, lui, devient orange ou rouge. Vous pouvez ignorer ces trois icônes ; un catalogue est complet sans elles.
+
+<!--T:37-->
+'''Au titre ou à l’entrée ?''' Les icônes d’un titre valent pour la section dans son ensemble. Utilisez-les pour ce qui s’applique à toutes ses entrées, comme « Toutes les dimensions ont été prises sans le cadre », ou pour une section vide : « On ne sait rien des propriétaires précédents. » Les icônes d’une entrée ne valent que pour cette entrée. Certaines entrées n’ont pas les trois :
+* '''Matériaux et techniques, Attributs, Dates :''' leurs entrées n’ont que le triangle. Les sources et les notes s’ajoutent au titre.
+* '''Dimensions :''' chaque entrée a un livre et un triangle. Les notes s’ajoutent au titre.
+* '''Couleurs et Mots-clés''' n’ont les icônes qu’au titre.
+* '''Références :''' une entrée n’a pas de livre, car la publication est elle-même la source.
+* '''Éditions, Exemplaires et Parties de l’œuvre :''' au lieu d’une bulle, chacune de ces entrées a son propre bloc ''Notes''.
 
 <!--T:11-->
 == Décrire l’œuvre ==
