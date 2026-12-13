@@ -173,7 +173,7 @@ Im Fenster:
 <!--T:16-->
 An zwei weiteren Stellen lassen sich Quellen zuordnen:
 * '''Beim Hochladen von Abbildungen''': Der ''[[Objects/de#Ein Werk anlegen|Massen-Upload neuer Objekte]]'' und das Hochladen einer einzelnen Abbildung haben das optionale Feld ''Quelle dieser Bilder''. Jedes Bild des Uploads erhält eine Quellenangabe zu dieser Quelle, die festhält, woher die Dateien stammen. Die Quelle ist nicht der Fotograf; dieser wird bei der Abbildung selbst genannt.
-* '''Beim Kopieren eines Werks''': Mit ''Quellen kopieren'' (standardmäßig angehakt) behält jeder kopierte Bereich die Quellenangaben seines Originals.
+* '''Beim Kopieren eines Werks''': ''Datensatzkopie erstellen'' führt jede Quelle des Originals auf, jede mit einem eigenen Häkchen. Die zum ganzen Werk und zu ganzen Bestandteilen, Auflagen und Zuständen sind zu Beginn angehakt, die übrigen nicht (siehe [[Objects/de#Ein Werk anlegen|Ein Werk anlegen]]).
 
 <!--T:17-->
 == Quellen lesen ==

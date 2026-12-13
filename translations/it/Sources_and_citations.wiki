@@ -173,7 +173,7 @@ Nella finestra:
 <!--T:16-->
 Le fonti si collegano anche in altri due punti:
 * '''Caricamento di immagini''': ''[[Objects/it#Creare un’opera|Caricamento in massa di nuove opere]]'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del fotografo, che è indicato nell’immagine stessa.
-* '''Copia di un’opera''': con ''Copia le fonti'' (selezionato all’inizio), ogni sezione copiata mantiene le citazioni dell’originale.
+* '''Copia di un’opera''': ''Duplica la scheda'' elenca tutte le fonti dell’originale, ciascuna con la propria casella. Quelle dell’opera intera e quelle di parti, edizioni e stati interi sono selezionate all’inizio, le altre no (si veda [[Objects/it#Creare un’opera|Creare un’opera]]).
 
 <!--T:17-->
 == Leggere le fonti ==

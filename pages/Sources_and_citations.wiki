@@ -173,7 +173,7 @@ In the pop-up:
 <!--T:16-->
 Two other places attach sources:
 * '''Uploading images''': ''[[Objects#Creating an object|Mass New Objects Upload]]'' and the upload of a single image have the optional field ''Source of these images''. Every image of the upload gets a citation to that source, which records where the files came from. This is not the photographer, who is credited on the image itself.
-* '''Copying an artwork''': with ''Copy sources'' (ticked by default), every copied section keeps the citations of its original.
+* '''Copying an artwork''': ''Duplicate record'' lists every source of the original, each with its own tick. Those on the whole work and on whole parts, editions and states are ticked at first, the others are not (see [[Objects#Creating an object|Creating an object]]).
 
 <!--T:17-->
 == Reading sources ==

@@ -173,7 +173,7 @@ En la ventana:
 <!--T:16-->
 Hay otros dos lugares que asignan fuentes:
 * '''Al subir imágenes''': la ''[[Objects/es#Crear una obra|Carga masiva de nuevos objetos]]'' y la carga de una sola imagen tienen el campo opcional ''Fuente de estas imágenes''. Cada imagen de la carga recibe una cita de esa fuente, que deja constancia de dónde proceden los archivos. La fuente no es el fotógrafo, que figura en la propia imagen.
-* '''Al copiar una obra''': con ''Copiar fuentes'' (marcado por defecto), cada sección copiada conserva las citas de su original.
+* '''Al copiar una obra''': ''Duplicar registro'' enumera todas las fuentes del original, cada una con su propia casilla. Las de la obra entera y las de partes, ediciones y estados enteros están marcadas al principio; las demás, no (véase [[Objects/es#Crear una obra|Crear una obra]]).
 
 <!--T:17-->
 == Leer las fuentes ==
