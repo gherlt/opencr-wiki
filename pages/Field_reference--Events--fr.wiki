@@ -3,7 +3,9 @@
 
 Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
 
-'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre [[Glossary/fr#Record|fiche]]. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+'''Un mot vous est inconnu ?''' Sous chaque titre, la première mention d’un terme spécialisé renvoie à son explication. Voir aussi le [[Glossary/fr|Glossaire]].
 
 == Données principales ==
 {| class="wikitable" style="width:100%"
@@ -13,7 +15,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 |-
 | '''Nom de l’événement''' || Nom de l’événement, affiché dans toutes les langues. || texte || 
 |-
-| '''Alias''' || Nom court, affiché dans toutes les listes où l’on peut choisir l’événement. Donnez-lui toujours la même forme, par exemple lieu et année. || texte<br />'''obligatoire''' || 
+| '''[[Glossary/fr#Alias|Alias]]''' || Nom court, affiché dans toutes les listes où l’on peut choisir l’événement. Donnez-lui toujours la même forme, par exemple lieu et année. || texte<br />'''obligatoire''' || 
 |-
 | '''Référence''' || Une clé de citation ou un code de référence. || texte || 
 |-
@@ -39,7 +41,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 |-
 | '''Pays''' || Pays du lieu d’exposition. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
 |-
-| '''De: Précision''' || Degré de certitude de la date de début, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''De: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de début, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''De: Jour''' || Jour où l’événement a commencé dans ce lieu, si on le connaît. || nombre || 
 |-
@@ -86,7 +88,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 |-
 | '''Œuvre''' || L’œuvre présentée. || lien vers une œuvre<br />'''obligatoire''' || 
 |-
-| '''Référence''' || Numéro de catalogue ou de lot, ou étiquette utilisée à l’exposition. || texte || 
+| '''Référence''' || Numéro de catalogue ou de [[Glossary/fr#LotNumber|lot]], ou étiquette utilisée à l’exposition. || texte || 
 |-
 | '''Titre utilisé dans l’exposition''' || Titre sous lequel l’œuvre a été présentée, s’il est différent de son titre principal. || texte || 
 |-

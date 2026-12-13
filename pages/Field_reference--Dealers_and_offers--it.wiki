@@ -3,7 +3,9 @@
 
 Tutti i campi dei moduli «[[Dealers and offers/it|Mercanti d’arte e offerte]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Mercanti d’arte ==
 {| class="wikitable" style="width:100%"
@@ -37,7 +39,7 @@ Tutti i campi dei moduli «[[Dealers and offers/it|Mercanti d’arte e offerte]]
 |-
 | '''Venditore''' || Il mercante d’arte, oppure l’artista che vende le proprie opere. Può sceglierlo solo chi ha il diritto di vendere a nome di più venditori. || il mercante d’arte o l’artista || 
 |-
-| '''Che cosa si offre''' || L’opera stessa, una delle sue edizioni o una delle sue parti. Un annuncio generale per l’artista non indica nessuno di questi elementi. || l’opera, una delle sue edizioni o delle sue parti || 
+| '''Che cosa si offre''' || L’opera stessa, una delle sue [[Glossary/it#Edition|edizioni]] o una delle sue parti. Un annuncio generale per l’artista non indica nessuno di questi elementi. || l’opera, una delle sue edizioni o delle sue parti || 
 |-
 | '''Esemplare (per esempio 12/50 o A.P. 3/10)''' || Quale esemplare viene offerto, per esempio 12/50 o A.P. 3/10. || testo || 
 |-

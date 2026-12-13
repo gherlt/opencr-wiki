@@ -3,7 +3,9 @@
 
 Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Dati principali ==
 {| class="wikitable" style="width:100%"
@@ -13,13 +15,13 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Nome''' || Il nome o i nomi dell’artista usati nel catalogo. || testo || 
 |-
-| '''Alias''' || Nome breve dell’artista, mostrato negli elenchi e nei menu a discesa. Gli altri nomi dell’artista vanno tra i nomi alternativi. || testo<br />'''obbligatorio''' || 
+| '''[[Glossary/it#Alias|Alias]]''' || Nome breve dell’artista, mostrato negli elenchi e nei menu a discesa. Gli altri nomi dell’artista vanno tra i nomi alternativi. || testo<br />'''obbligatorio''' || 
 |-
 | '''Sesso''' || Il sesso dell’artista. || elenco<br />'''obbligatorio''' || femminile, maschile, altro genere, donna trans, uomo trans, intersessuale, non binario, sconosciuto, non applicabile
 |-
 | '''Nazionalità''' || La nazionalità dell’artista. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
 |-
-| '''Nascita: Precisazione''' || Quanto è certa la data di nascita, per esempio «approssimativo» o «prima». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Nascita: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di nascita, per esempio «approssimativo» o «prima». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Nascita: Giorno''' || Giorno di nascita, se noto. || numero || 
 |-
@@ -59,7 +61,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Indirizzo pubblico''' || Selezionare per pubblicare l’indirizzo postale. È indipendente da «Pubblico»: anche un artista pubblicato può così mantenere privato il suo indirizzo. || casella di spunta || 
 |-
-| '''Pubblico (visibile su open.cr)''' || Selezionare per pubblicare l’artista. Finché non è selezionato, open.cr non mostra né le pagine dell’artista né le opere. Può modificarlo solo l’amministratore della piattaforma. || casella di spunta || 
+| '''Pubblico (visibile su open.cr)''' || Selezionare per pubblicare l’artista. Finché non è selezionato, open.cr non mostra né le pagine dell’artista né le opere. Può modificarlo solo l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. || casella di spunta || 
 |-
 | '''Catalogo sul web''' || Nota redazionale sullo stato del catalogo per il web. Non nasconde nulla e non avvia nulla. Lasciare il valore predefinito, a meno che il team non segua questo stato. || elenco || Non pronto per la pubblicazione, Pronto per la pubblicazione, Approvato per la pubblicazione, NON approvato per la pubblicazione, Richiede una verifica
 |-
@@ -71,7 +73,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Controllo dei doppioni delle immagini''' || Con quanto rigore una nuova immagine viene confrontata con le immagini di questo artista nel controllo dei doppioni: «Standard», oppure «Fine» per opere astratte che differiscono solo in piccoli dettagli. Può modificarlo solo l’amministratore della piattaforma. || elenco || Standard, Fine
 |-
-| '''Membro di una società di gestione collettiva''' || Selezionare se i diritti dell’artista sono gestiti da una società di gestione collettiva, come VG Bild-Kunst o SIAE. Le immagini delle opere dell’artista non vengono allora mostrate su open.cr. || casella di spunta || 
+| '''Membro di una società di gestione collettiva''' || Selezionare se i diritti dell’artista sono gestiti da una [[Glossary/it#CollectingSociety|società di gestione collettiva]], come VG Bild-Kunst o SIAE. Le immagini delle opere dell’artista non vengono allora mostrate su open.cr. || casella di spunta || 
 |-
 | '''Società di gestione collettiva''' || La società di gestione collettiva, come voce della rubrica. || collegamento a una voce della rubrica || 
 |-
@@ -95,7 +97,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Alias''' || Il nome alternativo. || testo<br />'''obbligatorio''' || 
+| '''[[Glossary/it#Alias|Alias]]''' || Il nome alternativo. || testo<br />'''obbligatorio''' || 
 |-
 | '''Tipo di nome''' || Il tipo di nome: tradotto, pseudonimo, una grafia usata dall’artista o una usata da altri. || elenco<br />'''obbligatorio''' || Tradotto, Pseudonimo, Alternativo (dell’artista), Alternativo (da terzi)
 |-
@@ -154,18 +156,18 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Tipo di opera''' || Un tipo di opera usato dall’artista. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
 |-
-| '''Categoria''' || Una categoria proposta per filtrare le opere dell’artista di quel tipo. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Opera grafica (litografia), Opera grafica (incisione), Opera grafica (serigrafia), Opera grafica (linoleografia), Opera grafica (xilografia), Multiplo
+| '''Categoria''' || Una [[Artists/it#Definizione delle categorie|categoria]] proposta per filtrare le opere dell’artista di quel tipo. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Opera grafica (litografia), Opera grafica (incisione), Opera grafica (serigrafia), Opera grafica (linoleografia), Opera grafica (xilografia), Multiplo
 |}
 
 == Tag specifici dell’artista ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tag''' || Nome interno del tag, per i curatori. L’etichetta che vedono i visitatori si inserisce per ogni lingua in «Traduzioni». || testo || 
+| '''Tag''' || Nome interno del [[Artists/it#Tag|tag]], per i curatori. L’etichetta che vedono i visitatori si inserisce per ogni lingua in «Traduzioni». || testo || 
 |-
 | '''Tipo di tag''' || Il tipo di tag: epoca artistica, stile, periodo, tema o luogo. || elenco<br />'''obbligatorio''' || Epoca artistica, Stile, Periodo, Tema, Luogo
 |-
-| '''Anno di inizio: Precisazione''' || Quanto è certo il primo anno, per esempio «approssimativo», «prima» o «dopo». Può stare anche senza anno: «sconosciuto». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Anno di inizio: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certo il primo anno, per esempio «approssimativo», «prima» o «dopo». Può stare anche senza anno: «sconosciuto». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Anno di inizio''' || Primo anno a cui si applica il tag, per i periodi e le epoche. Altrimenti lasciare vuoto. || numero || 
 |-
@@ -180,14 +182,14 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 |-
 | '''Lingua''' || Lingua dell’etichetta. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
 |-
-| '''Tag''' || L’etichetta del tag come la vedono i visitatori in questa lingua. || testo || 
+| '''Tag''' || L’etichetta del [[Artists/it#Tag|tag]] come la vedono i visitatori in questa lingua. || testo || 
 |}
 
 == Gestione dei modelli ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Nome del modello''' || Nome del modello, per esempio «Incisione su Arches 300 g». || testo<br />'''obbligatorio''' || 
+| '''Nome del modello''' || Nome del [[Artists/it#Modelli|modello]], per esempio «Incisione su Arches 300 g». || testo<br />'''obbligatorio''' || 
 |-
 | '''Tipo di opera''' || Il tipo di opera a cui è destinato il modello. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
 |}
@@ -196,7 +198,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Componente''' || Un materiale, un supporto o una tecnica che il modello aggiunge alle nuove opere. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
+| '''[[Glossary/it#Component|Componente]]''' || Un materiale, un supporto o una tecnica che il [[Artists/it#Modelli|modello]] aggiunge alle nuove opere. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
 |-
 | '''Ordine''' || Ordine dei componenti. || numero || 
 |-

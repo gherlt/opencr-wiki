@@ -3,7 +3,9 @@
 
 Every field of the [[Sources and citations]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Source ==
 The form for one source. Which fields it shows depends on the ''Type''; see [[Sources and citations#Source types|Source types]]. A source of the type ''Publication'' has only ''Publication'', ''Label in lists'' and ''Public''. Types that cover a period show the date as ''Date (from)'' and ''Date (to)''. The form opens in the citation pop-up, with ''New source'' or, on the selected source, ''Edit source'', and from ''Source of these images'' in image uploads. The source is saved at once, independently of the record: ''Save source and use it'' in the pop-up, ''Save source'' in uploads; either way it becomes the chosen source.
@@ -18,7 +20,7 @@ The form for one source. Which fields it shows depends on the ''Type''; see [[So
 |-
 | '''Publication''' || Only for the type Publication, and required there: the publication of the bibliography that is the source, found by its title. The source takes its title and year from the publication; all other details are in the bibliography. || link to a publication || 
 |-
-| '''Date (from): Qualifier''' || How certain the date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date (from): [[Glossary#Qualifier|Qualifier]]''' || How certain the date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''Date (from): Day''' || Day the source was written, issued or made, if known. Types that cover a period call this date "Date (from)". Publications have no date of their own. || number || 
 |-

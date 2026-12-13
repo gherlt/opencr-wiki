@@ -3,7 +3,9 @@
 
 Every field of the [[Dealers and offers]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Dealers ==
 {| class="wikitable" style="width:100%"
@@ -37,7 +39,7 @@ Every field of the [[Dealers and offers]] forms, under the headings of the page.
 |-
 | '''Seller''' || The dealer, or the artist selling their own work. It can be chosen only by those who may sell in more than one name. || the dealer or the artist || 
 |-
-| '''What is offered''' || The work itself, one of its editions or one of its parts. A general advert for the artist names no work. || the work, one of its editions or parts || 
+| '''What is offered''' || The work itself, one of its [[Glossary#Edition|editions]] or one of its parts. A general advert for the artist names no work. || the work, one of its editions or parts || 
 |-
 | '''Copy (for example 12/50 or A.P. 3/10)''' || Which copy you offer, for example 12/50 or A.P. 3/10. || text || 
 |-

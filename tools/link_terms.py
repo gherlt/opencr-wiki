@@ -13,6 +13,8 @@ the term; "no common unit" lists terms for which there is none, to be linked by 
 has its link on the page is left alone, so the tool can be run again after every change. Read the report
 before --write: a word can mean something else ("edition" of a book).
 
+The generated pages of the field reference get their links from the same table, in gen_field_reference.py.
+
 Not touched: headings, existing links, and names of buttons or fields that only contain the word.
 After --write: publish, mark, pull and push as usual (see README).
 """
@@ -65,13 +67,21 @@ TERMS = [
     (but(ALL, "Publications", "Sources and citations"), "Glossary#Edition",
      r"[Ee]ditions?", r"[Ee]dici(?:ón|ones)", r"Auflagen?", r"[ÉEé]ditions?", r"[Ee]dizion[ei]"),
     (ALL, "Glossary#ArtistsProof",
-     r"[Aa]rtist's proofs?", r"[Pp]ruebas? de artista", r"Künstlerexemplaren?", r"[Éé]preuves? d’artiste", r"[Pp]rov[ae] d’artista"),
+     r"[Aa]rtist's proofs?", r"[Pp]ruebas? de artista", r"Künstlerexemplar(?:e|en)?", r"[Éé]preuves? d’artiste", r"[Pp]rov[ae] d’artista"),
     (ALL, "Glossary#TrialProof",
      r"[Tt]rial proofs?", r"[Pp]ruebas? de estado", r"Zustandsdrucken?", r"[Éé]preuves? d’essai", r"[Pp]rov[ae] di stato"),
     (ALL, "Glossary#BonATirer", r"[Bb]on à tirer", r"[Bb]on à tirer", r"[Bb]on à tirer", r"[Bb]on à tirer", r"[Bb]on à tirer"),
+    (["Objects"], "Glossary#HorsCommerce", *[r"[Hh]ors commerce"] * 5),
+    (["Objects"], "Glossary#PrintersProof",
+     r"[Pp]rinter's proofs?", r"[Pp]ruebas? de impresor", r"Druckerexemplare?", r"[Éé]preuves? d’imprimeur", r"[Pp]rov[ae] dello stampatore"),
+    (["Objects"], "Glossary#PosthumousEdition",
+     r"[Pp]osthumous editions?", r"[Ee]dici(?:ón|ones) póstumas?", r"[Pp]osthumen? Auflagen?", r"[ÉEé]ditions? posthumes?",
+     r"[Ee]dizion[ei] postum[ae]"),
+    (["Objects"], "Glossary#SightSize", r"sight size", r"a la vista|medida vista", r"Lichtmaß", r"à vue", r"a vista"),
     (["Objects", "Relations"], "Glossary#Impression",
-     r"impressions", r"ejemplares(?= de una estampa)|(?<=número de )ejemplares", r"Abzüge", r"épreuves(?= d’une estampe| et sa num)",
-     r"esemplari(?= di una stampa)|(?<=numero di )esemplari"),
+     r"impressions", r"ejemplares(?= de una estampa)|(?<=número de )ejemplares|estampas(?= o ejemplares)", r"Abzüge",
+     r"épreuves(?= d’une estampe| et sa num| ou d’exemplaires)|(?<=du nombre d’)épreuves",
+     r"esemplari(?= di una stampa)|(?<=numero di )esemplari|(?<=numero totale di )esemplari"),
     (ALL, "Glossary#Cast", r"[Cc]asts?", r"[Ff]undici(?:ón|ones)", r"G[uü]sse?n?", r"[Ff]ontes?", r"[Ff]usion[ei]"),
     (ALL, "Glossary#Multiple", r"[Mm]ultiples", r"[Mm]últiples", r"Multiples", r"[Mm]ultiples", r"[Mm]ultipli"),
     (EDITOR, "Objects#Provenance",
@@ -88,7 +98,7 @@ TERMS = [
      r"[Mm]onogram(?:s|med)?", r"[Mm]onogram(?:as?|ad[oa]s?)", r"[Mm]onogramm(?:e|iert)?", r"[Mm]onogramm(?:es?|ée?s?)",
      r"[Mm]onogramm(?:a|i|at[oaie])"),
     (ALL, "Glossary#Watermark",
-     r"[Ww]atermark(?:s|ed)?", r"[Ff]iligranas?", r"Wasserzeichen", r"[Ff]iligranes?", r"[Ff]iligran[ae]"),
+     r"[Ww]atermark(?:s|ed)?", r"[Ff]iligranas?|[Mm]arcas? de agua", r"Wasserzeichen", r"[Ff]iligranes?", r"[Ff]iligran[ae]"),
     ([B, HOW, REC, "Objects", "Relations", "Reading an artwork page"], "Glossary#Agent",
      r"[Aa]gents?", r"[Pp]artícipes?", r"Beteiligte[nr]?", r"[Ii]ntervenants?", r"[Pp]ersone (?:ed|e gli) enti|[Pp]ersona o (?:un )?ente"),
     (ALL, "Glossary#Component", r"[Cc]omponents?", r"[Cc]omponentes?", r"Komponenten?", r"[Cc]omposants?", r"[Cc]omponent[ei]"),
@@ -121,7 +131,8 @@ TERMS = [
     (but(ALL, "Publications"), "Glossary#PrintRun",
      r"[Pp]rint run|tirage", r"[Tt]irada", r"Auflagenhöhe|Druckauflage", r"[Tt]irage", r"[Tt]iratura"),
     (ALL, "Glossary#MultiPartWork", r"triptychs?", r"trípticos?", r"Triptych(?:on|ons|en)?", r"triptyques?", r"trittic[oi]"),
-    (ALL, "Glossary#LotNumber", r"lot number", r"número de lote", r"Losnummer", r"numéro de lot", r"numero di lotto"),
+    (ALL, "Glossary#LotNumber", r"lot number", r"número de lote|(?<=catálogo o de )lote", r"Losnummer",
+     r"numéro de lot|(?<=catalogue ou de )lot", r"numero di lotto|(?<=catalogo o di )lotto"),
     (but(EDITOR, HOW, REC) + ["Search by photo"], "Glossary#MainData",
      r"[Mm]ain data", r"[Dd]atos principales", r"Hauptdaten", r"[Dd]onnées principales", r"[Dd]ati principali"),
     (but(EDITOR, HOW) + ["Features"], "Glossary#Record",

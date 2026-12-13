@@ -3,7 +3,9 @@
 
 Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Datos principales ==
 {| class="wikitable" style="width:100%"
@@ -19,7 +21,7 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''Público (se muestra en open.cr)''' || Marque para publicar la obra. Mientras esté sin marcar, solo la ven los editores y los lectores del artista. || casilla || 
 |-
-| '''Fecha de creación: Calificador''' || Grado de certeza de la fecha de creación, por ejemplo aproximado, antes de o después de. Úselo en lugar de dejar la fecha vacía. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Fecha de creación: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha de creación, por ejemplo aproximado, antes de o después de. Úselo en lugar de dejar la fecha vacía. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Fecha de creación: Día''' || Día de creación (de 1 a 31), si se conoce. || número || 
 |-
@@ -33,7 +35,7 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''País de creación''' || País donde se hizo la obra. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
 |-
-| '''Cabecera de un grupo''' || Elíjalo si este registro representa al grupo entero, por ejemplo una suite o una carpeta. Las obras del grupo son miembros e indican este registro como cabecera de su grupo. || elección: cabecera o miembro || 
+| '''Cabecera de un grupo''' || Elíjalo si este registro representa al grupo entero, por ejemplo una [[Glossary/es#Suite|suite]] o una carpeta. Las obras del grupo son miembros e indican este registro como cabecera de su grupo. || elección: cabecera o miembro || 
 |-
 | '''Tipo de grupo''' || Solo para la cabecera de un grupo: qué tipo de grupo es. Las páginas lo muestran. || lista || Suite, Carpeta, Instalación, Grupo de obras, Libro, Serie
 |-
@@ -41,9 +43,9 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''Posición''' || Para un miembro de un grupo: su posición en él, por ejemplo 3 para la tercera de doce láminas. || número || 
 |-
-| '''Papel''' || En obra gráfica: el papel. Una edición puede registrar un papel distinto. || lista || 115 entradas, véase [[Field reference/Base tables/es#Papeles de impresión|Papeles de impresión]]
+| '''Papel''' || En obra gráfica: el papel. Una [[Glossary/es#Edition|edición]] puede registrar un papel distinto. || lista || 115 entradas, véase [[Field reference/Base tables/es#Papeles de impresión|Papeles de impresión]]
 |-
-| '''Marca de agua''' || En obra gráfica: la marca de agua del papel. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
+| '''Marca de agua''' || En obra gráfica: la [[Glossary/es#Watermark|marca de agua]] del papel. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
 |-
 | '''Gramaje del papel (g/m²)''' || En obra gráfica: el gramaje del papel en gramos por metro cuadrado. || número || 
 |-
@@ -53,7 +55,7 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''Tiraje: Calificador''' || Grado de certeza del número, por ejemplo aproximado o mínimo. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
-| '''Tiraje''' || El número total de estampas o ejemplares, en la medida en que se conozca. || número || 
+| '''Tiraje''' || El número total de [[Glossary/es#Impression|estampas]] o ejemplares, en la medida en que se conozca. || número || 
 |-
 | '''Varios ejemplares''' || Si hay varios ejemplares de la escultura o del múltiple. || sí o no || 
 |-
@@ -103,9 +105,9 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 |-
 | '''Orden''' || Orden de las entradas en la lista. || número || 
 |-
-| '''Componente''' || El material, soporte o técnica, por ejemplo óleo, lienzo o aguafuerte. || lista<br />'''obligatorio''' || 335 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
+| '''[[Glossary/es#Component|Componente]]''' || El material, soporte o técnica, por ejemplo óleo, lienzo o aguafuerte. || lista<br />'''obligatorio''' || 335 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
 |-
-| '''Calificador de la cantidad''' || Grado de certeza de la cantidad. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
+| '''[[Glossary/es#Qualifier|Calificador]] de la cantidad''' || Grado de certeza de la cantidad. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
 | '''Cantidad''' || Cuántos hay, por ejemplo 2 para dos paneles. || número || 
 |-
@@ -128,7 +130,7 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Color''' || Un color de la obra, de una parte, de una edición o de una entrada de Materiales & Técnicas, tomado del Art & Architecture Thesaurus de Getty. || lista<br />'''obligatorio''' || 524 entradas, véase [[Field reference/Base tables/es#Colores|Colores]]
+| '''Color''' || Un color de la obra, de una parte, de una [[Glossary/es#Edition|edición]] o de una entrada de Materiales & Técnicas, tomado del [[Glossary/es#AAT|Art & Architecture Thesaurus]] de Getty. || lista<br />'''obligatorio''' || 524 entradas, véase [[Field reference/Base tables/es#Colores|Colores]]
 |-
 | '''Comentario''' || Más detalles, por ejemplo un número Pantone. || texto || 
 |}
@@ -137,7 +139,7 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Atributo''' || La clase de marca: firmado, fechado, numerado, sellado, monogramado, marca de agua y muchas más. || lista<br />'''obligatorio''' || 47 entradas, véase [[Field reference/Base tables/es#Atributos (marcas e inscripciones)|Atributos (marcas e inscripciones)]]
+| '''Atributo''' || La clase de marca: firmado, fechado, numerado, sellado, [[Glossary/es#Monogram|monogramado]], [[Glossary/es#Watermark|marca de agua]] y muchas más. || lista<br />'''obligatorio''' || 47 entradas, véase [[Field reference/Base tables/es#Atributos (marcas e inscripciones)|Atributos (marcas e inscripciones)]]
 |-
 | '''Texto en la obra''' || La transcripción de la marca, o una descripción de ella. || texto || 
 |-
@@ -152,7 +154,7 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 |-
 | '''Parte medida''' || Qué se midió: imagen, hoja, plancha, marco, etc. || lista || 45 entradas, véase [[Field reference/Base tables/es#Alcances de medida|Alcances de medida]]
 |-
-| '''Calificador de toda la fila''' || Un calificador para la medida en su conjunto, por ejemplo a la vista o enmarcado. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
+| '''Calificador de toda la fila''' || Un [[Glossary/es#Qualifier|calificador]] para la medida en su conjunto, por ejemplo [[Glossary/es#SightSize|a la vista]] o enmarcado. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
 | '''Dimensión 1''' || Qué mide el primer valor, por ejemplo altura, anchura o diámetro. || lista || Altura, Anchura, Profundidad, Largo, Diámetro, Volumen, Peso, Área, Tiempo de reproducción, Circunferencia, Tamaño, Duración, Escala, Distancia, Cantidad, Profundidad de bits, Kilobytes, Megabytes, Resolución, Grosor del material
 |-
@@ -185,7 +187,7 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 |}
 
 == Ediciones ==
-Una entrada por cada edición de una estampa. Cada edición tiene sus propios materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
+Una entrada por cada [[Glossary/es#Edition|edición]] de una estampa. Cada edición tiene sus propios materiales y técnicas, atributos, dimensiones, [[Glossary/es#Agent|partícipes]], fechas y observaciones.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
@@ -195,9 +197,9 @@ Una entrada por cada edición de una estampa. Cada edición tiene sus propios ma
 |-
 | '''Nombre interno''' || Nombre interno breve para los editores. No se publica. || texto || 
 |-
-| '''Tipo de edición''' || La clase de edición o prueba: tirada normal, prueba de artista (A.P., E.A.), hors commerce (H.C.), prueba de impresor (P.P.), bon à tirer, etc., con la grafía usada en las estampas. || lista || 53 entradas, véase [[Field reference/Base tables/es#Tipos de edición|Tipos de edición]]
+| '''Tipo de edición''' || La clase de edición o prueba: tirada normal, [[Glossary/es#ArtistsProof|prueba de artista]] (A.P., E.A.), [[Glossary/es#HorsCommerce|hors commerce]] (H.C.), [[Glossary/es#PrintersProof|prueba de impresor]] (P.P.), [[Glossary/es#BonATirer|bon à tirer]], etc., con la grafía usada en las estampas. || lista || 53 entradas, véase [[Field reference/Base tables/es#Tipos de edición|Tipos de edición]]
 |-
-| '''Calificador del número''' || Grado de certeza del número de ejemplares. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
+| '''[[Glossary/es#Qualifier|Calificador]] del número''' || Grado de certeza del número de [[Glossary/es#Impression|ejemplares]]. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
 | '''Número de ejemplares''' || Número de ejemplares de esta edición. || número || 
 |-
@@ -207,9 +209,9 @@ Una entrada por cada edición de una estampa. Cada edición tiene sus propios ma
 |-
 | '''Papel''' || El papel de esta edición, si es distinto del de la obra. || lista || 115 entradas, véase [[Field reference/Base tables/es#Papeles de impresión|Papeles de impresión]]
 |-
-| '''Marca de agua''' || La marca de agua del papel de esta edición. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
+| '''Marca de agua''' || La [[Glossary/es#Watermark|marca de agua]] del papel de esta edición. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
 |-
-| '''Edición póstuma''' || Marque si la edición se estampó después de la muerte del artista. || casilla || 
+| '''[[Glossary/es#PosthumousEdition|Edición póstuma]]''' || Marque si la edición se estampó después de la muerte del artista. || casilla || 
 |-
 | '''Autorizada por''' || Quién autorizó la edición, sobre todo en las ediciones póstumas. || enlace a una entrada del directorio || 
 |-
@@ -217,7 +219,7 @@ Una entrada por cada edición de una estampa. Cada edición tiene sus propios ma
 |}
 
 == Ejemplares ==
-Las fundiciones o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
+Las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple, con las mismas secciones que una [[Glossary/es#Edition|edición]].
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
@@ -227,7 +229,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Tipo de ejemplares''' || Qué clase de ejemplares son, por ejemplo la edición normal o los ejemplares de artista. || lista || 53 entradas, véase [[Field reference/Base tables/es#Tipos de edición|Tipos de edición]]
 |-
-| '''Calificador''' || Grado de certeza del número. Con ''desconocido'', la página indica que la cantidad es desconocida en lugar de mostrar el número. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
+| '''[[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza del número. Con ''desconocido'', la página indica que la cantidad es desconocida en lugar de mostrar el número. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
 | '''Número de ejemplares''' || Número de fundiciones o copias. || número || 
 |-
@@ -235,7 +237,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Numeración''' || Cómo están numerados los ejemplares, por ejemplo ''1/8 a 8/8''. || texto || 
 |-
-| '''Edición póstuma''' || Marque si los ejemplares se hicieron después de la muerte del artista. || casilla || 
+| '''[[Glossary/es#PosthumousEdition|Edición póstuma]]''' || Marque si los ejemplares se hicieron después de la muerte del artista. || casilla || 
 |-
 | '''Autorizada por (directorio)''' || Quién autorizó los ejemplares, sobre todo los póstumos. || enlace a una entrada del directorio || 
 |}
@@ -244,7 +246,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Identificación''' || Lo que identifica este ejemplar, por ejemplo su número en la edición. || texto || 
+| '''Identificación''' || Lo que identifica este ejemplar, por ejemplo su número en la [[Glossary/es#Edition|edición]]. || texto || 
 |-
 | '''Inscripción''' || Lo que está escrito en este ejemplar. || texto || 
 |-
@@ -258,7 +260,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Papel''' || El papel de este ejemplar. || lista || 115 entradas, véase [[Field reference/Base tables/es#Papeles de impresión|Papeles de impresión]]
 |-
-| '''Marca de agua''' || La marca de agua del papel de este ejemplar. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
+| '''Marca de agua''' || La [[Glossary/es#Watermark|marca de agua]] del papel de este ejemplar. || lista || 46 entradas, véase [[Field reference/Base tables/es#Marcas de agua|Marcas de agua]]
 |-
 | '''Visible al público''' || Si el público puede ver el ejemplar. || sí, no o desconocido || 
 |-
@@ -303,7 +305,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Evento''' || La clase de evento: finalizado, estampado, firmado, expuesto, restaurado, etc. || lista || Finalizado, Bueno para estampar/BAT, Estampado, Plancha creada, Esbozado, Creado, Emitido, Sucedido, Realizado, Producido, Mostrado, Expuesto, Publicado, Encontrado, Destruido, Puesta en venta, Firmado, Modificado, Emitido, Encargado, Descubierto, Realizado, Restaurado, Diseñado, Visto, Otros, Plancha destruida
 |-
-| '''Desde: Calificador''' || Grado de certeza de la fecha inicial. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Desde: Día''' || Para un periodo: su comienzo, en la medida en que se conozca. Déjelo vacío si se trata de una sola fecha. || número || 
 |-
@@ -334,7 +336,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Exposición (evento)''' || La exposición o feria. || enlace a un evento<br />'''obligatorio''' || 
 |-
-| '''Referencia''' || Número de catálogo o de lote, o la etiqueta usada en la exposición. || texto || 
+| '''Referencia''' || Número de catálogo o de [[Glossary/es#LotNumber|lote]], o la etiqueta usada en la exposición. || texto || 
 |-
 | '''Título usado en la exposición''' || Título con el que se mostró la obra, si es distinto de su título principal. || texto || 
 |-
@@ -361,7 +363,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Forma de adquisición''' || Cómo llegó la obra al propietario: compra, regalo, herencia... || lista || compra, subasta, intercambio, regalo, donación, herencia, legado, encargo, cesión, confiscación, saqueo, robo, restitución
 |-
-| '''Desde: Calificador''' || Grado de certeza de la fecha inicial. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Desde: Día''' || Comienzo del periodo, en la medida en que se conozca. || número || 
 |-
@@ -452,7 +454,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Marcador''' || Uno de los marcadores propios del artista o un marcador general. || enlace a un marcador del artista<br />'''obligatorio''' || 
+| '''Marcador''' || Uno de los [[Artists/es#Marcadores de contenido|marcadores]] propios del artista o un marcador general. || enlace a un marcador del artista<br />'''obligatorio''' || 
 |}
 
 == Obras relacionadas ==
@@ -474,7 +476,7 @@ Las fundiciones o copias de una escultura o de un múltiple, con las mismas secc
 |-
 | '''Usar para CR''' || Marque para usar la imagen en el catálogo razonado impreso. || casilla || 
 |-
-| '''Fijar como imagen principal web''' || Marque esta casilla en la imagen que se usa como miniatura en listas y galerías. Exactamente una imagen por obra. || casilla || 
+| '''Fijar como [[Objects/es#Imágenes|imagen principal]] web''' || Marque esta casilla en la imagen que se usa como miniatura en listas y galerías. Exactamente una imagen por obra. || casilla || 
 |-
 | '''Relación de la imagen con la obra''' || Para una imagen que no muestra la obra tal como es ahora, por ejemplo una vista histórica o una imagen comparativa. El pie de la imagen lo indica antes de la descripción. En los demás casos, déjelo en «foto normal». || lista || Vista histórica, Imagen comparativa, Reconstrucción, Imagen de conservación, Imagen documental, Imagen de contexto, Vista de instalación
 |-

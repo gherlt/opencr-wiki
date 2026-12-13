@@ -3,7 +3,9 @@
 
 Every field of the [[Directory]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Main data ==
 {| class="wikitable" style="width:100%"
@@ -15,13 +17,13 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 |-
 | '''Name 2''' || For a person: the surname. Empty for an organisation. || text || 
 |-
-| '''Alias''' || Short name shown in every list where the entry can be picked, and the directory is picked everywhere. Make it unique and recognisable. || text<br />'''required''' || 
+| '''[[Glossary#Alias|Alias]]''' || Short name shown in every list where the entry can be picked, and the directory is picked everywhere. Make it unique and recognisable. || text<br />'''required''' || 
 |-
 | '''Public (shown on open.cr)''' || Tick to publish the entry. || tick box || 
 |-
 | '''Collection private''' || Tick to hide which artists' works the entry collects. || tick box || 
 |-
-| '''Provenance private''' || Tick to hide the name in the ownership histories of all artworks: visitors read "Private collection" and the country. || tick box || 
+| '''Provenance private''' || Tick to hide the name in the [[Objects#Provenance|ownership histories]] of all artworks: visitors read "Private collection" and the country. || tick box || 
 |-
 | '''Transactions private''' || Tick to hide the name in the sales of all artworks. || tick box || 
 |}
@@ -55,7 +57,7 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 |-
 | '''Country''' || Country. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Date (from): Qualifier''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date (from): [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''Date (from): Day''' || Day from which the address was valid, if known. || number || 
 |-
@@ -101,7 +103,7 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 |-
 | '''Relation''' || How the two are related, seen from this entry: works for, is member of, is teacher of and so on. Enter each relation only once. || list<br />'''required''' || has met, is teacher of, is student of, is related (family), is related (abstract), is related (emotional), is successor of, is predecessor of, has taken over, has absorbed, is sibling of, is sponsor of, is owner of, is member of, is child of, works for, is founder of, is funder of, knows, is colleague of
 |-
-| '''From: Qualifier''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''From: [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''From: Day''' || Day the relation began, if known. || number || 
 |-

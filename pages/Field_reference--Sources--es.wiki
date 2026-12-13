@@ -3,7 +3,9 @@
 
 Todos los campos de los formularios de [[Sources and citations/es|Fuentes y citas]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Fuente ==
 El formulario para una fuente. Los campos que muestra dependen del ''Tipo''; véase [[Sources and citations/es#Tipos de fuente|Tipos de fuente]]. Una fuente del tipo ''Publicación'' solo tiene ''Publicación'', ''Etiqueta en listas'' y ''Público''. Los tipos que abarcan un periodo muestran la fecha como ''Fecha (desde)'' y ''Fecha (hasta)''. El formulario se abre en la ventana emergente de citas, con ''Nueva fuente'' o, en la fuente elegida, ''Editar fuente'', y desde ''Fuente de estas imágenes'' al subir imágenes. La fuente se guarda en el acto, con independencia del registro: ''Guardar fuente y usarla'' en la ventana emergente, ''Guardar fuente'' al subir imágenes; en ambos casos pasa a ser la fuente elegida.
@@ -18,7 +20,7 @@ El formulario para una fuente. Los campos que muestra dependen del ''Tipo''; vé
 |-
 | '''Publicación''' || Solo para el tipo Publicación, y obligatorio en él: la publicación de la bibliografía que es la fuente, que se busca por su título. La fuente toma su título y su año de la publicación; todos los demás datos están en la bibliografía. || enlace a una publicación || 
 |-
-| '''Fecha (desde): Calificador''' || Grado de certeza de la fecha, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Fecha (desde): [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Fecha (desde): Día''' || Día en que la fuente se escribió, se expidió o se hizo, si se conoce. En los tipos que abarcan un periodo, esta fecha se llama «Fecha (desde)». Las publicaciones no tienen fecha propia. || número || 
 |-

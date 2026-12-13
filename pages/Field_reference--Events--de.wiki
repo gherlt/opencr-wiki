@@ -3,7 +3,9 @@
 
 Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
 
-'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen [[Glossary/de#Record|Datensatz]]. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+'''Sie kennen ein Wort nicht?''' Unter jeder Überschrift führt die erste Nennung eines Fachworts zu seiner Erklärung. Siehe auch das [[Glossary/de|Glossar]].
 
 == Hauptdaten ==
 {| class="wikitable" style="width:100%"
@@ -13,7 +15,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 |-
 | '''Name der Veranstaltung''' || Name des Ereignisses, in jeder Sprache angezeigt. || Text || 
 |-
-| '''Alias''' || Kurzname, der in jeder Liste erscheint, in der das Ereignis gewählt werden kann. Verwenden Sie ein einheitliches Muster, etwa Ort und Jahr. || Text<br />'''Pflicht''' || 
+| '''[[Glossary/de#Alias|Alias]]''' || Kurzname, der in jeder Liste erscheint, in der das Ereignis gewählt werden kann. Verwenden Sie ein einheitliches Muster, etwa Ort und Jahr. || Text<br />'''Pflicht''' || 
 |-
 | '''Referenz''' || Ein Zitierschlüssel oder Referenzcode. || Text || 
 |-
@@ -39,7 +41,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 |-
 | '''Land''' || Land des Veranstaltungsorts. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
 |-
-| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+| '''Von: [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Von: Tag''' || Tag, an dem das Ereignis an diesem Ort begann, falls bekannt. || Zahl || 
 |-
@@ -86,7 +88,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 |-
 | '''Werk''' || Das gezeigte Werk. || Verknüpfung mit einem Werk<br />'''Pflicht''' || 
 |-
-| '''Referenz''' || Katalog- oder Losnummer oder die in der Ausstellung verwendete Bezeichnung. || Text || 
+| '''Referenz''' || Katalog- oder [[Glossary/de#LotNumber|Losnummer]] oder die in der Ausstellung verwendete Bezeichnung. || Text || 
 |-
 | '''Titel in der Ausstellung''' || Titel, unter dem das Werk gezeigt wurde, falls er vom Haupttitel abweicht. || Text || 
 |-

@@ -3,7 +3,9 @@
 
 Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Dati principali ==
 {| class="wikitable" style="width:100%"
@@ -15,13 +17,13 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''Nome 2''' || Per una persona: il cognome. Vuoto per un’organizzazione. || testo || 
 |-
-| '''Alias''' || Nome breve, mostrato in ogni elenco in cui si può scegliere la voce, e dalla rubrica si sceglie ovunque. Deve essere unico e riconoscibile. || testo<br />'''obbligatorio''' || 
+| '''[[Glossary/it#Alias|Alias]]''' || Nome breve, mostrato in ogni elenco in cui si può scegliere la voce, e dalla rubrica si sceglie ovunque. Deve essere unico e riconoscibile. || testo<br />'''obbligatorio''' || 
 |-
 | '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare la voce. || casella di spunta || 
 |-
 | '''Collezione: privata''' || Selezionare per nascondere di quali artisti la voce colleziona opere. || casella di spunta || 
 |-
-| '''Provenienza: privata''' || Selezionare per nascondere il nome nella storia della proprietà di tutte le opere: i visitatori leggono «Collezione privata» e il paese. || casella di spunta || 
+| '''Provenienza: privata''' || Selezionare per nascondere il nome nella [[Objects/it#Provenienza|storia della proprietà]] di tutte le opere: i visitatori leggono «Collezione privata» e il paese. || casella di spunta || 
 |-
 | '''Transazioni: private''' || Selezionare per nascondere il nome nelle vendite di tutte le opere. || casella di spunta || 
 |}
@@ -55,7 +57,7 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''Paese''' || Paese. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
 |-
-| '''Data (inizio): Precisazione''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Data (inizio): [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Data (inizio): Giorno''' || Giorno a partire dal quale l’indirizzo era valido, se noto. || numero || 
 |-
@@ -101,7 +103,7 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''Relazione''' || In che relazione stanno le due voci, dal punto di vista di questa voce: «lavora per», «è membro di», «è insegnante di» e così via. Inserire ogni relazione una sola volta. || elenco<br />'''obbligatorio''' || ha incontrato, è insegnante di, è allievo di, è imparentato (famiglia), è correlato (astratto), è correlato (emotivo), è il successore di, è il predecessore di, ha rilevato, ha assorbito, è fratello o sorella di, è sponsor di, è proprietario di, è membro di, è figlio di, lavora per, è fondatore di, è il finanziatore di, conosce, è collega di
 |-
-| '''Da: Precisazione''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Da: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Da: Giorno''' || Giorno in cui è iniziata la relazione, se noto. || numero || 
 |-

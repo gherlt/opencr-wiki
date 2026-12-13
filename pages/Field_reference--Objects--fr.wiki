@@ -3,7 +3,9 @@
 
 Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
 
-'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre [[Glossary/fr#Record|fiche]]. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+'''Un mot vous est inconnu ?''' Sous chaque titre, la première mention d’un terme spécialisé renvoie à son explication. Voir aussi le [[Glossary/fr|Glossaire]].
 
 == Données principales ==
 {| class="wikitable" style="width:100%"
@@ -19,7 +21,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Publique (affichée sur open.cr)''' || Cochez pour publier l’œuvre. Tant que la case n’est pas cochée, seuls les rédacteurs et les lecteurs de l’artiste la voient. || case à cocher || 
 |-
-| '''Date de création: Précision''' || Degré de certitude de la date de création, par exemple approximatif, avant ou après. À utiliser au lieu de laisser la date vide. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''Date de création: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de création, par exemple approximatif, avant ou après. À utiliser au lieu de laisser la date vide. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''Date de création: Jour''' || Jour de création (1 à 31), si on le connaît. || nombre || 
 |-
@@ -33,7 +35,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Pays de création''' || Pays où l’œuvre a été réalisée. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
 |-
-| '''Tête d’un groupe''' || À choisir si cette fiche représente le groupe entier, par exemple une suite ou un portfolio. Les œuvres du groupe en sont les membres et nomment cette fiche comme tête de leur groupe. || choix : tête ou membre || 
+| '''Tête d’un groupe''' || À choisir si cette fiche représente le groupe entier, par exemple une [[Glossary/fr#Suite|suite]] ou un portfolio. Les œuvres du groupe en sont les membres et nomment cette fiche comme tête de leur groupe. || choix : tête ou membre || 
 |-
 | '''Type de groupe''' || Seulement pour la tête d’un groupe : de quel type de groupe il s’agit. Les pages l’affichent. || liste || Suite, Portfolio, Installation, Groupe d’œuvres, Livre, Série
 |-
@@ -41,9 +43,9 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Position''' || Pour un membre d’un groupe : sa position dans le groupe, par exemple 3 pour la troisième de douze feuilles. || nombre || 
 |-
-| '''Papier''' || Pour les estampes : le papier. Un autre papier peut être enregistré pour une édition. || liste || 115 entrées, voir [[Field reference/Base tables/fr#Papiers d’impression|Papiers d’impression]]
+| '''Papier''' || Pour les estampes : le papier. Un autre papier peut être enregistré pour une [[Glossary/fr#Edition|édition]]. || liste || 115 entrées, voir [[Field reference/Base tables/fr#Papiers d’impression|Papiers d’impression]]
 |-
-| '''Filigrane''' || Pour les estampes : le filigrane du papier. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
+| '''Filigrane''' || Pour les estampes : le [[Glossary/fr#Watermark|filigrane]] du papier. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
 |-
 | '''Grammage du papier (g/m²)''' || Pour les estampes : le grammage du papier en grammes par mètre carré. || nombre || 
 |-
@@ -53,7 +55,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Tirage: Précision''' || Degré de certitude du nombre, par exemple approximatif ou minimum. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
-| '''Tirage''' || Le nombre total d’épreuves ou d’exemplaires, dans la mesure où on le connaît. || nombre || 
+| '''Tirage''' || Le nombre total d’[[Glossary/fr#Impression|épreuves]] ou d’exemplaires, dans la mesure où on le connaît. || nombre || 
 |-
 | '''Plusieurs exemplaires''' || Indique s’il existe plusieurs exemplaires de la sculpture ou du multiple. || oui ou non || 
 |-
@@ -103,9 +105,9 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |-
 | '''Position''' || Ordre des entrées dans la liste. || nombre || 
 |-
-| '''Composant''' || Le matériau, le support ou la technique, par exemple huile, toile ou gravure. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
+| '''[[Glossary/fr#Component|Composant]]''' || Le matériau, le support ou la technique, par exemple huile, toile ou gravure. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
 |-
-| '''Précision de la quantité''' || Degré de certitude de la quantité. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
+| '''[[Glossary/fr#Qualifier|Précision]] de la quantité''' || Degré de certitude de la quantité. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
 | '''Quantité''' || Combien, par exemple 2 pour deux panneaux. || nombre || 
 |-
@@ -128,7 +130,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Couleur''' || Une couleur de l’œuvre, d’une partie, d’une édition ou d’une entrée sous Matériaux et techniques, tirée de l’Art & Architecture Thesaurus du Getty. || liste<br />'''obligatoire''' || 524 entrées, voir [[Field reference/Base tables/fr#Couleurs|Couleurs]]
+| '''Couleur''' || Une couleur de l’œuvre, d’une partie, d’une [[Glossary/fr#Edition|édition]] ou d’une entrée sous Matériaux et techniques, tirée de l’[[Glossary/fr#AAT|Art & Architecture Thesaurus]] du Getty. || liste<br />'''obligatoire''' || 524 entrées, voir [[Field reference/Base tables/fr#Couleurs|Couleurs]]
 |-
 | '''Commentaire''' || Autres détails, par exemple un numéro Pantone. || texte || 
 |}
@@ -137,7 +139,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Attribut''' || Le type de marque : signé, daté, numéroté, estampillé, monogrammé, filigrane et beaucoup d’autres. || liste<br />'''obligatoire''' || 47 entrées, voir [[Field reference/Base tables/fr#Attributs (marques et inscriptions)|Attributs (marques et inscriptions)]]
+| '''Attribut''' || Le type de marque : signé, daté, numéroté, estampillé, [[Glossary/fr#Monogram|monogrammé]], [[Glossary/fr#Watermark|filigrane]] et beaucoup d’autres. || liste<br />'''obligatoire''' || 47 entrées, voir [[Field reference/Base tables/fr#Attributs (marques et inscriptions)|Attributs (marques et inscriptions)]]
 |-
 | '''Texte sur l’œuvre''' || La transcription de la marque, ou sa description. || texte || 
 |-
@@ -152,7 +154,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |-
 | '''Partie mesurée''' || Ce qui a été mesuré : image, feuille, plaque, cadre, etc. || liste || 45 entrées, voir [[Field reference/Base tables/fr#Parties mesurées|Parties mesurées]]
 |-
-| '''Précision de toute la ligne''' || Une précision pour la mesure dans son ensemble, par exemple à vue ou encadré. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
+| '''Précision de toute la ligne''' || Une [[Glossary/fr#Qualifier|précision]] pour la mesure dans son ensemble, par exemple [[Glossary/fr#SightSize|à vue]] ou encadré. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
 | '''Dimension 1''' || Ce que mesure la première valeur, par exemple hauteur, largeur ou diamètre. || liste || Hauteur, Largeur, Profondeur, Longueur, Diamètre, Volume, Poids, Surface, Durée de projection, Circonférence, Dimensions, Durée, Échelle, Distance, Nombre, Profondeur de bits, Kilooctets, Mégaoctets, Résolution, Épaisseur du matériau
 |-
@@ -185,7 +187,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |}
 
 == Éditions ==
-Une entrée pour chaque édition d’une estampe. Chaque édition a ses propres matériaux et techniques, attributs, dimensions, intervenants, dates et notes.
+Une entrée pour chaque [[Glossary/fr#Edition|édition]] d’une estampe. Chaque édition a ses propres matériaux et techniques, attributs, dimensions, [[Glossary/fr#Agent|intervenants]], dates et notes.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
@@ -195,9 +197,9 @@ Une entrée pour chaque édition d’une estampe. Chaque édition a ses propres 
 |-
 | '''Nom interne''' || Nom interne court pour les rédacteurs. Il n’est pas publié. || texte || 
 |-
-| '''Type d’épreuve''' || Le type d’édition ou d’épreuve : édition courante, épreuve d’artiste (A.P., E.A.), hors commerce (H.C.), épreuve d’imprimeur (P.P.), bon à tirer, etc., dans la graphie utilisée sur les estampes. || liste || 53 entrées, voir [[Field reference/Base tables/fr#Types d’épreuves|Types d’épreuves]]
+| '''Type d’épreuve''' || Le type d’édition ou d’épreuve : édition courante, [[Glossary/fr#ArtistsProof|épreuve d’artiste]] (A.P., E.A.), [[Glossary/fr#HorsCommerce|hors commerce]] (H.C.), [[Glossary/fr#PrintersProof|épreuve d’imprimeur]] (P.P.), [[Glossary/fr#BonATirer|bon à tirer]], etc., dans la graphie utilisée sur les estampes. || liste || 53 entrées, voir [[Field reference/Base tables/fr#Types d’épreuves|Types d’épreuves]]
 |-
-| '''Précision du nombre''' || Degré de certitude du nombre d’épreuves. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
+| '''[[Glossary/fr#Qualifier|Précision]] du nombre''' || Degré de certitude du nombre d’[[Glossary/fr#Impression|épreuves]]. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
 | '''Nombre d’épreuves''' || Nombre d’épreuves de cette édition. || nombre || 
 |-
@@ -207,9 +209,9 @@ Une entrée pour chaque édition d’une estampe. Chaque édition a ses propres 
 |-
 | '''Papier''' || Le papier de cette édition, s’il est différent de celui de l’œuvre. || liste || 115 entrées, voir [[Field reference/Base tables/fr#Papiers d’impression|Papiers d’impression]]
 |-
-| '''Filigrane''' || Le filigrane du papier de cette édition. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
+| '''Filigrane''' || Le [[Glossary/fr#Watermark|filigrane]] du papier de cette édition. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
 |-
-| '''Édition posthume''' || Cochez si l’édition a été imprimée après la mort de l’artiste. || case à cocher || 
+| '''[[Glossary/fr#PosthumousEdition|Édition posthume]]''' || Cochez si l’édition a été imprimée après la mort de l’artiste. || case à cocher || 
 |-
 | '''Autorisée par''' || Qui a autorisé l’édition, surtout pour les éditions posthumes. || lien vers une entrée du carnet d’adresses || 
 |-
@@ -217,7 +219,7 @@ Une entrée pour chaque édition d’une estampe. Chaque édition a ses propres 
 |}
 
 == Exemplaires ==
-Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mêmes sections qu’une édition.
+Les [[Glossary/fr#Cast|fontes]] ou les exemplaires d’une sculpture ou d’un multiple, avec les mêmes sections qu’une [[Glossary/fr#Edition|édition]].
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
@@ -227,7 +229,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Type d’exemplaires''' || De quel type d’exemplaires il s’agit, par exemple l’édition courante ou les exemplaires d’artiste. || liste || 53 entrées, voir [[Field reference/Base tables/fr#Types d’épreuves|Types d’épreuves]]
 |-
-| '''Précision''' || Degré de certitude du nombre. Avec ''inconnu'', la page indique que la quantité est inconnue au lieu d’afficher le nombre. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
+| '''[[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude du nombre. Avec ''inconnu'', la page indique que la quantité est inconnue au lieu d’afficher le nombre. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
 | '''Nombre d’exemplaires''' || Nombre de fontes ou d’exemplaires. || nombre || 
 |-
@@ -235,7 +237,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Numérotation''' || Comment les exemplaires sont numérotés, par exemple ''1/8 à 8/8''. || texte || 
 |-
-| '''Édition posthume''' || Cochez si les exemplaires ont été réalisés après la mort de l’artiste. || case à cocher || 
+| '''[[Glossary/fr#PosthumousEdition|Édition posthume]]''' || Cochez si les exemplaires ont été réalisés après la mort de l’artiste. || case à cocher || 
 |-
 | '''Autorisée par (carnet d’adresses)''' || Qui a autorisé les exemplaires, surtout les exemplaires posthumes. || lien vers une entrée du carnet d’adresses || 
 |}
@@ -244,7 +246,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Identification''' || Ce qui identifie cet exemplaire, par exemple son numéro dans l’édition. || texte || 
+| '''Identification''' || Ce qui identifie cet exemplaire, par exemple son numéro dans l’[[Glossary/fr#Edition|édition]]. || texte || 
 |-
 | '''Inscription''' || Ce qui est inscrit sur cet exemplaire. || texte || 
 |-
@@ -258,7 +260,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Papier''' || Le papier de cet exemplaire. || liste || 115 entrées, voir [[Field reference/Base tables/fr#Papiers d’impression|Papiers d’impression]]
 |-
-| '''Filigrane''' || Le filigrane du papier de cet exemplaire. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
+| '''Filigrane''' || Le [[Glossary/fr#Watermark|filigrane]] du papier de cet exemplaire. || liste || 46 entrées, voir [[Field reference/Base tables/fr#Filigranes|Filigranes]]
 |-
 | '''Visible par le public''' || Indique si le public peut voir l’exemplaire. || oui, non ou inconnu || 
 |-
@@ -303,7 +305,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Événement''' || Le type d’événement : terminé, imprimé, signé, exposé, restauré, etc. || liste || Terminé, Bon à tirer (BAT), Imprimé, Plaque créée, Ébauché, Créé, Émis, Survenu, Réalisé, Produit, Montré, Exposé, Publié, Rencontré, Détruit, Mise en vente, Signé, Modifié, Diffusé, Commandé, Découvert, Exécuté, Restauré, Conçu, Vu, Autre, Plaque détruite
 |-
-| '''De: Précision''' || Degré de certitude de la date de début. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''De: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de début. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''De: Jour''' || Pour une période : son début, s’il est connu. Laissez le champ vide pour une date unique. || nombre || 
 |-
@@ -334,7 +336,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Exposition (événement)''' || L’exposition ou la foire. || lien vers un événement<br />'''obligatoire''' || 
 |-
-| '''Référence''' || Numéro de catalogue ou de lot, ou étiquette utilisée à l’exposition. || texte || 
+| '''Référence''' || Numéro de catalogue ou de [[Glossary/fr#LotNumber|lot]], ou étiquette utilisée à l’exposition. || texte || 
 |-
 | '''Titre utilisé dans l’exposition''' || Titre sous lequel l’œuvre a été présentée, s’il est différent de son titre principal. || texte || 
 |-
@@ -361,7 +363,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Mode d’acquisition''' || Comment le propriétaire a acquis l’œuvre : achat, cadeau, héritage … || liste || achat, vente aux enchères, échange, cadeau, don, héritage, legs, commande, transfert, confiscation, spoliation, vol, restitution
 |-
-| '''De: Précision''' || Degré de certitude de la date de début. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''De: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de début. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''De: Jour''' || Début de la période, s’il est connu. || nombre || 
 |-
@@ -452,7 +454,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Mot-clé''' || L’un des mots-clés de l’artiste ou un mot-clé général. || lien vers un mot-clé de l’artiste<br />'''obligatoire''' || 
+| '''Mot-clé''' || L’un des [[Artists/fr#Mots-clés|mots-clés]] de l’artiste ou un mot-clé général. || lien vers un mot-clé de l’artiste<br />'''obligatoire''' || 
 |}
 
 == Œuvres liées ==
@@ -474,7 +476,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 |-
 | '''Utiliser pour le CR''' || Cochez pour utiliser l’image dans le catalogue raisonné imprimé. || case à cocher || 
 |-
-| '''Définir comme image principale pour le web''' || Cochez pour l’image utilisée comme vignette dans les listes et les galeries. Exactement une image par œuvre. || case à cocher || 
+| '''Définir comme [[Objects/fr#Images|image principale]] pour le web''' || Cochez pour l’image utilisée comme vignette dans les listes et les galeries. Exactement une image par œuvre. || case à cocher || 
 |-
 | '''Relation entre l’image et l’œuvre''' || Pour une image qui ne montre pas l’œuvre telle qu’elle est aujourd’hui, par exemple une vue historique ou une image comparative. La légende l’indique avant la description. Sinon, laissez « image ordinaire ». || liste || Vue historique, Image comparative, Reconstitution, Image de conservation, Image documentaire, Image contextuelle, Vue d’installation
 |-

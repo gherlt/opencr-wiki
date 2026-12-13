@@ -3,13 +3,15 @@
 
 Tutti i campi dei moduli «[[Publications/it|Pubblicazioni]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Dati principali ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo di pubblicazione''' || Il tipo di pubblicazione: libro, articolo, catalogo della mostra, catalogo ragionato e così via. Nel Menu PRO la bibliografia si può filtrare e ordinare in base a esso. || elenco<br />'''obbligatorio''' || Libro, Articolo su rivista, Articolo di giornale, Internet (blog, recensione, etc.), Video, Audio, Altri media, Catalogo ragionato, Catalogo della mostra, Opuscolo, Volantino, Articolo in libro, Atti di convegno, Registro d’ingresso, Inventario, Collana, Catalogo, Articolo in catalogo, Rivista, Supplemento, Relazione a convegno, Tesi, Comunicato stampa
+| '''Tipo di pubblicazione''' || Il tipo di pubblicazione: libro, articolo, catalogo della mostra, catalogo ragionato e così via. Nel [[Glossary/it#PROMenu|Menu PRO]] la bibliografia si può filtrare e ordinare in base a esso. || elenco<br />'''obbligatorio''' || Libro, Articolo su rivista, Articolo di giornale, Internet (blog, recensione, etc.), Video, Audio, Altri media, Catalogo ragionato, Catalogo della mostra, Opuscolo, Volantino, Articolo in libro, Atti di convegno, Registro d’ingresso, Inventario, Collana, Catalogo, Articolo in catalogo, Rivista, Supplemento, Relazione a convegno, Tesi, Comunicato stampa
 |-
 | '''Titolo''' || Titolo della pubblicazione; per un articolo, il titolo dell’articolo. || testo<br />'''obbligatorio''' || 
 |-
@@ -19,7 +21,7 @@ Tutti i campi dei moduli «[[Publications/it|Pubblicazioni]]», sotto i titoli d
 |-
 | '''Collana''' || La collana a cui appartiene la pubblicazione. || testo || 
 |-
-| '''Alias''' || Il nome breve della pubblicazione. Gli elenchi in cui si sceglie una pubblicazione la trovano sia per alias sia per titolo. Usare uno schema coerente, come autore e anno. || testo<br />'''obbligatorio''' || 
+| '''Alias''' || Il nome breve della pubblicazione. Gli elenchi in cui si sceglie una pubblicazione la trovano sia per [[Glossary/it#Alias|alias]] sia per titolo. Usare uno schema coerente, come autore e anno. || testo<br />'''obbligatorio''' || 
 |-
 | '''Abbreviazione''' || Forma breve per le note a piè di pagina, se il catalogo ne usa una. || testo || 
 |-

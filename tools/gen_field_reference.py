@@ -19,6 +19,10 @@ the offered entries ("value_ids"), what is required or not ("required", "optiona
 ("intro") or, where one table is shown twice, other descriptions ("variant"). Fields without a name on
 the screen are left out. The pages show only the names editors see, never table or column names.
 
+Specialist words link to their explanation: under each heading the first mention of every term that the guide
+page of the form links too (TERMS in link_terms.py). A word is linked only where the English text of the same
+field names the term: in German, "Tag" is a keyword, but also a day.
+
 Writes pages/Field_reference--PAGE.wiki, for a language pages/Field_reference--PAGE--LANG.wiki.
 """
 import csv
@@ -30,6 +34,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_field_data import parse_tooltips, read_tsv  # noqa: E402
+from link_terms import TERMS, plain_match  # noqa: E402
 
 INLINE_VALUES = 30          # vocabularies up to this size are listed in full on entity pages
 BASE = "Base tables"
@@ -41,6 +46,7 @@ NOTE_FK_RE = re.compile(r"FK\s*→\s*`([A-Za-z_]+)(?:\.[A-Za-z_]+)?`")
 UI = {
     "ui.intro": "Every field of the [[{guide}]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.",
     "ui.input": "'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.",
+    "ui.glossary": "'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].",
     "ui.languages": "Other languages:",
     "ui.field": "Field",
     "ui.meaning": "Meaning",
@@ -74,6 +80,12 @@ UI = {
 }
 
 
+# "Record" and "draft" stand in half of all descriptions in their everyday sense; "record" is linked once, at the top.
+RECORD_WORDS = ("Glossary#Record", "Building a catalogue raisonné#From draft to publication")
+# A narrower English word where the usual one has a second meaning: an "agent" in a sale is a broker.
+NARROWER = {"Glossary#Agent": r"agents"}
+
+
 def base_of(table):
     return re.sub(r"_text$", "", table)
 
@@ -105,6 +117,7 @@ class Reference:
             path = tips_dir / "translations" / f"{lang}.tsv"
             self.translated = {r["key"]: (r["english"], r["text"]) for r in read_tsv(path)} if path.exists() else {}
         self.titles = self.page_titles()
+        self.english = self if lang == "en" else Reference(data_dir, tooltips_dir)
 
     # ---- texts and names
 
@@ -164,6 +177,8 @@ class Reference:
 
     def heading(self, page, english):
         """The heading of a guide page in the page's language: the n-th heading of the same translation unit."""
+        if page == "Glossary":
+            return english  # the ids of the entries are the same in every language
         from check_translation import HEAD_RE, english_units
         from translations import read_translation, title_to_file
         local = read_translation(Path(__file__).resolve().parent.parent / "translations" / self.lang / title_to_file(page))
@@ -173,6 +188,26 @@ class Reference:
                 return HEAD_RE.findall(local[unit])[names.index(english)][1]
         self.missing.append(f"heading {page}#{english}")
         return english
+
+    def link_terms(self, guide, done, texts, english, only=None):
+        """Links the terms of a guide page in the texts of a field (or in one other text), each in the first text
+        that names it. "done" holds the targets that already have their link under this heading."""
+        mine = 2 + list(APP_LANG).index(self.lang)
+        texts = list(texts)
+        for term in TERMS:
+            where, target = term[0], term[1]
+            if target in done or guide not in where or (target != only if only else target in RECORD_WORDS):
+                continue
+            if not any(plain_match(t, NARROWER.get(target, term[2])) for t in english):
+                continue
+            for i, text in enumerate(texts):
+                m = plain_match(text, term[mine])
+                if m:
+                    link = self.localise(f"[[{target}|{m.group(0)}]]")
+                    texts[i] = text[:m.start()] + link + text[m.end():]
+                    done.add(target)
+                    break
+        return texts
 
     def base_link(self, vocab, shown=None):
         title = self.vocab_title(vocab)
@@ -294,16 +329,19 @@ class Reference:
     def entity_page(self, page):
         out, count, current = [], 0, None
         guide = self.config["pages"][page].get("guide", page)
-        out += [self.language_line(page), self.ui("ui.intro", guide=guide), "", self.ui("ui.input")]
-        for section, f in self.fields(page):
+        english = self.english
+        top = self.link_terms(guide, set(), [self.ui("ui.input")], [UI["ui.input"]], only="Glossary#Record")
+        out += [self.language_line(page), self.ui("ui.intro", guide=guide), "", *top, "", self.ui("ui.glossary")]
+        for (section, f), (_, e) in zip(self.fields(page), english.fields(page), strict=True):
             if section is not current:
                 if current is not None:
                     out.append("|}")
-                current = section
+                current, done = section, set()
                 out.append(f"\n== {self.section_title(section)} ==")
                 if section.get("intro"):
                     key = "intro." + section["intro"]
-                    out.append(self.localise(self.own(key, self.config["texts"][key])))
+                    text = self.localise(self.own(key, self.config["texts"][key]))
+                    out += self.link_terms(guide, done, [text], [self.config["texts"][key]])
                 out.append('{| class="wikitable" style="width:100%"')
                 out.append(f'! style="width:18%" | {self.ui("ui.field")} !! {self.ui("ui.meaning")} !! style="width:14%" | '
                            f'{self.ui("ui.kind")} !! style="width:28%" | {self.ui("ui.values")}')
@@ -312,7 +350,8 @@ class Reference:
             if f["vocab"] and f["values"]:
                 values = (", ".join(f["values"]) if len(f["values"]) <= INLINE_VALUES
                           else self.ui("ui.entries_see", n=len(f["values"]), link=self.base_link(f["vocab"])))
-            out += ["|-", f"| '''{f['label']}''' || {f['meaning']} || {kind} || {values}"]
+            meaning, label = self.link_terms(guide, done, [f["meaning"], f["label"]], [e["meaning"], e["label"]])
+            out += ["|-", f"| '''{label}''' || {meaning} || {kind} || {values}"]
             count += 1
         out.append("|}")
         out += [f"\n== {self.ui('ui.see_also')} ==", "* " + self.ui("ui.see_guide", guide=guide), "* " + self.ui("ui.see_base"),

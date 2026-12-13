@@ -3,13 +3,15 @@
 
 Todos los campos de los formularios de [[Publications/es|Publicaciones]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Datos principales ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Tipo de publicación''' || La clase de publicación: libro, artículo, catálogo de exposición, catálogo razonado, etc. En el Menú PRO, la bibliografía puede filtrarse y ordenarse por ella. || lista<br />'''obligatorio''' || Libro, Artículo en revista, Artículo de periódico, Internet (blog, reseña, etc.), Video, Audio, Otros medios, Catálogo razonado, Catálogo de la exposición, Prospecto, Folleto, Artículo en libro, Actas de congreso, Registro de entrada, Inventario, Colección, Catálogo, Artículo en catálogo, Revista, Suplemento, Ponencia en congreso, Tesis, Nota de prensa
+| '''Tipo de publicación''' || La clase de publicación: libro, artículo, catálogo de exposición, catálogo razonado, etc. En el [[Glossary/es#PROMenu|Menú PRO]], la bibliografía puede filtrarse y ordenarse por ella. || lista<br />'''obligatorio''' || Libro, Artículo en revista, Artículo de periódico, Internet (blog, reseña, etc.), Video, Audio, Otros medios, Catálogo razonado, Catálogo de la exposición, Prospecto, Folleto, Artículo en libro, Actas de congreso, Registro de entrada, Inventario, Colección, Catálogo, Artículo en catálogo, Revista, Suplemento, Ponencia en congreso, Tesis, Nota de prensa
 |-
 | '''Título''' || Título de la publicación; en un artículo, el título del artículo. || texto<br />'''obligatorio''' || 
 |-
@@ -19,7 +21,7 @@ Todos los campos de los formularios de [[Publications/es|Publicaciones]], bajo l
 |-
 | '''Colección''' || La colección a la que pertenece la publicación. || texto || 
 |-
-| '''Alias''' || El nombre corto de la publicación. Las listas en las que se elige una publicación la encuentran tanto por su alias como por su título. Use un patrón coherente, como autor y año. || texto<br />'''obligatorio''' || 
+| '''Alias''' || El nombre corto de la publicación. Las listas en las que se elige una publicación la encuentran tanto por su [[Glossary/es#Alias|alias]] como por su título. Use un patrón coherente, como autor y año. || texto<br />'''obligatorio''' || 
 |-
 | '''Abreviatura''' || Forma abreviada para las notas al pie, si el catálogo la usa. || texto || 
 |-

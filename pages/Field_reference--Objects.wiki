@@ -3,7 +3,9 @@
 
 Every field of the [[Objects]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Main data ==
 {| class="wikitable" style="width:100%"
@@ -19,7 +21,7 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Public (shown on open.cr)''' || Tick to publish the artwork. As long as it is unticked, only the artist's editors and readers see it. || tick box || 
 |-
-| '''Date of creation: Qualifier''' || How certain the creation date is, for example approximate, before or after. Use it instead of leaving the date empty. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Date of creation: [[Glossary#Qualifier|Qualifier]]''' || How certain the creation date is, for example approximate, before or after. Use it instead of leaving the date empty. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''Date of creation: Day''' || Day of creation (1 to 31), if known. || number || 
 |-
@@ -33,7 +35,7 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Country of creation''' || Country where the work was made. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Head of a group''' || Choose this if the record stands for the whole group, for example a suite or a portfolio. The works of the group are members and name this record as the head of their group. || choice: head or member || 
+| '''Head of a group''' || Choose this if the record stands for the whole group, for example a [[Glossary#Suite|suite]] or a portfolio. The works of the group are members and name this record as the head of their group. || choice: head or member || 
 |-
 | '''Kind of group''' || For the head of a group only: what kind of group it is. The pages show it. || list || Suite, Portfolio, Installation, Group of works, Book, Series
 |-
@@ -41,9 +43,9 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Position''' || For a member of a group: its position in it, for example 3 for the third of twelve sheets. || number || 
 |-
-| '''Paper''' || For prints: the paper. An edition can record a different paper. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
+| '''Paper''' || For prints: the paper. An [[Glossary#Edition|edition]] can record a different paper. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
-| '''Watermark''' || For prints: the watermark of the paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+| '''Watermark''' || For prints: the [[Glossary#Watermark|watermark]] of the paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
 |-
 | '''Paper weight (g/m²)''' || For prints: weight of the paper in grams per square metre. || number || 
 |-
@@ -53,7 +55,7 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Tirage: Qualifier''' || How certain the number is, for example approximate or minimum. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
-| '''Tirage''' || The total number of impressions or copies, as far as it is known. || number || 
+| '''Tirage''' || The total number of [[Glossary#Impression|impressions]] or copies, as far as it is known. || number || 
 |-
 | '''Several copies''' || Whether there are several copies of the sculpture or multiple. || yes or no || 
 |-
@@ -103,9 +105,9 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |-
 | '''Position''' || Order of the entries in the list. || number || 
 |-
-| '''Component''' || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''[[Glossary#Component|Component]]''' || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
 |-
-| '''Qualifier of the quantity''' || How certain the quantity is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''[[Glossary#Qualifier|Qualifier]] of the quantity''' || How certain the quantity is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
 | '''Quantity''' || How many, for example 2 for two panels. || number || 
 |-
@@ -128,7 +130,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Colour''' || A colour of the work, of a part, of an edition or of one entry of Materials & Techniques, from the Getty Art & Architecture Thesaurus. || list<br />'''required''' || 524 entries, see [[Field reference/Base tables#Colours|Colours]]
+| '''Colour''' || A colour of the work, of a part, of an [[Glossary#Edition|edition]] or of one entry of Materials & Techniques, from the Getty [[Glossary#AAT|Art & Architecture Thesaurus]]. || list<br />'''required''' || 524 entries, see [[Field reference/Base tables#Colours|Colours]]
 |-
 | '''Comment''' || Further detail, for example a Pantone number. || text || 
 |}
@@ -137,7 +139,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Attribute''' || The kind of mark: signed, dated, numbered, stamped, monogrammed, watermark and many more. || list<br />'''required''' || 47 entries, see [[Field reference/Base tables#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]]
+| '''Attribute''' || The kind of mark: signed, dated, numbered, stamped, [[Glossary#Monogram|monogrammed]], [[Glossary#Watermark|watermark]] and many more. || list<br />'''required''' || 47 entries, see [[Field reference/Base tables#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]]
 |-
 | '''Text on the work''' || The transcription of the mark, or a description of it. || text || 
 |-
@@ -152,7 +154,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |-
 | '''Measured part''' || What was measured: image, sheet, plate, frame and so on. || list || 45 entries, see [[Field reference/Base tables#Measurement extents|Measurement extents]]
 |-
-| '''Qualifier of the whole row''' || A qualifier for the measurement as a whole, for example sight size or framed. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''Qualifier of the whole row''' || A [[Glossary#Qualifier|qualifier]] for the measurement as a whole, for example [[Glossary#SightSize|sight size]] or framed. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
 | '''Dimension 1''' || What the first value measures, for example height, width or diameter. || list || Height, Width, Depth, Length, Diameter, Volume, Weight, Area, Running time, Circumference, Size, Duration, Scale, Distance, Count, Bit depth, Kilobytes, Megabytes, Resolution, Material thickness
 |-
@@ -185,7 +187,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |}
 
 == Editions ==
-One entry for each edition of a print. Each edition has its own materials and techniques, attributes, dimensions, agents, dates and notes.
+One entry for each [[Glossary#Edition|edition]] of a print. Each edition has its own materials and techniques, attributes, dimensions, [[Glossary#Agent|agents]], dates and notes.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -195,9 +197,9 @@ One entry for each edition of a print. Each edition has its own materials and te
 |-
 | '''Internal name''' || Short internal name for editors. Not published. || text || 
 |-
-| '''Proof type''' || The kind of edition or proof: regular edition, artist's proof (A.P., E.A.), hors commerce (H.C.), printer's proof (P.P.), bon à tirer and so on, in the spelling used on the prints. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
+| '''Proof type''' || The kind of edition or proof: regular edition, [[Glossary#ArtistsProof|artist's proof]] (A.P., E.A.), [[Glossary#HorsCommerce|hors commerce]] (H.C.), [[Glossary#PrintersProof|printer's proof]] (P.P.), [[Glossary#BonATirer|bon à tirer]] and so on, in the spelling used on the prints. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
 |-
-| '''Qualifier of the number''' || How certain the number of impressions is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''[[Glossary#Qualifier|Qualifier]] of the number''' || How certain the number of [[Glossary#Impression|impressions]] is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
 | '''Number of proofs''' || Number of impressions in this edition. || number || 
 |-
@@ -207,9 +209,9 @@ One entry for each edition of a print. Each edition has its own materials and te
 |-
 | '''Paper''' || The paper of this edition, if different from the artwork's. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
-| '''Watermark''' || The watermark of this edition's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+| '''Watermark''' || The [[Glossary#Watermark|watermark]] of this edition's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
 |-
-| '''Posthumous edition''' || Tick if the edition was printed after the artist's death. || tick box || 
+| '''[[Glossary#PosthumousEdition|Posthumous edition]]''' || Tick if the edition was printed after the artist's death. || tick box || 
 |-
 | '''Authorized by''' || Who authorised the edition, especially for posthumous editions. || link to a directory entry || 
 |-
@@ -217,7 +219,7 @@ One entry for each edition of a print. Each edition has its own materials and te
 |}
 
 == Copies ==
-The casts or copies of a sculpture or multiple, with the same sections as an edition.
+The [[Glossary#Cast|casts]] or copies of a sculpture or multiple, with the same sections as an [[Glossary#Edition|edition]].
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -227,7 +229,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Kind of copies''' || What kind of copies they are, for example the regular edition or artist's copies. || list || 53 entries, see [[Field reference/Base tables#Edition types|Edition types]]
 |-
-| '''Qualifier''' || How certain the number is. With ''unknown'', the page says that the quantity is unknown instead of showing the number. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
+| '''[[Glossary#Qualifier|Qualifier]]''' || How certain the number is. With ''unknown'', the page says that the quantity is unknown instead of showing the number. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
 | '''Number of copies''' || Number of casts or copies. || number || 
 |-
@@ -235,7 +237,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Numbering''' || How the copies are numbered, for example ''1/8 to 8/8''. || text || 
 |-
-| '''Posthumous edition''' || Tick if the copies were made after the artist's death. || tick box || 
+| '''[[Glossary#PosthumousEdition|Posthumous edition]]''' || Tick if the copies were made after the artist's death. || tick box || 
 |-
 | '''Authorized by (address book)''' || Who authorised the copies, especially posthumous ones. || link to a directory entry || 
 |}
@@ -244,7 +246,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Identification''' || What identifies this copy, for example its number in the edition. || text || 
+| '''Identification''' || What identifies this copy, for example its number in the [[Glossary#Edition|edition]]. || text || 
 |-
 | '''Inscription''' || What is written on this copy. || text || 
 |-
@@ -258,7 +260,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Paper''' || The paper of this copy. || list || 115 entries, see [[Field reference/Base tables#Print papers|Print papers]]
 |-
-| '''Watermark''' || The watermark of this copy's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
+| '''Watermark''' || The [[Glossary#Watermark|watermark]] of this copy's paper. || list || 46 entries, see [[Field reference/Base tables#Watermarks|Watermarks]]
 |-
 | '''Publicly viewable''' || Whether the public can see the copy. || yes, no or unknown || 
 |-
@@ -303,7 +305,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Event''' || The kind of event: finished, printed, signed, exhibited, restored and so on. || list || Finished, Bon à tirer (BAT), Printed, Plate created, Drafted, Created, Issued, Happened, Realized, Produced, Shown, Exhibited, Published, Met, Destroyed, Put on sale, Signed, Altered, Broadcast, Commissioned, Discovered, Performed, Restored, Designed, Viewed, Other, Plate destroyed
 |-
-| '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''From: [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''From: Day''' || For a period: its start, as far as known. Leave it empty for a single date. || number || 
 |-
@@ -334,7 +336,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Exhibition (event)''' || The exhibition or fair. || link to an event<br />'''required''' || 
 |-
-| '''Reference''' || Catalogue or lot number, or the label used at the exhibition. || text || 
+| '''Reference''' || Catalogue or [[Glossary#LotNumber|lot number]], or the label used at the exhibition. || text || 
 |-
 | '''Title used in the exhibition''' || Title under which the work was shown, if different from its main title. || text || 
 |-
@@ -361,7 +363,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''How acquired''' || How the owner came by the work: purchase, gift, inheritance … || list || purchase, auction, exchange, gift, donation, inheritance, bequest, commission, transfer, confiscation, looting, theft, restitution
 |-
-| '''From: Qualifier''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''From: [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''From: Day''' || Start of the period, as far as known. || number || 
 |-
@@ -452,7 +454,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Tag''' || One of the artist's own tags or a generic tag. || link to a tag of the artist<br />'''required''' || 
+| '''Tag''' || One of the artist's own [[Artists#Tags|tags]] or a generic tag. || link to a tag of the artist<br />'''required''' || 
 |}
 
 == Related objects ==
@@ -474,7 +476,7 @@ The casts or copies of a sculpture or multiple, with the same sections as an edi
 |-
 | '''Use for CR''' || Tick to use the image in the printed catalogue raisonné. || tick box || 
 |-
-| '''Set as main image for web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
+| '''Set as [[Objects#Images|main image]] for web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
 |-
 | '''Relationship of the image to the work''' || For an image that does not show the work as it is now, for example a historical view or a comparative image. The caption names it before the description. Leave it at "ordinary picture" otherwise. || list || Historical view, Comparative image, Reconstruction, Conservation image, Documentary image, Contextual image, Installation image
 |-

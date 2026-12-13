@@ -3,7 +3,9 @@
 
 Todos los campos de los formularios de [[Dealers and offers/es|Marchantes y ofertas]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Vendedores ==
 {| class="wikitable" style="width:100%"
@@ -37,7 +39,7 @@ Todos los campos de los formularios de [[Dealers and offers/es|Marchantes y ofer
 |-
 | '''Vende''' || El marchante, o el artista que vende su propia obra. Solo puede elegirlo quien puede vender en más de un nombre. || el marchante o el artista || 
 |-
-| '''Qué se ofrece''' || La obra misma, una de sus ediciones o una de sus partes. En un anuncio general del artista no se indica ninguna. || la obra, una de sus ediciones o una de sus partes || 
+| '''Qué se ofrece''' || La obra misma, una de sus [[Glossary/es#Edition|ediciones]] o una de sus partes. En un anuncio general del artista no se indica ninguna. || la obra, una de sus ediciones o una de sus partes || 
 |-
 | '''Ejemplar (p. ej. 12/50 o P.A. 3/10)''' || Qué ejemplar ofrece, por ejemplo 12/50 o P.A. 3/10. || texto || 
 |-

@@ -3,7 +3,9 @@
 
 Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Dati principali ==
 {| class="wikitable" style="width:100%"
@@ -13,7 +15,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 |-
 | '''Nome dell’evento''' || Nome dell’evento, mostrato in ogni lingua. || testo || 
 |-
-| '''Alias''' || Nome breve, mostrato in ogni elenco in cui si può scegliere l’evento. Usare uno schema coerente, come luogo e anno. || testo<br />'''obbligatorio''' || 
+| '''[[Glossary/it#Alias|Alias]]''' || Nome breve, mostrato in ogni elenco in cui si può scegliere l’evento. Usare uno schema coerente, come luogo e anno. || testo<br />'''obbligatorio''' || 
 |-
 | '''Riferimento''' || Una sigla di citazione o un codice di riferimento. || testo || 
 |-
@@ -39,7 +41,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 |-
 | '''Paese''' || Paese della sede. || elenco || 264 voci, si veda [[Field reference/Base tables/it#Paesi|Paesi]]
 |-
-| '''Da: Precisazione''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Da: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Da: Giorno''' || Giorno in cui è iniziato l’evento in questa sede, se noto. || numero || 
 |-
@@ -86,7 +88,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 |-
 | '''Opera''' || L’opera esposta. || collegamento a un’opera<br />'''obbligatorio''' || 
 |-
-| '''Riferimento''' || Numero di catalogo o di lotto, oppure l’etichetta usata nella mostra. || testo || 
+| '''Riferimento''' || Numero di catalogo o di [[Glossary/it#LotNumber|lotto]], oppure l’etichetta usata nella mostra. || testo || 
 |-
 | '''Titolo usato nella mostra''' || Titolo con cui l’opera è stata esposta, se diverso dal titolo principale. || testo || 
 |-

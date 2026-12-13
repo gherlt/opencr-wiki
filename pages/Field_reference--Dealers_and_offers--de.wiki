@@ -3,7 +3,9 @@
 
 Jedes Feld der Formulare im Bereich [[Dealers and offers/de|Händler und Angebote]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
 
-'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen [[Glossary/de#Record|Datensatz]]. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+'''Sie kennen ein Wort nicht?''' Unter jeder Überschrift führt die erste Nennung eines Fachworts zu seiner Erklärung. Siehe auch das [[Glossary/de|Glossar]].
 
 == Händler ==
 {| class="wikitable" style="width:100%"
@@ -37,7 +39,7 @@ Jedes Feld der Formulare im Bereich [[Dealers and offers/de|Händler und Angebot
 |-
 | '''Verkauf durch''' || Der Händler oder der Künstler, der sein eigenes Werk verkauft. Wählen kann hier nur, wer unter mehr als einem Namen verkaufen darf. || der Händler oder der Künstler || 
 |-
-| '''Angeboten wird''' || Das Werk selbst, eine seiner Auflagen oder einer seiner Bestandteile. Bei einer allgemeinen Anzeige für den Künstler entfällt diese Angabe. || das Werk, eine seiner Auflagen oder einer seiner Bestandteile || 
+| '''Angeboten wird''' || Das Werk selbst, eine seiner [[Glossary/de#Edition|Auflagen]] oder einer seiner Bestandteile. Bei einer allgemeinen Anzeige für den Künstler entfällt diese Angabe. || das Werk, eine seiner Auflagen oder einer seiner Bestandteile || 
 |-
 | '''Exemplar (z. B. 12/50 oder E.A. 3/10)''' || Welches Exemplar Sie anbieten, zum Beispiel 12/50 oder A.P. 3/10. || Text || 
 |-

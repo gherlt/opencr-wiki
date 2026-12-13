@@ -3,7 +3,9 @@
 
 Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
 
-'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre [[Glossary/fr#Record|fiche]]. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+'''Un mot vous est inconnu ?''' Sous chaque titre, la première mention d’un terme spécialisé renvoie à son explication. Voir aussi le [[Glossary/fr|Glossaire]].
 
 == Données principales ==
 {| class="wikitable" style="width:100%"
@@ -13,13 +15,13 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Prénom''' || Le ou les prénoms de l’artiste tels qu’ils sont utilisés dans le catalogue. || texte || 
 |-
-| '''Alias''' || Nom court de l’artiste, affiché dans les listes et les menus déroulants. Les autres formes de son nom vont dans les autres noms. || texte<br />'''obligatoire''' || 
+| '''[[Glossary/fr#Alias|Alias]]''' || Nom court de l’artiste, affiché dans les listes et les menus déroulants. Les autres formes de son nom vont dans les autres noms. || texte<br />'''obligatoire''' || 
 |-
 | '''Sexe''' || Le sexe de l’artiste. || liste<br />'''obligatoire''' || féminin, masculin, autre genre, femme trans, homme trans, intersexe, non-binaire, inconnu, non applicable
 |-
 | '''Nationalité''' || La nationalité de l’artiste. || liste || 264 entrées, voir [[Field reference/Base tables/fr#Pays|Pays]]
 |-
-| '''Naissance: Précision''' || Degré de certitude de la date de naissance, par exemple approximatif ou avant. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''Naissance: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de naissance, par exemple approximatif ou avant. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''Naissance: Jour''' || Jour de naissance, si on le connaît. || nombre || 
 |-
@@ -59,7 +61,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Adresse publique''' || Cochez pour publier l’adresse postale. Cette case est indépendante de la case Public ; l’adresse d’un artiste publié peut donc rester privée. || case à cocher || 
 |-
-| '''Public (affiché sur open.cr)''' || Cochez pour publier l’artiste. Tant que la case n’est pas cochée, open.cr n’affiche ni les pages de l’artiste ni ses œuvres. Seul l’administrateur de la plateforme peut la modifier. || case à cocher || 
+| '''Public (affiché sur open.cr)''' || Cochez pour publier l’artiste. Tant que la case n’est pas cochée, open.cr n’affiche ni les pages de l’artiste ni ses œuvres. Seul l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] peut la modifier. || case à cocher || 
 |-
 | '''Catalogue web''' || Note rédactionnelle sur l’état du catalogue pour le web. Elle ne masque et ne déclenche rien. Laissez la valeur par défaut, sauf si votre équipe en assure le suivi. || liste || Pas prêt pour la publication, Prêt pour publication, Approuvé pour publication, NON approuvé pour publication, Nécessite une vérification
 |-
@@ -71,7 +73,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Contrôle des doublons d’images''' || Avec quelle précision une nouvelle image est comparée aux images de cet artiste lors du contrôle des doublons : « Standard », ou « Fin » pour des œuvres abstraites qui ne diffèrent que par de petits détails. Seul l’administrateur de la plateforme peut modifier ce réglage. || liste || Standard, Fin
 |-
-| '''Membre d’une société de gestion collective''' || Cochez si les droits de l’artiste sont gérés par une société de gestion collective, comme VG Bild-Kunst ou la SIAE. Les images des œuvres de l’artiste ne sont alors pas affichées sur open.cr. || case à cocher || 
+| '''Membre d’une société de gestion collective''' || Cochez si les droits de l’artiste sont gérés par une [[Glossary/fr#CollectingSociety|société de gestion collective]], comme VG Bild-Kunst ou la SIAE. Les images des œuvres de l’artiste ne sont alors pas affichées sur open.cr. || case à cocher || 
 |-
 | '''Société de gestion collective''' || La société de gestion collective, en tant qu’entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses || 
 |-
@@ -95,7 +97,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Alias''' || L’autre nom. || texte<br />'''obligatoire''' || 
+| '''[[Glossary/fr#Alias|Alias]]''' || L’autre nom. || texte<br />'''obligatoire''' || 
 |-
 | '''Type de nom''' || Le type de nom : traduit, pseudonyme, une graphie utilisée par l’artiste, ou une graphie utilisée par d’autres. || liste<br />'''obligatoire''' || Traduit, Pseudonyme, Alternatif (par l’artiste), Alternatif (par des tiers)
 |-
@@ -154,18 +156,18 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Type d’œuvre''' || Un type d’œuvre que l’artiste utilise. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
 |-
-| '''Catégorie''' || Une catégorie proposée pour filtrer les œuvres de l’artiste de ce type. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Estampe (lithographie), Estampe (gravure), Estampe (sérigraphie), Estampe (linogravure), Estampe (gravure sur bois), Multiple
+| '''Catégorie''' || Une [[Artists/fr#Définition des catégories|catégorie]] proposée pour filtrer les œuvres de l’artiste de ce type. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Estampe (lithographie), Estampe (gravure), Estampe (sérigraphie), Estampe (linogravure), Estampe (gravure sur bois), Multiple
 |}
 
 == Mots-clés propres à l’artiste ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Mot-clé''' || Nom interne du mot-clé, pour les rédacteurs. Le nom que voient les visiteurs se saisit pour chaque langue sous Traductions. || texte || 
+| '''Mot-clé''' || Nom interne du [[Artists/fr#Mots-clés|mot-clé]], pour les rédacteurs. Le nom que voient les visiteurs se saisit pour chaque langue sous Traductions. || texte || 
 |-
 | '''Type de mot-clé''' || Le type de mot-clé : époque artistique, style, période, thème ou lieu. || liste<br />'''obligatoire''' || Époque artistique, Style, Période, Thème, Lieu
 |-
-| '''Année de début: Précision''' || Degré de certitude de la première année, par exemple approximatif, avant ou après. Peut figurer sans année : inconnu. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''Année de début: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la première année, par exemple approximatif, avant ou après. Peut figurer sans année : inconnu. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''Année de début''' || Première année à laquelle s’applique le mot-clé, pour les périodes et les époques. Sinon, à laisser vide. || nombre || 
 |-
@@ -180,14 +182,14 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Langue''' || Langue du nom. || liste || Allemand, Anglais, Espagnol, Français, Italien
 |-
-| '''Mot-clé''' || Le nom du mot-clé tel que les visiteurs le voient dans cette langue. || texte || 
+| '''Mot-clé''' || Le nom du [[Artists/fr#Mots-clés|mot-clé]] tel que les visiteurs le voient dans cette langue. || texte || 
 |}
 
 == Gestion des modèles ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Nom du modèle''' || Nom du modèle, par exemple « Gravure sur Arches 300 g ». || texte<br />'''obligatoire''' || 
+| '''Nom du modèle''' || Nom du [[Artists/fr#Modèles|modèle]], par exemple « Gravure sur Arches 300 g ». || texte<br />'''obligatoire''' || 
 |-
 | '''Type d’œuvre''' || Le type d’œuvre auquel est destiné le modèle. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
 |}
@@ -196,7 +198,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Composant''' || Un matériau, un support ou une technique que le modèle ajoute aux nouvelles œuvres. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
+| '''[[Glossary/fr#Component|Composant]]''' || Un matériau, un support ou une technique que le [[Artists/fr#Modèles|modèle]] ajoute aux nouvelles œuvres. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
 |-
 | '''Ordre''' || Ordre des composants. || nombre || 
 |-

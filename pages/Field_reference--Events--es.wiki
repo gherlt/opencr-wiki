@@ -3,7 +3,9 @@
 
 Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Datos principales ==
 {| class="wikitable" style="width:100%"
@@ -13,7 +15,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 |-
 | '''Nombre del evento''' || Nombre del evento, que se muestra en todos los idiomas. || texto || 
 |-
-| '''Alias''' || Nombre corto que se muestra en todas las listas en las que puede elegirse el evento. Use un patrón coherente, como lugar y año. || texto<br />'''obligatorio''' || 
+| '''[[Glossary/es#Alias|Alias]]''' || Nombre corto que se muestra en todas las listas en las que puede elegirse el evento. Use un patrón coherente, como lugar y año. || texto<br />'''obligatorio''' || 
 |-
 | '''Referencia''' || Una clave de cita o un código de referencia. || texto || 
 |-
@@ -39,7 +41,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 |-
 | '''País''' || País de la sede. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
 |-
-| '''Desde: Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Desde: Día''' || Día en que empezó el evento en esta sede, si se conoce. || número || 
 |-
@@ -86,7 +88,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 |-
 | '''Obra''' || La obra mostrada. || enlace a una obra<br />'''obligatorio''' || 
 |-
-| '''Referencia''' || Número de catálogo o de lote, o la etiqueta usada en la exposición. || texto || 
+| '''Referencia''' || Número de catálogo o de [[Glossary/es#LotNumber|lote]], o la etiqueta usada en la exposición. || texto || 
 |-
 | '''Título usado en la exposición''' || Título con el que se mostró la obra, si es distinto de su título principal. || texto || 
 |-

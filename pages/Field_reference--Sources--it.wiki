@@ -3,7 +3,9 @@
 
 Tutti i campi dei moduli «[[Sources and citations/it|Fonti e citazioni]]», sotto i titoli della pagina. I campi hanno i nomi usati nei moduli. I campi che openCR compila da sé (chi ha creato o modificato una voce, e quando) non sono elencati.
 
-'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra scheda. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+'''Inserimento:''' ''testo'', ''testo lungo'', ''numero'', ''data'', ''casella di spunta'', ''elenco'' (scelta da un elenco fisso) o un collegamento a un’altra [[Glossary/it#Record|scheda]]. I campi '''obbligatori''' vanno compilati prima di salvare. Gli elenchi lunghi si trovano nella pagina [[Field reference/Base tables/it|Tabelle di base]].
+
+'''Non conosce una parola?''' Sotto ogni titolo, la prima menzione di un termine specialistico rimanda alla sua spiegazione. Si veda anche il [[Glossary/it|Glossario]].
 
 == Fonte ==
 Il modulo per una singola fonte. I campi che mostra dipendono dal ''Tipo''; si veda [[Sources and citations/it#Tipi di fonti|Tipi di fonti]]. Una fonte del tipo ''Pubblicazione'' ha solo ''Pubblicazione'', ''Nome negli elenchi'' e ''Pubblica''. I tipi che comprendono un periodo mostrano la data come ''Data (inizio)'' e ''Data (fine)''. Il modulo si apre nella finestra delle citazioni, con ''Nuova fonte'' o, sulla fonte scelta, con ''Modifica la fonte'', e da ''Fonte di queste immagini'' nei caricamenti di immagini. La fonte viene salvata subito, indipendentemente dalla scheda: con ''Salva la fonte e usala'' nella finestra, con ''Salva la fonte'' nei caricamenti; in entrambi i casi diventa la fonte scelta.
@@ -18,7 +20,7 @@ Il modulo per una singola fonte. I campi che mostra dipendono dal ''Tipo''; si v
 |-
 | '''Pubblicazione''' || Solo per il tipo «Pubblicazione», per il quale è obbligatorio: la pubblicazione della bibliografia che costituisce la fonte, da trovare tramite il titolo. La fonte riprende titolo e anno dalla pubblicazione; tutti gli altri dati si trovano nella bibliografia. || collegamento a una pubblicazione || 
 |-
-| '''Data (inizio): Precisazione''' || Quanto è certa la data, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+| '''Data (inizio): [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-
 | '''Data (inizio): Giorno''' || Giorno in cui la fonte è stata scritta, rilasciata o realizzata, se noto. Nei tipi che comprendono un periodo questa data si chiama «Data (inizio)». Le pubblicazioni non hanno una data propria. || numero || 
 |-

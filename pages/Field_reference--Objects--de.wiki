@@ -3,7 +3,9 @@
 
 Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
 
-'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen [[Glossary/de#Record|Datensatz]]. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+'''Sie kennen ein Wort nicht?''' Unter jeder Überschrift führt die erste Nennung eines Fachworts zu seiner Erklärung. Siehe auch das [[Glossary/de|Glossar]].
 
 == Hauptdaten ==
 {| class="wikitable" style="width:100%"
@@ -19,7 +21,7 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um das Werk zu veröffentlichen. Solange der Haken fehlt, sehen es nur die Bearbeiter und Leser des Künstlers. || Ankreuzfeld || 
 |-
-| '''Entstehungsdatum: Zusatz''' || Wie sicher das Entstehungsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. Verwenden Sie den Zusatz, statt das Datum leer zu lassen. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+| '''Entstehungsdatum: Zusatz''' || Wie sicher das Entstehungsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. Verwenden Sie den [[Glossary/de#Qualifier|Zusatz]], statt das Datum leer zu lassen. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Entstehungsdatum: Tag''' || Tag der Entstehung (1 bis 31), falls bekannt. || Zahl || 
 |-
@@ -33,7 +35,7 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Entstehungsland''' || Land, in dem das Werk entstanden ist. || Liste || 264 Einträge, siehe [[Field reference/Base tables/de#Länder|Länder]]
 |-
-| '''Kopf einer Gruppe''' || Wählen, wenn dieser Datensatz für die ganze Gruppe steht, zum Beispiel für eine Suite oder eine Mappe. Die Werke der Gruppe sind Mitglieder und nennen diesen Datensatz als Kopf ihrer Gruppe. || Auswahl: Kopf oder Mitglied || 
+| '''Kopf einer Gruppe''' || Wählen, wenn dieser Datensatz für die ganze Gruppe steht, zum Beispiel für eine [[Glossary/de#Suite|Suite]] oder eine Mappe. Die Werke der Gruppe sind Mitglieder und nennen diesen Datensatz als Kopf ihrer Gruppe. || Auswahl: Kopf oder Mitglied || 
 |-
 | '''Art der Gruppe''' || Nur für den Kopf einer Gruppe: um welche Art von Gruppe es sich handelt. Die Seiten zeigen sie an. || Liste || Suite, Mappe, Installation, Werkgruppe, Buch, Serie
 |-
@@ -41,9 +43,9 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Position''' || Für ein Mitglied einer Gruppe: seine Position darin, zum Beispiel 3 für das dritte von zwölf Blättern. || Zahl || 
 |-
-| '''Papier''' || Für Grafiken: das Papier. Bei einer Auflage kann ein anderes Papier erfasst werden. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
+| '''Papier''' || Für Grafiken: das Papier. Bei einer [[Glossary/de#Edition|Auflage]] kann ein anderes Papier erfasst werden. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
 |-
-| '''Wasserzeichen''' || Für Grafiken: das Wasserzeichen des Papiers. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+| '''Wasserzeichen''' || Für Grafiken: das [[Glossary/de#Watermark|Wasserzeichen]] des Papiers. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
 |-
 | '''Papiergewicht (g/m²)''' || Für Grafiken: das Gewicht des Papiers in Gramm pro Quadratmeter. || Zahl || 
 |-
@@ -53,7 +55,7 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Gesamtauflage: Zusatz''' || Wie sicher die Zahl ist, zum Beispiel „ungefähr“ oder „Minimum“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
-| '''Gesamtauflage''' || Die Gesamtzahl der Abzüge oder Exemplare, soweit bekannt. || Zahl || 
+| '''Gesamtauflage''' || Die Gesamtzahl der [[Glossary/de#Impression|Abzüge]] oder Exemplare, soweit bekannt. || Zahl || 
 |-
 | '''Mehrere Exemplare''' || Ob es von der Skulptur oder dem Multiple mehrere Exemplare gibt. || ja oder nein || 
 |-
@@ -103,9 +105,9 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 |-
 | '''Reihenfolge''' || Reihenfolge der Einträge in der Liste. || Zahl || 
 |-
-| '''Komponente''' || Das Material, der Bildträger oder die Technik, zum Beispiel Öl, Leinwand oder Radierung. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
+| '''[[Glossary/de#Component|Komponente]]''' || Das Material, der Bildträger oder die Technik, zum Beispiel Öl, Leinwand oder Radierung. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
 |-
-| '''Zusatz zur Menge''' || Wie sicher die Menge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+| '''[[Glossary/de#Qualifier|Zusatz]] zur Menge''' || Wie sicher die Menge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Menge''' || Wie viele, zum Beispiel 2 für zwei Tafeln. || Zahl || 
 |-
@@ -128,7 +130,7 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Farbe''' || Eine Farbe des Werks, eines Bestandteils, einer Auflage oder eines einzelnen Eintrags unter „Materialien & Techniken“, aus dem Art & Architecture Thesaurus von Getty. || Liste<br />'''Pflicht''' || 524 Einträge, siehe [[Field reference/Base tables/de#Farben|Farben]]
+| '''Farbe''' || Eine Farbe des Werks, eines Bestandteils, einer [[Glossary/de#Edition|Auflage]] oder eines einzelnen Eintrags unter „Materialien & Techniken“, aus dem [[Glossary/de#AAT|Art & Architecture Thesaurus]] von Getty. || Liste<br />'''Pflicht''' || 524 Einträge, siehe [[Field reference/Base tables/de#Farben|Farben]]
 |-
 | '''Kommentar''' || Weitere Einzelheiten, zum Beispiel eine Pantone-Nummer. || Text || 
 |}
@@ -137,7 +139,7 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Attribut''' || Die Art des Zeichens: signiert, datiert, nummeriert, gestempelt, monogrammiert, mit Wasserzeichen und viele mehr. || Liste<br />'''Pflicht''' || 47 Einträge, siehe [[Field reference/Base tables/de#Attribute (Zeichen und Inschriften)|Attribute (Zeichen und Inschriften)]]
+| '''Attribut''' || Die Art des Zeichens: signiert, datiert, nummeriert, gestempelt, [[Glossary/de#Monogram|monogrammiert]], mit [[Glossary/de#Watermark|Wasserzeichen]] und viele mehr. || Liste<br />'''Pflicht''' || 47 Einträge, siehe [[Field reference/Base tables/de#Attribute (Zeichen und Inschriften)|Attribute (Zeichen und Inschriften)]]
 |-
 | '''Text auf dem Werk''' || Die Transkription des Zeichens oder eine Beschreibung davon. || Text || 
 |-
@@ -152,7 +154,7 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 |-
 | '''Gemessener Teil''' || Was gemessen wurde: Darstellung, Blatt, Platte, Rahmen usw. || Liste || 45 Einträge, siehe [[Field reference/Base tables/de#Gemessene Teile|Gemessene Teile]]
 |-
-| '''Zusatz für die ganze Zeile''' || Ein Zusatz für das Maß als Ganzes, zum Beispiel „Lichtmaß“ oder „gerahmt“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+| '''Zusatz für die ganze Zeile''' || Ein [[Glossary/de#Qualifier|Zusatz]] für das Maß als Ganzes, zum Beispiel „[[Glossary/de#SightSize|Lichtmaß]]“ oder „gerahmt“. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Maß 1''' || Was der erste Wert angibt, zum Beispiel Höhe, Breite oder Durchmesser. || Liste || Höhe, Breite, Tiefe, Länge, Durchmesser, Volumen, Gewicht, Fläche, Laufzeit, Umfang, Größe, Dauer, Maßstab, Abstand, Anzahl, Bittiefe, Kilobyte, Megabyte, Auflösung, Materialstärke
 |-
@@ -185,7 +187,7 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 |}
 
 == Auflagen ==
-Ein Eintrag je Auflage einer Grafik. Jede Auflage hat eigene Materialien und Techniken, Attribute, Maße, Beteiligte, Daten und Notizen.
+Ein Eintrag je [[Glossary/de#Edition|Auflage]] einer Grafik. Jede Auflage hat eigene Materialien und Techniken, Attribute, Maße, [[Glossary/de#Agent|Beteiligte]], Daten und Notizen.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -195,9 +197,9 @@ Ein Eintrag je Auflage einer Grafik. Jede Auflage hat eigene Materialien und Tec
 |-
 | '''Interner Name''' || Kurzer interner Name für die Bearbeiter. Wird nicht veröffentlicht. || Text || 
 |-
-| '''Art der Edition''' || Die Art der Auflage oder des Abzugs: reguläre Auflage, Künstlerexemplar (A.P., E.A.), hors commerce (H.C.), Druckerexemplar (P.P.), Bon à tirer usw., in der Schreibweise, die auf den Drucken steht. || Liste || 53 Einträge, siehe [[Field reference/Base tables/de#Arten von Auflagen|Arten von Auflagen]]
+| '''Art der Edition''' || Die Art der Auflage oder des Abzugs: reguläre Auflage, [[Glossary/de#ArtistsProof|Künstlerexemplar]] (A.P., E.A.), [[Glossary/de#HorsCommerce|hors commerce]] (H.C.), [[Glossary/de#PrintersProof|Druckerexemplar]] (P.P.), [[Glossary/de#BonATirer|Bon à tirer]] usw., in der Schreibweise, die auf den Drucken steht. || Liste || 53 Einträge, siehe [[Field reference/Base tables/de#Arten von Auflagen|Arten von Auflagen]]
 |-
-| '''Zusatz zur Anzahl''' || Wie sicher die Zahl der Abzüge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+| '''[[Glossary/de#Qualifier|Zusatz]] zur Anzahl''' || Wie sicher die Zahl der [[Glossary/de#Impression|Abzüge]] ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Anzahl der Exemplare''' || Zahl der Abzüge dieser Auflage. || Zahl || 
 |-
@@ -207,9 +209,9 @@ Ein Eintrag je Auflage einer Grafik. Jede Auflage hat eigene Materialien und Tec
 |-
 | '''Papier''' || Das Papier dieser Auflage, falls es von dem des Werks abweicht. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
 |-
-| '''Wasserzeichen''' || Das Wasserzeichen des Papiers dieser Auflage. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+| '''Wasserzeichen''' || Das [[Glossary/de#Watermark|Wasserzeichen]] des Papiers dieser Auflage. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
 |-
-| '''Posthume Auflage''' || Anhaken, wenn die Auflage nach dem Tod des Künstlers gedruckt wurde. || Ankreuzfeld || 
+| '''[[Glossary/de#PosthumousEdition|Posthume Auflage]]''' || Anhaken, wenn die Auflage nach dem Tod des Künstlers gedruckt wurde. || Ankreuzfeld || 
 |-
 | '''Autorisiert von''' || Wer die Auflage autorisiert hat, vor allem bei posthumen Auflagen. || Verknüpfung mit einem Adressbucheintrag || 
 |-
@@ -217,7 +219,7 @@ Ein Eintrag je Auflage einer Grafik. Jede Auflage hat eigene Materialien und Tec
 |}
 
 == Exemplare ==
-Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine Auflage.
+Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine [[Glossary/de#Edition|Auflage]].
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -227,7 +229,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Art der Exemplare''' || Um welche Art von Exemplaren es sich handelt, zum Beispiel die reguläre Auflage oder Künstlerexemplare. || Liste || 53 Einträge, siehe [[Field reference/Base tables/de#Arten von Auflagen|Arten von Auflagen]]
 |-
-| '''Zusatz''' || Wie sicher die Zahl ist. Bei ''unbekannt'' gibt die Seite an, dass die Anzahl unbekannt ist, statt die Zahl zu zeigen. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
+| '''[[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher die Zahl ist. Bei ''unbekannt'' gibt die Seite an, dass die Anzahl unbekannt ist, statt die Zahl zu zeigen. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Anzahl der Exemplare''' || Zahl der Güsse oder Exemplare. || Zahl || 
 |-
@@ -235,7 +237,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Nummerierung''' || Wie die Exemplare nummeriert sind, zum Beispiel ''1/8 bis 8/8''. || Text || 
 |-
-| '''Posthume Auflage''' || Anhaken, wenn die Exemplare nach dem Tod des Künstlers hergestellt wurden. || Ankreuzfeld || 
+| '''[[Glossary/de#PosthumousEdition|Posthume Auflage]]''' || Anhaken, wenn die Exemplare nach dem Tod des Künstlers hergestellt wurden. || Ankreuzfeld || 
 |-
 | '''Autorisiert von (Adressbuch)''' || Wer die Exemplare autorisiert hat, vor allem posthume. || Verknüpfung mit einem Adressbucheintrag || 
 |}
@@ -244,7 +246,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Identifikation''' || Was dieses Exemplar kennzeichnet, zum Beispiel seine Nummer in der Auflage. || Text || 
+| '''Identifikation''' || Was dieses Exemplar kennzeichnet, zum Beispiel seine Nummer in der [[Glossary/de#Edition|Auflage]]. || Text || 
 |-
 | '''Inschrift''' || Was auf diesem Exemplar geschrieben steht. || Text || 
 |-
@@ -258,7 +260,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Papier''' || Das Papier dieses Exemplars. || Liste || 115 Einträge, siehe [[Field reference/Base tables/de#Druckpapiere|Druckpapiere]]
 |-
-| '''Wasserzeichen''' || Das Wasserzeichen des Papiers dieses Exemplars. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
+| '''Wasserzeichen''' || Das [[Glossary/de#Watermark|Wasserzeichen]] des Papiers dieses Exemplars. || Liste || 46 Einträge, siehe [[Field reference/Base tables/de#Wasserzeichen|Wasserzeichen]]
 |-
 | '''Öffentlich zu sehen''' || Ob die Öffentlichkeit das Exemplar sehen kann. || ja, nein oder unbekannt || 
 |-
@@ -303,7 +305,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Ereignis''' || Die Art des Ereignisses: beendet, gedruckt, signiert, ausgestellt, restauriert usw. || Liste || Beendet, Gut zum Druck/Bon à tirer, Gedruckt, Platte erstellt, Skizziert, Erschaffen, Herausgegeben, Geschehen, Realisiert, Produziert, Gezeigt, Ausgestellt, Veröffentlicht, Getroffen, Zerstört, Zum Verkauf gestellt, Signiert, Verändert, Gesendet, Beauftragt, Entdeckt, Aufgeführt, Restauriert, Entworfen, Gesehen, Anderes, Druckplatte zerstört
 |-
-| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+| '''Von: [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Von: Tag''' || Bei einem Zeitraum: sein Anfang, soweit bekannt. Bei einem einzelnen Datum leer lassen. || Zahl || 
 |-
@@ -334,7 +336,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Ausstellung (Ereignis)''' || Die Ausstellung oder Messe. || Verknüpfung mit einem Ereignis<br />'''Pflicht''' || 
 |-
-| '''Referenz''' || Katalog- oder Losnummer oder die in der Ausstellung verwendete Bezeichnung. || Text || 
+| '''Referenz''' || Katalog- oder [[Glossary/de#LotNumber|Losnummer]] oder die in der Ausstellung verwendete Bezeichnung. || Text || 
 |-
 | '''Titel in der Ausstellung''' || Titel, unter dem das Werk gezeigt wurde, falls er vom Haupttitel abweicht. || Text || 
 |-
@@ -361,7 +363,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Erwerbsart''' || Wie der Eigentümer zu dem Werk kam: Kauf, Geschenk, Erbschaft … || Liste || Kauf, Auktion, Tausch, Geschenk, Schenkung, Erbschaft, Vermächtnis, Auftrag, Übertragung, Beschlagnahme, Raub, Diebstahl, Restitution
 |-
-| '''Von: Zusatz''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+| '''Von: [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Anfangsdatum ist. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Von: Tag''' || Beginn des Zeitraums, soweit bekannt. || Zahl || 
 |-
@@ -452,7 +454,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Tag''' || Einer der eigenen Tags des Künstlers oder ein allgemeiner Tag. || Verknüpfung mit einem Tag des Künstlers<br />'''Pflicht''' || 
+| '''Tag''' || Einer der eigenen [[Artists/de#Tags|Tags]] des Künstlers oder ein allgemeiner Tag. || Verknüpfung mit einem Tag des Künstlers<br />'''Pflicht''' || 
 |}
 
 == Verknüpfte Werke ==
@@ -474,7 +476,7 @@ Die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abs
 |-
 | '''Für WVZ benutzen''' || Anhaken, um die Abbildung im gedruckten Werkverzeichnis zu verwenden. || Ankreuzfeld || 
 |-
-| '''Als Hauptbild Web festlegen''' || Bei der Abbildung anhaken, die in Listen und Galerien als Vorschaubild dient. Genau eine Abbildung je Werk. || Ankreuzfeld || 
+| '''Als [[Objects/de#Abbildungen|Hauptbild]] Web festlegen''' || Bei der Abbildung anhaken, die in Listen und Galerien als Vorschaubild dient. Genau eine Abbildung je Werk. || Ankreuzfeld || 
 |-
 | '''Beziehung des Bildes zum Werk''' || Für eine Abbildung, die das Werk nicht so zeigt, wie es heute ist, zum Beispiel eine historische Ansicht oder eine Vergleichsabbildung. Die Bildunterschrift nennt die Beziehung vor der Beschreibung. Lassen Sie sonst „gewöhnliche Aufnahme“ stehen. || Liste || Historische Ansicht, Vergleichsabbildung, Rekonstruktion, Restaurierungsaufnahme, Dokumentationsaufnahme, Kontextaufnahme, Installationsansicht
 |-

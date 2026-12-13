@@ -3,13 +3,15 @@
 
 Every field of the [[Publications]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Main data ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Type of publication''' || The kind of publication: book, article, exhibition catalogue, catalogue raisonné and so on. In the PRO menu, the bibliography can be filtered and sorted by it. || list<br />'''required''' || Book, Article in magazine, Newspaper article, Internet (blog/review/etc), Video, Audio, Other media, Works Catalogue, Exhibition Catalogue, Brochure, Flyer, Article in book, Conference proceedings, Entry register, Inventory catalogue, Book series, Catalogue, Article in catalogue, Magazine, Supplement, Conference paper, Thesis, Press release
+| '''Type of publication''' || The kind of publication: book, article, exhibition catalogue, catalogue raisonné and so on. In the [[Glossary#PROMenu|PRO menu]], the bibliography can be filtered and sorted by it. || list<br />'''required''' || Book, Article in magazine, Newspaper article, Internet (blog/review/etc), Video, Audio, Other media, Works Catalogue, Exhibition Catalogue, Brochure, Flyer, Article in book, Conference proceedings, Entry register, Inventory catalogue, Book series, Catalogue, Article in catalogue, Magazine, Supplement, Conference paper, Thesis, Press release
 |-
 | '''Title''' || Title of the publication; for an article, the title of the article. || text<br />'''required''' || 
 |-
@@ -19,7 +21,7 @@ Every field of the [[Publications]] forms, under the headings of the page. Field
 |-
 | '''Series''' || The series the publication belongs to. || text || 
 |-
-| '''Alias''' || The short name of the publication. The lists where a publication is picked find it by its alias as well as by its title. Use a consistent pattern, such as author and year. || text<br />'''required''' || 
+| '''Alias''' || The short name of the publication. The lists where a publication is picked find it by its [[Glossary#Alias|alias]] as well as by its title. Use a consistent pattern, such as author and year. || text<br />'''required''' || 
 |-
 | '''Abbreviation''' || Short form for footnotes, if the catalogue uses one. || text || 
 |-

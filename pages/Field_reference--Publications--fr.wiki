@@ -3,13 +3,15 @@
 
 Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
 
-'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre [[Glossary/fr#Record|fiche]]. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+'''Un mot vous est inconnu ?''' Sous chaque titre, la première mention d’un terme spécialisé renvoie à son explication. Voir aussi le [[Glossary/fr|Glossaire]].
 
 == Données principales ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type de publication''' || Le type de publication : livre, article, catalogue d’exposition, catalogue raisonné, etc. Dans le Menu PRO, la bibliographie peut être filtrée et triée par type. || liste<br />'''obligatoire''' || Livre, Article dans un magazine, Article de presse, Internet (blog, critique, etc.), Vidéo, Audio, Autres médias, Catalogue raisonné, Catalogue de l’exposition, Brochure, Prospectus, Article dans un livre, Actes de colloque, Registre d’entrée, Inventaire, Collection, Catalogue, Article dans un catalogue, Magazine, Supplément, Communication dans un colloque, Thèse, Communiqué de presse
+| '''Type de publication''' || Le type de publication : livre, article, catalogue d’exposition, catalogue raisonné, etc. Dans le [[Glossary/fr#PROMenu|Menu PRO]], la bibliographie peut être filtrée et triée par type. || liste<br />'''obligatoire''' || Livre, Article dans un magazine, Article de presse, Internet (blog, critique, etc.), Vidéo, Audio, Autres médias, Catalogue raisonné, Catalogue de l’exposition, Brochure, Prospectus, Article dans un livre, Actes de colloque, Registre d’entrée, Inventaire, Collection, Catalogue, Article dans un catalogue, Magazine, Supplément, Communication dans un colloque, Thèse, Communiqué de presse
 |-
 | '''Titre''' || Titre de la publication ; pour un article, le titre de l’article. || texte<br />'''obligatoire''' || 
 |-
@@ -19,7 +21,7 @@ Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les
 |-
 | '''Collection''' || La collection à laquelle appartient la publication. || texte || 
 |-
-| '''Alias''' || Le nom court de la publication. Les listes où l’on choisit une publication la trouvent par son alias comme par son titre. Donnez-lui toujours la même forme, par exemple auteur et année. || texte<br />'''obligatoire''' || 
+| '''Alias''' || Le nom court de la publication. Les listes où l’on choisit une publication la trouvent par son [[Glossary/fr#Alias|alias]] comme par son titre. Donnez-lui toujours la même forme, par exemple auteur et année. || texte<br />'''obligatoire''' || 
 |-
 | '''Abréviation''' || Forme courte pour les notes de bas de page, si le catalogue en utilise une. || texte || 
 |-

@@ -3,13 +3,15 @@
 
 Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
 
-'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen [[Glossary/de#Record|Datensatz]]. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+'''Sie kennen ein Wort nicht?''' Unter jeder Überschrift führt die erste Nennung eines Fachworts zu seiner Erklärung. Siehe auch das [[Glossary/de|Glossar]].
 
 == Hauptdaten ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Publikationsform''' || Die Art der Publikation: Buch, Artikel, Ausstellungskatalog, Werkverzeichnis usw. Im PRO-Menü lässt sich die Bibliographie danach filtern und sortieren. || Liste<br />'''Pflicht''' || Buch, Artikel in Zeitschrift, Zeitungsartikel, Internet (Blog, Rezension usw.), Video, Audio, Sonstige Medien, Werkverzeichnis, Ausstellungskatalog, Broschüre, Faltblatt, Artikel in Buch, Tagungsband, Eingangsbuch, Bestandskatalog, Buchreihe, Katalog, Artikel in Katalog, Zeitschrift, Supplement, Tagungsbeitrag, Hochschulschrift, Pressemitteilung
+| '''Publikationsform''' || Die Art der Publikation: Buch, Artikel, Ausstellungskatalog, Werkverzeichnis usw. Im [[Glossary/de#PROMenu|PRO-Menü]] lässt sich die Bibliographie danach filtern und sortieren. || Liste<br />'''Pflicht''' || Buch, Artikel in Zeitschrift, Zeitungsartikel, Internet (Blog, Rezension usw.), Video, Audio, Sonstige Medien, Werkverzeichnis, Ausstellungskatalog, Broschüre, Faltblatt, Artikel in Buch, Tagungsband, Eingangsbuch, Bestandskatalog, Buchreihe, Katalog, Artikel in Katalog, Zeitschrift, Supplement, Tagungsbeitrag, Hochschulschrift, Pressemitteilung
 |-
 | '''Titel''' || Titel der Publikation; bei einem Artikel der Titel des Artikels. || Text<br />'''Pflicht''' || 
 |-
@@ -19,7 +21,7 @@ Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet 
 |-
 | '''Reihe''' || Die Reihe, zu der die Publikation gehört. || Text || 
 |-
-| '''Alias''' || Der Kurzname der Publikation. Die Listen, in denen eine Publikation gewählt wird, finden sie über ihren Alias ebenso wie über ihren Titel. Verwenden Sie ein einheitliches Muster, etwa Autor und Jahr. || Text<br />'''Pflicht''' || 
+| '''Alias''' || Der Kurzname der Publikation. Die Listen, in denen eine Publikation gewählt wird, finden sie über ihren [[Glossary/de#Alias|Alias]] ebenso wie über ihren Titel. Verwenden Sie ein einheitliches Muster, etwa Autor und Jahr. || Text<br />'''Pflicht''' || 
 |-
 | '''Abkürzung''' || Kurzform für Fußnoten, falls das Werkverzeichnis eine verwendet. || Text || 
 |-

@@ -127,6 +127,10 @@ The pages of the other languages are ordinary pages: after publishing new
 ones, set their language with `python tools/translations.py setlang fr TITLE…`.
 Only the overview page `Field reference` uses the Translate extension.
 
+Specialist words in the tables link to their explanation: the generator takes the terms
+from `tools/link_terms.py` and links the first mention under each heading. After a change
+to that table, generate the pages again.
+
 `tools/check_translation.py LANG` checks the translations of the guides
 without the wiki: missing units, markup, links and headings.
 `tools/check_labels.py LANG` checks that they quote the names openCR itself shows

@@ -3,7 +3,9 @@
 
 Every field of the [[Artists]] forms, under the headings of the page. Fields are named as in the forms. Fields that openCR fills in by itself (who created or changed an entry, and when) are not listed.
 
-'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another record. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+'''Input:''' ''text'', ''long text'', ''number'', ''date'', ''tick box'', ''list'' (choose from a fixed list) or a link to another [[Glossary#Record|record]]. '''Required''' fields must be filled in before saving. Long lists are shown on the [[Field reference/Base tables|Base tables]] page.
+
+'''You do not know a word?''' Under each heading, the first mention of a specialist word is a link to its explanation. See also the [[Glossary]].
 
 == Main data ==
 {| class="wikitable" style="width:100%"
@@ -13,13 +15,13 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''First name''' || The artist's first name or names as used in the catalogue. || text || 
 |-
-| '''Alias''' || Short name of the artist shown in lists and dropdowns. Other names of the artist go into the alternative names. || text<br />'''required''' || 
+| '''[[Glossary#Alias|Alias]]''' || Short name of the artist shown in lists and dropdowns. Other names of the artist go into the alternative names. || text<br />'''required''' || 
 |-
 | '''Gender''' || The artist's gender. || list<br />'''required''' || female, male, another gender, trans woman, trans man, intersex, non-binary, unknown, not applicable
 |-
 | '''Nationality''' || The artist's nationality. || list || 264 entries, see [[Field reference/Base tables#Countries|Countries]]
 |-
-| '''Birth: Qualifier''' || How certain the date of birth is, for example approximate or before. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Birth: [[Glossary#Qualifier|Qualifier]]''' || How certain the date of birth is, for example approximate or before. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''Birth: Day''' || Day of birth, if known. || number || 
 |-
@@ -59,7 +61,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''Address public''' || Tick to publish the postal address. Independent of Public, so a published artist can keep the address private. || tick box || 
 |-
-| '''Public (shown on open.cr)''' || Tick to publish the artist. As long as it is unticked, open.cr shows neither the artist's pages nor the works. Only the platform administrator can change it. || tick box || 
+| '''Public (shown on open.cr)''' || Tick to publish the artist. As long as it is unticked, open.cr shows neither the artist's pages nor the works. Only the [[Glossary#PlatformAdministrator|platform administrator]] can change it. || tick box || 
 |-
 | '''Web catalogue''' || Editorial note on the catalogue's state for the web. It hides nothing and triggers nothing. Leave it at its default unless your team tracks it. || list || Not ready for publication, Ready for publication, Approved for publication, NOT approved for publication, Requires verification
 |-
@@ -71,7 +73,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''Duplicate check of images''' || How closely a new image is compared with this artist's images in the duplicate check: "Standard", or "Fine" for abstract work that differs only in fine detail. Only the platform administrator can change it. || list || Standard, Fine
 |-
-| '''Member of a collecting society''' || Tick if the artist's rights are managed by a collecting society, such as VG Bild-Kunst or SIAE. Images of the artist's works are then not shown on open.cr. || tick box || 
+| '''Member of a collecting society''' || Tick if the artist's rights are managed by a [[Glossary#CollectingSociety|collecting society]], such as VG Bild-Kunst or SIAE. Images of the artist's works are then not shown on open.cr. || tick box || 
 |-
 | '''Collecting society''' || The collecting society, as a directory entry. || link to a directory entry || 
 |-
@@ -95,7 +97,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Alias''' || The alternative name. || text<br />'''required''' || 
+| '''[[Glossary#Alias|Alias]]''' || The alternative name. || text<br />'''required''' || 
 |-
 | '''Kind of name''' || The kind of name: translated, pseudonym, a spelling used by the artist, or one used by others. || list<br />'''required''' || Translated, Pseudonym, Alternative (by artist), Alternative (by 3rd parties)
 |-
@@ -154,18 +156,18 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''Object type''' || An object type used by the artist. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
 |-
-| '''Category''' || A category offered for filtering the artist's works of that object type. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Print (Lithography), Print (Etching), Print (Serigraphy), Print (Linocut), Print (Woodcut), Multiple
+| '''Category''' || A [[Artists#Definition of categories|category]] offered for filtering the artist's works of that object type. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Print (Lithography), Print (Etching), Print (Serigraphy), Print (Linocut), Print (Woodcut), Multiple
 |}
 
 == Artist-specific tags ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Tag''' || Internal name of the tag, for editors. The label visitors see is entered per language under Translations. || text || 
+| '''Tag''' || Internal name of the [[Artists#Tags|tag]], for editors. The label visitors see is entered per language under Translations. || text || 
 |-
 | '''Tag type''' || The kind of tag: art epoch, style, period, topic or location. || list<br />'''required''' || Art epoch, Style, Period, Topic, Location
 |-
-| '''Year from: Qualifier''' || How certain the first year is, for example approximate, before or after. Can stand without a year: unknown. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+| '''Year from: [[Glossary#Qualifier|Qualifier]]''' || How certain the first year is, for example approximate, before or after. Can stand without a year: unknown. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-
 | '''Year from''' || First year the tag applies to, for periods and epochs. Leave empty otherwise. || number || 
 |-
@@ -180,14 +182,14 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''Language''' || Language of the label. || list || German, English, Spanish, French, Italian
 |-
-| '''Tag''' || The label of the tag as visitors see it in this language. || text || 
+| '''Tag''' || The label of the [[Artists#Tags|tag]] as visitors see it in this language. || text || 
 |}
 
 == Template Management ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Template name''' || Name of the template, for example "Etching on Arches 300 g". || text<br />'''required''' || 
+| '''Template name''' || Name of the [[Artists#Templates|template]], for example "Etching on Arches 300 g". || text<br />'''required''' || 
 |-
 | '''Type of work''' || The object type the template is for. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
 |}
@@ -196,7 +198,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Component''' || A material, support or technique the template adds to new artworks. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''[[Glossary#Component|Component]]''' || A material, support or technique the [[Artists#Templates|template]] adds to new artworks. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
 |-
 | '''Sort order''' || Order of the components. || number || 
 |-

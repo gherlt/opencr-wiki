@@ -3,7 +3,9 @@
 
 Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los encabezados de la página. Los campos se nombran como en los formularios. Los campos que openCR rellena por sí mismo (quién creó o modificó una entrada, y cuándo) no se enumeran.
 
-'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro registro. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+'''Tipo de campo:''' ''texto'', ''texto largo'', ''número'', ''fecha'', ''casilla'', ''lista'' (se elige de una lista fija) o un enlace a otro [[Glossary/es#Record|registro]]. Los campos '''obligatorios''' deben rellenarse antes de guardar. Las listas largas se muestran en la página [[Field reference/Base tables/es|Tablas base]].
+
+'''¿No conoce una palabra?''' Debajo de cada encabezado, la primera mención de un término especializado enlaza con su explicación. Véase también el [[Glossary/es|Glosario]].
 
 == Datos principales ==
 {| class="wikitable" style="width:100%"
@@ -15,13 +17,13 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 |-
 | '''Nombre 2''' || En una persona: los apellidos. Vacío en una organización. || texto || 
 |-
-| '''Alias''' || Nombre corto que se muestra en todas las listas en las que puede elegirse la entrada, y el directorio se elige en todas partes. Hágalo único y reconocible. || texto<br />'''obligatorio''' || 
+| '''[[Glossary/es#Alias|Alias]]''' || Nombre corto que se muestra en todas las listas en las que puede elegirse la entrada, y el directorio se elige en todas partes. Hágalo único y reconocible. || texto<br />'''obligatorio''' || 
 |-
 | '''Público (se muestra en open.cr)''' || Marque para publicar la entrada. || casilla || 
 |-
 | '''Colección: privada''' || Marque para ocultar de qué artistas colecciona obras la entrada. || casilla || 
 |-
-| '''Proveniencia: privada''' || Marque para ocultar el nombre en los historiales de propiedad de todas las obras: los visitantes leen «Colección privada» y el país. || casilla || 
+| '''Proveniencia: privada''' || Marque para ocultar el nombre en los [[Objects/es#Proveniencia|historiales de propiedad]] de todas las obras: los visitantes leen «Colección privada» y el país. || casilla || 
 |-
 | '''Transacciones: privadas''' || Marque para ocultar el nombre en las ventas de todas las obras. || casilla || 
 |}
@@ -55,7 +57,7 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 |-
 | '''País''' || País. || lista || 264 entradas, véase [[Field reference/Base tables/es#Países|Países]]
 |-
-| '''Fecha (desde): Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Fecha (desde): [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Fecha (desde): Día''' || Día desde el que la dirección fue válida, si se conoce. || número || 
 |-
@@ -101,7 +103,7 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 |-
 | '''Relación''' || Cómo se relacionan las dos, vistas desde esta entrada: trabaja para, es miembro de, es profesor de, etc. Introduzca cada relación una sola vez. || lista<br />'''obligatorio''' || ha conocido, es profesor de, es alumno de, es pariente (familia), está relacionado (abstracto), está relacionado (emocional), es el sucesor de, es el predecesor de, ha adquirido, ha absorbido, es hermano de, es patrocinador de, es dueño de, es miembro de, es hijo de, trabaja para, es fundador de, es financiador de, conoce, es colega de
 |-
-| '''Desde: Calificador''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+| '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-
 | '''Desde: Día''' || Día en que empezó la relación, si se conoce. || número || 
 |-

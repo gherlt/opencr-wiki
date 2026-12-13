@@ -3,7 +3,9 @@
 
 Tous les champs des formulaires « [[Sources and citations/fr|Sources et citations]] », sous les intitulés de la page. Les champs portent le même nom que dans les formulaires. Ceux qu’openCR remplit lui-même (qui a créé ou modifié une entrée, et quand) ne sont pas énumérés.
 
-'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre fiche. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+'''Saisie :''' ''texte'', ''texte long'', ''nombre'', ''date'', ''case à cocher'', ''liste'' (choix dans une liste fixe) ou un lien vers une autre [[Glossary/fr#Record|fiche]]. Les champs '''obligatoires''' doivent être remplis avant l’enregistrement. Les longues listes se trouvent sur la page [[Field reference/Base tables/fr|Tables de base]].
+
+'''Un mot vous est inconnu ?''' Sous chaque titre, la première mention d’un terme spécialisé renvoie à son explication. Voir aussi le [[Glossary/fr|Glossaire]].
 
 == Source ==
 Le formulaire d’une source. Les champs affichés dépendent du ''Type'' ; voir [[Sources and citations/fr#Types de sources|Types de sources]]. Une source du type ''Publication'' n’a que ''Publication'', ''Nom dans les listes'' et ''Publique''. Les types qui couvrent une période affichent la date sous ''Date (début)'' et ''Date (fin)''. Le formulaire s’ouvre dans la fenêtre de citation, avec ''Nouvelle source'' ou, pour la source choisie, ''Modifier la source'', et à partir de ''Source de ces images'' lors du téléversement d’images. La source est enregistrée aussitôt, indépendamment de la fiche : ''Enregistrer la source et l’utiliser'' dans la fenêtre, ''Enregistrer la source'' lors des téléversements ; dans les deux cas, elle devient la source choisie.
@@ -18,7 +20,7 @@ Le formulaire d’une source. Les champs affichés dépendent du ''Type'' ; voir
 |-
 | '''Publication''' || Seulement pour le type Publication, où ce champ est obligatoire : la publication de la bibliographie qui constitue la source, que l’on trouve par son titre. La source tire son titre et son année de la publication ; tous les autres détails figurent dans la bibliographie. || lien vers une publication || 
 |-
-| '''Date (début): Précision''' || Degré de certitude de la date, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+| '''Date (début): [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-
 | '''Date (début): Jour''' || Jour où la source a été écrite, établie ou réalisée, si on le connaît. Pour les types qui couvrent une période, cette date s’appelle « Date (début) ». Les publications n’ont pas de date propre. || nombre || 
 |-

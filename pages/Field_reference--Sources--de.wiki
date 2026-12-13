@@ -3,7 +3,9 @@
 
 Jedes Feld der Formulare im Bereich [[Sources and citations/de|Quellen und Quellenangaben]], geordnet nach den Überschriften der Seite. Die Felder heißen wie in den Formularen. Felder, die openCR selbst ausfüllt (wer einen Eintrag angelegt oder geändert hat und wann), sind nicht aufgeführt.
 
-'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen Datensatz. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+'''Eingabe:''' ''Text'', ''langer Text'', ''Zahl'', ''Datum'', ''Ankreuzfeld'', ''Liste'' (Auswahl aus einer festen Liste) oder eine Verknüpfung mit einem anderen [[Glossary/de#Record|Datensatz]]. Felder mit dem Vermerk '''Pflicht''' müssen vor dem Speichern ausgefüllt sein. Lange Listen stehen auf der Seite [[Field reference/Base tables/de|Basis-Tabellen]].
+
+'''Sie kennen ein Wort nicht?''' Unter jeder Überschrift führt die erste Nennung eines Fachworts zu seiner Erklärung. Siehe auch das [[Glossary/de|Glossar]].
 
 == Quelle ==
 Das Formular für eine einzelne Quelle. Welche Felder es zeigt, hängt von der ''Art'' ab; siehe [[Sources and citations/de#Arten von Quellen|Arten von Quellen]]. Eine Quelle der Art ''Publikation'' hat nur ''Publikation'', ''Bezeichnung in Listen'' und ''Öffentlich''. Arten, die einen Zeitraum umfassen, zeigen das Datum als ''Datum (von)'' und ''Datum (bis)''. Das Formular öffnet sich im Quellenangaben-Fenster, mit ''Neue Quelle'' oder, bei der gewählten Quelle, mit ''Quelle bearbeiten'', und beim Hochladen von Abbildungen über ''Quelle dieser Bilder''. Die Quelle wird sofort gespeichert, unabhängig vom Datensatz: mit ''Quelle speichern und verwenden'' im Fenster, mit ''Quelle speichern'' beim Hochladen; in beiden Fällen wird sie zur gewählten Quelle.
@@ -18,7 +20,7 @@ Das Formular für eine einzelne Quelle. Welche Felder es zeigt, hängt von der '
 |-
 | '''Publikation''' || Nur für die Art „Publikation“ und dort Pflicht: die Publikation der Bibliographie, die die Quelle ist, gefunden über ihren Titel. Die Quelle übernimmt Titel und Jahr von der Publikation; alle weiteren Angaben stehen in der Bibliographie. || Verknüpfung mit einer Publikation || 
 |-
-| '''Datum (von): Zusatz''' || Wie sicher das Datum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+| '''Datum (von): [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Datum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-
 | '''Datum (von): Tag''' || Tag, an dem die Quelle geschrieben, ausgestellt oder angefertigt wurde, falls bekannt. Bei Arten, die einen Zeitraum umfassen, heißt dieses Datum „Datum (von)“. Publikationen haben kein eigenes Datum. || Zahl || 
 |-
