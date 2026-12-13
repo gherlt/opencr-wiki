@@ -14,7 +14,7 @@ Zu den Bausteinen selbst siehe [[How openCR is structured/de|Wie openCR aufgebau
 
 <!--T:4-->
 == Zwei Regeln für alle Verknüpfungen ==
-'''Jede Verknüpfung einmal erfassen.''' Eine Verknüpfung zwischen zwei Datensätzen wird einmal gespeichert, und openCR zeigt sie von beiden Seiten. Hat eine Verknüpfung eine Richtung, zeigt die andere Seite automatisch die umgekehrte Formulierung: Ist eine Zeichnung über ''ist vorbereitende Studie für'' mit einem Gemälde verknüpft, zeigt das Gemälde die umgekehrte Formulierung, ''hat vorbereitende Studie''. Dieselbe Verknüpfung lehnen die Pop-ups beim zweiten Mal ab, von beiden Seiten aus.
+'''Jede Verknüpfung einmal erfassen.''' Eine Verknüpfung zwischen zwei [[Glossary/de#Record|Datensätzen]] wird einmal gespeichert, und openCR zeigt sie von beiden Seiten. Hat eine Verknüpfung eine Richtung, zeigt die andere Seite automatisch die umgekehrte Formulierung: Ist eine Zeichnung über ''ist vorbereitende Studie für'' mit einem Gemälde verknüpft, zeigt das Gemälde die umgekehrte Formulierung, ''hat vorbereitende Studie''. Dieselbe Verknüpfung lehnen die Pop-ups beim zweiten Mal ab, von beiden Seiten aus.
 
 <!--T:5-->
 '''Auf die Richtung achten.''' „A ''ist vorbereitende Studie für'' B“ bedeutet, dass A die Studie ist. Falsch herum erfasst, ist jede angezeigte Formulierung umgekehrt. Bei symmetrischen Verknüpfungen wie ''ist ähnlich wie'' spielt die Richtung keine Rolle, aber auch sie werden nur einmal erfasst.
@@ -27,17 +27,17 @@ Werke haben untereinander die meisten Arten von Verknüpfungen. Jede Art hat ihr
 {| class="wikitable"
 ! Art der Verknüpfung !! Wo !! Wofür
 |-
-| '''Bestandteile''' || Abschnitt ''Bestandteile des Objektes'' || Ein Werk aus mehreren Stücken, etwa ein Triptychon oder eine Assemblage
+| '''Bestandteile''' || [[Glossary/de#Section|Abschnitt]] ''Bestandteile des Objektes'' || Ein Werk aus mehreren Stücken, etwa ein [[Glossary/de#MultiPartWork|Triptychon]] oder eine Assemblage
 |-
-| '''Suite''' || ''Gruppe (Suite)'' in den Hauptdaten: ''Kopf einer Gruppe'' bei der Suite; ''Mitglied einer Gruppe'' mit dem ''Kopf der Gruppe'' und der ''Position'' bei jedem zugehörigen Werk. ''Art der Gruppe'' (Suite, Mappe, Installation, Werkgruppe, Buch oder Serie) wird nur beim Kopf festgelegt. || Einzeln verzeichnete Werke, die eine Serie bilden, etwa eine Grafikmappe
+| '''[[Glossary/de#Suite|Suite]]''' || ''Gruppe (Suite)'' in den [[Glossary/de#MainData|Hauptdaten]]: ''Kopf einer Gruppe'' bei der Suite; ''Mitglied einer Gruppe'' mit dem ''Kopf der Gruppe'' und der ''Position'' bei jedem zugehörigen Werk. ''Art der Gruppe'' (Suite, Mappe, Installation, Werkgruppe, Buch oder Serie) wird nur beim Kopf festgelegt. || Einzeln verzeichnete Werke, die eine Serie bilden, etwa eine Grafikmappe
 |-
-| '''Grafikauflagen''' || Abschnitt ''Auflagen'' || Die Abzüge einer Grafik: reguläre Auflage, Künstlerexemplare, Zustandsdrucke usw.
+| '''Grafikauflagen''' || Abschnitt ''[[Glossary/de#Edition|Auflagen]]'' || Die [[Glossary/de#Impression|Abzüge]] einer Grafik: reguläre Auflage, [[Glossary/de#ArtistsProof|Künstlerexemplare]], [[Glossary/de#TrialProof|Zustandsdrucke]] usw.
 |-
-| '''Exemplare''' || Abschnitt ''Exemplare'' || Die Güsse oder Exemplare einer Skulptur oder eines Multiples
+| '''Exemplare''' || Abschnitt ''Exemplare'' || Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multiples
 |-
 | '''Werkverzeichnis-Beziehungen''' || ''Verknüpfte Werke'' || Kunsthistorische Verknüpfungen: Studie, Version, Kopie, Modell usw.
 |-
-| '''Korrektur- und Ergänzungsdatensätze''' || Abschnitt ''Korrekturen und Ergänzungen''; unter dem Hauptdatensatz angezeigt || Zusätzliche Datensätze, die einen Hauptdatensatz korrigieren oder ergänzen
+| '''Korrektur- und Ergänzungsdatensätze''' || Abschnitt ''[[Objects/de#Klassifizierung|Korrekturen und Ergänzungen]]''; unter dem Hauptdatensatz angezeigt || Zusätzliche Datensätze, die einen Hauptdatensatz korrigieren oder ergänzen
 |}
 
 <!--T:8-->
@@ -123,7 +123,7 @@ Viele Abschnitte eines Werks können sich auf das ganze Werk oder auf einen sein
 |-
 | Maße || ✓ || ✓ || ✓
 |-
-| Beteiligte || ✓ || ✓ || ✓
+| [[Glossary/de#Agent|Beteiligte]] || ✓ || ✓ || ✓
 |-
 | Daten/Dauer || – || ✓ || ✓
 |-
@@ -162,7 +162,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Directory/de|Adressbuch]] || ''Beteiligte'' || Drucker, Verleger, Gießerei, Fotograf, Mitautor und andere beteiligte Personen
 |-
-| Adressbuch || ''Provenienz'' || Die Eigentümer und diejenigen, die das Werk als Leihgabe hatten
+| Adressbuch || ''[[Objects/de#Provenienz|Provenienz]]'' || Die Eigentümer und diejenigen, die das Werk als Leihgabe hatten
 |-
 | Adressbuch || ''Transaktionen'' || Verkäufer, Käufer und Vermittler eines Verkaufs
 |-
@@ -186,7 +186,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | Ereignisse || ''Transaktionen'' || Die Auktion oder Messe, bei der ein Verkauf stattfand
 |-
-| Tags || ''Tags (Inhaltsmarkierungen)'' || Die Schlagwörter des Künstlers und die allgemeinen Tags, die zum Werk passen
+| [[Artists/de#Tags|Tags]] || ''Tags (Inhaltsmarkierungen)'' || Die Schlagwörter des Künstlers und die allgemeinen Tags, die zum Werk passen
 |}
 
 <!--T:19-->
@@ -228,7 +228,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | Adressbuch || ''Werke in Sammlungen'' (dieselbe Verknüpfung wie ''Künstler in der Sammlung'' beim Adressbucheintrag) || Institutionen, die Werke des Künstlers besitzen
 |-
-| Adressbuch || ''Verwertungsgesellschaft'' (Hauptdaten) || Die Gesellschaft, die die Rechte des Künstlers wahrnimmt
+| Adressbuch || ''[[Glossary/de#CollectingSociety|Verwertungsgesellschaft]]'' (Hauptdaten) || Die Gesellschaft, die die Rechte des Künstlers wahrnimmt
 |-
 | Adressbuch || ''Eigener Adressbuch-Eintrag'' (Hauptdaten) || Die Person im Adressbuch, die der Künstler ist
 |-
@@ -244,7 +244,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Events/de|Ereignisse]] || ''In Beziehung stehende Ereignisse'' || Die Ereignisse, an denen der Eintrag teilgenommen hat, mit seiner Rolle (dieselbe Verknüpfung wie ''In Beziehung stehende Beteiligte'' beim Ereignis)
 |-
-| [[Artists/de|Künstler]] || (Verknüpfung mit dem Werkverzeichnis) || Die Bearbeiter dieser Künstler können den Eintrag bearbeiten und ihn auch dann sehen und verwenden, wenn er nicht öffentlich ist; festgelegt mit ''Adressbuch-Erstellung'' oder auf der Seite ''Adressbuch''. Keine Beziehung.
+| [[Artists/de|Künstler]] || (Verknüpfung mit dem Werkverzeichnis) || Die Bearbeiter dieser Künstler können den Eintrag bearbeiten und ihn auch dann sehen und verwenden, wenn er nicht öffentlich ist; festgelegt mit ''[[Directory/de#Der Hauptdatensatz|Adressbuch-Erstellung]]'' oder auf der Seite ''Adressbuch''. Keine Beziehung.
 |}
 Die Seite des Adressbucheintrags listet auch die Verknüpfungen auf, die andere Datensätze zu ihm haben: die Beziehungen der Künstler (''Beziehungen zum Künstler''), seine Publikationen, seine Sammlung, die Werke, die er besitzt oder besaß, die Werke, an denen er beteiligt war, und die Werke, deren Zeichen ihn nennen.
 

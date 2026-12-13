@@ -26,7 +26,7 @@ La photo peut être un fichier JPEG, PNG ou WebP, et sur open.cr aussi un fichie
 
 <!--T:6-->
 == Les résultats ==
-Au bout de quelques secondes, la page affiche jusqu’à 15 œuvres en deux groupes, les plus ressemblantes d’abord. Chaque œuvre est présentée avec son image et ses données principales. Cliquez sur une œuvre pour ouvrir sa page.
+Au bout de quelques secondes, la page affiche jusqu’à 15 œuvres en deux groupes, les plus ressemblantes d’abord. Chaque œuvre est présentée avec son image et ses [[Glossary/fr#MainData|données principales]]. Cliquez sur une œuvre pour ouvrir sa page.
 
 <!--T:7-->
 === Probablement votre œuvre ===
@@ -41,7 +41,7 @@ Le reste de la liste : des œuvres qui ressemblent à votre photo, pas des corre
 
 <!--T:9-->
 == Si votre œuvre ne figure pas dans la liste ==
-Essayez d’abord de nouveau avec une photo prise bien de face et recadrée exactement sur les bords de l’œuvre : une photo avec un mur, un cadre ou une partie coupée ne trouve presque jamais l’œuvre. Si l’œuvre n’apparaît toujours pas, il se peut qu’elle ne soit pas encore dans le catalogue ou qu’elle n’ait pas de photo publiée. Sur open.cr, vous pouvez écrire à l’artiste ou aux auteurs du catalogue (voir la [[FAQ/fr|FAQ]]). Sur enriquebrinkmann.es, '''My work is not in this list''' indique où écrire. Envoyez de bonnes images du recto et du verso de l’œuvre, son titre, ses dimensions, son support et sa technique, l’année de création et la provenance.
+Essayez d’abord de nouveau avec une photo prise bien de face et recadrée exactement sur les bords de l’œuvre : une photo avec un mur, un cadre ou une partie coupée ne trouve presque jamais l’œuvre. Si l’œuvre n’apparaît toujours pas, il se peut qu’elle ne soit pas encore dans le catalogue ou qu’elle n’ait pas de photo publiée. Sur open.cr, vous pouvez écrire à l’artiste ou aux auteurs du catalogue (voir la [[FAQ/fr|FAQ]]). Sur enriquebrinkmann.es, '''My work is not in this list''' indique où écrire. Envoyez de bonnes images du recto et du verso de l’œuvre, son titre, ses dimensions, son support et sa technique, l’année de création et la [[Glossary/fr#Provenance|provenance]].
 
 <!--T:10-->
 == Ce qu’une correspondance ne prouve pas ==

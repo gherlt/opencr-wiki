@@ -6,7 +6,7 @@ Jede Angabe in einem Werkverzeichnis sollte nachprüfbar sein: Welches Buch nenn
 
 <!--T:2-->
 * Eine '''Quelle''' ist das, woher eine Information stammt: eine Publikation, ein Brief, ein Gutachten, ein Interview, ein Gespräch mit dem Künstler, eine Website. Sie wird einmal erfasst und überall wiederverwendet, wo sie angeführt wird, in jedem Werkverzeichnis.
-* Eine '''Quellenangabe''' verknüpft einen Datensatz oder eines seiner Felder mit einer Quelle, zusammen mit der Stelle in der Quelle: „dieses Datum stammt aus jenem Brief, Seite 2“.
+* Eine '''Quellenangabe''' verknüpft einen [[Glossary/de#Record|Datensatz]] oder eines seiner Felder mit einer Quelle, zusammen mit der Stelle in der Quelle: „dieses Datum stammt aus jenem Brief, Seite 2“.
 
 <!--T:3-->
 Ein Datensatz oder ein Feld kann beliebig viele Quellenangaben haben.
@@ -30,7 +30,7 @@ Eine Quelle hat die folgenden Felder. Welche davon das Formular anbietet, hängt
 |-
 | '''Personen''' || Eine Zeile je Rolle der Art, zum Beispiel ''Absender'' und ''Empfänger'' eines Briefs. Jede Person ist ein Eintrag im [[Directory/de|Adressbuch]] oder ein [[Artists/de|Künstler]] und wird mit ''Name suchen'' gefunden. Wenn niemand sagen kann, wer es war, wählen Sie '''Unbekannt''': Prüfer unbekannt, Eigentümer unbekannt.
 |-
-| '''Datum''' || Tag, Monat und Jahr, jeweils optional, mit einem Zusatz wie ''ungefähr''. Arten, die einen Zeitraum umfassen, haben ''Datum (von)'' und ''Datum (bis)''.
+| '''Datum''' || Tag, Monat und Jahr, jeweils optional, mit einem [[Glossary/de#Qualifier|Zusatz]] wie ''ungefähr''. Arten, die einen Zeitraum umfassen, haben ''Datum (von)'' und ''Datum (bis)''.
 |-
 | '''Stadt''', '''Land''' || Wo die Quelle geschrieben, ausgestellt oder aufbewahrt wurde.
 |-
@@ -101,7 +101,7 @@ Jede Art hat ihre eigenen Rollen. Eine als ''Pflicht'' markierte Rolle muss eine
 
 <!--T:10-->
 === Wer Quellen anlegen und ändern darf ===
-Jeder Bearbeiter kann eine Quelle anlegen. Sie wird sofort gespeichert (''Quelle speichern und verwenden'' im Quellenangaben-Fenster, ''Quelle speichern'' beim Hochladen von Abbildungen), unabhängig vom gerade bearbeiteten Datensatz, und kann von da an in jedem Werkverzeichnis angeführt werden. Ändern können eine Quelle nur der Bearbeiter, der sie angelegt hat, und der Plattform-Administrator.
+Jeder Bearbeiter kann eine Quelle anlegen. Sie wird sofort gespeichert (''Quelle speichern und verwenden'' im Quellenangaben-Fenster, ''Quelle speichern'' beim Hochladen von Abbildungen), unabhängig vom gerade bearbeiteten Datensatz, und kann von da an in jedem Werkverzeichnis angeführt werden. Ändern können eine Quelle nur der Bearbeiter, der sie angelegt hat, und der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]].
 
 <!--T:11-->
 Scans oder Fotos einer Quelle, etwa eines Briefs oder eines Zertifikats, werden auf der Seite der Quelle mit ''Scans hinzufügen'' ergänzt, von denen, die die Quelle ändern dürfen.
@@ -155,8 +155,8 @@ Wer einen Datensatz bearbeiten darf, darf auch seine Quellenangaben hinzufügen,
 
 <!--T:15-->
 === Quellenangaben hinzufügen ===
-Quellenangaben werden auf der Seite des Datensatzes selbst hinzugefügt, in der Ansicht der Bearbeiter (''Bearbeitungsmodus''): auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle. Die Schaltflächen werden denjenigen angezeigt, die den Datensatz bearbeiten dürfen.
-* ''Quelle hinzufügen'', ein kleines Buch mit einem Pluszeichen hinter einem Wert, belegt diesen Wert. Maße, Adressen, Beziehungen und alternative Namen, die auf der Seite stehen, haben eine eigene Schaltfläche. Ebenso auf der Seite eines Werks jeder weitere Titel, Beteiligte, jede Zuschreibung, jeder Eintrag der Provenienz, jeder Verkauf, jeder Bestandteil, jede Auflage, jedes Exemplar und Einzelexemplar sowie jede Abbildung eines Werks, eines Ereignisses oder einer Publikation. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
+Quellenangaben werden auf der Seite des Datensatzes selbst hinzugefügt, in der Ansicht der Bearbeiter (''[[Glossary/de#EditMode|Bearbeitungsmodus]]''): auf der Seite eines Werks, eines Künstlers, eines Adressbucheintrags, eines Ereignisses, einer Publikation oder einer Quelle. Die Schaltflächen werden denjenigen angezeigt, die den Datensatz bearbeiten dürfen.
+* ''Quelle hinzufügen'', ein kleines Buch mit einem Pluszeichen hinter einem Wert, belegt diesen Wert. Maße, Adressen, Beziehungen und alternative Namen, die auf der Seite stehen, haben eine eigene Schaltfläche. Ebenso auf der Seite eines Werks jeder weitere Titel, Beteiligte, jede [[Objects/de#Zuschreibung|Zuschreibung]], jeder Eintrag der [[Objects/de#Provenienz|Provenienz]], jeder Verkauf, jeder Bestandteil, jede Auflage, jedes Exemplar und Einzelexemplar sowie jede Abbildung eines Werks, eines Ereignisses oder einer Publikation. Die Adressen eines Adressbucheintrags werden in ihrem Pop-up auf der Seite ''Adressen'' des Eintrags belegt (siehe [[Directory/de#Adressen|Adressen]]).
 * ''Quelle für den ganzen Datensatz hinzufügen'', unter '''Quellen''' am Ende der Seite, belegt den Datensatz als Ganzes.
 * ''Bearbeiten'' und ''Entfernen'' stehen im Kasten, der die Quellen eines Werts auflistet, und in der Liste ''Quellen'' am Ende der Seite. ''Entfernen'' fragt vorher nach.
 Jede Schaltfläche öffnet das '''Quellenangaben-Fenster'''. ''Speichern'' speichert die Quellenangabe sofort und für sich allein, und die Seite wird neu geladen, um sie zu zeigen; ''Abbrechen'' schließt das Fenster, ohne zu speichern.
@@ -170,7 +170,7 @@ Im Fenster:
 
 <!--T:16-->
 An zwei weiteren Stellen lassen sich Quellen zuordnen:
-* '''Beim Hochladen von Abbildungen''': Der ''Massen-Upload neuer Objekte'' und das Hochladen einer einzelnen Abbildung haben das optionale Feld ''Quelle dieser Bilder''. Jedes Bild des Uploads erhält eine Quellenangabe zu dieser Quelle, die festhält, woher die Dateien stammen. Die Quelle ist nicht der Fotograf; dieser wird bei der Abbildung selbst genannt.
+* '''Beim Hochladen von Abbildungen''': Der ''[[Objects/de#Ein Werk anlegen|Massen-Upload neuer Objekte]]'' und das Hochladen einer einzelnen Abbildung haben das optionale Feld ''Quelle dieser Bilder''. Jedes Bild des Uploads erhält eine Quellenangabe zu dieser Quelle, die festhält, woher die Dateien stammen. Die Quelle ist nicht der Fotograf; dieser wird bei der Abbildung selbst genannt.
 * '''Beim Kopieren eines Werks''': Mit ''Quellen kopieren'' (standardmäßig angehakt) behält jeder kopierte Bereich die Quellenangaben seines Originals.
 
 <!--T:17-->

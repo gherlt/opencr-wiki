@@ -39,4 +39,4 @@ L’icona del '''carrello''' accanto a un’opera, negli elenchi e vicino al tit
 Gli artisti e gli eredi di un artista possono avere il loro catalogo su openCR. Poiché le immagini delle opere possono essere pubblicate solo dai legittimi titolari, l’identità dei nuovi curatori viene verificata prima che possano inserire dati; i nuovi curatori accettano inoltre le condizioni d’uso. Si vedano ''Il progetto'' su [https://open.cr open.cr] e le [[FAQ/it|Domande frequenti]].
 
 <!--T:8-->
-Una volta abilitati, i curatori lavorano nel '''Menu PRO'''; tutto ciò che lo riguarda si trova nella [[How openCR is structured/it|guida per i curatori]].
+Una volta abilitati, i curatori lavorano nel '''[[Glossary/it#PROMenu|Menu PRO]]'''; tutto ciò che lo riguarda si trova nella [[How openCR is structured/it|guida per i curatori]].

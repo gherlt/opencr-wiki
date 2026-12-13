@@ -5,111 +5,179 @@
 Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:2-->
-; Agent
+; <span id="Agent"></span>Agent
 : A person or institution involved in making or publishing a work: printer, publisher, foundry, photographer, collaborator. On openCR, agents are [[#Directory|directory]] entries.
+
+<!--T:34-->
+; <span id="Alias"></span>Alias
+: On openCR, the short name of an artist, a person or institution, a publication or an event. You see it in the lists from which you pick one of them, for example when you add an exhibition to a work.
+
+<!--T:35-->
+; <span id="AAT"></span>Art & Architecture Thesaurus (AAT)
+: A list of art terms in several languages, published by the Getty Research Institute. The colours on openCR are picked from it.
 
 <!--T:32-->
 ; <span id="ArtObjectID"></span>Art Object ID
 : A number that belongs to one work, edition or part only. It is shown on the page of the work, and the permanent link of the work (''open.cr permalink'') contains it.
 
 <!--T:3-->
-; Artist's proof (A.P., E.A., P.A.)
+; <span id="ArtistsProof"></span>Artist's proof (A.P., E.A., P.A.)
 : Impressions of a print set aside for the artist, outside the numbered edition. Marked ''A.P.'' (artist's proof), ''E.A.'' (épreuve d'artiste) or ''P.A.'' (prueba de artista).
 
 <!--T:4-->
-; Attribute
+; <span id="Attribute"></span>Attribute
 : On openCR, any mark on a work: signature, monogram, date, number, stamp, die stamp, watermark, inscription. Recorded with its position on the work and, where possible, a transcription.
 
 <!--T:33-->
-; Attribution
+; <span id="Attribution"></span>Attribution
 : The opinion on whether a work is by the artist. On openCR it has two parts: a decision (''accepted'', ''uncertain'', ''rejected'' or ''in review'') and, where the work is not simply by the artist, its relation to the artist, such as ''attributed to'', ''workshop of'', ''circle of'' or ''after''.
 
 <!--T:5-->
-; Bon à tirer (BAT)
+; <span id="BonATirer"></span>Bon à tirer (BAT)
 : "Good to print": the proof approved by the artist as the model for the whole edition.
 
 <!--T:6-->
-; Cast
+; <span id="Cast"></span>Cast
 : One copy of a sculpture made from a mould, for example in bronze. A sculpture edition consists of a number of casts.
 
 <!--T:7-->
-; Catalogue raisonné
+; <span id="CatalogueRaisonne"></span>Catalogue raisonné
 : A complete, scholarly record of all known works of an artist (or of all works of one kind, such as the prints), with images, technical data, dates, ownership history, exhibitions and literature for each work.
 
+<!--T:36-->
+; <span id="Category"></span>Category
+: On openCR, a broad group of works, such as paintings, prints or sculptures, by which a catalogue can be filtered. Every type of work belongs to one category. See [[Artists#Definition of categories|Definition of categories]].
+
 <!--T:30-->
-; Citation
+; <span id="Citation"></span>Citation
 : On openCR, the link between a value, or a whole record, and the [[#Source|source]] it comes from, with the place in the source, such as a page. A small book icon after a value marks its citations; with several, it shows how many. See [[Sources and citations]].
 
+<!--T:37-->
+; <span id="CollectingSociety"></span>Collecting society
+: An organisation that manages the copyright of many artists, such as VG Bild-Kunst or VEGAP. The images of its members' works are not shown on open.cr.
+
 <!--T:8-->
-; Component
+; <span id="Component"></span>Component
 : On openCR, a material, support or technique of a work, for example oil, canvas, paper or etching.
+
+<!--T:38-->
+; <span id="Correction"></span>Corrections and supplements
+: On openCR, extra records that note what another source says differently about a work, or adds to it. They are shown below the work. See [[Objects#Classification|Classification]].
+
+<!--T:39-->
+; <span id="DataMaintenance"></span>Data maintenance
+: On openCR, lists for editors that show what is missing or wrong in a catalogue, for example works without a title or without an image. See [[Objects#Before publishing|Before publishing]].
 
 <!--T:9-->
 ; <span id="Directory"></span>Directory
 : On openCR, the register of all people and institutions: owners, galleries, museums, printers, publishers, photographers, authors. One entry can appear in several catalogues.
 
+<!--T:40-->
+; <span id="Draft"></span>Draft
+: On openCR, a record that is not public yet. Only the editors and the readers of the artist see it, not the visitors. See [[Building a catalogue raisonné#From draft to publication|From draft to publication]].
+
+<!--T:41-->
+; <span id="EditMode"></span>Edit Mode
+: On openCR, the view of a page in which its editors can change it. The button ''Edit Mode'' at the top of the page turns it on. Then a plus icon adds an entry, a pencil changes it and a bin deletes it.
+
 <!--T:10-->
-; Edition
+; <span id="Edition"></span>Edition
 : The set of impressions printed from one plate, stone or block (for prints), or of casts made from one model (for sculptures), usually limited and numbered, for example ''1/75 to 75/75''.
 
+<!--T:42-->
+; <span id="EditorsSite"></span>Editors' site
+: The website artist.open.cr, where the catalogues are edited. Visitors use open.cr, which shows only what has been published.
+
 <!--T:11-->
-; Hors commerce (H.C.)
+; <span id="HorsCommerce"></span>Hors commerce (H.C.)
 : "Not for sale": impressions outside the numbered edition, originally intended for the printer, publisher or promotion.
 
 <!--T:12-->
-; Impression
+; <span id="Impression"></span>Impression
 : A single print taken from a plate, stone or block.
 
 <!--T:13-->
-; Reference, internal reference
+; <span id="Reference"></span>Reference, internal reference
 : The number of a work in the catalogue raisonné. The forms and the page of the work call it ''Reference''; lists of works can be sorted ''by internal reference''.
 
 <!--T:14-->
-; LIDO
+; <span id="LIDO"></span>LIDO
 : A data format for exchanging information about museum objects. Some openCR records were imported from LIDO files.
 
+<!--T:43-->
+; <span id="LotNumber"></span>Lot number
+: The number of a work in an auction and in its catalogue.
+
+<!--T:44-->
+; <span id="MainData"></span>Main data
+: On openCR, the basic information of a record. For a work, these are the title, the type of work, the date and the catalogue number, among others.
+
+<!--T:45-->
+; <span id="MainImage"></span>Main image
+: The image that stands for a work in lists and galleries. Each work should have exactly one. See [[Objects#Images|Images]].
+
+<!--T:46-->
+; <span id="MassUpload"></span>Mass upload
+: Uploading many photos at once. openCR can make a new work of each photo. See [[Objects#Creating an object|Creating an object]].
+
 <!--T:15-->
-; Measurement extent
+; <span id="MeasurementExtent"></span>Measurement extent
 : What a measurement refers to: the image, the sheet, the plate, the frame and so on. A print can have several measurements, one per extent.
 
 <!--T:16-->
-; Monogram
+; <span id="Monogram"></span>Monogram
 : Initials of the artist used instead of a full signature.
 
 <!--T:17-->
-; Multiple
+; <span id="Multiple"></span>Multiple
 : A work produced in several identical copies by design, often in an edition.
 
 <!--T:18-->
-; Multi-part work
+; <span id="MultiPartWork"></span>Multi-part work
 : One work consisting of several pieces, such as a diptych or a triptych. On openCR, its pieces are ''parts''.
 
+<!--T:47-->
+; <span id="PlatformAdministrator"></span>Platform administrator
+: The person in charge of openCR as a whole, who sets up new artists and decides who may edit a catalogue. Write to info @ open.cr.
+
 <!--T:19-->
-; Posthumous edition
+; <span id="PosthumousEdition"></span>Posthumous edition
 : An edition printed or cast after the artist's death, usually authorised by the heirs or the estate.
 
 <!--T:20-->
-; Printer's proof (P.P.)
+; <span id="PrintersProof"></span>Printer's proof (P.P.)
 : An impression set aside for the printer.
 
 <!--T:21-->
-; Print run (tirage)
+; <span id="PrintRun"></span>Print run (tirage)
 : The total number of impressions of a print.
 
+<!--T:48-->
+; <span id="PROMenu"></span>PRO menu
+: On openCR, a menu with more lists and filters for everyone who is logged in. For the editors of a catalogue it is also the place to add works, people, publications and events.
+
 <!--T:22-->
-; Provenance
+; <span id="Provenance"></span>Provenance
 : The history of a work's ownership, from the artist to the present owner. A gap, where nobody knows who had the work, is shown as ''[...]''.
 
 <!--T:23-->
-; Qualifier
+; <span id="Qualifier"></span>Qualifier
 : A word that states how certain or how exact a value is: ''approximate'', ''before'', ''after'', ''at the earliest'', ''at latest'' for dates; ''sight'', ''maximum'', ''framed'' and others for measurements; ''probably'' and ''possibly'' for owners.
 
+<!--T:49-->
+; <span id="Record"></span>Record
+: On openCR, everything entered about one thing: one work, one person, one publication or one event. Think of an index card. See [[How openCR is structured|How openCR is structured]].
+
 <!--T:24-->
-; Recto, verso
+; <span id="Recto"></span>Recto, verso
 : The front and the back of a sheet or a painting.
 
+<!--T:50-->
+; <span id="Section"></span>Section
+: On openCR, a part of a record for one kind of information, such as the dimensions or the exhibitions of a work. A section can have any number of entries, or none. See [[How openCR is structured/Records and their sections|Records and their sections]].
+
 <!--T:25-->
-; Sight size
+; <span id="SightSize"></span>Sight size
 : The measurement of the visible part of a framed work, taken within the frame or mount.
 
 <!--T:31-->
@@ -117,19 +185,31 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 : Where a piece of information comes from: a publication, a letter, an expert report, an interview, a conversation with the artist, a website. On openCR, a source is entered once and can be cited in any catalogue. See [[Sources and citations]].
 
 <!--T:26-->
-; Suite
+; <span id="Suite"></span>Suite
 : A series of separately catalogued works conceived as a whole, such as a portfolio of prints. On openCR, a suite is a record of its own, and each member shows its position in the suite.
 
 <!--T:27-->
-; Tag
+; <span id="Tag"></span>Tag
 : A keyword the artist's catalogue uses to group works, for example a period, a style, a topic or a place.
 
+<!--T:51-->
+; <span id="Template"></span>Template
+: On openCR, a prepared set of materials and techniques, for example "Etching on Arches 300 g". You apply it to new works instead of entering the same lines again and again. See [[Artists#Templates|Templates]].
+
 <!--T:28-->
-; Trial proof
+; <span id="TrialProof"></span>Trial proof
 : An impression printed while the plate is still being worked on, to check its state.
 
+<!--T:52-->
+; <span id="UTC"></span>UTC
+: World time, the same everywhere. In Central Europe, clocks are one hour ahead of it in winter and two hours in summer.
+
+<!--T:53-->
+; <span id="Vocabulary"></span>Vocabulary
+: On openCR, a fixed list of terms from which you choose, such as materials, types of work or countries. openCR shows the terms in the language of the page.
+
 <!--T:29-->
-; Watermark
+; <span id="Watermark"></span>Watermark
 : A design in the paper, visible against the light, that identifies the paper maker or the paper.
 </translate>
 

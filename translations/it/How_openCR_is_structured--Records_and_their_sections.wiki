@@ -2,10 +2,10 @@
 Le schede e le loro sezioni
 
 <!--T:1-->
-Ogni scheda di openCR ha dei '''dati principali''', con le informazioni di base, e delle '''sezioni''' per le informazioni che possono ripetersi. Un’opera, per esempio, può avere più titoli, più misure (immagine, foglio, cornice) e una lunga storia della proprietà; ciascuno di questi gruppi di dati è un elenco di voci in una sezione propria.
+Ogni [[Glossary/it#Record|scheda]] di openCR ha dei '''dati principali''', con le informazioni di base, e delle '''sezioni''' per le informazioni che possono ripetersi. Un’opera, per esempio, può avere più titoli, più misure (immagine, foglio, cornice) e una lunga [[Objects/it#Provenienza|storia della proprietà]]; ciascuno di questi gruppi di dati è un elenco di voci in una sezione propria.
 
 <!--T:2-->
-Questa pagina elenca le sezioni di ogni entità, con il nome che hanno nella pagina della scheda. In ''Modalità di modifica'', una matita in alto nella pagina apre i dati principali in una finestra pop-up; l’icona (+) accanto al titolo di una sezione aggiunge una voce, la matita prima di una voce la modifica e il cestino dopo la voce la elimina. La maggior parte delle pagine ha anche i blocchi ''Fonti'' e ''Note'' (si veda [[Sources and citations/it|Fonti e citazioni]]). Per il quadro generale si veda [[How openCR is structured/it|Com’è strutturato openCR]].
+Questa pagina elenca le sezioni di ogni entità, con il nome che hanno nella pagina della scheda. In ''[[Glossary/it#EditMode|Modalità di modifica]]'', una matita in alto nella pagina apre i dati principali in una finestra pop-up; l’icona (+) accanto al titolo di una sezione aggiunge una voce, la matita prima di una voce la modifica e il cestino dopo la voce la elimina. La maggior parte delle pagine ha anche i blocchi ''Fonti'' e ''Note'' (si veda [[Sources and citations/it|Fonti e citazioni]]). Per il quadro generale si veda [[How openCR is structured/it|Com’è strutturato openCR]].
 
 <!--T:3-->
 == Opere ==
@@ -20,19 +20,19 @@ Questa pagina elenca le sezioni di ogni entità, con il nome che hanno nella pag
 |-
 | Dimensioni || Le dimensioni, una riga per ogni parte misurata (per esempio immagine, foglio, cornice)
 |-
-| Parti dell’opera || Le parti, ciascuna con il suo nome, di un’opera in più parti, come i pannelli di un trittico
+| Parti dell’opera || Le parti, ciascuna con il suo nome, di un’opera in più parti, come i pannelli di un [[Glossary/it#MultiPartWork|trittico]]
 |-
-| Edizioni || Le edizioni di una stampa: edizione regolare, prove d’artista, prove di stato e così via
+| [[Glossary/it#Edition|Edizioni]] || Le edizioni di una stampa: edizione regolare, [[Glossary/it#ArtistsProof|prove d’artista]], [[Glossary/it#TrialProof|prove di stato]] e così via
 |-
-| Esemplari || Le fusioni o gli esemplari di una scultura o di un multiplo
+| Esemplari || Le [[Glossary/it#Cast|fusioni]] o gli esemplari di una scultura o di un multiplo
 |-
 | Singoli esemplari || Singoli esemplari fisici, come una fusione o un foglio stampato, ciascuno inserito in una pagina propria
 |-
 | Altri titoli || Ulteriori titoli dell’opera: alternativi, tradotti o usati in una determinata pubblicazione
 |-
-| Persone ed enti || Persone e istituzioni legate all’opera: stampatore, editore, fonderia, fotografo, coautore
+| [[Glossary/it#Agent|Persone ed enti]] || Persone e istituzioni legate all’opera: stampatore, editore, fonderia, fotografo, coautore
 |-
-| Attribuzione || Le opinioni sulla paternità dell’opera
+| [[Objects/it#Attribuzione|Attribuzione]] || Le opinioni sulla paternità dell’opera
 |-
 | Date || Avvenimenti datati nella vita dell’opera, come la firma, la stampa o il restauro
 |-
@@ -44,13 +44,13 @@ Questa pagina elenca le sezioni di ogni entità, con il nome che hanno nella pag
 |-
 | Riferimenti || La bibliografia che cita o riproduce l’opera
 |-
-| Tag || I tag dell’artista e i tag generali che si applicano a quest’opera
+| [[Artists/it#Tag|Tag]] || I tag dell’artista e i tag generali che si applicano a quest’opera
 |-
 | Opere correlate || Collegamenti ad altre opere: studio per, copia da, versione di e simili
 |-
 | Note || Osservazioni sull’opera, pubbliche o private
 |-
-| Correzioni e integrazioni || Schede con ciò che un’altra fonte corregge o aggiunge
+| [[Objects/it#Classificazione|Correzioni e integrazioni]] || Schede con ciò che un’altra fonte corregge o aggiunge
 |}
 Le immagini compaiono nella colonna sinistra della pagina. In ''Modalità di modifica'', ''Carica un’immagine'' ne aggiunge una e ''Gestione delle immagini'' le elenca (si veda [[Objects/it#Immagini|Immagini]]).
 
@@ -70,9 +70,9 @@ La pagina iniziale dell’artista mostra i dati principali. Le sezioni si trovan
 |-
 | Artista - lingue scelte || Le lingue in cui si prevede di pubblicare il catalogo dell’artista (visibile solo in ''Modalità di modifica'')
 |-
-| Gestione dei modelli || Modelli con materiali e tecniche per le nuove opere (visibile solo ai curatori dell’artista)
+| Gestione dei modelli || [[Artists/it#Modelli|Modelli]] con materiali e tecniche per le nuove opere (visibile solo ai curatori dell’artista)
 |-
-| Definizione delle categorie || I tipi di opera che questo catalogo assegna a una categoria diversa dalla classificazione generale, usati per filtrare il catalogo
+| Definizione delle categorie || I tipi di opera che questo catalogo assegna a una [[Artists/it#Definizione delle categorie|categoria]] diversa dalla classificazione generale, usati per filtrare il catalogo
 |-
 | Tag specifici dell’artista || Le parole chiave proprie dell’artista per raggruppare le opere
 |-

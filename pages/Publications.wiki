@@ -5,21 +5,21 @@
 '''Publications''' are the literature of a catalogue: books, articles, exhibition catalogues, catalogues raisonnés, newspaper articles, brochures, videos and any other published work that discusses the artist or reproduces the works. Together they form the artist's '''bibliography''', and they are the sources the artworks cite. Unpublished letters, e-mails, certificates, invoices, manuscripts and diaries are not publications but sources of their own type; see [[Sources and citations]].
 
 <!--T:2-->
-Publications are shared: one book about three artists is a single record, linked to each of them. This page explains how a publication is recorded and connected. For the list of sections, see [[How openCR is structured/Records and their sections#Publications|Records and their sections]]; for every single field, see the [[Field reference]].
+Publications are shared: one book about three artists is a single [[Glossary#Record|record]], linked to each of them. This page explains how a publication is recorded and connected. For the list of sections, see [[How openCR is structured/Records and their sections#Publications|Records and their sections]]; for every single field, see the [[Field reference]].
 
 <!--T:3-->
 == Before creating a publication ==
-* '''Search first.''' The publication may already exist, entered for another artist. Use the existing record rather than creating a duplicate. If you may edit it, add your artist under [[#Related artists|Related artists]]; if it belongs only to artists of other catalogues, ask the platform administrator to add yours.
+* '''Search first.''' The publication may already exist, entered for another artist. Use the existing record rather than creating a duplicate. If you may edit it, add your artist under [[#Related artists|Related artists]]; if it belongs only to artists of other catalogues, ask the [[Glossary#PlatformAdministrator|platform administrator]] to add yours.
 * '''Authors and publishers''' are [[Directory|directory]] entries. Create the ones you need first, so you can find them when you add the contributors.
-* '''Choose the short name.''' The ''Alias'' is the publication's short name. The lists in which a publication is picked, for example when an artwork cites it, find it by its alias as well as by its title. Use a consistent pattern, such as author and year.
+* '''Choose the short name.''' The ''[[Glossary#Alias|Alias]]'' is the publication's short name. The lists in which a publication is picked, for example when an artwork cites it, find it by its alias as well as by its title. Use a consistent pattern, such as author and year.
 
 <!--T:4-->
 == The main data ==
-The main data of a publication are edited in a pop-up: in ''Edit Mode'', the pencil before the publication's ID opens ''Main data of the publication''. The form for a new publication applies the same checks. ''Type of publication'', ''Title'' and ''Alias'' are required. The fields come in six groups.
+The [[Glossary#MainData|main data]] of a publication are edited in a pop-up: in ''[[Glossary#EditMode|Edit Mode]]'', the pencil before the publication's ID opens ''Main data of the publication''. The form for a new publication applies the same checks. ''Type of publication'', ''Title'' and ''Alias'' are required. The fields come in six groups.
 
 <!--T:18-->
 === Publication ===
-* '''Type of publication''': the kind of publication. There are 23 kinds, among them Book, Article in magazine, Newspaper article, Exhibition Catalogue, Works Catalogue, Catalogue, Article in catalogue, Magazine, Brochure, Flyer, Thesis, Press release, Video, Audio and Internet (blog, review and similar). Pick the closest one; in the PRO menu, the bibliography can be filtered and sorted by it.
+* '''Type of publication''': the kind of publication. There are 23 kinds, among them Book, Article in magazine, Newspaper article, Exhibition Catalogue, Works Catalogue, Catalogue, Article in catalogue, Magazine, Brochure, Flyer, Thesis, Press release, Video, Audio and Internet (blog, review and similar). Pick the closest one; in the [[Glossary#PROMenu|PRO menu]], the bibliography can be filtered and sorted by it.
 * '''Public (shown on open.cr)''': publishes the publication; leave it unticked until the record is complete. Internal remarks go into private notes on the publication's page (see [[Objects#Notes|notes]]).
 * '''Authorized catalogue raisonné''': tick it only for the authorized catalogue raisonné. Lists then show a label after its title, and the publication's page after the type of publication.
 * '''Alias''': the short name (see above). When another publication already has the same alias, the pop-up names it and asks for a different one; ''Save anyway'' keeps it all the same.

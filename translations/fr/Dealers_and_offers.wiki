@@ -9,7 +9,7 @@ Cet espace est séparé du catalogue lui-même : les offres ne modifient jamais 
 
 <!--T:3-->
 == Marchands ==
-Un marchand est un vendeur qui a son propre compte openCR, relié à une entrée du [[Directory/fr|carnet d’adresses]] ; c’est sous cette entrée que les visiteurs voient le marchand. Les marchands sont créés et gérés par l’'''administrateur de la plateforme''' :
+Un marchand est un vendeur qui a son propre compte openCR, relié à une entrée du [[Directory/fr|carnet d’adresses]] ; c’est sous cette entrée que les visiteurs voient le marchand. Les marchands sont créés et gérés par l’'''[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]]''' :
 * le rôle du compte du marchand, ''Annonceur'' ou ''Annonceur sans limite'' ;
 * le '''Compte utilisateur''' et l’'''Entrée du carnet d’adresses''' du marchand (un seul compte et une seule entrée par marchand) ;
 * si le marchand est '''Actif''' et, au besoin, la période de l’accord (''Actif du'', ''Actif jusqu’au'') ;
@@ -21,13 +21,13 @@ Un ''Annonceur'' ne peut proposer que des œuvres publiques des artistes publics
 
 <!--T:5-->
 == Offres ==
-Les offres se créent sur le site des rédacteurs, artist.open.cr.
-* '''Une œuvre :''' sur la page de l’œuvre, l’icône « + » à côté de '''Mes offres''' (''Ajouter à mes offres'') crée une offre et l’ouvre dans une fenêtre contextuelle ; ''Annuler'' la retire tant que rien n’y a été enregistré. Les offres de l’œuvre, de ses éditions et de ses parties y sont énumérées, chacune avec un crayon pour la modifier, une icône pour la copier et une corbeille pour la supprimer. ''Copier cette offre'' est destiné à un deuxième exemplaire de la même œuvre : les prix et les textes sont copiés, mais pas le numéro de l’exemplaire ni le numéro de stock.
+Les offres se créent sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr.
+* '''Une œuvre :''' sur la page de l’œuvre, l’icône « + » à côté de '''Mes offres''' (''Ajouter à mes offres'') crée une offre et l’ouvre dans une fenêtre contextuelle ; ''Annuler'' la retire tant que rien n’y a été enregistré. Les offres de l’œuvre, de ses [[Glossary/fr#Edition|éditions]] et de ses parties y sont énumérées, chacune avec un crayon pour la modifier, une icône pour la copier et une corbeille pour la supprimer. ''Copier cette offre'' est destiné à un deuxième exemplaire de la même œuvre : les prix et les textes sont copiés, mais pas le numéro de l’exemplaire ni le numéro de stock.
 * '''Plusieurs œuvres :''' mettez-les dans le [[Your account/fr#Panier|panier]], cochez-les et cliquez sur ''Ajouter à mes offres''. Chacune devient une offre et quitte le panier.
 * '''L’œuvre d’un artiste en général :''' ''Mes œuvres en vente'', dans le tableau de bord, ouvre la page '''My offerings''' (en anglais seulement), qui énumère toutes vos offres. ''New general advert (whole artist)'' y crée une annonce pour l’artiste.
 Une nouvelle offre '''n’est pas publique''' : les visiteurs ne la voient que lorsque vous cochez ''Publique : les visiteurs voient cette offre''. Qui peut créer et gérer quelles offres :
 * un '''marchand''' : les siennes ;
-* un '''administrateur de l’artiste''' : celles où ses artistes vendent leurs propres œuvres. Un '''rédacteur de l’artiste''' ne peut pas vendre ;
+* un '''[[Building a catalogue raisonné/fr#Qui peut faire quoi|administrateur de l’artiste]]''' : celles où ses artistes vendent leurs propres œuvres. Un '''rédacteur de l’artiste''' ne peut pas vendre ;
 * l’'''administrateur de la plateforme''' : toutes.
 
 <!--T:6-->

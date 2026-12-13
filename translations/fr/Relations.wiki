@@ -14,7 +14,7 @@ Pour les éléments de base eux-mêmes, voir [[How openCR is structured/fr|La st
 
 <!--T:4-->
 == Deux règles pour tous les liens ==
-'''Saisissez chaque lien une seule fois.''' Un lien entre deux fiches est enregistré une seule fois, et openCR le montre des deux côtés. Si un lien a un sens, l’autre côté affiche automatiquement la formulation inverse : si un dessin ''est une étude préparatoire pour'' un tableau, le tableau affiche la formulation inverse, ''a pour étude préparatoire''. Les fenêtres contextuelles refusent le même lien une seconde fois, d’un côté comme de l’autre.
+'''Saisissez chaque lien une seule fois.''' Un lien entre deux [[Glossary/fr#Record|fiches]] est enregistré une seule fois, et openCR le montre des deux côtés. Si un lien a un sens, l’autre côté affiche automatiquement la formulation inverse : si un dessin ''est une étude préparatoire pour'' un tableau, le tableau affiche la formulation inverse, ''a pour étude préparatoire''. Les fenêtres contextuelles refusent le même lien une seconde fois, d’un côté comme de l’autre.
 
 <!--T:5-->
 '''Faites attention au sens.''' « A ''est une étude préparatoire pour'' B » signifie que A est l’étude. Si le lien est saisi à l’envers, toutes les phrases affichées sont inversées. Pour les liens symétriques, comme ''est similaire à'', le sens n’a pas d’importance, mais on ne les saisit tout de même qu’une fois.
@@ -27,17 +27,17 @@ C’est entre les œuvres que les liens sont les plus variés. Chaque type a sa 
 {| class="wikitable"
 ! Type de lien !! Où !! À utiliser pour
 |-
-| '''Parties''' || Section ''Parties de l’œuvre'' || Une seule œuvre composée de plusieurs éléments, comme un triptyque ou un assemblage
+| '''Parties''' || [[Glossary/fr#Section|Section]] ''Parties de l’œuvre'' || Une seule œuvre composée de plusieurs éléments, comme un [[Glossary/fr#MultiPartWork|triptyque]] ou un assemblage
 |-
-| '''Suite''' || ''Groupe (suite)'' dans les données principales : ''Tête d’un groupe'' pour la suite ; ''Membre d’un groupe'', avec la ''Tête du groupe'' et la ''Position'', pour chaque membre. ''Type de groupe'' (suite, portfolio, installation, groupe d’œuvres, livre ou série) ne s’indique que pour la tête. || Des œuvres cataloguées séparément qui forment une série, comme un portfolio d’estampes
+| '''[[Glossary/fr#Suite|Suite]]''' || ''Groupe (suite)'' dans les [[Glossary/fr#MainData|données principales]] : ''Tête d’un groupe'' pour la suite ; ''Membre d’un groupe'', avec la ''Tête du groupe'' et la ''Position'', pour chaque membre. ''Type de groupe'' (suite, portfolio, installation, groupe d’œuvres, livre ou série) ne s’indique que pour la tête. || Des œuvres cataloguées séparément qui forment une série, comme un portfolio d’estampes
 |-
-| '''Éditions d’estampes''' || Section ''Éditions'' || Les épreuves d’une estampe : édition courante, épreuves d’artiste, épreuves d’essai, etc.
+| '''Éditions d’estampes''' || Section ''[[Glossary/fr#Edition|Éditions]]'' || Les [[Glossary/fr#Impression|épreuves]] d’une estampe : édition courante, [[Glossary/fr#ArtistsProof|épreuves d’artiste]], [[Glossary/fr#TrialProof|épreuves d’essai]], etc.
 |-
-| '''Exemplaires''' || Section ''Exemplaires'' || Les fontes ou les exemplaires d’une sculpture ou d’un multiple
+| '''Exemplaires''' || Section ''Exemplaires'' || Les [[Glossary/fr#Cast|fontes]] ou les exemplaires d’une sculpture ou d’un multiple
 |-
 | '''Relations dans le catalogue''' || ''Œuvres liées'' || Les liens du point de vue de l’histoire de l’art : étude, version, copie, modèle, etc.
 |-
-| '''Fiches de correction et supplémentaires''' || Section ''Corrections et compléments'' ; affichées sous la fiche principale || Des fiches additionnelles qui corrigent ou complètent une fiche principale
+| '''Fiches de correction et supplémentaires''' || Section ''[[Objects/fr#Classification|Corrections et compléments]]'' ; affichées sous la fiche principale || Des fiches additionnelles qui corrigent ou complètent une fiche principale
 |}
 
 <!--T:8-->
@@ -123,7 +123,7 @@ De nombreuses sections d’une œuvre peuvent se rapporter soit à l’œuvre en
 |-
 | Dimensions || ✓ || ✓ || ✓
 |-
-| Intervenants || ✓ || ✓ || ✓
+| [[Glossary/fr#Agent|Intervenants]] || ✓ || ✓ || ✓
 |-
 | Dates || – || ✓ || ✓
 |-
@@ -162,7 +162,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | [[Directory/fr|Carnet d’adresses]] || ''Intervenants'' || L’imprimeur, l’éditeur, la fonderie, le photographe, le coauteur et les autres personnes qui ont participé
 |-
-| Carnet d’adresses || ''Provenance'' || Les propriétaires et ceux qui ont eu l’œuvre en prêt
+| Carnet d’adresses || ''[[Objects/fr#Provenance|Provenance]]'' || Les propriétaires et ceux qui ont eu l’œuvre en prêt
 |-
 | Carnet d’adresses || ''Transactions'' || Le vendeur, l’acheteur et l’intermédiaire d’une vente
 |-
@@ -186,7 +186,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | Événements || ''Transactions'' || La vente aux enchères ou la foire lors de laquelle une vente a eu lieu
 |-
-| Mots-clés || ''Mots-clés'' || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à l’œuvre
+| [[Artists/fr#Mots-clés|Mots-clés]] || ''Mots-clés'' || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à l’œuvre
 |}
 
 <!--T:19-->
@@ -228,7 +228,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | Carnet d’adresses || ''Œuvres dans des collections'' (le même lien que ''Artistes de la collection'' sur l’entrée du carnet d’adresses) || Les institutions qui possèdent des œuvres de l’artiste
 |-
-| Carnet d’adresses || ''Société de gestion collective'' (données principales) || La société qui gère les droits de l’artiste
+| Carnet d’adresses || ''[[Glossary/fr#CollectingSociety|Société de gestion collective]]'' (données principales) || La société qui gère les droits de l’artiste
 |-
 | Carnet d’adresses || ''Entrée propre du carnet d’adresses'' (données principales) || La personne du carnet d’adresses qui est l’artiste
 |-
@@ -244,7 +244,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | [[Events/fr|Événements]] || ''Événements liés'' || Les événements auxquels l’entrée a participé, avec son rôle (le même lien que ''Intervenants liés'' sur l’événement)
 |-
-| [[Artists/fr|Artistes]] || (lien avec le catalogue) || Permet aux rédacteurs de ces artistes de modifier l’entrée, et de la voir et de l’utiliser même tant qu’elle n’est pas publique ; s’établit avec ''Création simple d’une entrée du carnet d’adresses'' ou sur la page ''Carnet d’adresses''. Ce n’est pas une relation.
+| [[Artists/fr|Artistes]] || (lien avec le catalogue) || Permet aux rédacteurs de ces artistes de modifier l’entrée, et de la voir et de l’utiliser même tant qu’elle n’est pas publique ; s’établit avec ''[[Directory/fr#La fiche principale|Création simple d’une entrée du carnet d’adresses]]'' ou sur la page ''Carnet d’adresses''. Ce n’est pas une relation.
 |}
 La page de l’entrée énumère aussi les liens que d’autres fiches ont avec elle : les relations des artistes (''Relations avec l’artiste''), ses publications, sa collection, les œuvres qu’elle possède ou a possédées, celles où elle a été intervenant et celles dont les marques la nomment.
 

@@ -6,8 +6,8 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 
 <!--T:2-->
 == Oben ==
-* '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Bei einer Suite zeigt die Seite die Abbildungen der Werke der Suite.
-* Der '''Künstler''' und die '''Referenz''' des Werks: seine Nummer im Werkverzeichnis.
+* '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Bei einer [[Glossary/de#Suite|Suite]] zeigt die Seite die Abbildungen der Werke der Suite.
+* Der '''Künstler''' und die '''Referenz''' des Werks: seine Nummer im [[Glossary/de#CatalogueRaisonne|Werkverzeichnis]].
 * Der '''Titel''', der '''Objekttyp''' (Gemälde, Grafik, Skulptur usw.), das '''Datum''' und der '''Ort''' der Entstehung. Datumsangaben können ungefähr sein; Wörter wie ''ungefähr'', ''vor'' oder ''nach'' zeigen, wie sicher sie sind.
 * Bei Werken einer '''Suite''' oder einer anderen Gruppe (einer Mappe, einer Serie, eines Buchs): die Gruppe, zu der sie gehören, und ihre Position darin. Beim Datensatz der Gruppe selbst: die Werke, die sie umfasst.
 * Die '''Materialien und Techniken''', zum Beispiel Öl auf Leinwand oder Radierung auf Papier, mit den '''Farben''', wo sie erfasst sind.
@@ -19,11 +19,11 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 |-
 | '''Attribute''' || Signaturen, Datierungen, Nummern, Stempel und andere Zeichen auf dem Werk, mit ihrem Wortlaut und ihrer Position, zum Beispiel ''signiert und datiert, Frontseite unten rechts''
 |-
-| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. Zusätze in Klammern wie ''Lichtmaß'' (innerhalb des Rahmens gemessen) oder ''ungefähr'' zeigen, wie sie ermittelt wurden.
+| '''Maße''' || Die Abmessungen, zum Beispiel Höhe × Breite × Tiefe in cm, oft mehrere: für das Bild, das Blatt oder den Rahmen. [[Glossary/de#Qualifier|Zusätze]] in Klammern wie ''Lichtmaß'' (innerhalb des Rahmens gemessen) oder ''ungefähr'' zeigen, wie sie ermittelt wurden.
 |-
-| '''Bestandteile des Objektes''' || Bei Werken aus mehreren Stücken, etwa einem Triptychon: jeder Teil mit eigenen Angaben
+| '''Bestandteile des Objektes''' || Bei Werken aus mehreren Stücken, etwa einem [[Glossary/de#MultiPartWork|Triptychon]]: jeder Teil mit eigenen Angaben
 |-
-| '''Auflagen''' || Bei Grafiken und Skulpturen: die Auflagen, etwa die reguläre Auflage, Künstlerexemplare oder Güsse, mit Anzahl und Nummerierung
+| '''[[Glossary/de#Edition|Auflagen]]''' || Bei Grafiken und Skulpturen: die Auflagen, etwa die reguläre Auflage, [[Glossary/de#ArtistsProof|Künstlerexemplare]] oder [[Glossary/de#Cast|Güsse]], mit Anzahl und Nummerierung
 |-
 | '''Standort''' || Wo sich das Werk heute befindet, soweit dies veröffentlicht werden darf
 |-
@@ -37,21 +37,21 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 {| class="wikitable"
 ! Abschnitt !! Inhalt
 |-
-| '''Beteiligte''' || Personen und Institutionen, die an der Entstehung des Werks beteiligt waren: Drucker, Verleger, Gießerei, Mitarbeiter
+| '''[[Glossary/de#Agent|Beteiligte]]''' || Personen und Institutionen, die an der Entstehung des Werks beteiligt waren: Drucker, Verleger, Gießerei, Mitarbeiter
 |-
-| '''Zuschreibung''' || Meinungen darüber, ob das Werk vom Künstler stammt: die Entscheidung (''anerkannt'', ''unsicher'', ''abgelehnt'' oder ''in Prüfung''), das Verhältnis zum Künstler, etwa ''Zuschreibung an'' oder ''Werkstatt von'', und das Datum. ''frühere Meinung'' kennzeichnet eine Meinung, die nicht mehr gilt. Das Fragezeichen hinter einem Eintrag erklärt die Begriffe.
+| '''[[Glossary/de#Attribution|Zuschreibung]]''' || Meinungen darüber, ob das Werk vom Künstler stammt: die Entscheidung (''anerkannt'', ''unsicher'', ''abgelehnt'' oder ''in Prüfung''), das Verhältnis zum Künstler, etwa ''Zuschreibung an'' oder ''Werkstatt von'', und das Datum. ''frühere Meinung'' kennzeichnet eine Meinung, die nicht mehr gilt. Das Fragezeichen hinter einem Eintrag erklärt die Begriffe.
 |-
 | '''Daten/Dauer''' || Datierte Ereignisse im Leben des Werks: wann es fertiggestellt, gedruckt, signiert, restauriert wurde usw.
 |-
 | '''Ausstellungen''' || Die Ausstellungen, in denen das Werk gezeigt wurde
 |-
-| '''Provenienz''' || Die früheren und heutigen Eigentümer mit ihren Besitzzeiträumen, soweit sie veröffentlicht werden dürfen; soweit bekannt, auch wo sie waren und wie sie das Werk erworben haben, zum Beispiel ''Kauf'', ''Geschenk'' oder ''Erbschaft''. ''Wahrscheinlich'' oder ''Möglicherweise'' steht vor einem Eigentümer, der nicht sicher ist, ''Leihgabe'' vor jemandem, der das Werk hatte, ohne sein Eigentümer zu sein. ''[...]'' kennzeichnet eine Lücke: Dort fehlt jemand, und niemand weiß, wer.
+| '''[[Glossary/de#Provenance|Provenienz]]''' || Die früheren und heutigen Eigentümer mit ihren Besitzzeiträumen, soweit sie veröffentlicht werden dürfen; soweit bekannt, auch wo sie waren und wie sie das Werk erworben haben, zum Beispiel ''Kauf'', ''Geschenk'' oder ''Erbschaft''. ''Wahrscheinlich'' oder ''Möglicherweise'' steht vor einem Eigentümer, der nicht sicher ist, ''Leihgabe'' vor jemandem, der das Werk hatte, ohne sein Eigentümer zu sein. ''[...]'' kennzeichnet eine Lücke: Dort fehlt jemand, und niemand weiß, wer.
 |-
 | '''Referenzen''' || Die Publikationen, in denen das Werk erwähnt oder abgebildet ist, mit Seiten- und Abbildungsnummer
 |-
 | '''Verknüpfte Werke''' || Links zu anderen Werken: Studien, Versionen, Kopien, Modelle und Ähnliches
 |-
-| '''Tags (Inhaltsmarkierungen)''' || Die Schlagwörter des Künstlers für das Werk; klicken Sie auf eines, um alle Werke damit zu sehen
+| '''[[Glossary/de#Tag|Tags (Inhaltsmarkierungen)]]''' || Die Schlagwörter des Künstlers für das Werk; klicken Sie auf eines, um alle Werke damit zu sehen
 |}
 
 <!--T:5-->

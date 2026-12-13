@@ -2,10 +2,10 @@
 Accueil
 
 <!--T:1-->
-'''openCR''' est une plateforme pour élaborer, publier et consulter des '''catalogues raisonnés''', c’est-à-dire des inventaires complets et scientifiques de l’œuvre d’un artiste. Pour chaque œuvre, un catalogue raisonné documente les images, les matériaux, les dimensions, les inscriptions, la provenance, les expositions et la bibliographie.
+'''openCR''' est une plateforme pour élaborer, publier et consulter des '''[[Glossary/fr#CatalogueRaisonne|catalogues raisonnés]]''', c’est-à-dire des inventaires complets et scientifiques de l’œuvre d’un artiste. Pour chaque œuvre, un catalogue raisonné documente les images, les matériaux, les dimensions, les inscriptions, la [[Glossary/fr#Provenance|provenance]], les expositions et la bibliographie.
 
 <!--T:2-->
-Ce wiki explique le fonctionnement d’openCR. Il s’adresse à ceux qui élaborent des catalogues sur openCR, les '''administrateurs d’artistes''', et aux visiteurs qui les consultent. La page '''[[Features/fr|Fonctionnalités]]''' résume ce qu’openCR permet de faire. Un catalogue n’a pas besoin d’être complet ni scientifique : vous pouvez aussi commencer beaucoup plus simplement, avec des photos et quelques informations. Voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]
+Ce wiki explique le fonctionnement d’openCR. Il s’adresse à ceux qui élaborent des catalogues sur openCR, les '''[[Building a catalogue raisonné/fr#Qui peut faire quoi|administrateurs d’artistes]]''', et aux visiteurs qui les consultent. La page '''[[Features/fr|Fonctionnalités]]''' résume ce qu’openCR permet de faire. Un catalogue n’a pas besoin d’être complet ni scientifique : vous pouvez aussi commencer beaucoup plus simplement, avec des photos et quelques informations. Voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]
 
 <!--T:3-->
 Le wiki est en cours d’élaboration. Les pages portant la mention ''Brouillon'' peuvent encore changer. Les textes de ce wiki sont rédigés par Claude, un modèle d’IA. [[OpenCR Wiki:About/fr|En savoir plus]]

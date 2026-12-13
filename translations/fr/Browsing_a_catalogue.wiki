@@ -13,7 +13,7 @@ On trouve les œuvres d’un artiste par l’entrée '''Œuvres''' du menu de sa
 |-
 | '''Année de création''' (''De'', ''À'') || Limite les œuvres à une période. ''avec Date inconnue'' inclut les œuvres dont l’année n’est pas connue.
 |-
-| '''Mots-clés''' || Affiche les œuvres qui portent l’un des mots-clés de l’artiste, comme une période, un style ou un thème.
+| '''[[Glossary/fr#Tag|Mots-clés]]''' || Affiche les œuvres qui portent l’un des mots-clés de l’artiste, comme une période, un style ou un thème.
 |-
 | '''Le titre contient''' || Affiche les œuvres dont le titre contient les mots que vous saisissez.
 |}
@@ -42,7 +42,7 @@ La page de l’artiste offre des liens directs vers les œuvres, sans formulaire
 
 <!--T:7-->
 == Dans la liste ==
-Chaque entrée présente les données principales de l’œuvre : le titre, le type et la date et, selon la présentation, le numéro de catalogue, les matériaux et une image. Pour les œuvres qui font partie d’une série (une ''suite''), l’entrée indique de quelle suite il s’agit et la position de l’œuvre.
+Chaque entrée présente les données principales de l’œuvre : le titre, le type et la date et, selon la présentation, le numéro de catalogue, les matériaux et une image. Pour les œuvres qui font partie d’une série (une ''[[Glossary/fr#Suite|suite]]''), l’entrée indique de quelle suite il s’agit et la position de l’œuvre.
 
 <!--T:8-->
 '''► + infos''' ouvre la page complète de l’œuvre ; voir [[Reading an artwork page/fr|Lire la page d’une œuvre]]. Un clic sur une image l’agrandit.

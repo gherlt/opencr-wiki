@@ -9,7 +9,7 @@ Quest’area è separata dal catalogo vero e proprio: le offerte non modificano 
 
 <!--T:3-->
 == Mercanti d’arte ==
-Un mercante d’arte è un venditore con un proprio accesso a openCR, collegato a una sola voce della [[Directory/it|rubrica]], con la quale appare ai visitatori. I mercanti d’arte vengono creati e gestiti dall’'''amministratore della piattaforma''', che stabilisce:
+Un mercante d’arte è un venditore con un proprio accesso a openCR, collegato a una sola voce della [[Directory/it|rubrica]], con la quale appare ai visitatori. I mercanti d’arte vengono creati e gestiti dall’'''[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]''', che stabilisce:
 * il ruolo dell’account del mercante d’arte, ''Inserzionista'' o ''Inserzionista senza limiti'';
 * l’'''Account utente''' e la '''Voce della rubrica''' del mercante d’arte (un solo accesso e una sola voce della rubrica per mercante d’arte);
 * se il mercante d’arte è '''Attivo''' e, facoltativamente, il periodo dell’accordo (''Attivo dal'', ''Attivo fino al'');
@@ -21,13 +21,13 @@ Un ''Inserzionista'' può offrire solo opere pubbliche degli artisti pubblici pr
 
 <!--T:5-->
 == Offerte ==
-Le offerte si creano sul sito dei curatori, artist.open.cr.
-* '''Una sola opera:''' nella pagina dell’opera, l’icona (+) accanto a '''Le mie offerte''' (''Aggiungi alle mie offerte'') crea un’offerta e la apre in una finestra pop-up; ''Annulla'' la rimuove finché non vi è stato salvato nulla. Lì sono elencate le offerte dell’opera, delle sue edizioni e delle sue parti, ciascuna con una matita per modificarla, un’icona per copiarla e un cestino per eliminarla. ''Copia questa offerta'' serve per un secondo esemplare della stessa opera: i prezzi e i testi vengono copiati, il numero dell’esemplare e il numero di magazzino no.
+Le offerte si creano sul [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr.
+* '''Una sola opera:''' nella pagina dell’opera, l’icona (+) accanto a '''Le mie offerte''' (''Aggiungi alle mie offerte'') crea un’offerta e la apre in una finestra pop-up; ''Annulla'' la rimuove finché non vi è stato salvato nulla. Lì sono elencate le offerte dell’opera, delle sue [[Glossary/it#Edition|edizioni]] e delle sue parti, ciascuna con una matita per modificarla, un’icona per copiarla e un cestino per eliminarla. ''Copia questa offerta'' serve per un secondo esemplare della stessa opera: i prezzi e i testi vengono copiati, il numero dell’esemplare e il numero di magazzino no.
 * '''Più opere:''' le metta nel [[Your account/it#Carrello|carrello]], le selezioni lì e faccia clic su ''Aggiungi alle mie offerte''. Ogni opera diventa un’offerta ed esce dal carrello.
 * '''L’opera di un artista in generale:''' ''Le mie opere in vendita'' nel pannello personale apre la pagina '''My offerings''' (solo in inglese), che elenca tutte le sue offerte. Lì ''New general advert (whole artist)'' crea un annuncio per l’artista.
 Una nuova offerta '''non è pubblica''': i visitatori la vedono solo dopo che è stato selezionato ''Pubblica: i visitatori vedono questa offerta''. Chi può creare e gestire quali offerte:
 * un '''mercante d’arte''': le proprie;
-* un '''amministratore dell’artista''': quelle con cui i suoi artisti vendono le proprie opere. Un '''curatore dell’artista''' non può vendere;
+* un '''[[Building a catalogue raisonné/it#Chi può fare che cosa|amministratore dell’artista]]''': quelle con cui i suoi artisti vendono le proprie opere. Un '''curatore dell’artista''' non può vendere;
 * l’'''amministratore della piattaforma''': tutte.
 
 <!--T:6-->

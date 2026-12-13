@@ -9,7 +9,7 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 '''La manera relajada: enseñar lo que ha hecho.''' Reúna sus fotos y añada lo que sabe: el año, si es una pintura o una obra gráfica, las dimensiones. Así todas sus obras están en un solo sitio y cualquiera puede recorrerlas. Esta manera le conviene si no le gusta el papeleo o si simplemente quiere empezar.
 
 <!--T:21-->
-'''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una biografía. Con ello tiene la base de un catálogo razonado impreso.
+'''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una [[Artists/es#Biografías|biografía]]. Con ello tiene la base de un [[Glossary/es#CatalogueRaisonne|catálogo razonado]] impreso.
 
 <!--T:22-->
 '''La manera científica: documentarlo todo.''' Registre cada dato con el mayor detalle posible, y de dónde procede. Por ejemplo: quién midió la obra y obtuvo 294 × 122 cm, o qué factura y qué carta demuestran que un coleccionista fue su propietario desde diciembre de 1972 hasta enero de 1989. Véase [[Sources and citations/es|Fuentes y citas]].
@@ -18,7 +18,7 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 {| class="wikitable"
 ! !! Relajada !! La organizada añade !! La científica añade
 |-
-| '''[[Objects/es|Obras]]''' || foto, tipo de obra, título o «sin título»; año y dimensiones, si se conocen || número de catálogo, materiales, firma, bibliografía, exposiciones || historial de propiedad, ediciones y pruebas, atribución
+| '''[[Objects/es|Obras]]''' || foto, tipo de obra, título o «sin título»; año y dimensiones, si se conocen || número de catálogo, materiales, firma, bibliografía, exposiciones || [[Objects/es#Proveniencia|historial de propiedad]], [[Glossary/es#Edition|ediciones]] y pruebas, [[Objects/es#Atribución|atribución]]
 |-
 | '''[[Artists/es|Artista]]''' || nombre || biografía || otras formas del nombre, relaciones con personas e instituciones
 |-
@@ -32,13 +32,13 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 |}
 
 <!--T:24-->
-'''Puede combinarlas.''' Unas pocas obras importantes pueden documentarse por completo mientras que las demás solo tienen una foto y un año. Los visitantes no ven las secciones sin entradas, de modo que una obra con pocos datos no parece inacabada. No hay que introducir nada dos veces si más adelante quiere ir más lejos.
+'''Puede combinarlas.''' Unas pocas obras importantes pueden documentarse por completo mientras que las demás solo tienen una foto y un año. Los visitantes no ven las [[Glossary/es#Section|secciones]] sin entradas, de modo que una obra con pocos datos no parece inacabada. No hay que introducir nada dos veces si más adelante quiere ir más lejos.
 
 <!--T:25-->
 == Planificar el trabajo ==
 
 <!--T:1-->
-openCR no impone un orden de trabajo: cada registro y cada sección pueden editarse en cualquier momento. Pero los registros se remiten unos a otros. Un historial de propiedad remite a coleccionistas del directorio, una entrada bibliográfica a una publicación, una entrada de exposición a un evento. Si esos registros ya existen, basta con elegirlos de una lista; si no, hay que interrumpir el trabajo para crearlos antes.
+openCR no impone un orden de trabajo: cada [[Glossary/es#Record|registro]] y cada sección pueden editarse en cualquier momento. Pero los registros se remiten unos a otros. Un historial de propiedad remite a coleccionistas del directorio, una entrada bibliográfica a una publicación, una entrada de exposición a un evento. Si esos registros ya existen, basta con elegirlos de una lista; si no, hay que interrumpir el trabajo para crearlos antes.
 
 <!--T:2-->
 El resto de esta página describe un orden de trabajo que evita esas interrupciones, dos maneras de abordar el material y cómo pasar del borrador a la publicación. Presupone que conoce las piezas básicas descritas en [[How openCR is structured/es|Cómo está estructurado openCR]].
@@ -49,9 +49,9 @@ Algunas decisiones son difíciles de cambiar cuando ya existen cientos de regist
 
 <!--T:4-->
 * '''Numeración.''' Cada obra tiene un campo ''Referencia'', que suele usarse para el número del catálogo razonado. Se puede buscar por él y se muestra de forma destacada. Elija un sistema de numeración estable antes de introducir la primera obra.
-* '''Nombres cortos.''' Los artistas, las publicaciones, los eventos y las entradas del directorio tienen un ''Alias'': un nombre corto que aparece en las listas desplegables de todas partes. Acuerden un patrón coherente (por ejemplo ''Apellido, Nombre'' para personas y ''Autor Año'' para publicaciones).
+* '''Nombres cortos.''' Los artistas, las publicaciones, los eventos y las entradas del directorio tienen un ''[[Glossary/es#Alias|Alias]]'': un nombre corto que aparece en las listas desplegables de todas partes. Acuerden un patrón coherente (por ejemplo ''Apellido, Nombre'' para personas y ''Autor Año'' para publicaciones).
 * '''Idiomas.''' En línea, sus registros se muestran en los idiomas actuales de openCR. Las observaciones públicas sobre las obras se traducen automáticamente la primera vez que se abren en un idioma en el que todavía no existen. Puede indicar los idiomas de un catálogo razonado impreso y controlar así si sus textos están completos. Registre la decisión en ''Artista - idiomas seleccionados''.
-* '''Fechas inciertas.''' Registre lo que se sabe y califíquelo (''aproximado'', ''antes de'', ''después de'' y similares) en lugar de dejar una fecha vacía. Los visitantes ven el calificador; un campo vacío no les dice nada.
+* '''Fechas inciertas.''' Registre lo que se sabe y califíquelo (''aproximado'', ''antes de'', ''después de'' y similares) en lugar de dejar una fecha vacía. Los visitantes ven el [[Glossary/es#Qualifier|calificador]]; un campo vacío no les dice nada.
 * '''Qué será público.''' Acuerde con el artista o con la sucesión qué tipos de información pueden publicarse, sobre todo los historiales de propiedad y las ventas.
 
 <!--T:5-->
@@ -59,15 +59,15 @@ Algunas decisiones son difíciles de cambiar cuando ya existen cientos de regist
 {| class="wikitable"
 ! Paso !! Qué introducir !! Por qué en este momento
 |-
-| 1 || '''El artista''': datos principales, biografías, idiomas seleccionados, marcadores de contenido, categorías, plantillas || Todo lo demás pertenece al catálogo del artista; los marcadores, las categorías y las plantillas agilizan la introducción de las obras.
+| 1 || '''[[Artists/es|El artista]]''': [[Glossary/es#MainData|datos principales]], biografías, [[Artists/es#Idiomas seleccionados|idiomas seleccionados]], [[Artists/es#Marcadores de contenido|marcadores de contenido]], [[Artists/es#Definición de categorías|categorías]], [[Artists/es#Plantillas|plantillas]] || Todo lo demás pertenece al catálogo del artista; los marcadores, las categorías y las plantillas agilizan la introducción de las obras.
 |-
-| 2 || '''El directorio''': coleccionistas, galerías, museos, imprentas, editoriales, fotógrafos, autores || Las obras, las publicaciones y los eventos remiten a personas e instituciones.
+| 2 || '''[[Directory/es|El directorio]]''': coleccionistas, galerías, museos, imprentas, editoriales, fotógrafos, autores || Las obras, las publicaciones y los eventos remiten a personas e instituciones.
 |-
-| 3 || '''Publicaciones y eventos''': la bibliografía y las exposiciones || Las obras citan publicaciones y se muestran en exposiciones; ambas deben existir para poder enlazarlas.
+| 3 || '''[[Publications/es|Publicaciones]] y [[Events/es|eventos]]''': la bibliografía y las exposiciones || Las obras citan publicaciones y se muestran en exposiciones; ambas deben existir para poder enlazarlas.
 |-
-| 4 || '''Las obras''': primero los datos principales, después las secciones || El núcleo del catálogo; con los pasos 1–3 hechos, la mayoría de las secciones se rellenan eligiendo de listas.
+| 4 || '''[[Objects/es|Las obras]]''': primero los datos principales, después las secciones || El núcleo del catálogo; con los pasos 1–3 hechos, la mayoría de las secciones se rellenan eligiendo de listas.
 |-
-| 5 || '''Conexiones''': relaciones entre obras, suites, obras expuestas, citas || Algunos enlaces solo tienen sentido cuando existen ambas partes.
+| 5 || '''[[Relations/es|Conexiones]]''': relaciones entre obras, [[Glossary/es#Suite|suites]], obras expuestas, [[Sources and citations/es|citas]] || Algunos enlaces solo tienen sentido cuando existen ambas partes.
 |-
 | 6 || '''Revisar y publicar''' || Véase [[#Del borrador a la publicación|más abajo]].
 |}
@@ -78,13 +78,13 @@ El orden es una orientación, no una regla. En la práctica, el directorio crece
 <!--T:7-->
 === Introducir una obra ===
 Dentro de una obra, este orden funciona bien:
-# '''Datos principales:''' título (o desmarque ''La obra tiene título'' en las obras sin título), ''Tipo de obra'', fecha de creación, ''Referencia''. Desmarque ''Público'' en el formulario de creación, donde está marcado al principio, para que la obra siga siendo de momento un borrador.
-# '''Partes del objeto''', si la obra consta de varias partes. Otras secciones pueden referirse a una parte concreta, así que las partes deben existir primero.
-# '''Descripción física:''' ''Materiales & Técnicas'', ''Dimensiones'', ''Atributos'' (firmas e inscripciones).
-# '''Personas e historia:''' ''Partícipes'', ''Atribución'', ''Proveniencia'', ''Transacciones'', ''Fechas''.
-# '''Bibliografía y exposiciones:''' ''Referencias'', ''Exposiciones''.
-# '''Imágenes''', con una imagen fijada como imagen principal web.
-# '''Ediciones''' para la obra gráfica, '''Ejemplares''' para las esculturas y los múltiples.
+# '''[[Objects/es#Los datos principales|Datos principales]]:''' título (o desmarque ''La obra tiene título'' en las obras sin título), ''Tipo de obra'', fecha de creación, ''Referencia''. Desmarque ''Público'' en el formulario de creación, donde está marcado al principio, para que la obra siga siendo de momento un borrador.
+# '''[[Objects/es#Obras de varias partes, suites y ediciones|Partes del objeto]]''', si la obra consta de varias partes. Otras secciones pueden referirse a una parte concreta, así que las partes deben existir primero.
+# '''[[Objects/es#Describir la obra|Descripción física]]:''' ''Materiales & Técnicas'', ''Dimensiones'', ''Atributos'' (firmas e inscripciones).
+# '''[[Objects/es#Personas e historia|Personas e historia]]:''' ''[[Glossary/es#Agent|Partícipes]]'', ''Atribución'', ''Proveniencia'', ''Transacciones'', ''Fechas''.
+# '''[[Objects/es#Bibliografía y exposiciones|Bibliografía y exposiciones]]:''' ''Referencias'', ''Exposiciones''.
+# '''[[Objects/es#Imágenes|Imágenes]]''', con una imagen fijada como imagen principal web.
+# '''[[Objects/es#Obras de varias partes, suites y ediciones|Ediciones]]''' para la obra gráfica, '''Ejemplares''' para las esculturas y los [[Glossary/es#Multiple|múltiples]].
 
 <!--T:8-->
 == Dos maneras de abordar el material ==
@@ -96,7 +96,7 @@ Esto conviene a los catálogos que se construyen sobre todo a partir de bibliogr
 
 <!--T:10-->
 === A partir de las imágenes ===
-Empiece por una colección de fotografías, por ejemplo el archivo de un taller o de una sucesión. '''Carga masiva de nuevos objetos''' crea un registro de obra nuevo por cada imagen subida. Después complete cada registro y añada las fuentes a medida que las identifique. Para altas sueltas, '''Creación rápida de objeto''' en el ''Menú PRO'' es la vía rápida.
+Empiece por una colección de fotografías, por ejemplo el archivo de un taller o de una sucesión. '''[[Objects/es#Crear una obra|Carga masiva de nuevos objetos]]''' crea un registro de obra nuevo por cada imagen subida. Después complete cada registro y añada las fuentes a medida que las identifique. Para altas sueltas, '''Creación rápida de objeto''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'' es la vía rápida.
 
 <!--T:11-->
 Esto conviene a los catálogos en los que las obras se conocen antes que su documentación.
@@ -118,16 +118,16 @@ Un registro es un borrador mientras ''Público'' no esté marcado. Los borradore
 <!--T:15-->
 == Corregir y borrar ==
 * '''Mejor ocultar que borrar.''' Para retirar un registro de open.cr, desmarque ''Público''; no se pierde nada, y los enlaces con él se conservan.
-* Las '''obras completas''' se eliminan en una página propia, que enumera lo que desaparece con la obra y pide una confirmación escrita y su contraseña. Durante 60 días, el administrador de la plataforma puede recuperar la obra (véase [[Objects/es#Eliminar una obra|Eliminar una obra]]). Todo lo demás que usted borre, como una entrada, una imagen o un evento, desaparece definitivamente.
+* Las '''obras completas''' se eliminan en una página propia, que enumera lo que desaparece con la obra y pide una confirmación escrita y su contraseña. Durante 60 días, el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] puede recuperar la obra (véase [[Objects/es#Eliminar una obra|Eliminar una obra]]). Todo lo demás que usted borre, como una entrada, una imagen o un evento, desaparece definitivamente.
 * Las '''obras introducidas dos veces''' se fusionan, no se eliminan (véase [[Objects/es#Encontrar y fusionar duplicados|Encontrar y fusionar duplicados]]).
 * '''Registros compartidos''': una publicación, un evento o una entrada del directorio que usan los catálogos de varios artistas solo puede borrarlos alguien con derechos de edición en todos ellos. En la práctica, pídaselo al administrador de la plataforma.
 * Las '''imágenes''' se eliminan con las herramientas de imágenes, para que los archivos y el catálogo sigan en concordancia.
 
 <!--T:18-->
 == Seguir los cambios ==
-* '''En el registro:''' en el ''Modo de edición'', la página de una obra, un artista, una entrada del directorio, un evento, una publicación o una fuente indica cuándo y por quién se creó y se modificó por última vez el registro.
-* '''Por artista:''' ''Lista de registros modificados recientemente'', en la página de inicio del ''Menú PRO'', enumera las obras, los eventos y las publicaciones modificados por última vez, los más recientes primero, con la hora (en UTC) y la persona. Puede limitarla a un tipo de registro y a un periodo.
-* '''Por correo electrónico:''' en ''Correos sobre cambios'', en su ''Configuración'' en el sitio de los editores, artist.open.cr, elija ''Diarios'' para recibir por la mañana un mensaje si algo ha cambiado en los catálogos de sus artistas. Usted decide sobre qué tipos de registros y si cuentan también sus propios cambios.
+* '''En el registro:''' en el ''[[Glossary/es#EditMode|Modo de edición]]'', la página de una obra, un artista, una entrada del directorio, un evento, una publicación o una fuente indica cuándo y por quién se creó y se modificó por última vez el registro.
+* '''Por artista:''' ''Lista de registros modificados recientemente'', en la página de inicio del ''Menú PRO'', enumera las obras, los eventos y las publicaciones modificados por última vez, los más recientes primero, con la hora (en [[Glossary/es#UTC|UTC]]) y la persona. Puede limitarla a un tipo de registro y a un periodo.
+* '''Por correo electrónico:''' en ''Correos sobre cambios'', en su ''Configuración'' en el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr, elija ''Diarios'' para recibir por la mañana un mensaje si algo ha cambiado en los catálogos de sus artistas. Usted decide sobre qué tipos de registros y si cuentan también sus propios cambios.
 
 <!--T:16-->
 == Quién puede hacer qué ==

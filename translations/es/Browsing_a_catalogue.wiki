@@ -13,7 +13,7 @@ Las obras de un artista se encuentran a través de la entrada '''Obras''' del me
 |-
 | '''Año de creación''' (''Desde'', ''Hasta'') || Limita las obras a un periodo. ''con Fecha desconocida'' incluye las obras cuyo año no se conoce.
 |-
-| '''Marcadores de contenido''' || Muestra las obras que llevan una de las palabras clave del artista, como un periodo, un estilo o un tema.
+| '''[[Glossary/es#Tag|Marcadores de contenido]]''' || Muestra las obras que llevan una de las palabras clave del artista, como un periodo, un estilo o un tema.
 |-
 | '''Título contiene''' || Muestra las obras cuyo título contiene las palabras que introduzca.
 |}
@@ -42,7 +42,7 @@ La página del artista ofrece enlaces directos a las obras, sin rellenar el form
 
 <!--T:7-->
 == En la lista ==
-Cada entrada muestra los datos principales de la obra: título, tipo y fecha y, según la presentación, el número de catálogo, los materiales y una imagen. En las obras que pertenecen a una serie (una ''suite''), la entrada indica a qué suite pertenecen y en qué posición.
+Cada entrada muestra los datos principales de la obra: título, tipo y fecha y, según la presentación, el número de catálogo, los materiales y una imagen. En las obras que pertenecen a una serie (una ''[[Glossary/es#Suite|suite]]''), la entrada indica a qué suite pertenecen y en qué posición.
 
 <!--T:8-->
 '''► + info''' abre la página completa de la obra; véase [[Reading an artwork page/es|Leer la página de una obra]]. Al hacer clic en una imagen, esta se abre en una vista más grande.

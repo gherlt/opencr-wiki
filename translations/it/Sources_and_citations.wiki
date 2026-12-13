@@ -6,7 +6,7 @@ Ogni affermazione di un catalogo ragionato dovrebbe essere verificabile: quale l
 
 <!--T:2-->
 * Una '''fonte''' è ciò da cui proviene un’informazione: una pubblicazione, una lettera, una perizia, un’intervista, una conversazione con l’artista, un sito web. Si inserisce una sola volta e si riutilizza ovunque venga citata, in qualsiasi catalogo.
-* Una '''citazione''' collega una scheda, o un suo campo, a una fonte, con l’indicazione del punto della fonte: «questa data proviene da quella lettera, pagina 2».
+* Una '''citazione''' collega una [[Glossary/it#Record|scheda]], o un suo campo, a una fonte, con l’indicazione del punto della fonte: «questa data proviene da quella lettera, pagina 2».
 
 <!--T:3-->
 Una scheda o un campo può avere un numero qualsiasi di citazioni.
@@ -30,7 +30,7 @@ Una fonte ha i campi seguenti. Quali siano disponibili nel modulo dipende dal ti
 |-
 | '''Persone''' || Una riga per ogni ruolo previsto dal tipo, per esempio ''Mittente'' e ''Destinatario'' di una lettera. Ogni persona è una voce della [[Directory/it|rubrica]] o un [[Artists/it|artista]], da trovare con ''Cerca un nome''. Se nessuno sa dire chi fosse, scelga '''Sconosciuto''': l’esaminatore sconosciuto, il proprietario sconosciuto.
 |-
-| '''Data''' || Giorno, mese e anno, tutti facoltativi, con una precisazione come ''approssimativo''. I tipi che comprendono un periodo hanno ''Data (inizio)'' e ''Data (fine)''.
+| '''Data''' || Giorno, mese e anno, tutti facoltativi, con una [[Glossary/it#Qualifier|precisazione]] come ''approssimativo''. I tipi che comprendono un periodo hanno ''Data (inizio)'' e ''Data (fine)''.
 |-
 | '''Città''', '''Paese''' || Dove la fonte è stata scritta o rilasciata, o dove è conservata.
 |-
@@ -101,7 +101,7 @@ Ogni tipo ha i propri ruoli. Un ruolo contrassegnato come ''obbligatorio'' deve 
 
 <!--T:10-->
 === Chi può creare e modificare le fonti ===
-Ogni curatore può creare una fonte. La fonte viene salvata subito (''Salva la fonte e usala'' nella finestra delle citazioni, ''Salva la fonte'' nel caricamento delle immagini), indipendentemente dalla scheda che si sta modificando, e da quel momento può essere citata in qualsiasi catalogo. Una fonte può essere modificata solo dal curatore che l’ha creata e dall’amministratore della piattaforma.
+Ogni curatore può creare una fonte. La fonte viene salvata subito (''Salva la fonte e usala'' nella finestra delle citazioni, ''Salva la fonte'' nel caricamento delle immagini), indipendentemente dalla scheda che si sta modificando, e da quel momento può essere citata in qualsiasi catalogo. Una fonte può essere modificata solo dal curatore che l’ha creata e dall’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]].
 
 <!--T:11-->
 Le scansioni o le fotografie di una fonte, per esempio di una lettera o di un certificato, si aggiungono nella pagina della fonte con ''Aggiungi scansioni''; può farlo chi ha il diritto di modificare la fonte.
@@ -155,8 +155,8 @@ Chi può modificare una scheda può aggiungerne, modificarne e rimuoverne le cit
 
 <!--T:15-->
 === Aggiungere citazioni ===
-Le citazioni si aggiungono nella pagina della scheda stessa, nella vista dei curatori (''Modalità di modifica''): la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte. I pulsanti compaiono per chi può modificare la scheda.
-* ''Aggiungi una fonte'', un piccolo libro con un segno (+) dopo un valore, aggiunge una citazione a quel valore. Le misure, gli indirizzi, le relazioni e i nomi alternativi mostrati nella pagina hanno un pulsante proprio. Lo stesso vale, nella pagina di un’opera, per ogni altro titolo, persona o ente, attribuzione, voce della provenienza, vendita, parte, edizione, esemplare e singolo esemplare, e per ogni immagine di un’opera, di un evento o di una pubblicazione. Le citazioni degli indirizzi di una voce della rubrica si aggiungono nella loro finestra, nella pagina ''Indirizzi'' della voce (si veda [[Directory/it#Indirizzi|Indirizzi]]).
+Le citazioni si aggiungono nella pagina della scheda stessa, nella vista dei curatori (''[[Glossary/it#EditMode|Modalità di modifica]]''): la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte. I pulsanti compaiono per chi può modificare la scheda.
+* ''Aggiungi una fonte'', un piccolo libro con un segno (+) dopo un valore, aggiunge una citazione a quel valore. Le misure, gli indirizzi, le relazioni e i nomi alternativi mostrati nella pagina hanno un pulsante proprio. Lo stesso vale, nella pagina di un’opera, per ogni altro titolo, persona o ente, [[Objects/it#Attribuzione|attribuzione]], voce della [[Objects/it#Provenienza|provenienza]], vendita, parte, edizione, esemplare e singolo esemplare, e per ogni immagine di un’opera, di un evento o di una pubblicazione. Le citazioni degli indirizzi di una voce della rubrica si aggiungono nella loro finestra, nella pagina ''Indirizzi'' della voce (si veda [[Directory/it#Indirizzi|Indirizzi]]).
 * ''Aggiungi una fonte per l’intera scheda'', sotto '''Fonti''' in fondo alla pagina, aggiunge una citazione alla scheda nel suo insieme.
 * ''Modifica'' e ''Rimuovi'' si trovano nel riquadro che elenca le fonti di un valore e nell’elenco ''Fonti'' in fondo alla pagina. ''Rimuovi'' chiede una conferma.
 Ogni pulsante apre la '''finestra delle citazioni'''. ''Salva'' salva subito la citazione, da sola, e la pagina si ricarica per mostrarla; ''Annulla'' chiude la finestra senza salvare.
@@ -170,7 +170,7 @@ Nella finestra:
 
 <!--T:16-->
 Le fonti si collegano anche in altri due punti:
-* '''Caricamento di immagini''': ''Caricamento in massa di nuove opere'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del fotografo, che è indicato nell’immagine stessa.
+* '''Caricamento di immagini''': ''[[Objects/it#Creare un’opera|Caricamento in massa di nuove opere]]'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del fotografo, che è indicato nell’immagine stessa.
 * '''Copia di un’opera''': con ''Copia le fonti'' (selezionato all’inizio), ogni sezione copiata mantiene le citazioni dell’originale.
 
 <!--T:17-->

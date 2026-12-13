@@ -4,7 +4,7 @@ FAQ
 <!--T:1-->
 == À propos d’openCR ==
 ; Qu’est-ce qu’openCR ?
-: Une plateforme sur laquelle les artistes, leurs héritiers et les rédacteurs de catalogues élaborent et publient des catalogues raisonnés. Voir [[Features/fr|Fonctionnalités]] pour savoir ce qu’elle permet de faire, [[Visiting openCR/fr|Visiter openCR]] pour un tour du site, et ''À propos du projet'' sur [https://open.cr open.cr].
+: Une plateforme sur laquelle les artistes, leurs héritiers et les rédacteurs de catalogues élaborent et publient des [[Glossary/fr#CatalogueRaisonne|catalogues raisonnés]]. Voir [[Features/fr|Fonctionnalités]] pour savoir ce qu’elle permet de faire, [[Visiting openCR/fr|Visiter openCR]] pour un tour du site, et ''À propos du projet'' sur [https://open.cr open.cr].
 
 <!--T:2-->
 ; Est-ce gratuit ?
@@ -31,7 +31,7 @@ FAQ
 ; Pourquoi est-ce que je ne trouve pas une œuvre précise ?
 : Vérifiez les filtres sur la page ''Œuvres'' de l’artiste ; les œuvres sans année connue n’apparaissent qu’avec ''avec Date inconnue''. Les catalogues se construisent peu à peu ; il se peut donc que l’œuvre ne soit pas encore publiée. Voir [[Browsing a catalogue/fr|Parcourir un catalogue]].
 ; Pourquoi une œuvre n’a-t-elle pas d’image ?
-: L’image n’est peut-être pas encore publiée. ''Non affichée pour des raisons de droit d’auteur'' signifie que les droits de l’artiste sont gérés par une société de gestion collective ; les images de ces artistes ne sont pas affichées sur open.cr.
+: L’image n’est peut-être pas encore publiée. ''Non affichée pour des raisons de droit d’auteur'' signifie que les droits de l’artiste sont gérés par une [[Glossary/fr#CollectingSociety|société de gestion collective]] ; les images de ces artistes ne sont pas affichées sur open.cr.
 
 <!--T:8-->
 ; D’où viennent les informations, et sont-elles fiables ?

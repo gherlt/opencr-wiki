@@ -13,7 +13,7 @@ Die Werke eines Künstlers erreichen Sie über den Eintrag '''Werke''' im Menü 
 |-
 | '''Jahr der Erstellung''' (''von'', ''bis'') || Beschränkt die Werke auf einen Zeitraum. ''mit Datum unbekannt'' schließt Werke ein, deren Jahr nicht bekannt ist.
 |-
-| '''Tags (Inhaltsmarkierungen)''' || Zeigt die Werke, die eines der Schlagwörter des Künstlers tragen, etwa eine Periode, einen Stil oder ein Thema.
+| '''[[Glossary/de#Tag|Tags (Inhaltsmarkierungen)]]''' || Zeigt die Werke, die eines der Schlagwörter des Künstlers tragen, etwa eine Periode, einen Stil oder ein Thema.
 |-
 | '''Titel beinhaltet''' || Zeigt die Werke, deren Titel die eingegebenen Wörter enthält.
 |}
@@ -42,7 +42,7 @@ Die Künstlerseite bietet direkte Links zu den Werken, ohne dass Sie das Formula
 
 <!--T:7-->
 == In der Liste ==
-Jeder Eintrag zeigt die wichtigsten Daten des Werks: Titel, Typ und Datum und je nach Darstellung die Nummer im Werkverzeichnis, die Materialien und eine Abbildung. Bei Werken, die zu einer Serie (einer ''Suite'') gehören, nennt der Eintrag die Suite und die Position darin.
+Jeder Eintrag zeigt die wichtigsten Daten des Werks: Titel, Typ und Datum und je nach Darstellung die Nummer im Werkverzeichnis, die Materialien und eine Abbildung. Bei Werken, die zu einer Serie (einer ''[[Glossary/de#Suite|Suite]]'') gehören, nennt der Eintrag die Suite und die Position darin.
 
 <!--T:8-->
 '''► + info''' öffnet die vollständige Seite des Werks; siehe [[Reading an artwork page/de|Eine Werkseite lesen]]. Ein Klick auf eine Abbildung öffnet sie in einer größeren Ansicht.

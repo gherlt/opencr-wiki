@@ -14,7 +14,7 @@ Para las piezas básicas en sí, véase [[How openCR is structured/es|Cómo est�
 
 <!--T:4-->
 == Dos reglas para todos los enlaces ==
-'''Introduzca cada enlace una sola vez.''' Un enlace entre dos registros se guarda una vez, y openCR lo muestra desde ambos lados. Cuando un enlace tiene dirección, el otro lado muestra automáticamente la formulación inversa: si un dibujo ''es estudio preparatorio para'' un cuadro, el cuadro muestra la formulación inversa, ''tiene como estudio preparatorio''. Las ventanas emergentes rechazan el mismo enlace por segunda vez, desde cualquiera de los dos lados.
+'''Introduzca cada enlace una sola vez.''' Un enlace entre dos [[Glossary/es#Record|registros]] se guarda una vez, y openCR lo muestra desde ambos lados. Cuando un enlace tiene dirección, el otro lado muestra automáticamente la formulación inversa: si un dibujo ''es estudio preparatorio para'' un cuadro, el cuadro muestra la formulación inversa, ''tiene como estudio preparatorio''. Las ventanas emergentes rechazan el mismo enlace por segunda vez, desde cualquiera de los dos lados.
 
 <!--T:5-->
 '''Atención a la dirección.''' «A ''es estudio preparatorio para'' B» significa que A es el estudio. Si se introduce al revés, cada frase mostrada queda invertida. En los enlaces simétricos, como ''es similar a'', la dirección no importa, pero también se introducen una sola vez.
@@ -27,17 +27,17 @@ Las obras tienen entre sí el conjunto de enlaces más rico. Cada tipo tiene su 
 {| class="wikitable"
 ! Tipo de enlace !! Dónde !! Para qué
 |-
-| '''Partes''' || Sección ''Partes del objeto'' || Una obra hecha de varias piezas, como un tríptico o un ensamblaje
+| '''Partes''' || [[Glossary/es#Section|Sección]] ''Partes del objeto'' || Una obra hecha de varias piezas, como un [[Glossary/es#MultiPartWork|tríptico]] o un ensamblaje
 |-
-| '''Suite''' || ''Grupo (suite)'' en los datos principales: ''Cabecera de un grupo'' en la suite; ''Miembro de un grupo'', con la ''Cabecera del grupo'' y la ''Posición'', en cada miembro. El ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie) se fija solo en la cabecera. || Obras catalogadas por separado que forman una serie, como una carpeta de estampas
+| '''[[Glossary/es#Suite|Suite]]''' || ''Grupo (suite)'' en los [[Glossary/es#MainData|datos principales]]: ''Cabecera de un grupo'' en la suite; ''Miembro de un grupo'', con la ''Cabecera del grupo'' y la ''Posición'', en cada miembro. El ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie) se fija solo en la cabecera. || Obras catalogadas por separado que forman una serie, como una carpeta de estampas
 |-
-| '''Ediciones de obra gráfica''' || Sección ''Ediciones'' || Los ejemplares de una estampa: tirada normal, pruebas de artista, pruebas de estado, etc.
+| '''Ediciones de obra gráfica''' || Sección ''[[Glossary/es#Edition|Ediciones]]'' || Los [[Glossary/es#Impression|ejemplares]] de una estampa: tirada normal, [[Glossary/es#ArtistsProof|pruebas de artista]], [[Glossary/es#TrialProof|pruebas de estado]], etc.
 |-
-| '''Ejemplares''' || Sección ''Ejemplares'' || Las fundiciones o copias de una escultura o de un múltiple
+| '''Ejemplares''' || Sección ''Ejemplares'' || Las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple
 |-
 | '''Relaciones de catálogo''' || ''Obras relacionadas'' || Enlaces histórico-artísticos: estudio, versión, copia, modelo, etc.
 |-
-| '''Registros de corrección y suplementarios''' || Sección ''Correcciones y suplementos''; se muestran debajo del registro principal || Registros adicionales que corrigen o complementan un registro principal
+| '''Registros de corrección y suplementarios''' || Sección ''[[Objects/es#Clasificación|Correcciones y suplementos]]''; se muestran debajo del registro principal || Registros adicionales que corrigen o complementan un registro principal
 |}
 
 <!--T:8-->
@@ -123,7 +123,7 @@ Muchas secciones de una obra pueden referirse a la obra entera o a una de sus pa
 |-
 | Dimensiones || ✓ || ✓ || ✓
 |-
-| Partícipes || ✓ || ✓ || ✓
+| [[Glossary/es#Agent|Partícipes]] || ✓ || ✓ || ✓
 |-
 | Fechas || – || ✓ || ✓
 |-
@@ -162,7 +162,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Directory/es|Directorio]] || ''Partícipes'' || Imprenta, editorial, fundición, fotógrafo, coautor y otras personas implicadas
 |-
-| Directorio || ''Proveniencia'' || Los propietarios y quienes tuvieron la obra en préstamo
+| Directorio || ''[[Objects/es#Proveniencia|Proveniencia]]'' || Los propietarios y quienes tuvieron la obra en préstamo
 |-
 | Directorio || ''Transacciones'' || Vendedor, comprador e intermediario de una venta
 |-
@@ -186,7 +186,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | Eventos || ''Transacciones'' || La subasta o la feria en la que tuvo lugar una venta
 |-
-| Marcadores de contenido || ''Marcadores de contenido'' || Las palabras clave del artista y los marcadores generales que corresponden a la obra
+| [[Artists/es#Marcadores de contenido|Marcadores de contenido]] || ''Marcadores de contenido'' || Las palabras clave del artista y los marcadores generales que corresponden a la obra
 |}
 
 <!--T:19-->
@@ -228,7 +228,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | Directorio || ''Obras en colecciones'' (el mismo enlace que los ''Artistas en la colección'' de la entrada del directorio) || Instituciones que poseen obras del artista
 |-
-| Directorio || ''Entidad de gestión'' (datos principales) || La entidad que gestiona los derechos del artista
+| Directorio || ''[[Glossary/es#CollectingSociety|Entidad de gestión]]'' (datos principales) || La entidad que gestiona los derechos del artista
 |-
 | Directorio || ''Entrada propia en el directorio'' (datos principales) || La persona del directorio que es el artista
 |-
@@ -244,7 +244,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Events/es|Eventos]] || ''Eventos relacionados'' || Los eventos en los que participó la entrada, con su función (el mismo enlace que los ''Partícipes relacionados'' del evento)
 |-
-| [[Artists/es|Artistas]] || (vínculo con el catálogo) || Permite a los editores de esos artistas editar la entrada, y verla y usarla incluso mientras no es pública; se fija con ''Creación rápida de directorio'' o en la página ''Libreta de direcciones''. No es una relación.
+| [[Artists/es|Artistas]] || (vínculo con el catálogo) || Permite a los editores de esos artistas editar la entrada, y verla y usarla incluso mientras no es pública; se fija con ''[[Directory/es#El registro principal|Creación rápida de directorio]]'' o en la página ''Libreta de direcciones''. No es una relación.
 |}
 La página de la entrada del directorio también enumera los enlaces que otros registros tienen con ella: las relaciones de los artistas (''Relaciones con artistas''), sus publicaciones, su colección, las obras que posee o poseyó, las obras en las que fue partícipe y las obras cuyas marcas la nombran.
 

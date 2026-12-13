@@ -2,7 +2,7 @@
 Visitar openCR
 
 <!--T:1-->
-[https://open.cr/spa/index openCR] publica los catálogos razonados de varios artistas: registros completos y documentados de sus obras, con imágenes, materiales, medidas, procedencia, exposiciones y bibliografía. Todo lo que puede ver en el sitio es de consulta libre; no necesita una cuenta.
+[https://open.cr/spa/index openCR] publica los [[Glossary/es#CatalogueRaisonne|catálogos razonados]] de varios artistas: registros completos y documentados de sus obras, con imágenes, materiales, medidas, [[Glossary/es#Provenance|procedencia]], exposiciones y bibliografía. Todo lo que puede ver en el sitio es de consulta libre; no necesita una cuenta.
 
 <!--T:2-->
 Esta página es un recorrido breve. Las páginas siguientes entran en detalle: [[Browsing a catalogue/es|Explorar un catálogo]], [[Reading an artwork page/es|Leer la página de una obra]] y [[Biography, bibliography and exhibitions/es|Biografía, bibliografía y exposiciones]].
@@ -47,7 +47,7 @@ La página de cada artista se abre con un menú que guía por su catálogo:
 |-
 | '''Obras en venta''' || Las obras del artista que galerías, marchantes o el propio artista ofrecen en venta (véase [[Reading an artwork page/es#Obras en venta|Obras en venta]])
 |-
-| '''Menú PRO''' || Más listas y filtros para usuarios que han iniciado sesión; para los editores del catálogo, su área de trabajo. Solo se muestra si ha iniciado sesión.
+| '''[[Glossary/es#PROMenu|Menú PRO]]''' || Más listas y filtros para usuarios que han iniciado sesión; para los editores del catálogo, su área de trabajo. Solo se muestra si ha iniciado sesión.
 |}
 
 <!--T:8-->

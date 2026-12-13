@@ -2,7 +2,7 @@
 Com’è strutturato openCR
 
 <!--T:1-->
-openCR non conserva un catalogo ragionato come un unico lungo documento. Lo conserva come un insieme di '''schede''' collegate tra loro: una scheda per ogni opera, per ogni pubblicazione, per ogni mostra, per ogni persona o istituzione e così via. Le schede rimandano l’una all’altra, e il catalogo pubblicato si compone a partire da esse.
+openCR non conserva un [[Glossary/it#CatalogueRaisonne|catalogo ragionato]] come un unico lungo documento. Lo conserva come un insieme di '''schede''' collegate tra loro: una scheda per ogni opera, per ogni pubblicazione, per ogni mostra, per ogni persona o istituzione e così via. Le schede rimandano l’una all’altra, e il catalogo pubblicato si compone a partire da esse.
 
 <!--T:2-->
 Questa pagina spiega quali tipi di schede esistono, che cosa contiene ciascuno e come si collegano. Saperlo rende più rapido il lavoro quotidiano: ogni dato si inserisce una sola volta, al posto giusto, e vi si rimanda da ogni altra parte.
@@ -12,8 +12,8 @@ Questa pagina spiega quali tipi di schede esistono, che cosa contiene ciascuno e
 openCR ospita i cataloghi di più artisti, uno accanto all’altro. Alcune informazioni appartengono al catalogo di un solo artista; altre sono comuni, così da esistere una volta sola:
 
 <!--T:4-->
-* '''Appartengono a un solo artista:''' le opere, i tag dell’artista e le impostazioni del suo catalogo.
-* '''Sono comuni:''' le persone e le istituzioni, le pubblicazioni e i vocabolari alla base degli elenchi a discesa. Un museo che possiede opere di tre artisti è una voce della rubrica, non tre. Un libro su più artisti è una sola pubblicazione, collegata a ciascuno di loro.
+* '''Appartengono a un solo artista:''' le opere, i [[Artists/it#Tag|tag]] dell’artista e le impostazioni del suo catalogo.
+* '''Sono comuni:''' le persone e le istituzioni, le pubblicazioni e i [[Glossary/it#Vocabulary|vocabolari]] alla base degli elenchi a discesa. Un museo che possiede opere di tre artisti è una voce della rubrica, non tre. Un libro su più artisti è una sola pubblicazione, collegata a ciascuno di loro.
 
 <!--T:5-->
 Le schede comuni sono un punto di forza, ma richiedono attenzione: la modifica di una scheda comune compare in tutti i cataloghi che la usano.
@@ -28,7 +28,7 @@ openCR chiama '''entità''' i tipi principali di schede. Ciascuna ha il proprio 
 |-
 | '''[[Artists/it|Artisti]]''' || L’artista di cui si catalogano le opere: nomi, date di nascita e di morte, biografie, recapiti e impostazioni del catalogo. || Il punto di partenza di ogni catalogo
 |-
-| '''[[Objects/it|Opere]]''' || Le opere d’arte: titolo, tipo, date, materiali, misure, iscrizioni, immagini, edizioni, storia della proprietà, mostre e bibliografia. Nei moduli si chiamano ''Opere''. || Il catalogo di un solo artista
+| '''[[Objects/it|Opere]]''' || Le opere d’arte: titolo, tipo, date, materiali, misure, iscrizioni, immagini, [[Glossary/it#Edition|edizioni]], [[Objects/it#Provenienza|storia della proprietà]], mostre e bibliografia. Nei moduli si chiamano ''Opere''. || Il catalogo di un solo artista
 |-
 | '''[[Publications/it|Pubblicazioni]]''' || Libri, articoli, cataloghi di mostre, cataloghi ragionati e altri documenti che trattano dell’artista o delle opere. || Comuni; collegate a uno o più artisti
 |-
@@ -41,7 +41,7 @@ openCR chiama '''entità''' i tipi principali di schede. Ciascuna ha il proprio 
 
 <!--T:8-->
 Due tipi di schede di supporto completano il quadro:
-* I '''vocabolari''' sono gli elenchi alla base dei menu a discesa: tipi di opere, materiali (''componenti''), precisazioni delle date come ''approssimativo'' o ''prima'', paesi, lingue, tipi di relazioni e molti altri. Sono comuni a tutti i cataloghi e tradotti nelle lingue dell’interfaccia. Poiché una modifica riguarda tutti, è bene concordare le nuove voci con l’amministratore della piattaforma.
+* I '''vocabolari''' sono gli elenchi alla base dei menu a discesa: tipi di opere, materiali (''[[Glossary/it#Component|componenti]]''), [[Glossary/it#Qualifier|precisazioni]] delle date come ''approssimativo'' o ''prima'', paesi, lingue, tipi di relazioni e molti altri. Sono comuni a tutti i cataloghi e tradotti nelle lingue dell’interfaccia. Poiché una modifica riguarda tutti, è bene concordare le nuove voci con l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]].
 * I '''tag''' sono le parole chiave proprie di ogni artista, come epoche, stili, periodi, temi e luoghi, usate per raggruppare e filtrare le opere di un catalogo.
 
 <!--T:9-->
@@ -60,10 +60,10 @@ Le entità sono collegate tramite queste sezioni. Dal punto di vista dell’oper
 
 <!--T:13-->
 * '''Opera → artista:''' ogni opera appartiene al catalogo di un solo artista.
-* '''Opera → rubrica:''' i proprietari nella storia della proprietà, gli acquirenti e i venditori nelle transazioni, gli stampatori e i fotografi tra le persone e gli enti.
+* '''Opera → rubrica:''' i proprietari nella storia della proprietà, gli acquirenti e i venditori nelle transazioni, gli stampatori e i fotografi tra le [[Glossary/it#Agent|persone e gli enti]].
 * '''Opera → pubblicazioni:''' la bibliografia in cui compare l’opera.
 * '''Opera → eventi:''' le mostre in cui l’opera è stata esposta.
-* '''Opera → altre opere:''' studi, versioni e copie, i membri di una suite, le parti di un’opera in più parti, le edizioni di una stampa o di una scultura.
+* '''Opera → altre opere:''' studi, versioni e copie, i membri di una [[Glossary/it#Suite|suite]], le parti di un’opera in più parti, le edizioni di una stampa o di una scultura.
 
 <!--T:14-->
 Pubblicazioni, eventi e voci della rubrica sono collegati tra loro nello stesso modo: una pubblicazione ha autori che provengono dalla rubrica e può documentare un evento; un evento ha partecipanti che provengono dalla rubrica e presenta opere. La pagina [[Relations/it|Relazioni]] descrive nei dettagli ogni tipo di collegamento.
@@ -73,12 +73,12 @@ Pubblicazioni, eventi e voci della rubrica sono collegati tra loro nello stesso 
 Sono i curatori a decidere che cosa viene pubblicato. Diverse impostazioni determinano ciò che vede un visitatore:
 
 <!--T:16-->
-* '''Pubblica''' (o ''Pubblico'') nei dati principali di ogni scheda: finché la casella non è selezionata, solo i curatori e i lettori dell’artista vedono la scheda (si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]]). È l’interruttore di uso quotidiano tra bozza e pubblicato.
+* '''Pubblica''' (o ''Pubblico'') nei dati principali di ogni scheda: finché la casella non è selezionata, solo i curatori e i lettori dell’artista vedono la scheda (si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]]). È l’interruttore di uso quotidiano tra [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|bozza]] e pubblicato.
 * '''Pubblica''' (o ''Pubblico'') in molte sezioni: singole voci possono restare nascoste mentre la scheda è pubblicata. Un’opera può essere pubblica mentre una voce della sua storia della proprietà resta privata.
 * '''Impostazioni di privacy nella rubrica''': tre impostazioni separate di una voce della rubrica. ''Provenienza: privata'' la mostra come «Collezione privata», con il solo paese, nella storia della proprietà delle opere; ''Transazioni: private'' ne nasconde il nome nelle vendite; ''Collezione: privata'' nasconde l’elenco degli artisti che colleziona. Così un collezionista può comparire nel catalogo senza che i suoi acquisti diventino pubblici.
-* '''Tipo di scheda''' nelle opere: i ''dati principali'' sono le opere vere e proprie. I ''dati di correzione'' e i ''dati supplementari'' sono schede aggiuntive collegate a una scheda principale e mostrate sotto di essa; negli elenchi e nei report non compaiono mai come opere a sé.
+* '''Tipo di scheda''' nelle opere: i ''dati principali'' sono le opere vere e proprie. I ''[[Objects/it#Classificazione|dati di correzione]]'' e i ''dati supplementari'' sono schede aggiuntive collegate a una scheda principale e mostrate sotto di essa; negli elenchi e nei report non compaiono mai come opere a sé.
 * '''Note private''': ogni nota ha il proprio interruttore '''Pubblica'''. Una nota privata è visibile solo ai curatori del catalogo, anche in una scheda pubblica.
-* '''Mostra nelle pagine pubbliche''' in un’attribuzione all’inizio non è selezionato, perché un’opinione come ''respinto'' o ''in revisione'' non venga mai pubblicata per errore.
+* '''Mostra nelle pagine pubbliche''' in un’[[Objects/it#Attribuzione|attribuzione]] all’inizio non è selezionato, perché un’opinione come ''respinto'' o ''in revisione'' non venga mai pubblicata per errore.
 
 <!--T:17-->
 == Lingue ==

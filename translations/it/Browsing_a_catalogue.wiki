@@ -13,7 +13,7 @@ Alle opere di un artista si arriva dalla voce '''Opere''' nel menu della pagina 
 |-
 | '''Anno di creazione''' (''Da'', ''A'') || Limita le opere a un periodo. ''con Data sconosciuta'' include le opere di cui non si conosce l’anno.
 |-
-| '''Tag''' || Mostra le opere a cui è assegnata una delle parole chiave dell’artista, come un periodo, uno stile o un tema.
+| '''[[Glossary/it#Tag|Tag]]''' || Mostra le opere a cui è assegnata una delle parole chiave dell’artista, come un periodo, uno stile o un tema.
 |-
 | '''Il titolo contiene''' || Mostra le opere il cui titolo contiene le parole inserite.
 |}
@@ -42,7 +42,7 @@ La pagina dell’artista offre link diretti alle opere, senza compilare il modul
 
 <!--T:7-->
 == Nell’elenco ==
-Ogni voce mostra i dati principali dell’opera: titolo, tipo e data e, a seconda della presentazione, il numero di catalogo, i materiali e un’immagine. Per le opere che appartengono a una serie (una ''suite''), la voce indica di quale suite si tratta e in quale posizione si trovano.
+Ogni voce mostra i dati principali dell’opera: titolo, tipo e data e, a seconda della presentazione, il numero di catalogo, i materiali e un’immagine. Per le opere che appartengono a una serie (una ''[[Glossary/it#Suite|suite]]''), la voce indica di quale suite si tratta e in quale posizione si trovano.
 
 <!--T:8-->
 '''► + info''' apre la pagina completa dell’opera; si veda [[Reading an artwork page/it|Leggere la pagina di un’opera]]. Facendo clic su un’immagine, questa si apre ingrandita.

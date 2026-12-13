@@ -26,7 +26,7 @@ The photo can be a JPEG, PNG or WebP file, on open.cr also a TIFF; iPhone photos
 
 <!--T:6-->
 == The results ==
-After a few seconds the page lists up to 15 works in two groups, the most similar first. Each work is shown with its picture and its main data. Click a work to open its page.
+After a few seconds the page lists up to 15 works in two groups, the most similar first. Each work is shown with its picture and its [[Glossary#MainData|main data]]. Click a work to open its page.
 
 <!--T:7-->
 === Probably your work ===
@@ -41,7 +41,7 @@ The rest of the list: works that look like your photo, not matches. They are ord
 
 <!--T:9-->
 == If your work is not listed ==
-Try again first with a photo taken straight from the front and cut exactly to the edges of the work: a photo with wall, frame or a part cut off almost never finds the work. If the work still does not appear, it may not be in the catalogue yet, or it may have no published photo. On open.cr, you can write to the artist or the catalogue's authors (see [[FAQ]]). On enriquebrinkmann.es, '''My work is not in this list''' says where to write. Send good images of the front and the back of the work, its title, dimensions, support and technique, year of creation and provenance.
+Try again first with a photo taken straight from the front and cut exactly to the edges of the work: a photo with wall, frame or a part cut off almost never finds the work. If the work still does not appear, it may not be in the catalogue yet, or it may have no published photo. On open.cr, you can write to the artist or the catalogue's authors (see [[FAQ]]). On enriquebrinkmann.es, '''My work is not in this list''' says where to write. Send good images of the front and the back of the work, its title, dimensions, support and technique, year of creation and [[Glossary#Provenance|provenance]].
 
 <!--T:10-->
 == What a match does not prove ==

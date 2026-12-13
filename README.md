@@ -140,6 +140,12 @@ in that language.
   printed catalogue, some document every fact with its source. Every text says what is
   enough for a simple catalogue and what is extra; optional detail is never presented as
   a duty (see "How much detail do you want?" in `Building a catalogue raisonné`).
+- Many readers do not know words such as "template", "alias" or "bon à tirer". The first
+  mention of such a term on a page links to the section that explains it, or to the
+  Glossary. `python tools/link_terms.py` lists the terms that still lack their link, and
+  `--write` adds the links in all five languages; its table `TERMS` holds the terms. A
+  new term gets a Glossary entry with `<span id="…"></span>` (the same id in every
+  language) and a line in that table.
 - Facts are checked against the code, the forms and the field notes in
   `docs/` of the openCR application repository (open.cr_reports); nothing is guessed.
 - `{{Draft}}` says that Claude wrote the page and that no person has reviewed it

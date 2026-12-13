@@ -5,21 +5,21 @@ Publicaciones
 Las '''publicaciones''' son la bibliografía de un catálogo: libros, artículos, catálogos de exposición, catálogos razonados, artículos de periódico, folletos, vídeos y cualquier otra obra publicada que trate del artista o reproduzca las obras. Juntas forman la '''bibliografía''' del artista, y son las fuentes que citan las obras. Las cartas, los correos electrónicos, los certificados, las facturas, los manuscritos y los diarios no publicados no son publicaciones, sino fuentes de su propio tipo; véase [[Sources and citations/es|Fuentes y citas]].
 
 <!--T:2-->
-Las publicaciones son compartidas: un libro sobre tres artistas es un único registro, enlazado con cada uno de ellos. Esta página explica cómo se registra y se conecta una publicación. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Publicaciones|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
+Las publicaciones son compartidas: un libro sobre tres artistas es un único [[Glossary/es#Record|registro]], enlazado con cada uno de ellos. Esta página explica cómo se registra y se conecta una publicación. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Publicaciones|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
 <!--T:3-->
 == Antes de crear una publicación ==
-* '''Busque primero.''' Puede que la publicación ya exista, introducida para otro artista. Use el registro existente en lugar de crear un duplicado. Si puede editarlo, añada a su artista en [[#Artistas relacionados|Artistas relacionados]]; si solo pertenece a artistas de otros catálogos, pida al administrador de la plataforma que añada el suyo.
+* '''Busque primero.''' Puede que la publicación ya exista, introducida para otro artista. Use el registro existente en lugar de crear un duplicado. Si puede editarlo, añada a su artista en [[#Artistas relacionados|Artistas relacionados]]; si solo pertenece a artistas de otros catálogos, pida al [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] que añada el suyo.
 * Los '''autores y editoriales''' son entradas del [[Directory/es|directorio]]. Cree primero las que necesite, para poder encontrarlas cuando añada a los colaboradores.
-* '''Elija el nombre corto.''' El ''Alias'' es el nombre corto de la publicación. Las listas en las que se elige una publicación, por ejemplo cuando una obra la cita, la encuentran tanto por su alias como por su título. Use un patrón coherente, como autor y año.
+* '''Elija el nombre corto.''' El ''[[Glossary/es#Alias|Alias]]'' es el nombre corto de la publicación. Las listas en las que se elige una publicación, por ejemplo cuando una obra la cita, la encuentran tanto por su alias como por su título. Use un patrón coherente, como autor y año.
 
 <!--T:4-->
 == Los datos principales ==
-Los datos principales de una publicación se editan en una ventana emergente: en el ''Modo de edición'', el lápiz delante del ID de la publicación abre ''Datos principales de la publicación''. El formulario para una publicación nueva aplica las mismas comprobaciones. ''Tipo de publicación'', ''Título'' y ''Alias'' son obligatorios. Los campos se reparten en seis grupos.
+Los [[Glossary/es#MainData|datos principales]] de una publicación se editan en una ventana emergente: en el ''[[Glossary/es#EditMode|Modo de edición]]'', el lápiz delante del ID de la publicación abre ''Datos principales de la publicación''. El formulario para una publicación nueva aplica las mismas comprobaciones. ''Tipo de publicación'', ''Título'' y ''Alias'' son obligatorios. Los campos se reparten en seis grupos.
 
 <!--T:18-->
 === Publicación ===
-* '''Tipo de publicación''': la clase de publicación. Hay 23 clases, entre ellas Libro, Artículo en revista, Artículo de periódico, Catálogo de la exposición, Catálogo razonado, Catálogo, Artículo en catálogo, Revista, Prospecto, Folleto, Thesis, Nota de prensa, Video, Audio e Internet (blog/review/etc). Elija la más cercana; en el Menú PRO, la bibliografía puede filtrarse y ordenarse por ella.
+* '''Tipo de publicación''': la clase de publicación. Hay 23 clases, entre ellas Libro, Artículo en revista, Artículo de periódico, Catálogo de la exposición, Catálogo razonado, Catálogo, Artículo en catálogo, Revista, Prospecto, Folleto, Thesis, Nota de prensa, Video, Audio e Internet (blog/review/etc). Elija la más cercana; en el [[Glossary/es#PROMenu|Menú PRO]], la bibliografía puede filtrarse y ordenarse por ella.
 * '''Pública (se muestra en open.cr)''': hace pública la publicación; deje la casilla sin marcar hasta que el registro esté completo. Las observaciones internas van en notas no públicas en la página de la publicación (véase [[Objects/es#Observaciones|notas]]).
 * '''Catálogo razonado autorizado''': márquelo solo para el catálogo razonado autorizado. Las listas muestran entonces una etiqueta tras su título, y la página de la publicación, tras el tipo de publicación.
 * '''Alias''': el nombre corto (véase más arriba). Si otra publicación ya tiene el mismo alias, la ventana emergente la nombra y pide uno distinto; ''Guardar de todos modos'' lo guarda igualmente.

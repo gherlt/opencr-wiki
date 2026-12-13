@@ -39,4 +39,4 @@ El icono del '''carrito''' junto a una obra, en las listas y al lado del título
 Los artistas, y los herederos de un artista, pueden tener su catálogo en openCR. Como las imágenes de las obras solo pueden publicarlas sus legítimos titulares, se verifica la identidad de los nuevos editores de catálogos antes de que puedan introducir datos, y estos aceptan las condiciones de uso. Véase ''Acerca del proyecto'' en [https://open.cr/spa/index open.cr] y las [[FAQ/es|Preguntas frecuentes]].
 
 <!--T:8-->
-Una vez dados de alta, los editores de catálogos trabajan en el '''Menú PRO'''; todo lo relativo a ello está en la [[How openCR is structured/es|guía para editores]].
+Una vez dados de alta, los editores de catálogos trabajan en el '''[[Glossary/es#PROMenu|Menú PRO]]'''; todo lo relativo a ello está en la [[How openCR is structured/es|guía para editores]].

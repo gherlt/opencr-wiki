@@ -39,7 +39,7 @@ The '''cart''' icon next to a work, in the lists and beside the title on the wor
 Artists, and the heirs of an artist, can have their catalogue on openCR. Because images of works may only be published by their rightful owners, the identity of new catalogue editors is verified before they can enter data, and they accept the terms of use. See ''About the project'' on [https://open.cr open.cr] and the [[FAQ]].
 
 <!--T:8-->
-Once set up, catalogue editors work in the '''PRO menu'''; everything about that is in the [[How openCR is structured|editor guide]].
+Once set up, catalogue editors work in the '''[[Glossary#PROMenu|PRO menu]]'''; everything about that is in the [[How openCR is structured|editor guide]].
 </translate>
 
 {{Visitor guide}}

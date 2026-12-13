@@ -4,7 +4,7 @@ Domande frequenti
 <!--T:1-->
 == Informazioni su openCR ==
 ; Che cos’è openCR?
-: Una piattaforma su cui gli artisti, i loro eredi e i curatori dei cataloghi redigono e pubblicano cataloghi ragionati. Si vedano [[Features/it|Funzionalità]] per sapere che cosa offre, [[Visiting openCR/it|Visitare openCR]] per un giro del sito e ''Il progetto'' su [https://open.cr open.cr].
+: Una piattaforma su cui gli artisti, i loro eredi e i curatori dei cataloghi redigono e pubblicano [[Glossary/it#CatalogueRaisonne|cataloghi ragionati]]. Si vedano [[Features/it|Funzionalità]] per sapere che cosa offre, [[Visiting openCR/it|Visitare openCR]] per un giro del sito e ''Il progetto'' su [https://open.cr open.cr].
 
 <!--T:2-->
 ; È gratuito?
@@ -31,7 +31,7 @@ Domande frequenti
 ; Perché non riesco a trovare una determinata opera?
 : Controlli i filtri nella pagina ''Opere'' dell’artista; le opere di cui non si conosce l’anno compaiono solo con ''con Data sconosciuta''. I cataloghi crescono nel tempo, perciò l’opera potrebbe non essere ancora pubblicata. Si veda [[Browsing a catalogue/it|Sfogliare un catalogo]].
 ; Perché un’opera non mostra nessuna immagine?
-: L’immagine potrebbe non essere ancora pubblicata. ''Non mostrata per motivi di diritto d’autore'' significa che i diritti dell’artista sono gestiti da una società di gestione collettiva; le immagini di questi artisti non vengono mostrate su open.cr.
+: L’immagine potrebbe non essere ancora pubblicata. ''Non mostrata per motivi di diritto d’autore'' significa che i diritti dell’artista sono gestiti da una [[Glossary/it#CollectingSociety|società di gestione collettiva]]; le immagini di questi artisti non vengono mostrate su open.cr.
 
 <!--T:8-->
 ; Da dove provengono le informazioni e quanto sono affidabili?

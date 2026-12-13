@@ -6,7 +6,7 @@ Chaque information d’un catalogue raisonné devrait être vérifiable : quel l
 
 <!--T:2-->
 * Une '''source''' est ce dont provient l’information : une publication, une lettre, un rapport d’expertise, un entretien, une conversation avec l’artiste, un site web. Elle est saisie une seule fois et réutilisée partout où elle est citée, dans n’importe quel catalogue.
-* Une '''citation''' relie une fiche, ou l’un de ses champs, à une source, avec l’endroit dans la source : « cette date vient de cette lettre, page 2 ».
+* Une '''citation''' relie une [[Glossary/fr#Record|fiche]], ou l’un de ses champs, à une source, avec l’endroit dans la source : « cette date vient de cette lettre, page 2 ».
 
 <!--T:3-->
 Une fiche ou un champ peut avoir autant de citations que l’on veut.
@@ -30,7 +30,7 @@ Une source a les champs suivants. Ceux que propose le formulaire dépendent du t
 |-
 | '''Personnes''' || Une ligne par rôle du type, par exemple ''Expéditeur'' et ''Destinataire'' d’une lettre. Chaque personne est une entrée du [[Directory/fr|carnet d’adresses]] ou un [[Artists/fr|artiste]], à trouver avec ''Rechercher un nom''. Si personne ne peut dire de qui il s’agit, choisissez '''Inconnu''' : examinateur inconnu, propriétaire inconnu.
 |-
-| '''Date''' || Jour, mois et année, tous facultatifs, avec une précision comme ''approximatif''. Les types qui couvrent une période ont ''Date (début)'' et ''Date (fin)''.
+| '''Date''' || Jour, mois et année, tous facultatifs, avec une [[Glossary/fr#Qualifier|précision]] comme ''approximatif''. Les types qui couvrent une période ont ''Date (début)'' et ''Date (fin)''.
 |-
 | '''Ville''', '''Pays''' || L’endroit où la source a été écrite, établie ou conservée.
 |-
@@ -101,7 +101,7 @@ Chaque type a ses propres rôles. Un rôle marqué ''obligatoire'' doit nommer u
 
 <!--T:10-->
 === Qui peut créer et modifier des sources ===
-Tout rédacteur peut créer une source. Elle est enregistrée aussitôt (''Enregistrer la source et l’utiliser'' dans la fenêtre de citation, ''Enregistrer la source'' lors du téléversement d’images), indépendamment de la fiche en cours de modification, et elle peut dès lors être citée dans n’importe quel catalogue. Seuls le rédacteur qui l’a créée et l’administrateur de la plateforme peuvent modifier une source.
+Tout rédacteur peut créer une source. Elle est enregistrée aussitôt (''Enregistrer la source et l’utiliser'' dans la fenêtre de citation, ''Enregistrer la source'' lors du téléversement d’images), indépendamment de la fiche en cours de modification, et elle peut dès lors être citée dans n’importe quel catalogue. Seuls le rédacteur qui l’a créée et l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] peuvent modifier une source.
 
 <!--T:11-->
 Les scans ou les photographies d’une source, comme une lettre ou un certificat, s’ajoutent sur la page de la source avec ''Ajouter des scans'' ; seuls ceux qui peuvent modifier la source peuvent le faire.
@@ -155,8 +155,8 @@ Ceux qui peuvent modifier une fiche peuvent aussi en ajouter, modifier et retire
 
 <!--T:15-->
 === Ajouter des citations ===
-Les citations s’ajoutent sur la page de la fiche elle-même, dans la vue des rédacteurs (''Mode édition'') : la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source. Les boutons apparaissent pour ceux qui peuvent modifier la fiche.
-* ''Ajouter une source'', un petit livre avec un signe « + » après une valeur, cite une source pour cette valeur. Les mesures, les adresses, les relations et les autres noms affichés sur la page ont chacun leur bouton. Il en va de même, sur la page d’une œuvre, pour chaque autre titre, intervenant, attribution, entrée de provenance, vente, partie, édition, exemplaire et exemplaire individuel, et pour chaque image d’une œuvre, d’un événement ou d’une publication. Les citations des adresses d’une entrée du carnet d’adresses s’ajoutent dans leur fenêtre contextuelle, sur la page ''Adresses'' de l’entrée (voir [[Directory/fr#Adresses|Adresses]]).
+Les citations s’ajoutent sur la page de la fiche elle-même, dans la vue des rédacteurs (''[[Glossary/fr#EditMode|Mode édition]]'') : la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source. Les boutons apparaissent pour ceux qui peuvent modifier la fiche.
+* ''Ajouter une source'', un petit livre avec un signe « + » après une valeur, cite une source pour cette valeur. Les mesures, les adresses, les relations et les autres noms affichés sur la page ont chacun leur bouton. Il en va de même, sur la page d’une œuvre, pour chaque autre titre, intervenant, [[Objects/fr#Attribution|attribution]], entrée de [[Objects/fr#Provenance|provenance]], vente, partie, édition, exemplaire et exemplaire individuel, et pour chaque image d’une œuvre, d’un événement ou d’une publication. Les citations des adresses d’une entrée du carnet d’adresses s’ajoutent dans leur fenêtre contextuelle, sur la page ''Adresses'' de l’entrée (voir [[Directory/fr#Adresses|Adresses]]).
 * ''Ajouter une source pour la fiche entière'', sous '''Sources''' au bas de la page, cite une source pour la fiche dans son ensemble.
 * ''Modifier'' et ''Retirer'' se trouvent dans l’encadré qui énumère les sources d’une valeur et dans la liste ''Sources'' au bas de la page. ''Retirer'' demande une confirmation.
 Chaque bouton ouvre la '''fenêtre de citation'''. ''Enregistrer'' enregistre aussitôt la citation, indépendamment du reste, et la page se recharge pour l’afficher ; ''Annuler'' ferme la fenêtre sans enregistrer.
@@ -170,7 +170,7 @@ Dans la fenêtre :
 
 <!--T:16-->
 Deux autres endroits permettent d’ajouter des sources :
-* '''Téléverser des images''' : ''Téléversement en masse de nouvelles œuvres'' et le téléversement d’une seule image ont le champ facultatif ''Source de ces images''. Chaque image du téléversement reçoit une citation de cette source, qui indique d’où viennent les fichiers. Il ne s’agit pas du photographe, qui est mentionné sur l’image elle-même.
+* '''Téléverser des images''' : ''[[Objects/fr#Créer une œuvre|Téléversement en masse de nouvelles œuvres]]'' et le téléversement d’une seule image ont le champ facultatif ''Source de ces images''. Chaque image du téléversement reçoit une citation de cette source, qui indique d’où viennent les fichiers. Il ne s’agit pas du photographe, qui est mentionné sur l’image elle-même.
 * '''Copier une œuvre''' : avec ''Copier les sources'' (coché par défaut), chaque section copiée garde les citations de son original.
 
 <!--T:17-->

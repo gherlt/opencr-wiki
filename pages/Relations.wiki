@@ -14,7 +14,7 @@ For the building blocks themselves, see [[How openCR is structured]].
 
 <!--T:4-->
 == Two rules for all links ==
-'''Enter each link once.''' A link between two records is stored once, and openCR shows it from both sides. Where a link has a direction, the other side shows the reverse wording automatically: if a drawing ''is preparatory study for'' a painting, the painting shows the reverse wording, ''has preparatory study''. The pop-ups refuse the same link a second time, from either side.
+'''Enter each link once.''' A link between two [[Glossary#Record|records]] is stored once, and openCR shows it from both sides. Where a link has a direction, the other side shows the reverse wording automatically: if a drawing ''is preparatory study for'' a painting, the painting shows the reverse wording, ''has preparatory study''. The pop-ups refuse the same link a second time, from either side.
 
 <!--T:5-->
 '''Mind the direction.''' "A ''is preparatory study for'' B" means that A is the study. Entered the wrong way round, every displayed phrase is reversed. For symmetric links, such as ''is similar to'', the direction does not matter, but they are still entered only once.
@@ -27,17 +27,17 @@ Artworks have the richest set of links among themselves. Each kind has its own p
 {| class="wikitable"
 ! Kind of link !! Where !! Use it for
 |-
-| '''Parts''' || ''Parts of the object'' section || One work made of several pieces, such as a triptych or an assembly
+| '''Parts''' || ''Parts of the object'' [[Glossary#Section|section]] || One work made of several pieces, such as a [[Glossary#MultiPartWork|triptych]] or an assembly
 |-
-| '''Suite''' || ''Group (suite)'' in the main data: ''Head of a group'' on the suite; ''Member of a group'', with the ''Head of the group'' and the ''Position'', on each member. ''Kind of group'' (suite, portfolio, installation, group of works, book or series) is set on the head only. || Separately catalogued works forming a series, such as a portfolio of prints
+| '''[[Glossary#Suite|Suite]]''' || ''Group (suite)'' in the [[Glossary#MainData|main data]]: ''Head of a group'' on the suite; ''Member of a group'', with the ''Head of the group'' and the ''Position'', on each member. ''Kind of group'' (suite, portfolio, installation, group of works, book or series) is set on the head only. || Separately catalogued works forming a series, such as a portfolio of prints
 |-
-| '''Print editions''' || ''Editions'' section || The impressions of a print: regular edition, artist's proofs, trial proofs and so on
+| '''Print editions''' || ''[[Glossary#Edition|Editions]]'' section || The [[Glossary#Impression|impressions]] of a print: regular edition, [[Glossary#ArtistsProof|artist's proofs]], [[Glossary#TrialProof|trial proofs]] and so on
 |-
-| '''Copies''' || ''Copies'' section || The casts or copies of a sculpture or multiple
+| '''Copies''' || ''Copies'' section || The [[Glossary#Cast|casts]] or copies of a sculpture or multiple
 |-
 | '''Catalogue relations''' || ''Related objects'' || Art-historical links: study, version, copy, model and so on
 |-
-| '''Correction and supplementary records''' || ''Corrections and supplements'' section; shown below the main record || Additional records that correct or supplement a main record
+| '''[[Objects#Classification|Correction and supplementary records]]''' || ''Corrections and supplements'' section; shown below the main record || Additional records that correct or supplement a main record
 |}
 
 <!--T:8-->
@@ -123,7 +123,7 @@ Many sections of an artwork can refer either to the whole work or to one of its 
 |-
 | Dimensions || ✓ || ✓ || ✓
 |-
-| Agents || ✓ || ✓ || ✓
+| [[Glossary#Agent|Agents]] || ✓ || ✓ || ✓
 |-
 | Dates || – || ✓ || ✓
 |-
@@ -162,7 +162,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Directory]] || ''Agents'' || Printer, publisher, foundry, photographer, co-author and other people involved
 |-
-| Directory || ''Provenance'' || The owners, and those who had the work on loan
+| Directory || ''[[Objects#Provenance|Provenance]]'' || The owners, and those who had the work on loan
 |-
 | Directory || ''Transactions'' || Seller, buyer and intermediary of a sale
 |-
@@ -186,7 +186,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | Events || ''Transactions'' || The auction or fair at which a sale took place
 |-
-| Tags || ''Tags'' || The artist's keywords and the general tags that apply to the work
+| [[Artists#Tags|Tags]] || ''Tags'' || The artist's keywords and the general tags that apply to the work
 |}
 
 <!--T:19-->
@@ -228,7 +228,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | Directory || ''Works in collections'' (the same link as the directory entry's ''Artists in the collection'') || Institutions holding works by the artist
 |-
-| Directory || ''Collecting society'' (main data) || The society managing the artist's rights
+| Directory || ''[[Glossary#CollectingSociety|Collecting society]]'' (main data) || The society managing the artist's rights
 |-
 | Directory || ''Own address-book entry'' (main data) || The person in the directory who is the artist
 |-
@@ -244,7 +244,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Events]] || ''Related events'' || The events in which the entry took part, with its role (the same link as the event's ''Related agents'')
 |-
-| [[Artists]] || (catalogue link) || Lets the editors of those artists edit the entry, and see and use it even while it is not public; set with ''Easy directory creation'' or on the page ''Address Book''. Not a relationship.
+| [[Artists]] || (catalogue link) || Lets the editors of those artists edit the entry, and see and use it even while it is not public; set with ''[[Directory#The main record|Easy directory creation]]'' or on the page ''Address Book''. Not a relationship.
 |}
 The directory entry's page also lists the links other records hold to it: the artists' relations (''Relations with Artist''), its publications, its collection, the works it owns or owned, the works in which it was an agent, and the works whose marks name it.
 

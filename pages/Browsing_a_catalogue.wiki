@@ -13,7 +13,7 @@ An artist's works are found through the '''Objects''' entry in the menu of the a
 |-
 | '''Creation year''' (''From'', ''To'') || Limits the works to a period. ''with Unknown date'' includes works whose year is not known.
 |-
-| '''Tags''' || Shows the works that carry one of the artist's keywords, such as a period, a style or a topic.
+| '''[[Glossary#Tag|Tags]]''' || Shows the works that carry one of the artist's keywords, such as a period, a style or a topic.
 |-
 | '''Title contains''' || Shows the works whose title contains the words you enter.
 |}
@@ -42,7 +42,7 @@ The artist's page offers direct links into the works, without filling in the for
 
 <!--T:7-->
 == In the list ==
-Each entry shows the main data of the work: title, type and date, and depending on the presentation the catalogue number, materials and an image. For works that belong to a series (a ''suite''), the entry says which suite and which position.
+Each entry shows the main data of the work: title, type and date, and depending on the presentation the catalogue number, materials and an image. For works that belong to a series (a ''[[Glossary#Suite|suite]]''), the entry says which suite and which position.
 
 <!--T:8-->
 '''► + info''' opens the full page of the work; see [[Reading an artwork page]]. Clicking an image opens it in a larger view.

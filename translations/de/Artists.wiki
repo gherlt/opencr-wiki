@@ -2,21 +2,21 @@
 Künstler
 
 <!--T:1-->
-Der '''Künstler'''-Datensatz ist der Ausgangspunkt jedes Werkverzeichnisses. Er enthält die Namen, Lebensdaten und Biographien des Künstlers und trägt die Einstellungen, die das ganze Werkverzeichnis prägen: seine Sprachen, seine Kategorien, seine Tags und seine Vorlagen für neue Werke. Werke, Ereignisse und die Tags des Künstlers gehören alle zum Künstler.
+Der '''Künstler'''-Datensatz ist der Ausgangspunkt jedes Werkverzeichnisses. Er enthält die Namen, Lebensdaten und Biographien des Künstlers und trägt die Einstellungen, die das ganze Werkverzeichnis prägen: seine Sprachen, seine [[#Kategoriendefinition|Kategorien]], seine [[#Tags|Tags]] und seine [[#Vorlagen|Vorlagen]] für neue Werke. Werke, Ereignisse und die Tags des Künstlers gehören alle zum Künstler.
 
 <!--T:2-->
 Diese Seite erklärt, was der Künstler-Datensatz enthält und wie man ihn einrichtet. Die Liste der Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de#Künstler|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
 <!--T:3-->
 == Wer an einem Künstler arbeitet ==
-Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Bearbeiter'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Ein '''Künstler-Leser''' sieht das ganze Werkverzeichnis, auch das noch nicht Veröffentlichte, kann aber nichts ändern (siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]]). Um jemanden für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den Plattform-Administrator.
+Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Bearbeiter'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Ein '''Künstler-Leser''' sieht das ganze Werkverzeichnis, auch das noch nicht Veröffentlichte, kann aber nichts ändern (siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]]). Um jemanden für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]].
 
 <!--T:4-->
-Neue Künstler legt der Plattform-Administrator an. Dabei wird auch der Name des Ordners für die Bilddateien des Künstlers festgelegt. Er wird im Hintergrund verwaltet und nie umbenannt, damit bestehende Abbildungen weiter funktionieren; die Hauptdaten zeigen ihn als ''Bildordner'', der sich nicht ändern lässt.
+Neue Künstler legt der Plattform-Administrator an. Dabei wird auch der Name des Ordners für die Bilddateien des Künstlers festgelegt. Er wird im Hintergrund verwaltet und nie umbenannt, damit bestehende Abbildungen weiter funktionieren; die [[Glossary/de#MainData|Hauptdaten]] zeigen ihn als ''Bildordner'', der sich nicht ändern lässt.
 
 <!--T:25-->
 == Die Seiten des Künstlers ==
-Ein Künstler hat drei Seiten. Die Startseite zeigt die Hauptdaten: die Namen, die Lebensdaten und die Adresse. ''Noch mehr Details des Künstlers'' führt zur Detailseite mit den übrigen Abschnitten. ''Über den Künstler'' enthält die Texte über den Künstler. Jede Seite hat eine eigene Schaltfläche ''Bearbeitungsmodus''. Im ''Bearbeitungsmodus'' haben die meisten Abschnitte neben ihrer Überschrift ein Plus-Symbol, das in einem Pop-up einen Eintrag hinzufügt, einen Stift vor jedem Eintrag und einen Papierkorb dahinter. Tags und Vorlagen werden auf eigenen Seiten bearbeitet (siehe unten).
+Ein Künstler hat drei Seiten. Die Startseite zeigt die Hauptdaten: die Namen, die Lebensdaten und die Adresse. ''Noch mehr Details des Künstlers'' führt zur Detailseite mit den übrigen Abschnitten. ''Über den Künstler'' enthält die Texte über den Künstler. Jede Seite hat eine eigene Schaltfläche ''[[Glossary/de#EditMode|Bearbeitungsmodus]]''. Im ''Bearbeitungsmodus'' haben die meisten Abschnitte neben ihrer Überschrift ein Plus-Symbol, das in einem Pop-up einen Eintrag hinzufügt, einen Stift vor jedem Eintrag und einen Papierkorb dahinter. Tags und Vorlagen werden auf eigenen Seiten bearbeitet (siehe unten).
 
 <!--T:5-->
 == Die Hauptdaten ==
@@ -28,7 +28,7 @@ Die Hauptdaten eines Künstlers werden in einem Pop-up bearbeitet: Auf der Start
 
 <!--T:6-->
 === Geburt und Tod ===
-* Geburt und Tod haben jeweils Tag, Monat, Jahr und einen Zusatz sowie Stadt und Land. Erfassen Sie, was bekannt ist, und versehen Sie unsichere Datierungen mit einem Zusatz (ungefähr, vor, nach usw.), statt sie leer zu lassen.
+* Geburt und Tod haben jeweils Tag, Monat, Jahr und einen [[Glossary/de#Qualifier|Zusatz]] sowie Stadt und Land. Erfassen Sie, was bekannt ist, und versehen Sie unsichere Datierungen mit einem Zusatz (ungefähr, vor, nach usw.), statt sie leer zu lassen.
 * Ein Monat braucht ein Jahr, und ein Tag braucht einen Monat. Ein Zusatz kann ohne Jahr stehen. Das Sterbedatum darf nicht vor dem Geburtsdatum liegen.
 
 <!--T:8-->
@@ -47,10 +47,10 @@ Die Hauptdaten eines Künstlers werden in einem Pop-up bearbeitet: Auf der Start
 === Einstellungen des Werkverzeichnisses ===
 Nur der Plattform-Administrator kann diese Einstellungen ändern; andere Bearbeiter sehen sie als Text.
 * '''Öffentlich (auf open.cr sichtbar)''' veröffentlicht den Künstler. Solange der Haken fehlt, zeigt open.cr weder die Seiten des Künstlers noch die Seiten und Abbildungen seiner Werke; in der Ansicht der Bearbeiter sehen die Bearbeiter des Künstlers weiterhin alles.
-* '''Alias''' ist der Kurzname des Künstlers in Listen und Auswahlmenüs. Jeder Künstler hat seinen eigenen: Das Pop-up lehnt einen Alias ab, den bereits ein anderer Künstler hat.
+* '''[[Glossary/de#Alias|Alias]]''' ist der Kurzname des Künstlers in Listen und Auswahlmenüs. Jeder Künstler hat seinen eigenen: Das Pop-up lehnt einen Alias ab, den bereits ein anderer Künstler hat.
 * '''Standardsprache''' ist die Hauptsprache des Werkverzeichnisses des Künstlers. Derzeit verwendet keine Seite sie.
 * '''Duplikatprüfung der Bilder''' legt fest, wie streng neue Abbildungen mit den anderen Abbildungen des Künstlers verglichen werden.
-* '''Mitglied einer Verwertungsgesellschaft''' und '''Verwertungsgesellschaft''' halten fest, ob und bei welcher Gesellschaft die Rechte des Künstlers wahrgenommen werden (zum Beispiel VG Bild-Kunst). Die Gesellschaft ist ein [[Directory/de|Adressbucheintrag]] mit der Aktivität ''Verwertungsgesellschaft''. Abbildungen der Werke eines Mitglieds werden auf open.cr nicht gezeigt.
+* '''Mitglied einer Verwertungsgesellschaft''' und '''[[Glossary/de#CollectingSociety|Verwertungsgesellschaft]]''' halten fest, ob und bei welcher Gesellschaft die Rechte des Künstlers wahrgenommen werden (zum Beispiel VG Bild-Kunst). Die Gesellschaft ist ein [[Directory/de|Adressbucheintrag]] mit der Aktivität ''Verwertungsgesellschaft''. Abbildungen der Werke eines Mitglieds werden auf open.cr nicht gezeigt.
 * '''Eigener Adressbuch-Eintrag''' ist die Person im [[Directory/de|Adressbuch]], die der Künstler ist.
 
 <!--T:9-->
@@ -129,7 +129,7 @@ Bitten Sie dann den Plattform-Administrator, ''Öffentlich (auf open.cr sichtbar
 * '''Adresse mit dem Künstler veröffentlicht.''' ''Öffentlich (auf open.cr sichtbar)'' und ''Adresse öffentlich'' sind getrennte Schalter; prüfen Sie beide.
 * '''Beziehungen oder Verknüpfungen mit dem Werkverzeichnis.''' Eine Beziehung (Galerist, Verleger usw.) wird in ''Künstler - Beziehungen Adressbuch'' erfasst. Einen Adressbucheintrag mit dem Werkverzeichnis zu verknüpfen, erlaubt den Bearbeitern des Künstlers nur, ihn zu bearbeiten und zu verwenden.
 * '''Biographien in nur einer Sprache.''' Ohne Übersetzung bekommen Besucher, die das Werkverzeichnis in einer anderen Sprache lesen, einen fremdsprachigen Text.
-* '''Einen Künstler löschen.''' Nur der Plattform-Administrator kann einen Künstler löschen, und nur, solange keine Werke oder anderen Datensätze auf ihn verweisen. Um ein Werkverzeichnis von open.cr zu nehmen, bitten Sie stattdessen den Plattform-Administrator, den Haken bei ''Öffentlich (auf open.cr sichtbar)'' zu entfernen.
+* '''Einen Künstler löschen.''' Nur der Plattform-Administrator kann einen Künstler löschen, und nur, solange keine Werke oder anderen [[Glossary/de#Record|Datensätze]] auf ihn verweisen. Um ein Werkverzeichnis von open.cr zu nehmen, bitten Sie stattdessen den Plattform-Administrator, den Haken bei ''Öffentlich (auf open.cr sichtbar)'' zu entfernen.
 
 <!--T:24-->
 == Siehe auch ==

@@ -2,10 +2,10 @@
 Pagina principale
 
 <!--T:1-->
-'''openCR''' è una piattaforma per redigere, pubblicare e consultare '''cataloghi ragionati''': repertori completi e scientifici dell’opera di un artista. Di ogni opera il catalogo ragionato documenta le immagini, i materiali, le misure, le iscrizioni, la storia della proprietà, le mostre e la bibliografia che la cita.
+'''openCR''' è una piattaforma per redigere, pubblicare e consultare '''[[Glossary/it#CatalogueRaisonne|cataloghi ragionati]]''': repertori completi e scientifici dell’opera di un artista. Di ogni opera il catalogo ragionato documenta le immagini, i materiali, le misure, le iscrizioni, la [[Glossary/it#Provenance|storia della proprietà]], le mostre e la bibliografia che la cita.
 
 <!--T:2-->
-Questo wiki spiega come funziona openCR. Si rivolge a chi realizza i cataloghi su openCR, gli '''amministratori dell’artista''', e ai visitatori che li consultano. La pagina '''[[Features/it|Funzionalità]]''' riassume ciò che openCR sa fare. Un catalogo non deve per forza essere completo o scientifico: si può anche cominciare in modo molto più semplice, con foto e pochi dati. Si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]
+Questo wiki spiega come funziona openCR. Si rivolge a chi realizza i cataloghi su openCR, gli '''[[Building a catalogue raisonné/it#Chi può fare che cosa|amministratori dell’artista]]''', e ai visitatori che li consultano. La pagina '''[[Features/it|Funzionalità]]''' riassume ciò che openCR sa fare. Un catalogo non deve per forza essere completo o scientifico: si può anche cominciare in modo molto più semplice, con foto e pochi dati. Si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]
 
 <!--T:3-->
 Il wiki è in costruzione. Le pagine contrassegnate come ''bozza'' possono ancora cambiare. I testi di questo wiki sono scritti da Claude, un modello di IA. [[OpenCR Wiki:About/it|Maggiori informazioni]]

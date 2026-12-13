@@ -6,7 +6,7 @@ Cada dato de un catálogo razonado debería poder comprobarse: ¿qué libro da e
 
 <!--T:2-->
 * Una '''fuente''' es el lugar del que procede la información: una publicación, una carta, un informe pericial, una entrevista, una conversación con el artista, un sitio web. Se introduce una sola vez y se reutiliza allí donde se cite, en cualquier catálogo.
-* Una '''cita''' vincula un registro, o uno de sus campos, con una fuente, junto con el lugar dentro de la fuente: «esta fecha procede de esa carta, página 2».
+* Una '''cita''' vincula un [[Glossary/es#Record|registro]], o uno de sus campos, con una fuente, junto con el lugar dentro de la fuente: «esta fecha procede de esa carta, página 2».
 
 <!--T:3-->
 Un registro o un campo puede tener cualquier número de citas.
@@ -30,7 +30,7 @@ Una fuente tiene los siguientes campos. Cuáles de ellos ofrece el formulario de
 |-
 | '''Personas''' || Una línea por cada papel del tipo, por ejemplo ''Remitente'' y ''Destinatario'' de una carta. Cada persona es una entrada del [[Directory/es|directorio]] o un [[Artists/es|artista]], que se busca con ''Buscar nombre''. Cuando nadie sabe quién fue, elija '''Desconocido''': el examinador desconocido, el propietario desconocido.
 |-
-| '''Fecha''' || Día, mes y año, cada uno opcional, con un calificador como ''aproximado''. Los tipos que abarcan un periodo tienen ''Fecha (desde)'' y ''Fecha (hasta)''.
+| '''Fecha''' || Día, mes y año, cada uno opcional, con un [[Glossary/es#Qualifier|calificador]] como ''aproximado''. Los tipos que abarcan un periodo tienen ''Fecha (desde)'' y ''Fecha (hasta)''.
 |-
 | '''Ciudad''', '''País''' || Dónde se escribió, se expidió o se conserva la fuente.
 |-
@@ -101,7 +101,7 @@ Cada tipo tiene sus propios papeles. Un papel marcado como ''obligatorio'' debe 
 
 <!--T:10-->
 === Quién puede crear y modificar fuentes ===
-Cualquier editor puede crear una fuente. Se guarda en el acto (''Guardar fuente y usarla'' en la ventana emergente de citas, ''Guardar fuente'' al subir imágenes), con independencia del registro que se está editando, y a partir de entonces puede citarse en cualquier catálogo. Una fuente solo pueden modificarla el editor que la creó y el administrador de la plataforma.
+Cualquier editor puede crear una fuente. Se guarda en el acto (''Guardar fuente y usarla'' en la ventana emergente de citas, ''Guardar fuente'' al subir imágenes), con independencia del registro que se está editando, y a partir de entonces puede citarse en cualquier catálogo. Una fuente solo pueden modificarla el editor que la creó y el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]].
 
 <!--T:11-->
 Los escaneos o fotografías de una fuente, como una carta o un certificado, se añaden en la página de la fuente con ''Añadir escaneos'', por quienes pueden modificar la fuente.
@@ -155,8 +155,8 @@ Quien puede editar un registro puede añadir, modificar y quitar sus citas. Las 
 
 <!--T:15-->
 === Añadir citas ===
-Las citas se añaden en la página del propio registro, en la vista de los editores (''Modo de edición''): la página de una obra, de un artista, de una entrada del directorio, de un evento, de una publicación o de una fuente. Los botones se muestran a quienes pueden editar el registro.
-* ''Añadir fuente'', un pequeño libro con un signo más detrás de un valor, cita ese valor. Las medidas, direcciones, relaciones y nombres alternativos que se muestran en la página tienen su propio botón. También lo tienen, en la página de una obra, cada título adicional, partícipe, atribución, entrada de la proveniencia, venta, parte, edición, ejemplar y ejemplar individual, y cada imagen de una obra, un evento o una publicación. Las direcciones de una entrada del directorio se citan en su ventana emergente, en la página ''Direcciones'' de la entrada (véase [[Directory/es#Direcciones|Direcciones]]).
+Las citas se añaden en la página del propio registro, en la vista de los editores (''[[Glossary/es#EditMode|Modo de edición]]''): la página de una obra, de un artista, de una entrada del directorio, de un evento, de una publicación o de una fuente. Los botones se muestran a quienes pueden editar el registro.
+* ''Añadir fuente'', un pequeño libro con un signo más detrás de un valor, cita ese valor. Las medidas, direcciones, relaciones y nombres alternativos que se muestran en la página tienen su propio botón. También lo tienen, en la página de una obra, cada título adicional, partícipe, [[Objects/es#Atribución|atribución]], entrada de la [[Objects/es#Proveniencia|proveniencia]], venta, parte, edición, ejemplar y ejemplar individual, y cada imagen de una obra, un evento o una publicación. Las direcciones de una entrada del directorio se citan en su ventana emergente, en la página ''Direcciones'' de la entrada (véase [[Directory/es#Direcciones|Direcciones]]).
 * ''Añadir fuente para el registro completo'', bajo '''Fuentes''' al pie de la página, cita el registro en su conjunto.
 * ''Editar'' y ''Quitar'' están en el recuadro que enumera las fuentes de un valor y en la lista ''Fuentes'' al pie de la página. ''Quitar'' pide confirmación.
 Cada botón abre la '''ventana emergente de citas'''. ''Guardar'' almacena la cita en el acto, por sí sola, y la página se recarga para mostrarla; ''Cancelar'' cierra la ventana sin guardar.
@@ -170,7 +170,7 @@ En la ventana:
 
 <!--T:16-->
 Hay otros dos lugares que asignan fuentes:
-* '''Al subir imágenes''': la ''Carga masiva de nuevos objetos'' y la carga de una sola imagen tienen el campo opcional ''Fuente de estas imágenes''. Cada imagen de la carga recibe una cita de esa fuente, que deja constancia de dónde proceden los archivos. La fuente no es el fotógrafo, que figura en la propia imagen.
+* '''Al subir imágenes''': la ''[[Objects/es#Crear una obra|Carga masiva de nuevos objetos]]'' y la carga de una sola imagen tienen el campo opcional ''Fuente de estas imágenes''. Cada imagen de la carga recibe una cita de esa fuente, que deja constancia de dónde proceden los archivos. La fuente no es el fotógrafo, que figura en la propia imagen.
 * '''Al copiar una obra''': con ''Copiar fuentes'' (marcado por defecto), cada sección copiada conserva las citas de su original.
 
 <!--T:17-->

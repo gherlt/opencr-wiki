@@ -5,21 +5,21 @@ Pubblicazioni
 Le '''pubblicazioni''' sono la bibliografia di un catalogo: libri, articoli, cataloghi di mostre, cataloghi ragionati, articoli di giornale, opuscoli, video e qualsiasi altra opera pubblicata che tratti dell’artista o ne riproduca le opere. Insieme formano la '''bibliografia''' dell’artista e sono le fonti a cui rimandano le opere. Le lettere inedite, le e-mail, i certificati, le fatture, i manoscritti e i diari non sono pubblicazioni, ma fonti con un tipo proprio; si veda [[Sources and citations/it|Fonti e citazioni]].
 
 <!--T:2-->
-Le pubblicazioni sono comuni: un libro su tre artisti è un’unica scheda, collegata a ciascuno di loro. Questa pagina spiega come si registra e si collega una pubblicazione. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Pubblicazioni|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
+Le pubblicazioni sono comuni: un libro su tre artisti è un’unica [[Glossary/it#Record|scheda]], collegata a ciascuno di loro. Questa pagina spiega come si registra e si collega una pubblicazione. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Pubblicazioni|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
 <!--T:3-->
 == Prima di creare una pubblicazione ==
-* '''Prima cerchi.''' La pubblicazione potrebbe esistere già, inserita per un altro artista. Usi la scheda esistente invece di creare un doppione. Se può modificarla, aggiunga il suo artista in [[#Artisti correlati|Artisti correlati]]; se appartiene solo ad artisti di altri cataloghi, chieda all’amministratore della piattaforma di aggiungere il suo.
+* '''Prima cerchi.''' La pubblicazione potrebbe esistere già, inserita per un altro artista. Usi la scheda esistente invece di creare un doppione. Se può modificarla, aggiunga il suo artista in [[#Artisti correlati|Artisti correlati]]; se appartiene solo ad artisti di altri cataloghi, chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] di aggiungere il suo.
 * '''Autori ed editori''' sono voci della [[Directory/it|rubrica]]. Crei prima quelle che le servono, così da trovarle quando aggiunge i collaboratori.
-* '''Scelga il nome breve.''' L’''Alias'' è il nome breve della pubblicazione. Gli elenchi in cui si sceglie una pubblicazione, per esempio quando un’opera vi rimanda, la trovano sia per alias sia per titolo. Usi uno schema coerente, come autore e anno.
+* '''Scelga il nome breve.''' L’''[[Glossary/it#Alias|Alias]]'' è il nome breve della pubblicazione. Gli elenchi in cui si sceglie una pubblicazione, per esempio quando un’opera vi rimanda, la trovano sia per alias sia per titolo. Usi uno schema coerente, come autore e anno.
 
 <!--T:4-->
 == I dati principali ==
-I dati principali di una pubblicazione si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID della pubblicazione apre ''Dati principali della pubblicazione''. Il modulo per una nuova pubblicazione applica gli stessi controlli. ''Tipo di pubblicazione'', ''Titolo'' e ''Alias'' sono obbligatori. I campi sono divisi in sei gruppi.
+I [[Glossary/it#MainData|dati principali]] di una pubblicazione si modificano in una finestra pop-up: in ''[[Glossary/it#EditMode|Modalità di modifica]]'', la matita prima dell’ID della pubblicazione apre ''Dati principali della pubblicazione''. Il modulo per una nuova pubblicazione applica gli stessi controlli. ''Tipo di pubblicazione'', ''Titolo'' e ''Alias'' sono obbligatori. I campi sono divisi in sei gruppi.
 
 <!--T:18-->
 === Pubblicazione ===
-* '''Tipo di pubblicazione''': il tipo di pubblicazione. Ce ne sono 23, tra cui Libro, Articolo su rivista, Articolo di giornale, Catalogo della mostra, Catalogo ragionato, Catalogo, Articolo in catalogo, Rivista, Opuscolo, Volantino, Tesi, Comunicato stampa, Video, Audio e Internet (blog, recensioni e simili). Scelga quello più vicino; nel Menu PRO la bibliografia si può filtrare e ordinare in base a esso.
+* '''Tipo di pubblicazione''': il tipo di pubblicazione. Ce ne sono 23, tra cui Libro, Articolo su rivista, Articolo di giornale, Catalogo della mostra, Catalogo ragionato, Catalogo, Articolo in catalogo, Rivista, Opuscolo, Volantino, Tesi, Comunicato stampa, Video, Audio e Internet (blog, recensioni e simili). Scelga quello più vicino; nel [[Glossary/it#PROMenu|Menu PRO]] la bibliografia si può filtrare e ordinare in base a esso.
 * '''Pubblica (visibile su open.cr)''': rende visibile la pubblicazione su open.cr; lo lasci deselezionato finché la scheda non è completa. Le osservazioni interne vanno in note private nella pagina della pubblicazione (si veda [[Objects/it#Note|Note]]).
 * '''Catalogo ragionato autorizzato''': lo selezioni solo per il catalogo ragionato autorizzato. Gli elenchi mostrano allora un’etichetta dopo il titolo, la pagina della pubblicazione dopo il tipo di pubblicazione.
 * '''Alias''': il nome breve (si veda sopra). Se un’altra pubblicazione ha già lo stesso alias, la finestra la indica e ne chiede uno diverso; ''Salva comunque'' lo mantiene lo stesso.

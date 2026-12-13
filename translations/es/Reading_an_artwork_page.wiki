@@ -6,8 +6,8 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 
 <!--T:2-->
 == En la parte superior ==
-* '''Imágenes''' de la obra. Haga clic en una imagen para ampliarla. En una suite, la página muestra las imágenes de las obras de la suite.
-* El '''artista''' y la '''Referencia''' de la obra: su número en el catálogo razonado.
+* '''Imágenes''' de la obra. Haga clic en una imagen para ampliarla. En una [[Glossary/es#Suite|suite]], la página muestra las imágenes de las obras de la suite.
+* El '''artista''' y la '''Referencia''' de la obra: su número en el [[Glossary/es#CatalogueRaisonne|catálogo razonado]].
 * El '''título''', el '''tipo de obra''' (cuadro, obra gráfica, escultura, etc.), la '''fecha''' y el '''lugar''' de creación. Las fechas pueden ser aproximadas; palabras como ''aproximado'', ''antes de'' o ''después de'' indican su grado de certeza.
 * En las obras de una '''suite''' o de otro grupo (una carpeta, una serie, un libro): el grupo al que pertenecen y su posición en él. En el registro del propio grupo: las obras que incluye.
 * Los '''materiales y técnicas''', por ejemplo óleo sobre lienzo o aguafuerte sobre papel, con los '''colores''' cuando constan.
@@ -19,11 +19,11 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 |-
 | '''Atributos''' || Firmas, fechas, números, sellos y otras marcas de la obra, con lo que dicen y dónde están, por ejemplo ''firmado y fechado, frente abajo derecha''
 |-
-| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Los calificadores entre paréntesis, como ''a la vista'' (medida dentro del marco) o ''aproximado'', indican cómo se tomaron.
+| '''Dimensiones''' || Las medidas, por ejemplo altura × anchura × profundidad en cm, a menudo varias: de la imagen, de la hoja o del marco. Los [[Glossary/es#Qualifier|calificadores]] entre paréntesis, como ''a la vista'' (medida dentro del marco) o ''aproximado'', indican cómo se tomaron.
 |-
-| '''Partes del objeto''' || En obras compuestas de varias piezas, como un tríptico: cada parte con sus propios datos
+| '''Partes del objeto''' || En obras compuestas de varias piezas, como un [[Glossary/es#MultiPartWork|tríptico]]: cada parte con sus propios datos
 |-
-| '''Ediciones''' || En obra gráfica y esculturas: las ediciones, como la tirada normal, las pruebas de artista o las fundiciones, con su número y numeración
+| '''[[Glossary/es#Edition|Ediciones]]''' || En obra gráfica y esculturas: las ediciones, como la tirada normal, las [[Glossary/es#ArtistsProof|pruebas de artista]] o las [[Glossary/es#Cast|fundiciones]], con su número y numeración
 |-
 | '''Ubicación''' || Dónde se encuentra la obra hoy, cuando puede publicarse
 |-
@@ -37,21 +37,21 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 {| class="wikitable"
 ! Sección !! Qué contiene
 |-
-| '''Partícipes''' || Personas e instituciones que intervinieron en la realización de la obra: imprenta, editorial, fundición, colaboradores
+| '''[[Glossary/es#Agent|Partícipes]]''' || Personas e instituciones que intervinieron en la realización de la obra: imprenta, editorial, fundición, colaboradores
 |-
-| '''Atribución''' || Opiniones sobre si la obra es del artista: la decisión (''aceptado'', ''incierto'', ''rechazado'' o ''en revisión''), la relación con el artista, como ''atribuido a'' o ''taller de'', y la fecha. ''opinión anterior'' señala una opinión que ya no es válida. El signo de interrogación detrás de una entrada explica los términos.
+| '''[[Glossary/es#Attribution|Atribución]]''' || Opiniones sobre si la obra es del artista: la decisión (''aceptado'', ''incierto'', ''rechazado'' o ''en revisión''), la relación con el artista, como ''atribuido a'' o ''taller de'', y la fecha. ''opinión anterior'' señala una opinión que ya no es válida. El signo de interrogación detrás de una entrada explica los términos.
 |-
 | '''Fechas''' || Acontecimientos fechados de la vida de la obra: cuándo se terminó, estampó, firmó, restauró, etc.
 |-
 | '''Exposiciones''' || Las exposiciones en las que se mostró la obra
 |-
-| '''Proveniencia''' || Los propietarios anteriores y actuales, con sus periodos de propiedad, en la medida en que puedan publicarse; cuando se sabe, también dónde estaban y cómo adquirieron la obra, por ejemplo ''compra'', ''regalo'' o ''herencia''. ''Probablemente'' o ''Posiblemente'' precede a un propietario que no es seguro, y ''Préstamo'', a alguien que tuvo la obra sin ser su propietario. ''[...]'' señala una laguna: ahí falta alguien, y nadie sabe quién.
+| '''[[Glossary/es#Provenance|Proveniencia]]''' || Los propietarios anteriores y actuales, con sus periodos de propiedad, en la medida en que puedan publicarse; cuando se sabe, también dónde estaban y cómo adquirieron la obra, por ejemplo ''compra'', ''regalo'' o ''herencia''. ''Probablemente'' o ''Posiblemente'' precede a un propietario que no es seguro, y ''Préstamo'', a alguien que tuvo la obra sin ser su propietario. ''[...]'' señala una laguna: ahí falta alguien, y nadie sabe quién.
 |-
 | '''Referencias''' || Las publicaciones en las que se menciona o reproduce la obra, con página y número de ilustración
 |-
 | '''Obras relacionadas''' || Enlaces a otras obras: estudios, versiones, copias, modelos y similares
 |-
-| '''Marcadores de contenido''' || Las palabras clave del artista para la obra; haga clic en una para ver todas las obras que la llevan
+| '''[[Glossary/es#Tag|Marcadores de contenido]]''' || Las palabras clave del artista para la obra; haga clic en una para ver todas las obras que la llevan
 |}
 
 <!--T:5-->

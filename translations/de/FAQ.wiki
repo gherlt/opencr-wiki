@@ -4,7 +4,7 @@ Häufige Fragen
 <!--T:1-->
 == Über openCR ==
 ; Was ist openCR?
-: Eine Plattform, auf der Künstler, ihre Erben und Bearbeiter Werkverzeichnisse erstellen und veröffentlichen. Siehe [[Features/de|Funktionen]], [[Visiting openCR/de|openCR besuchen]] für einen Rundgang und ''Über das Projekt'' auf [https://open.cr/deu/index open.cr].
+: Eine Plattform, auf der Künstler, ihre Erben und Bearbeiter [[Glossary/de#CatalogueRaisonne|Werkverzeichnisse]] erstellen und veröffentlichen. Siehe [[Features/de|Funktionen]], [[Visiting openCR/de|openCR besuchen]] für einen Rundgang und ''Über das Projekt'' auf [https://open.cr/deu/index open.cr].
 
 <!--T:2-->
 ; Ist es kostenlos?
@@ -31,7 +31,7 @@ Häufige Fragen
 ; Warum finde ich ein bestimmtes Werk nicht?
 : Prüfen Sie die Filter auf der Seite ''Werke'' des Künstlers; Werke ohne bekanntes Jahr erscheinen nur mit ''mit Datum unbekannt''. Werkverzeichnisse entstehen über längere Zeit, das Werk ist also vielleicht noch nicht veröffentlicht. Siehe [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]].
 ; Warum zeigt ein Werk kein Bild?
-: Vielleicht ist das Bild noch nicht veröffentlicht. ''Aus urheberrechtlichen Gründen nicht angezeigt'' heißt, dass eine Verwertungsgesellschaft die Rechte des Künstlers wahrnimmt; die Bilder dieser Künstler werden auf open.cr nicht gezeigt.
+: Vielleicht ist das Bild noch nicht veröffentlicht. ''Aus urheberrechtlichen Gründen nicht angezeigt'' heißt, dass eine [[Glossary/de#CollectingSociety|Verwertungsgesellschaft]] die Rechte des Künstlers wahrnimmt; die Bilder dieser Künstler werden auf open.cr nicht gezeigt.
 
 <!--T:8-->
 ; Woher stammen die Angaben, und wie verlässlich sind sie?

@@ -39,4 +39,4 @@ L’icône du '''panier''' à côté d’une œuvre, dans les listes et près du
 Les artistes et les héritiers d’un artiste peuvent avoir leur catalogue sur openCR. Comme les images d’œuvres ne peuvent être publiées que par leurs ayants droit, l’identité des nouveaux rédacteurs de catalogues est vérifiée avant qu’ils puissent saisir des données, et ils acceptent les conditions d’utilisation. Voir ''À propos du projet'' sur [https://open.cr open.cr] et la [[FAQ/fr|FAQ]].
 
 <!--T:8-->
-Une fois leur accès créé, les rédacteurs de catalogues travaillent dans le '''Menu PRO''' ; tout ce qui s’y rapporte se trouve dans le [[How openCR is structured/fr|guide des rédacteurs]].
+Une fois leur accès créé, les rédacteurs de catalogues travaillent dans le '''[[Glossary/fr#PROMenu|Menu PRO]]''' ; tout ce qui s’y rapporte se trouve dans le [[How openCR is structured/fr|guide des rédacteurs]].

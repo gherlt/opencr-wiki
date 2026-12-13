@@ -2,7 +2,7 @@
 Obras
 
 <!--T:1-->
-Las '''obras''' son las piezas que recoge un catálogo: cada pintura, estampa, escultura, dibujo, fotografía, libro o instalación que realizó el artista. Son el corazón de un catálogo razonado y el registro con más detalle. Cada obra pertenece al catálogo de un artista.
+Las '''obras''' son las piezas que recoge un catálogo: cada pintura, estampa, escultura, dibujo, fotografía, libro o instalación que realizó el artista. Son el corazón de un catálogo razonado y el [[Glossary/es#Record|registro]] con más detalle. Cada obra pertenece al catálogo de un artista.
 
 <!--T:2-->
 Esta página explica cómo se compone una obra y a qué hay que prestar atención. Para la lista de todas sus secciones, véase [[How openCR is structured/Records and their sections/es|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
@@ -10,18 +10,18 @@ Esta página explica cómo se compone una obra y a qué hay que prestar atenció
 <!--T:3-->
 == Crear una obra ==
 Hay varias vías, y todas llevan al mismo tipo de registro:
-* '''Creación rápida de objeto''' en el ''Menú PRO'': la vía rápida para añadir una sola obra con su imagen.
+* '''Creación rápida de objeto''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'': la vía rápida para añadir una sola obra con su imagen.
 * '''Creación rápida de objeto – paso a paso''' en el ''Menú PRO'': lo mismo, en un formulario que recorre los datos de la obra paso a paso.
-* '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la suite, una plantilla, los marcadores de contenido, las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos partícipes y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
+* '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la [[Glossary/es#Suite|suite]], una plantilla, los [[Artists/es#Marcadores de contenido|marcadores de contenido]], las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos [[Glossary/es#Agent|partícipes]] y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
 * '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
-* '''Duplicar registro''', en la parte superior de la página de una obra en el ''Modo de edición'', abre una página en una pestaña nueva. Allí puede dar un título a la copia y marcar qué se copia: las partes, las ediciones y los estados; los datos de la obra y de cada uno de ellos, como materiales, dimensiones, atributos, partícipes, fechas y notas; y lo que pertenece solo a la obra, como su lugar en una suite, otros títulos, marcadores, obras relacionadas, referencias y proveniencia. Si no da ningún título, el de la copia empieza por «copy of»; su referencia, siempre. Las atribuciones no se copian.
+* '''Duplicar registro''', en la parte superior de la página de una obra en el ''[[Glossary/es#EditMode|Modo de edición]]'', abre una página en una pestaña nueva. Allí puede dar un título a la copia y marcar qué se copia: las partes, las [[Glossary/es#Edition|ediciones]] y los estados; los datos de la obra y de cada uno de ellos, como materiales, dimensiones, atributos, partícipes, fechas y notas; y lo que pertenece solo a la obra, como su lugar en una suite, otros títulos, marcadores, obras relacionadas, referencias y proveniencia. Si no da ningún título, el de la copia empieza por «copy of»; su referencia, siempre. Las atribuciones no se copian.
 
 <!--T:4-->
-Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un borrador hasta que la publique. ''Duplicar registro'' es la excepción: allí ''Público'' está sin marcar al principio, aunque el original sea público.
+Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un [[Building a catalogue raisonné/es#Del borrador a la publicación|borrador]] hasta que la publique. ''Duplicar registro'' es la excepción: allí ''Público'' está sin marcar al principio, aunque el original sea público.
 
 <!--T:5-->
 == Los datos principales ==
-Los datos principales de la obra se editan en una ventana emergente: en el ''Modo de edición'', el lápiz delante del ID de la obra abre ''Datos principales de la obra''. Los campos se reparten en grupos; los grupos de los datos de impresión, del tiraje, de las esculturas y de la ubicación actual aparecen para los tipos de obra a los que se aplican, y para cualquier obra que ya tenga valores en ellos.
+Los [[Glossary/es#MainData|datos principales]] de la obra se editan en una ventana emergente: en el ''Modo de edición'', el lápiz delante del ID de la obra abre ''Datos principales de la obra''. Los campos se reparten en grupos; los grupos de los datos de impresión, del tiraje, de las esculturas y de la ubicación actual aparecen para los tipos de obra a los que se aplican, y para cualquier obra que ya tenga valores en ellos.
 
 <!--T:6-->
 === Identidad y título ===
@@ -41,13 +41,13 @@ Los datos principales de la obra se editan en una ventana emergente: en el ''Mod
 === Fecha y lugar de creación ===
 * Introduzca lo que se sabe: '''Año''' y, si se conocen, '''Mes''' y '''Día'''. Un mes necesita un año, y un día necesita un mes.
 * Para un periodo de varios años, '''Desde el año''' contiene el primer año y ''Año'' el último.
-* Califique las fechas inciertas con el '''Calificador''' (aproximado, antes de, después de, como muy pronto, como muy tarde, etc.) en lugar de dejarlas vacías. Un calificador también puede ir sin año, por ejemplo cuando la fecha se desconoce.
+* Califique las fechas inciertas con el '''[[Glossary/es#Qualifier|Calificador]]''' (aproximado, antes de, después de, como muy pronto, como muy tarde, etc.) en lugar de dejarlas vacías. Un calificador también puede ir sin año, por ejemplo cuando la fecha se desconoce.
 * '''Lugar''' y '''País''' registran dónde se hizo la obra.
 
 <!--T:9-->
 === Campos según el tipo ===
 Según el tipo de obra, aparecen otros grupos:
-* '''Obra gráfica y libros:''' ''Datos de impresión'', con el papel, la marca de agua, el gramaje y el número de planchas y de colores, y ''Tiraje'', con la tirada y su calificador.
+* '''Obra gráfica y libros:''' ''Datos de impresión'', con el papel, la marca de agua, el gramaje y el número de planchas y de colores, y ''Tiraje'', con la [[Glossary/es#PrintRun|tirada]] y su calificador.
 * '''Esculturas y múltiples:''' ''Escultura y múltiple'', con si existe un modelo y si hay varios ejemplares, y ''Tiraje''.
 * '''Cuadros, dibujos, acuarelas, fotografías, esculturas, múltiples, instalaciones y algunos otros tipos:''' ''Ubicación actual'', con la ubicación, el país y el estado de conservación. El estado de conservación no se muestra en la página.
 Los monotipos, los carteles, las obras sobre papel, los bocetos, los dibujos en color y los textos no tienen ningún grupo de este tipo.
@@ -63,17 +63,17 @@ En el ''Modo de edición'', el icono de más junto al encabezado de una sección
 <!--T:11-->
 == Describir la obra ==
 * '''Materiales & Técnicas''': de qué está hecha la obra, como óleo sobre lienzo o aguafuerte sobre papel. La lista de materiales es larga; escriba para buscar en ella. Cada entrada tiene una posición que fija el orden, y puede tener una cantidad con su unidad, una marca comercial, el papel con su modelo y su gramaje, y el país de origen. ''Aplicar plantilla'' (solo para la obra en su conjunto) añade, detrás de las líneas existentes, las líneas de una plantilla para este tipo de obra, una general o una propia del artista (véase [[Artists/es#Plantillas|Plantillas]]).
-* '''Colores''': los colores de la obra, de una parte o de una edición, o de una sola entrada de ''Materiales & Técnicas''. Se eligen entre los colores del Art & Architecture Thesaurus (AAT) de Getty; cada uno puede llevar una nota, como un número Pantone.
+* '''Colores''': los colores de la obra, de una parte o de una edición, o de una sola entrada de ''Materiales & Técnicas''. Se eligen entre los colores del [[Glossary/es#AAT|Art & Architecture Thesaurus (AAT)]] de Getty; cada uno puede llevar una nota, como un número Pantone.
 * '''Dimensiones''': una fila por cada parte medida, por ejemplo imagen, hoja y marco. Una fila tiene hasta tres valores (normalmente altura × anchura × profundidad), cada uno con su calificador, y una unidad para toda la fila: centímetros, salvo que elija otra.
-* '''Atributos''': cada marca de la obra: firmado, fechado, numerado, sellado, monogramado, con filigrana y muchas más. Cada entrada puede tener su ubicación en la obra, el texto que figura en la obra tal como está escrito y una entrada del [[Directory/es|directorio]], por ejemplo la persona nombrada en una dedicatoria; esa entrada nunca es el artista. Una entrada idéntica (mismo atributo, texto, ubicación y entrada del directorio) se rechaza.
+* '''Atributos''': cada marca de la obra: firmado, fechado, numerado, sellado, [[Glossary/es#Monogram|monogramado]], con [[Glossary/es#Watermark|filigrana]] y muchas más. Cada entrada puede tener su ubicación en la obra, el texto que figura en la obra tal como está escrito y una entrada del [[Directory/es|directorio]], por ejemplo la persona nombrada en una dedicatoria; esa entrada nunca es el artista. Una entrada idéntica (mismo atributo, texto, ubicación y entrada del directorio) se rechaza.
 
 <!--T:12-->
 == Obras de varias partes, suites y ediciones ==
 Varias estructuras describen obras que constan de más de una pieza o que pertenecen a un conjunto. La página [[Relations/es|Relaciones]] las explica en detalle; en resumen:
-* '''Partes del objeto''': una obra hecha de varias piezas, como un tríptico. Cada parte tiene un nombre, que se introduce en inglés (una lista ofrece nombres habituales con sus traducciones), y sus propias secciones de materiales y técnicas, atributos, dimensiones y partícipes. Cree las partes '''primero''' y añada después esas entradas bajo la parte a la que pertenecen.
+* '''Partes del objeto''': una obra hecha de varias piezas, como un [[Glossary/es#MultiPartWork|tríptico]]. Cada parte tiene un nombre, que se introduce en inglés (una lista ofrece nombres habituales con sus traducciones), y sus propias secciones de materiales y técnicas, atributos, dimensiones y partícipes. Cree las partes '''primero''' y añada después esas entradas bajo la parte a la que pertenecen.
 * '''Suites''': obras catalogadas por separado que forman una serie, como una carpeta de estampas. En los datos principales, ''Grupo (suite)'' convierte el registro propio de la suite en la ''Cabecera de un grupo'', con su ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie), que aparece en las páginas; cada obra que forma parte de ella es un ''Miembro de un grupo'', con la ''Cabecera del grupo'' y su ''Posición'' en la serie.
-* '''Ediciones''' (obra gráfica): una entrada por edición: la tirada normal, las pruebas de artista, las pruebas de estado, el ''bon à tirer'', etc., cada una con su tipo, su número de ejemplares y su numeración. Cada edición tiene sus propias secciones de materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
-* '''Ejemplares''': las fundiciones o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
+* '''Ediciones''' (obra gráfica): una entrada por edición: la tirada normal, las [[Glossary/es#ArtistsProof|pruebas de artista]], las [[Glossary/es#TrialProof|pruebas de estado]], el ''[[Glossary/es#BonATirer|bon à tirer]]'', etc., cada una con su tipo, su número de [[Glossary/es#Impression|ejemplares]] y su numeración. Cada edición tiene sus propias secciones de materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
+* '''Ejemplares''': las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
 * '''Ejemplares individuales''': ejemplares físicos concretos, como una fundición o una estampa, con su identificación, su inscripción y su poseedor. Se introducen en una página propia.
 * '''Obras relacionadas''': enlaces como ''es estudio preparatorio para'', ''es copia de'', ''es una versión de'' o ''es variante de color de''. Introduzca cada enlace una sola vez; la dirección inversa se muestra automáticamente, y la ventana emergente rechaza el mismo enlace una segunda vez. Solo pueden enlazarse obras del mismo artista.
 
@@ -91,7 +91,7 @@ Varias estructuras describen obras que constan de más de una pieza o que perten
 * '''Partícipes''': las personas e instituciones que intervienen en la obra: imprenta, editorial, fundición, fotógrafo, coautor y otros. Una persona puede tener varias funciones, cada una de ellas una sola vez.
 * '''Atribución''': las opiniones sobre si la obra es del artista (véase [[#Atribución|más abajo]]).
 * '''Proveniencia''': la sucesión de propietarios, una entrada por propietario con su periodo de propiedad (véase [[#Proveniencia|más abajo]]).
-* '''Transacciones''': ventas y subastas, con el tipo de venta, la fecha, el precio y la moneda, el vendedor, el comprador y el intermediario, y el evento en el que tuvo lugar la venta, como una feria de arte; en las subastas, además, el número de lote, el precio de salida y las estimaciones. Los tipos disponibles son venta del artista, venta en exposición o feria, venta privada, subasta presencial o por internet, venta de galería y venta por el editor.
+* '''Transacciones''': ventas y subastas, con el tipo de venta, la fecha, el precio y la moneda, el vendedor, el comprador y el intermediario, y el evento en el que tuvo lugar la venta, como una feria de arte; en las subastas, además, el [[Glossary/es#LotNumber|número de lote]], el precio de salida y las estimaciones. Los tipos disponibles son venta del artista, venta en exposición o feria, venta privada, subasta presencial o por internet, venta de galería y venta por el editor.
 * '''Fechas''': acontecimientos fechados de la vida de la obra: terminada, estampada, firmada, expuesta, restaurada, destruida y muchos más, cada uno con su fecha o periodo, quién intervino y el lugar.
 
 <!--T:15-->
@@ -135,7 +135,7 @@ Ambas listas pueden rellenarse también desde el otro lado: desde la [[Publicati
 <!--T:19-->
 == Imágenes ==
 Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Modo de edición'', o, para muchas obras nuevas a la vez, con ''Carga masiva de nuevos objetos''. ''Gestión imágenes'' enumera las imágenes de la obra; allí, ''Editar registro'' abre la ventana emergente de una imagen. Para cada imagen:
-* '''Fijar como imagen principal web''' (solo imágenes públicas) la convierte en la única imagen principal de la obra, la miniatura en listas y galerías, y la pone en primer lugar. Cada obra debe tener '''exactamente una'''. El listado ''Objetos con varias o ninguna imagen principal'' de ''Mantenimiento de datos'' encuentra las obras entre cuyas imágenes no hay ninguna imagen principal, o hay varias.
+* '''Fijar como imagen principal web''' (solo imágenes públicas) la convierte en la única imagen principal de la obra, la miniatura en listas y galerías, y la pone en primer lugar. Cada obra debe tener '''exactamente una'''. El listado ''Objetos con varias o ninguna imagen principal'' de ''[[#Antes de publicar|Mantenimiento de datos]]'' encuentra las obras entre cuyas imágenes no hay ninguna imagen principal, o hay varias.
 * '''Usar para web''' y '''Usar para CR''' marcan las imágenes destinadas al sitio web y al catálogo razonado impreso. Las miniaturas de los resultados de búsqueda proceden solo de imágenes con ''Usar para web'' marcado; la página de la obra muestra todas sus imágenes públicas.
 * Elija el fotógrafo en '''Fotógrafo (directorio)''' y marque ''Nombrar al fotógrafo bajo la imagen'' para mostrar el crédito. Describa lo que muestra la imagen (anverso, reverso, detalle, firma) y use la casilla ''Pública'' propia de la imagen.
 * '''Relación de la imagen con la obra''' indica cuándo una imagen no es una imagen normal de la obra: ''Vista histórica'' (un estado anterior), ''Imagen comparativa'', ''Reconstrucción'', ''Imagen de conservación'' y otras. Aparece en el pie de la imagen. Déjela en ''foto normal'' para una imagen de la obra tal como es ahora.
@@ -153,7 +153,7 @@ Cuando elige una foto en la Creación rápida de objeto o en el formulario paso 
 == Eliminar una obra ==
 La papelera junto a los datos principales de una obra abre la página '''Eliminar el registro completo'''. Muestra la obra, enumera todo lo que se elimina con ella, como títulos, dimensiones, proveniencia e imágenes, y nombra los enlaces que desaparecen mientras el otro registro se conserva, como una exposición.
 * '''Para eliminarla''', escriba ''ELIMINAR'' y el ID de la obra, tal como lo muestra la página, e introduzca su contraseña. La confirmación hay que escribirla; no puede pegarse.
-* '''Lo que hay que resolver antes:''' una obra no puede eliminarse mientras sea la cabecera de un grupo que tiene miembros, ni mientras tenga registros de corrección o suplementarios, ejemplares individuales u ofertas. También hay que terminar antes las cargas que esperan ser añadidas a su grupo. La página nombra lo que lo impide. Una obra con un Art Object ID solo puede eliminarla el administrador de la plataforma.
+* '''Lo que hay que resolver antes:''' una obra no puede eliminarse mientras sea la cabecera de un grupo que tiene miembros, ni mientras tenga registros de corrección o suplementarios, ejemplares individuales u ofertas. También hay que terminar antes las cargas que esperan ser añadidas a su grupo. La página nombra lo que lo impide. Una obra con un Art Object ID solo puede eliminarla el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]].
 * '''Si fue un error:''' una copia de la obra y de sus imágenes permanece 60 días en una papelera. Pida al administrador de la plataforma que la recupere; vuelve con su ID anterior y con todo lo que contenía.
 * '''Si la obra se introdujo dos veces''', fusione los dos registros: la página le lleva hasta allí. Los enlaces de otros registros pasan entonces a la obra que queda.
 

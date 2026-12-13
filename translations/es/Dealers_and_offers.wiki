@@ -9,7 +9,7 @@ Esta área es independiente del catálogo: las ofertas nunca modifican los datos
 
 <!--T:3-->
 == Marchantes ==
-Un marchante es un vendedor con acceso propio a openCR, vinculado a una entrada del [[Directory/es|directorio]], que es como lo ven los visitantes. Los marchantes los da de alta y los gestiona el '''administrador de la plataforma''':
+Un marchante es un vendedor con acceso propio a openCR, vinculado a una entrada del [[Directory/es|directorio]], que es como lo ven los visitantes. Los marchantes los da de alta y los gestiona el '''[[Glossary/es#PlatformAdministrator|administrador de la plataforma]]''':
 * el rol de la cuenta del marchante, ''Anunciante'' o ''Anunciante ilimitado'';
 * el '''Usuario''' y la '''Entrada del directorio''' del marchante (un acceso y una entrada del directorio por marchante);
 * si el marchante está '''Activo''' y, opcionalmente, el periodo del acuerdo (''Activo desde'', ''Activo hasta'');
@@ -21,13 +21,13 @@ Un ''Anunciante'' solo puede ofrecer obras públicas de los artistas públicos d
 
 <!--T:5-->
 == Ofertas ==
-Las ofertas se crean en el sitio de los editores, artist.open.cr.
-* '''Una obra:''' en la página de la obra, el icono de más junto a '''Mis ofertas''' (''Añadir a mis ofertas'') crea una oferta y la abre en una ventana emergente; ''Cancelar'' la quita de nuevo mientras no se haya guardado nada en ella. Allí se enumeran las ofertas de la obra, de sus ediciones y de sus partes, cada una con un lápiz para modificarla, un icono para duplicarla y una papelera para eliminarla. ''Duplicar esta oferta'' sirve para un segundo ejemplar de la misma obra: se copian los precios y los textos, pero no el número de ejemplar ni el número de inventario.
+Las ofertas se crean en el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr.
+* '''Una obra:''' en la página de la obra, el icono de más junto a '''Mis ofertas''' (''Añadir a mis ofertas'') crea una oferta y la abre en una ventana emergente; ''Cancelar'' la quita de nuevo mientras no se haya guardado nada en ella. Allí se enumeran las ofertas de la obra, de sus [[Glossary/es#Edition|ediciones]] y de sus partes, cada una con un lápiz para modificarla, un icono para duplicarla y una papelera para eliminarla. ''Duplicar esta oferta'' sirve para un segundo ejemplar de la misma obra: se copian los precios y los textos, pero no el número de ejemplar ni el número de inventario.
 * '''Varias obras:''' póngalas en el [[Your account/es#Carrito|carrito]], márquelas allí y haga clic en ''Añadir a mis ofertas''. Cada una pasa a ser una oferta y sale del carrito.
 * '''La obra de un artista en general:''' ''Mis obras en venta'', en el panel de control, abre la página '''My offerings''' (solo en inglés), que enumera todas sus ofertas. Allí, ''New general advert (whole artist)'' crea un anuncio del artista.
 Una oferta nueva '''no es pública''': los visitantes la ven solo cuando usted marca ''Pública: los visitantes ven esta oferta''. Quién puede crear y gestionar qué ofertas:
 * un '''marchante''': las suyas;
-* un '''administrador de artista''': aquellas en las que sus artistas venden su propia obra. Un '''redactor de artista''' no puede vender;
+* un '''[[Building a catalogue raisonné/es#Quién puede hacer qué|administrador de artista]]''': aquellas en las que sus artistas venden su propia obra. Un '''redactor de artista''' no puede vender;
 * el '''administrador de la plataforma''': todas.
 
 <!--T:6-->

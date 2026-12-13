@@ -9,7 +9,7 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 '''La voie décontractée : montrer ce que vous avez fait.''' Rassemblez vos photos et ajoutez ce que vous savez : l’année, s’il s’agit d’une peinture ou d’une estampe, les dimensions. Toutes vos œuvres sont alors réunies au même endroit, et chacun peut les parcourir. Cette voie vous convient si vous n’aimez pas la paperasse ou si vous voulez simplement commencer.
 
 <!--T:21-->
-'''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une biographie. Vous avez alors la base d’un catalogue raisonné imprimé.
+'''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une [[Artists/fr#Biographies|biographie]]. Vous avez alors la base d’un [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]] imprimé.
 
 <!--T:22-->
 '''La voie scientifique : tout documenter.''' Enregistrez chaque information avec autant de détails que possible, et indiquez d’où elle vient. Par exemple : qui a mesuré l’œuvre et trouvé 294 × 122 cm, ou quelle facture et quelle lettre prouvent qu’un collectionneur l’a possédée de décembre 1972 à janvier 1989. Voir [[Sources and citations/fr|Sources et citations]].
@@ -18,7 +18,7 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 {| class="wikitable"
 ! !! Décontractée !! La voie organisée ajoute !! La voie scientifique ajoute
 |-
-| '''[[Objects/fr|Œuvres]]''' || photo, type d’œuvre, titre ou « sans titre » ; année et dimensions, si elles sont connues || numéro de catalogue, matériaux, signature, bibliographie, expositions || provenance, éditions et épreuves, attribution
+| '''[[Objects/fr|Œuvres]]''' || photo, type d’œuvre, titre ou « sans titre » ; année et dimensions, si elles sont connues || numéro de catalogue, matériaux, signature, bibliographie, expositions || [[Objects/fr#Provenance|provenance]], [[Glossary/fr#Edition|éditions]] et épreuves, [[Objects/fr#Attribution|attribution]]
 |-
 | '''[[Artists/fr|Artiste]]''' || nom || biographie || autres formes du nom, relations avec des personnes et des institutions
 |-
@@ -32,13 +32,13 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 |}
 
 <!--T:24-->
-'''Vous pouvez les combiner.''' Quelques œuvres importantes peuvent être entièrement documentées, tandis que les autres n’ont qu’une photo et une année. Les visiteurs ne voient pas les sections sans entrées : une œuvre avec peu de données ne paraît donc pas inachevée. Si vous voulez aller plus loin par la suite, rien n’est à saisir deux fois.
+'''Vous pouvez les combiner.''' Quelques œuvres importantes peuvent être entièrement documentées, tandis que les autres n’ont qu’une photo et une année. Les visiteurs ne voient pas les [[Glossary/fr#Section|sections]] sans entrées : une œuvre avec peu de données ne paraît donc pas inachevée. Si vous voulez aller plus loin par la suite, rien n’est à saisir deux fois.
 
 <!--T:25-->
 == Planifier le travail ==
 
 <!--T:1-->
-openCR n’impose pas d’ordre de travail : chaque fiche et chaque section peut être modifiée à tout moment. Mais les fiches renvoient les unes aux autres. Une provenance renvoie à des collectionneurs du carnet d’adresses, une référence bibliographique à une publication, une exposition à un événement. Si ces fiches existent déjà, il suffit de les choisir dans une liste ; sinon, vous devez interrompre votre travail pour les créer d’abord.
+openCR n’impose pas d’ordre de travail : chaque [[Glossary/fr#Record|fiche]] et chaque section peut être modifiée à tout moment. Mais les fiches renvoient les unes aux autres. Une provenance renvoie à des collectionneurs du carnet d’adresses, une référence bibliographique à une publication, une exposition à un événement. Si ces fiches existent déjà, il suffit de les choisir dans une liste ; sinon, vous devez interrompre votre travail pour les créer d’abord.
 
 <!--T:2-->
 Le reste de cette page décrit un ordre de travail qui évite ces interruptions, deux façons d’aborder la documentation, et le passage du brouillon à la publication. Elle suppose que vous connaissez les éléments de base décrits dans [[How openCR is structured/fr|La structure d’openCR]].
@@ -49,9 +49,9 @@ Quelques décisions sont difficiles à changer une fois que des centaines de fic
 
 <!--T:4-->
 * '''La numérotation.''' Chaque œuvre a un champ ''Référence'', qui contient en général le numéro du catalogue raisonné. On peut le rechercher, et il est affiché bien en évidence. Choisissez un système de numérotation stable avant de saisir la première œuvre.
-* '''Les noms courts.''' Les artistes, les publications, les événements et les entrées du carnet d’adresses ont chacun un ''Alias'' : un nom court qui apparaît partout dans les listes déroulantes. Convenez d’une forme à respecter partout (par exemple ''Nom, Prénom'' pour les personnes, ''Auteur Année'' pour les publications).
+* '''Les noms courts.''' Les artistes, les publications, les événements et les entrées du carnet d’adresses ont chacun un ''[[Glossary/fr#Alias|Alias]]'' : un nom court qui apparaît partout dans les listes déroulantes. Convenez d’une forme à respecter partout (par exemple ''Nom, Prénom'' pour les personnes, ''Auteur Année'' pour les publications).
 * '''Les langues.''' En ligne, vos fiches s’affichent dans les langues actuelles d’openCR. Les notes publiques sur les œuvres sont traduites automatiquement la première fois qu’elles sont ouvertes dans une langue où elles n’existent pas encore. Vous pouvez indiquer les langues d’un catalogue raisonné imprimé et contrôler ainsi si vos textes sont complets. Enregistrez cette décision sous ''Artiste - langues choisies''.
-* '''Les dates incertaines.''' Enregistrez ce que l’on sait et nuancez-le (''approximatif'', ''avant'', ''après'', etc.) au lieu de laisser une date vide. Les visiteurs voient la précision ; un champ vide ne leur dit rien.
+* '''Les dates incertaines.''' Enregistrez ce que l’on sait et nuancez-le (''approximatif'', ''avant'', ''après'', etc.) au lieu de laisser une date vide. Les visiteurs voient la [[Glossary/fr#Qualifier|précision]] ; un champ vide ne leur dit rien.
 * '''Ce qui sera public.''' Convenez avec l’artiste ou ses ayants droit des types d’informations qui peuvent être publiés, surtout pour les provenances et les ventes.
 
 <!--T:5-->
@@ -59,15 +59,15 @@ Quelques décisions sont difficiles à changer une fois que des centaines de fic
 {| class="wikitable"
 ! Étape !! Que saisir !! Pourquoi à ce moment
 |-
-| 1 || '''L’artiste''' : données principales, biographies, langues choisies, mots-clés, catégories, modèles || Tout le reste appartient au catalogue de l’artiste ; les mots-clés, les catégories et les modèles accélèrent la saisie des œuvres.
+| 1 || '''[[Artists/fr|L’artiste]]''' : [[Glossary/fr#MainData|données principales]], biographies, [[Artists/fr#Langues choisies|langues choisies]], [[Artists/fr#Mots-clés|mots-clés]], [[Artists/fr#Définition des catégories|catégories]], [[Artists/fr#Modèles|modèles]] || Tout le reste appartient au catalogue de l’artiste ; les mots-clés, les catégories et les modèles accélèrent la saisie des œuvres.
 |-
-| 2 || '''Le carnet d’adresses''' : collectionneurs, galeries, musées, imprimeurs, éditeurs, photographes, auteurs || Les œuvres, les publications et les événements renvoient tous à des personnes et à des institutions.
+| 2 || '''[[Directory/fr|Le carnet d’adresses]]''' : collectionneurs, galeries, musées, imprimeurs, éditeurs, photographes, auteurs || Les œuvres, les publications et les événements renvoient tous à des personnes et à des institutions.
 |-
-| 3 || '''Les publications et les événements''' : la bibliographie et les expositions || Les œuvres citent des publications et sont présentées dans des expositions ; pour être reliées, les deux doivent exister.
+| 3 || '''[[Publications/fr|Les publications]] et [[Events/fr|les événements]]''' : la bibliographie et les expositions || Les œuvres citent des publications et sont présentées dans des expositions ; pour être reliées, les deux doivent exister.
 |-
-| 4 || '''Les œuvres''' : d’abord les données principales, puis les sections || Le cœur du catalogue ; une fois les étapes 1 à 3 terminées, la plupart des sections se remplissent en choisissant dans des listes.
+| 4 || '''[[Objects/fr|Les œuvres]]''' : d’abord les données principales, puis les sections || Le cœur du catalogue ; une fois les étapes 1 à 3 terminées, la plupart des sections se remplissent en choisissant dans des listes.
 |-
-| 5 || '''Les liens''' : relations entre les œuvres, suites, œuvres exposées, citations || Certains liens n’ont de sens que lorsque les deux côtés existent.
+| 5 || '''[[Relations/fr|Les liens]]''' : relations entre les œuvres, [[Glossary/fr#Suite|suites]], œuvres exposées, [[Sources and citations/fr|citations]] || Certains liens n’ont de sens que lorsque les deux côtés existent.
 |-
 | 6 || '''Relire et publier''' || Voir [[#Du brouillon à la publication|plus bas]].
 |}
@@ -78,13 +78,13 @@ Cet ordre est un guide, pas une règle. Dans la pratique, le carnet d’adresses
 <!--T:7-->
 === Saisir une œuvre ===
 Pour une œuvre, l’ordre suivant fonctionne bien :
-# '''Données principales :''' le titre (ou décochez ''L’œuvre a un titre'' pour les œuvres sans titre), ''Type d’œuvre'', la date de création, ''Référence''. Dans le formulaire de création, décochez ''Publique'', qui est coché au départ, pour que l’œuvre reste un brouillon pour le moment.
-# '''Parties de l’œuvre''', si l’œuvre se compose de plusieurs parties. Comme d’autres sections peuvent se rapporter à une seule partie, les parties doivent exister d’abord.
-# '''Description matérielle :''' ''Matériaux et techniques'', ''Dimensions'', ''Attributs'' (signatures et inscriptions).
-# '''Personnes et histoire :''' ''Intervenants'', ''Attribution'', ''Provenance'', ''Transactions'', ''Dates''.
-# '''Bibliographie et expositions :''' ''Références'', ''Expositions''.
-# '''Images''', dont une définie comme image principale pour le web.
-# '''Éditions''' pour les estampes, '''Exemplaires''' pour les sculptures et les multiples.
+# '''[[Objects/fr#Les données principales|Données principales]] :''' le titre (ou décochez ''L’œuvre a un titre'' pour les œuvres sans titre), ''Type d’œuvre'', la date de création, ''Référence''. Dans le formulaire de création, décochez ''Publique'', qui est coché au départ, pour que l’œuvre reste un brouillon pour le moment.
+# '''[[Objects/fr#Œuvres en plusieurs parties, suites et éditions|Parties de l’œuvre]]''', si l’œuvre se compose de plusieurs parties. Comme d’autres sections peuvent se rapporter à une seule partie, les parties doivent exister d’abord.
+# '''[[Objects/fr#Décrire l’œuvre|Description matérielle]] :''' ''Matériaux et techniques'', ''Dimensions'', ''Attributs'' (signatures et inscriptions).
+# '''[[Objects/fr#Personnes et histoire|Personnes et histoire]] :''' ''[[Glossary/fr#Agent|Intervenants]]'', ''Attribution'', ''Provenance'', ''Transactions'', ''Dates''.
+# '''[[Objects/fr#Bibliographie et expositions|Bibliographie et expositions]] :''' ''Références'', ''Expositions''.
+# '''[[Objects/fr#Images|Images]]''', dont une définie comme image principale pour le web.
+# '''[[Objects/fr#Œuvres en plusieurs parties, suites et éditions|Éditions]]''' pour les estampes, '''Exemplaires''' pour les sculptures et les [[Glossary/fr#Multiple|multiples]].
 
 <!--T:8-->
 == Deux façons d’aborder la documentation ==
@@ -96,7 +96,7 @@ Cette méthode convient aux catalogues établis surtout à partir de publication
 
 <!--T:10-->
 === À partir des images ===
-Partez d’un fonds de photographies, par exemple celui d’un atelier ou d’une succession. '''Téléversement en masse de nouvelles œuvres''' crée une nouvelle fiche d’œuvre pour chaque image téléversée. Vous complétez ensuite chaque fiche et ajoutez les sources à mesure que vous les identifiez. Pour les ajouts isolés, '''Création simple d’une œuvre''', dans le ''Menu PRO'', est la voie rapide.
+Partez d’un fonds de photographies, par exemple celui d’un atelier ou d’une succession. '''[[Objects/fr#Créer une œuvre|Téléversement en masse de nouvelles œuvres]]''' crée une nouvelle fiche d’œuvre pour chaque image téléversée. Vous complétez ensuite chaque fiche et ajoutez les sources à mesure que vous les identifiez. Pour les ajouts isolés, '''Création simple d’une œuvre''', dans le ''[[Glossary/fr#PROMenu|Menu PRO]]'', est la voie rapide.
 
 <!--T:11-->
 Cette méthode convient aux catalogues dont les œuvres sont connues avant leur documentation.
@@ -118,16 +118,16 @@ Une fiche est un brouillon tant que la case ''Public'' ou ''Publique'' n’est p
 <!--T:15-->
 == Corriger et supprimer ==
 * '''Mieux vaut cacher que supprimer.''' Pour retirer une fiche d’open.cr, décochez ''Public'' ou ''Publique'' ; rien n’est perdu, et les liens vers la fiche restent.
-* '''Les œuvres entières''' se suppriment sur une page spéciale, qui énumère tout ce qui disparaît avec l’œuvre et demande de saisir une confirmation et votre mot de passe. Pendant 60 jours, l’administrateur de la plateforme peut remettre l’œuvre en place (voir [[Objects/fr#Supprimer une œuvre|Supprimer une œuvre]]). Tout le reste, comme une entrée, une image ou un événement, est supprimé définitivement.
+* '''Les œuvres entières''' se suppriment sur une page spéciale, qui énumère tout ce qui disparaît avec l’œuvre et demande de saisir une confirmation et votre mot de passe. Pendant 60 jours, l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] peut remettre l’œuvre en place (voir [[Objects/fr#Supprimer une œuvre|Supprimer une œuvre]]). Tout le reste, comme une entrée, une image ou un événement, est supprimé définitivement.
 * '''Les œuvres saisies deux fois''' se fusionnent, elles ne se suppriment pas (voir [[Objects/fr#Trouver et fusionner les doublons|Trouver et fusionner les doublons]]).
 * '''Les fiches communes''' : une publication, un événement ou une entrée du carnet d’adresses utilisés par les catalogues de plusieurs artistes ne peuvent être supprimés que par une personne qui a des droits de modification pour tous ces artistes. Dans la pratique, adressez-vous à l’administrateur de la plateforme.
 * '''Les images''' se retirent avec les outils d’images, pour que les fichiers et le catalogue restent en accord.
 
 <!--T:18-->
 == Suivre les modifications ==
-* '''Sur la fiche :''' en ''Mode édition'', la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source indique quand la fiche a été créée et modifiée pour la dernière fois, et par qui.
-* '''Pour un artiste :''' ''Liste des fiches modifiées récemment'', sur la page de départ du ''Menu PRO'', énumère les œuvres, les événements et les publications modifiés en dernier, les plus récents d’abord, avec l’heure (en UTC) et la personne. Vous pouvez la limiter à un type de fiche et à une période.
-* '''Par e-mail :''' sous ''E-mails sur les modifications'', dans vos ''Paramètres'' sur le site des rédacteurs, artist.open.cr, choisissez ''Chaque jour'' pour recevoir un message le matin si quelque chose a changé dans les catalogues de vos artistes. Vous choisissez les types de fiches et si vos propres modifications comptent.
+* '''Sur la fiche :''' en ''[[Glossary/fr#EditMode|Mode édition]]'', la page d’une œuvre, d’un artiste, d’une entrée du carnet d’adresses, d’un événement, d’une publication ou d’une source indique quand la fiche a été créée et modifiée pour la dernière fois, et par qui.
+* '''Pour un artiste :''' ''Liste des fiches modifiées récemment'', sur la page de départ du ''Menu PRO'', énumère les œuvres, les événements et les publications modifiés en dernier, les plus récents d’abord, avec l’heure (en [[Glossary/fr#UTC|UTC]]) et la personne. Vous pouvez la limiter à un type de fiche et à une période.
+* '''Par e-mail :''' sous ''E-mails sur les modifications'', dans vos ''Paramètres'' sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr, choisissez ''Chaque jour'' pour recevoir un message le matin si quelque chose a changé dans les catalogues de vos artistes. Vous choisissez les types de fiches et si vos propres modifications comptent.
 
 <!--T:16-->
 == Qui peut faire quoi ==

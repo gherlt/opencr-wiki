@@ -4,7 +4,7 @@
 <!--T:1-->
 == About openCR ==
 ; What is openCR?
-: A platform on which artists, their heirs and catalogue editors compile and publish catalogues raisonnés. See [[Features]] for what it can do, [[Visiting openCR]] for a tour, and ''About the project'' on [https://open.cr open.cr].
+: A platform on which artists, their heirs and catalogue editors compile and publish [[Glossary#CatalogueRaisonne|catalogues raisonnés]]. See [[Features]] for what it can do, [[Visiting openCR]] for a tour, and ''About the project'' on [https://open.cr open.cr].
 
 <!--T:2-->
 ; Is it free?
@@ -31,7 +31,7 @@
 ; Why can't I find a particular work?
 : Check the filters on the artist's ''Objects'' page; works without a known year only appear with ''with Unknown date''. Catalogues are built up over time, so the work may not be published yet. See [[Browsing a catalogue]].
 ; Why does a work show no image?
-: The image may not be published yet. ''Not shown for copyright reasons'' means that the artist's rights are managed by a collecting society; the images of those artists are not shown on open.cr.
+: The image may not be published yet. ''Not shown for copyright reasons'' means that the artist's rights are managed by a [[Glossary#CollectingSociety|collecting society]]; the images of those artists are not shown on open.cr.
 
 <!--T:8-->
 ; Where does the information come from, and how reliable is it?

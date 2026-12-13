@@ -9,17 +9,17 @@ An event is created for an artist; other artists can take part in it. This page 
 
 <!--T:3-->
 == Before creating an event ==
-* '''Search first.''' A group exhibition may already exist, entered for another participating artist. On the editing site you see only the events of your own artists, so look for it on open.cr or ask the platform administrator. If it exists, the administrator can add your artist under ''Related artists''; do not create a second record.
-* '''People and institutions''': organisers, curators, galleries, museums, sponsors and lenders are [[Directory|directory]] entries. In the pop-up of ''Related agents'', the link ''New address-book entry'' opens ''Easy directory creation'' in a new tab for an entry that is missing; afterwards, search for it in the pop-up. Lenders must exist in the directory before they can be chosen. The venue of a place, on the other hand, is typed in as text.
-* '''Choose the short name.''' The ''Alias'' identifies the event wherever it can be picked, for example when an artwork's exhibitions are entered; most lists show it with the kind of event and the year. Use a consistent pattern, such as place and year.
+* '''Search first.''' A group exhibition may already exist, entered for another participating artist. On the editing site you see only the events of your own artists, so look for it on open.cr or ask the [[Glossary#PlatformAdministrator|platform administrator]]. If it exists, the administrator can add your artist under ''Related artists''; do not create a second [[Glossary#Record|record]].
+* '''People and institutions''': organisers, curators, galleries, museums, sponsors and lenders are [[Directory|directory]] entries. In the pop-up of ''Related agents'', the link ''New address-book entry'' opens ''[[Directory#The main record|Easy directory creation]]'' in a new tab for an entry that is missing; afterwards, search for it in the pop-up. Lenders must exist in the directory before they can be chosen. The venue of a place, on the other hand, is typed in as text.
+* '''Choose the short name.''' The ''[[Glossary#Alias|Alias]]'' identifies the event wherever it can be picked, for example when an artwork's exhibitions are entered; most lists show it with the kind of event and the year. Use a consistent pattern, such as place and year.
 
 <!--T:17-->
 == Creating an event ==
-'''Easy event creation''' in the ''PRO menu'' creates an event for the artist in one form: the kind of event, the name, the alias, the reference, a first description (saved in the language of the page), the artist's relation to the event, a first place with its dates, and up to two agents with their roles, chosen from the directory entries of the artist's catalogue. The kind, the alias and the start year are required. Like the pop-up, the form refuses an alias that another event already has: it names that event and asks for a different one. Its ''Public'' tick is set by default; untick it while the record is incomplete. Everything else is added afterwards on the event's page, in ''Edit Mode''.
+'''Easy event creation''' in the ''[[Glossary#PROMenu|PRO menu]]'' creates an event for the artist in one form: the kind of event, the name, the alias, the reference, a first description (saved in the language of the page), the artist's relation to the event, a first place with its dates, and up to two agents with their roles, chosen from the directory entries of the artist's catalogue. The kind, the alias and the start year are required. Like the pop-up, the form refuses an alias that another event already has: it names that event and asks for a different one. Its ''Public'' tick is set by default; untick it while the record is incomplete. Everything else is added afterwards on the event's page, in ''[[Glossary#EditMode|Edit Mode]]''.
 
 <!--T:4-->
 == The main data ==
-The main data of an event are edited in a pop-up: in ''Edit Mode'', the pencil before the event's ID opens ''Main data of the event''. It is deliberately short:
+The [[Glossary#MainData|main data]] of an event are edited in a pop-up: in ''Edit Mode'', the pencil before the event's ID opens ''Main data of the event''. It is deliberately short:
 * '''Public (shown on open.cr)''': publishes the event. Leave it unticked until the record is complete.
 * '''Kind of event''': there are about 60 kinds, for example Solo exhibition, Group exhibition, Exhibition at fair, Award, Grant, Honour, Commission/order, Lecture, Performance, Publication, Birth, Death, Marriage, Trip and Move / Migration. It is required. Works can be added only to kinds of event that can include works: the exhibitions and fairs, and also, for example, Award, Sale, Commission/order, Performance and Publication; not, for example, Exhibition (biography only), Grant, Honour, Lecture, Trip, Birth or Marriage (see [[#Artworks shown|below]]).
 * '''Name of the event''': one name for all languages. Without a name, the page shows only the kind of event.
@@ -36,7 +36,7 @@ The bin after the main data deletes the whole event, with its places, participan
 
 <!--T:6-->
 == Where and when ==
-'''Places and dates''' records where and when the event took place: the venue, the city and the country, and the dates from and to. Each date has a day, a month and a year, and a qualifier for uncertain dates (approximate, before and so on); leave the day and month empty when they are not known. A place can also have a duration with its unit of time, for example for a performance; the page shows it after the dates. At least the venue, the city, the country or the start year must be filled in.
+'''Places and dates''' records where and when the event took place: the venue, the city and the country, and the dates from and to. Each date has a day, a month and a year, and a [[Glossary#Qualifier|qualifier]] for uncertain dates (approximate, before and so on); leave the day and month empty when they are not known. A place can also have a duration with its unit of time, for example for a performance; the page shows it after the dates. At least the venue, the city, the country or the start year must be filled in.
 
 <!--T:7-->
 A touring exhibition is '''one''' event with several places, one per venue and with its own dates. It is not a separate event per venue.
@@ -53,12 +53,12 @@ For a touring exhibition, an agent can be limited to one place, for example a cu
 <!--T:10-->
 == Artworks shown ==
 '''Related objects''' lists the works shown at the event, above all at an exhibition or fair. Its plus icon appears only for kinds of event that can include works (see [[#The main data|above]]). For each work it can record:
-* the '''Reference''': for example the work's number in the exhibition catalogue, or its lot number;
+* the '''Reference''': for example the work's number in the exhibition catalogue, or its [[Glossary#LotNumber|lot number]];
 * the '''Title used in the exhibition''', when the work was shown under a different title;
 * the '''Lender''': the [[Directory|directory]] entry that lent the work.
 
 <!--T:11-->
-This is the same list as the ''Exhibitions'' section of an [[Objects|artwork]], seen from the other side. To record a whole exhibition, it is quickest to add its works here: the pop-up searches the artist's works by catalogue number, title or ID, and when you choose a suite itself, a tick box also adds the suite's works that are not listed yet, with the same lender; their reference and title stay empty. A work can be listed only once per event. Works can be added only for artists listed under ''Related artists'' whose catalogues you may edit. Choosing an exhibition as the kind of event does not add any works by itself.
+This is the same list as the ''Exhibitions'' section of an [[Objects|artwork]], seen from the other side. To record a whole exhibition, it is quickest to add its works here: the pop-up searches the artist's works by catalogue number, title or ID, and when you choose a [[Glossary#Suite|suite]] itself, a tick box also adds the suite's works that are not listed yet, with the same lender; their reference and title stay empty. A work can be listed only once per event. Works can be added only for artists listed under ''Related artists'' whose catalogues you may edit. Choosing an exhibition as the kind of event does not add any works by itself.
 
 <!--T:12-->
 == Publications ==

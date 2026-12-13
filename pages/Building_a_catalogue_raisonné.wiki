@@ -9,7 +9,7 @@ Not every catalogue has to be a scholarly work. openCR can be used in three ways
 '''The relaxed way: show what you have made.''' Collect your photos and add what you know: the year, whether it is a painting or a print, the dimensions. All your works are then in one place, and anyone can look through them. This suits you if you don't enjoy paperwork, or just want to start.
 
 <!--T:21-->
-'''The organised way: prepare a printed catalogue.''' Add the publications, exhibitions and people that belong to the works, and a biography. This gives you the basis for a printed catalogue raisonné.
+'''The organised way: prepare a printed catalogue.''' Add the publications, exhibitions and people that belong to the works, and a [[Artists#Biographies|biography]]. This gives you the basis for a printed [[Glossary#CatalogueRaisonne|catalogue raisonné]].
 
 <!--T:22-->
 '''The scholarly way: document everything.''' Record each fact in as much detail as possible, and where it comes from. For example: who measured the work at 294 × 122 cm, or which invoice and which letter prove that a collector owned it from December 1972 to January 1989. See [[Sources and citations]].
@@ -18,7 +18,7 @@ Not every catalogue has to be a scholarly work. openCR can be used in three ways
 {| class="wikitable"
 ! !! Relaxed !! Organised adds !! Scholarly adds
 |-
-| '''[[Objects|Works]]''' || photo, type of work, title or "untitled"; year and dimensions if known || catalogue number, materials, signature, literature, exhibitions || ownership history, editions and proofs, attribution
+| '''[[Objects|Works]]''' || photo, type of work, title or "untitled"; year and dimensions if known || catalogue number, materials, signature, literature, exhibitions || [[Objects#Provenance|ownership history]], [[Glossary#Edition|editions]] and proofs, [[Objects#Attribution|attribution]]
 |-
 | '''[[Artists|Artist]]''' || name || biography || other forms of the name, relations with people and institutions
 |-
@@ -32,12 +32,12 @@ Not every catalogue has to be a scholarly work. openCR can be used in three ways
 |}
 
 <!--T:24-->
-'''You can mix them.''' A few important works can be documented in full while the rest have only a photo and a year. Visitors don't see sections without entries, so a work with little data doesn't look unfinished. Nothing has to be entered twice if you want to go further later.
+'''You can mix them.''' A few important works can be documented in full while the rest have only a photo and a year. Visitors don't see [[Glossary#Section|sections]] without entries, so a work with little data doesn't look unfinished. Nothing has to be entered twice if you want to go further later.
 
 == Planning the work == <!--T:25-->
 
 <!--T:1-->
-openCR does not force an order of work: every record and every section can be edited at any time. But records refer to each other. An ownership history points to collectors in the directory, a literature entry points to a publication, an exhibition entry points to an event. If those records already exist, you simply pick them from a list; if not, you have to interrupt your work to create them first.
+openCR does not force an order of work: every [[Glossary#Record|record]] and every section can be edited at any time. But records refer to each other. An ownership history points to collectors in the directory, a literature entry points to a publication, an exhibition entry points to an event. If those records already exist, you simply pick them from a list; if not, you have to interrupt your work to create them first.
 
 <!--T:2-->
 The rest of this page describes an order of work that avoids those interruptions, two ways of approaching the material, and how to move from draft to publication. It assumes you know the building blocks described in [[How openCR is structured]].
@@ -48,9 +48,9 @@ A few decisions are hard to change once hundreds of records exist. Make them fir
 
 <!--T:4-->
 * '''Numbering.''' Each artwork has a ''Reference'' field, typically used for the catalogue raisonné number. It is searchable and displayed prominently. Choose a stable numbering scheme before entering the first work.
-* '''Short names.''' Artists, publications, events and directory entries each have an ''Alias'': a short name that appears in the dropdown lists everywhere. Agree on a consistent pattern (for example ''Surname, First name'' for people, ''Author Year'' for publications).
+* '''Short names.''' Artists, publications, events and directory entries each have an ''[[Glossary#Alias|Alias]]'': a short name that appears in the dropdown lists everywhere. Agree on a consistent pattern (for example ''Surname, First name'' for people, ''Author Year'' for publications).
 * '''Languages.''' Online, your records are shown in the current languages of openCR. Public notes on the artworks are translated automatically the first time they are opened in a language they do not exist in yet. You can specify the languages of a printed catalogue raisonné and so keep control over whether your texts are complete. Record the decision under ''Artist - selected languages''.
-* '''Uncertain dates.''' Record what is known and qualify it (''approximate'', ''before'', ''after'' and similar) instead of leaving a date empty. Visitors see the qualifier; an empty field tells them nothing.
+* '''Uncertain dates.''' Record what is known and qualify it (''approximate'', ''before'', ''after'' and similar) instead of leaving a date empty. Visitors see the [[Glossary#Qualifier|qualifier]]; an empty field tells them nothing.
 * '''What will be public.''' Agree with the artist or estate which kinds of information may be published, especially ownership histories and sales.
 
 <!--T:5-->
@@ -58,15 +58,15 @@ A few decisions are hard to change once hundreds of records exist. Make them fir
 {| class="wikitable"
 ! Step !! What to enter !! Why at this point
 |-
-| 1 || '''The artist''': main data, biographies, selected languages, tags, categories, templates || Everything else belongs to the artist's catalogue; tags, categories and templates speed up entering the artworks.
+| 1 || '''[[Artists|The artist]]''': [[Glossary#MainData|main data]], biographies, [[Artists#Selected languages|selected languages]], [[Artists#Tags|tags]], [[Artists#Definition of categories|categories]], [[Artists#Templates|templates]] || Everything else belongs to the artist's catalogue; tags, categories and templates speed up entering the artworks.
 |-
-| 2 || '''The directory''': collectors, galleries, museums, printers, publishers, photographers, authors || Artworks, publications and events all refer to people and institutions.
+| 2 || '''[[Directory|The directory]]''': collectors, galleries, museums, printers, publishers, photographers, authors || Artworks, publications and events all refer to people and institutions.
 |-
-| 3 || '''Publications and events''': the literature and the exhibitions || Artworks cite publications and are shown in exhibitions; both must exist to be linked.
+| 3 || '''[[Publications|Publications]] and [[Events|events]]''': the literature and the exhibitions || Artworks cite publications and are shown in exhibitions; both must exist to be linked.
 |-
-| 4 || '''The artworks''': main data first, then the sections || The core of the catalogue; with steps 1–3 done, most sections are filled by picking from lists.
+| 4 || '''[[Objects|The artworks]]''': main data first, then the sections || The core of the catalogue; with steps 1–3 done, most sections are filled by picking from lists.
 |-
-| 5 || '''Connections''': relations between artworks, suites, exhibited works, citations || Some links only make sense once both sides exist.
+| 5 || '''[[Relations|Connections]]''': relations between artworks, [[Glossary#Suite|suites]], exhibited works, [[Sources and citations|citations]] || Some links only make sense once both sides exist.
 |-
 | 6 || '''Review and publish''' || See [[#From draft to publication|below]].
 |}
@@ -77,13 +77,13 @@ The order is a guide, not a rule. In practice the directory grows throughout the
 <!--T:7-->
 === Entering an artwork ===
 Within one artwork, this order works well:
-# '''Main data:''' title (or untick ''The work has a title'' for untitled works), ''Type of work'', creation date, ''Reference''. Untick ''Public'' in the creation form, where it is ticked at first, to keep the work a draft for now.
-# '''Parts of the object''', if the work consists of several parts. Other sections can refer to a single part, so the parts must exist first.
-# '''Physical description:''' ''Materials & Techniques'', ''Dimensions'', ''Attributes'' (signatures and inscriptions).
-# '''People and history:''' ''Agents'', ''Attribution'', ''Provenance'', ''Transactions'', ''Dates''.
-# '''Literature and exhibitions:''' ''References'', ''Exhibitions''.
-# '''Images''', with one image set as the main image for web.
-# '''Editions''' for prints, '''Copies''' for sculptures and multiples.
+# '''[[Objects#The main data|Main data]]:''' title (or untick ''The work has a title'' for untitled works), ''Type of work'', creation date, ''Reference''. Untick ''Public'' in the creation form, where it is ticked at first, to keep the work a draft for now.
+# '''[[Objects#Multi-part works, suites and editions|Parts of the object]]''', if the work consists of several parts. Other sections can refer to a single part, so the parts must exist first.
+# '''[[Objects#Describing the work|Physical description]]:''' ''Materials & Techniques'', ''Dimensions'', ''Attributes'' (signatures and inscriptions).
+# '''[[Objects#People and history|People and history]]:''' ''[[Glossary#Agent|Agents]]'', ''Attribution'', ''Provenance'', ''Transactions'', ''Dates''.
+# '''[[Objects#Literature and exhibitions|Literature and exhibitions]]:''' ''References'', ''Exhibitions''.
+# '''[[Objects#Images|Images]]''', with one image set as the main image for web.
+# '''[[Objects#Multi-part works, suites and editions|Editions]]''' for prints, '''Copies''' for sculptures and [[Glossary#Multiple|multiples]].
 
 <!--T:8-->
 == Two ways to approach the material ==
@@ -95,7 +95,7 @@ This suits catalogues built mainly from literature and archives. Each step leave
 
 <!--T:10-->
 === From the images ===
-Start from a collection of photographs, for example a studio or estate archive. '''Mass New Objects Upload''' creates a new artwork record for each uploaded image. You then complete each record and add the sources as you identify them. For single additions, '''Easy object creation''' in the ''PRO menu'' is the quick way in.
+Start from a collection of photographs, for example a studio or estate archive. '''[[Objects#Creating an object|Mass New Objects Upload]]''' creates a new artwork record for each uploaded image. You then complete each record and add the sources as you identify them. For single additions, '''Easy object creation''' in the ''[[Glossary#PROMenu|PRO menu]]'' is the quick way in.
 
 <!--T:11-->
 This suits catalogues where the works are known before their documentation is.
@@ -117,16 +117,16 @@ A record is a draft as long as ''Public'' is not ticked. Drafts are visible only
 <!--T:15-->
 == Correcting and deleting ==
 * '''Prefer hiding to deleting.''' To take a record off open.cr, untick ''Public''; nothing is lost, and the links to it stay.
-* '''Whole works''' are deleted on a page of their own, which lists what goes with the work and asks for a typed confirmation and your password. For 60 days the platform administrator can put the work back (see [[Objects#Deleting a work|Deleting a work]]). Everything else you delete, such as a single entry, an image or an event, is gone for good.
+* '''Whole works''' are deleted on a page of their own, which lists what goes with the work and asks for a typed confirmation and your password. For 60 days the [[Glossary#PlatformAdministrator|platform administrator]] can put the work back (see [[Objects#Deleting a work|Deleting a work]]). Everything else you delete, such as a single entry, an image or an event, is gone for good.
 * '''Works entered twice''' are merged, not deleted (see [[Objects#Finding and merging duplicates|Finding and merging duplicates]]).
 * '''Shared records''': a publication, event or directory entry used by several artists' catalogues can only be deleted by someone with editing rights for all of them. In practice, ask the platform administrator.
 * '''Images''' are removed through the image tools, so that the files and the catalogue stay in step.
 
 <!--T:18-->
 == Keeping track of changes ==
-* '''On the record:''' in ''Edit Mode'', the page of a work, an artist, a directory entry, an event, a publication or a source says when the record was created and last changed, and by whom.
-* '''For an artist:''' ''List of recently modified records'', on the start page of the ''PRO menu'', lists the works, events and publications that were changed last, newest first, with the time (in UTC) and the person. You can limit it to one kind of record and to a period.
-* '''By email:''' under ''E-mails about changes'' in your ''Settings'' on the editors' site, artist.open.cr, choose ''Daily'' to get a message in the morning if something has changed in your artists' catalogues. You choose the kinds of records, and whether your own changes count.
+* '''On the record:''' in ''[[Glossary#EditMode|Edit Mode]]'', the page of a work, an artist, a directory entry, an event, a publication or a source says when the record was created and last changed, and by whom.
+* '''For an artist:''' ''List of recently modified records'', on the start page of the ''PRO menu'', lists the works, events and publications that were changed last, newest first, with the time (in [[Glossary#UTC|UTC]]) and the person. You can limit it to one kind of record and to a period.
+* '''By email:''' under ''E-mails about changes'' in your ''Settings'' on the [[Glossary#EditorsSite|editors' site]], artist.open.cr, choose ''Daily'' to get a message in the morning if something has changed in your artists' catalogues. You choose the kinds of records, and whether your own changes count.
 
 <!--T:16-->
 == Who can do what ==

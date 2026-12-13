@@ -1,3 +1,3 @@
 <!--T:1-->
-'''Guide des rédacteurs :''' [[How openCR is structured/fr|La structure d’openCR]] · [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]] · [[Relations/fr|Relations]] · [[Sources and citations/fr|Sources et citations]] · [[Field reference/fr|Référence des champs]]<br />
+'''Guide des rédacteurs :''' [[How openCR is structured/fr|La structure d’openCR]] · [[Building a catalogue raisonné/fr|Élaborer un catalogue raisonné]] · [[Relations/fr|Relations]] · [[Sources and citations/fr|Sources et citations]] · [[Field reference/fr|Référence des champs]] · [[Glossary/fr|Glossaire]]<br />
 '''Entités :''' [[Artists/fr|Artistes]] · [[Objects/fr|Œuvres]] · [[Publications/fr|Publications]] · [[Events/fr|Événements]] · [[Directory/fr|Carnet d’adresses]] · [[Dealers and offers/fr|Marchands et offres]]

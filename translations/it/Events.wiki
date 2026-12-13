@@ -9,17 +9,17 @@ Un evento viene creato per un artista; altri artisti possono parteciparvi. Quest
 
 <!--T:3-->
 == Prima di creare un evento ==
-* '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’amministratore della piattaforma. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti correlati''; non crei una seconda scheda.
-* '''Persone e istituzioni''': organizzatori, curatori, gallerie, musei, sponsor e prestatori sono voci della [[Directory/it|rubrica]]. Nella finestra pop-up di ''Persone ed enti correlati'', il link ''Nuova voce della rubrica'' apre ''Creazione semplice di una voce della rubrica'' in una nuova scheda del browser, per una voce che manca; in seguito la cerchi nella finestra. I prestatori devono esistere nella rubrica prima di poter essere scelti. La sede di un luogo, invece, si scrive come testo.
-* '''Scelga il nome breve.''' L’''Alias'' identifica l’evento ovunque lo si possa scegliere, per esempio quando si inseriscono le mostre di un’opera; la maggior parte degli elenchi lo mostra con il tipo di evento e l’anno. Usi uno schema coerente, come luogo e anno.
+* '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti correlati''; non crei una seconda [[Glossary/it#Record|scheda]].
+* '''Persone e istituzioni''': organizzatori, curatori, gallerie, musei, sponsor e prestatori sono voci della [[Directory/it|rubrica]]. Nella finestra pop-up di ''Persone ed enti correlati'', il link ''Nuova voce della rubrica'' apre ''[[Directory/it#La scheda principale|Creazione semplice di una voce della rubrica]]'' in una nuova scheda del browser, per una voce che manca; in seguito la cerchi nella finestra. I prestatori devono esistere nella rubrica prima di poter essere scelti. La sede di un luogo, invece, si scrive come testo.
+* '''Scelga il nome breve.''' L’''[[Glossary/it#Alias|Alias]]'' identifica l’evento ovunque lo si possa scegliere, per esempio quando si inseriscono le mostre di un’opera; la maggior parte degli elenchi lo mostra con il tipo di evento e l’anno. Usi uno schema coerente, come luogo e anno.
 
 <!--T:17-->
 == Creare un evento ==
-'''Creazione semplice di un evento''' nel ''Menu PRO'' crea un evento per l’artista in un unico modulo: il tipo di evento, il nome, l’alias, il riferimento, una prima descrizione (salvata nella lingua della pagina), la relazione dell’artista con l’evento, un primo luogo con le sue date e fino a due persone o enti con i loro ruoli, scelti tra le voci della rubrica del catalogo dell’artista. Il tipo, l’alias e l’anno di inizio sono obbligatori. Come la finestra pop-up, il modulo rifiuta un alias che un altro evento ha già: indica quell’evento e ne chiede uno diverso. La casella ''Pubblico'' è selezionata all’inizio; la deselezioni finché la scheda è incompleta. Tutto il resto si aggiunge in seguito nella pagina dell’evento, in ''Modalità di modifica''.
+'''Creazione semplice di un evento''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'' crea un evento per l’artista in un unico modulo: il tipo di evento, il nome, l’alias, il riferimento, una prima descrizione (salvata nella lingua della pagina), la relazione dell’artista con l’evento, un primo luogo con le sue date e fino a due persone o enti con i loro ruoli, scelti tra le voci della rubrica del catalogo dell’artista. Il tipo, l’alias e l’anno di inizio sono obbligatori. Come la finestra pop-up, il modulo rifiuta un alias che un altro evento ha già: indica quell’evento e ne chiede uno diverso. La casella ''Pubblico'' è selezionata all’inizio; la deselezioni finché la scheda è incompleta. Tutto il resto si aggiunge in seguito nella pagina dell’evento, in ''[[Glossary/it#EditMode|Modalità di modifica]]''.
 
 <!--T:4-->
 == I dati principali ==
-I dati principali di un evento si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID dell’evento apre ''Dati principali dell’evento''. La finestra è volutamente breve:
+I [[Glossary/it#MainData|dati principali]] di un evento si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID dell’evento apre ''Dati principali dell’evento''. La finestra è volutamente breve:
 * '''Pubblico (visibile su open.cr)''': pubblica l’evento. Lo lasci deselezionato finché la scheda non è completa.
 * '''Tipo di evento''': ce ne sono circa 60, per esempio Mostra personale, Mostra collettiva, Esposizione in fiera, Premio, Borsa di studio, Onorificenza, Commissione, Conferenza, Performance, Pubblicazione, Nascita, Decesso, Matrimonio, Viaggio e Trasloco / Emigrazione. È obbligatorio. Si possono aggiungere opere solo ai tipi di evento che possono comprendere opere: le mostre e le fiere, ma anche, per esempio, Premio, Vendita, Commissione, Performance e Pubblicazione; non, per esempio, Esposizione (solo per la biografia), Borsa di studio, Onorificenza, Conferenza, Viaggio, Nascita o Matrimonio (si veda [[#Opere esposte|sotto]]).
 * '''Nome dell’evento''': un solo nome per tutte le lingue. Senza nome, la pagina mostra soltanto il tipo di evento.
@@ -36,7 +36,7 @@ Il cestino dopo i dati principali elimina l’intero evento, con i suoi luoghi, 
 
 <!--T:6-->
 == Dove e quando ==
-'''Luoghi e date''' registra dove e quando si è svolto l’evento: la ''Sede'', la città e il paese, e le date di inizio e di fine. Ogni data ha giorno, mese e anno e una precisazione per le date incerte (approssimativo, prima e così via); lasci vuoti il giorno e il mese se non sono noti. Un luogo può avere anche una durata con la sua unità di tempo, per esempio per una performance; la pagina la mostra dopo le date. Va compilato almeno uno tra la sede, la città, il paese e l’anno di inizio.
+'''Luoghi e date''' registra dove e quando si è svolto l’evento: la ''Sede'', la città e il paese, e le date di inizio e di fine. Ogni data ha giorno, mese e anno e una [[Glossary/it#Qualifier|precisazione]] per le date incerte (approssimativo, prima e così via); lasci vuoti il giorno e il mese se non sono noti. Un luogo può avere anche una durata con la sua unità di tempo, per esempio per una performance; la pagina la mostra dopo le date. Va compilato almeno uno tra la sede, la città, il paese e l’anno di inizio.
 
 <!--T:7-->
 Una mostra itinerante è '''un solo''' evento con più luoghi, uno per ogni sede e con le proprie date. Non è un evento separato per ogni sede.
@@ -53,12 +53,12 @@ In una mostra itinerante, il ruolo di una persona o di un ente si può limitare 
 <!--T:10-->
 == Opere esposte ==
 '''Opere correlate''' elenca le opere presentate nell’evento, soprattutto in una mostra o in una fiera. La sua icona (+) compare solo per i tipi di evento che possono comprendere opere (si veda [[#I dati principali|sopra]]). Per ogni opera si possono registrare:
-* il '''Riferimento''': per esempio il numero dell’opera nel catalogo della mostra o il suo numero di lotto;
+* il '''Riferimento''': per esempio il numero dell’opera nel catalogo della mostra o il suo [[Glossary/it#LotNumber|numero di lotto]];
 * il '''Titolo usato nella mostra''', se l’opera è stata esposta con un altro titolo;
 * il '''Prestatore''': la voce della [[Directory/it|rubrica]] che ha prestato l’opera.
 
 <!--T:11-->
-È lo stesso elenco della sezione ''Mostre'' di un’[[Objects/it|opera]], visto dall’altro lato. Per registrare un’intera mostra, la via più rapida è aggiungere qui le sue opere: la finestra pop-up cerca le opere dell’artista per numero di catalogo, titolo o ID e, se si sceglie una suite, una casella aggiunge anche le opere della suite non ancora elencate, con lo stesso prestatore; il loro riferimento e il loro titolo restano vuoti. Un’opera può essere elencata una sola volta per evento. Si possono aggiungere opere solo di artisti elencati in ''Artisti correlati'' di cui può modificare il catalogo. La scelta di una mostra come tipo di evento non aggiunge di per sé nessuna opera.
+È lo stesso elenco della sezione ''Mostre'' di un’[[Objects/it|opera]], visto dall’altro lato. Per registrare un’intera mostra, la via più rapida è aggiungere qui le sue opere: la finestra pop-up cerca le opere dell’artista per numero di catalogo, titolo o ID e, se si sceglie una [[Glossary/it#Suite|suite]], una casella aggiunge anche le opere della suite non ancora elencate, con lo stesso prestatore; il loro riferimento e il loro titolo restano vuoti. Un’opera può essere elencata una sola volta per evento. Si possono aggiungere opere solo di artisti elencati in ''Artisti correlati'' di cui può modificare il catalogo. La scelta di una mostra come tipo di evento non aggiunge di per sé nessuna opera.
 
 <!--T:12-->
 == Pubblicazioni ==

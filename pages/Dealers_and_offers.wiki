@@ -9,7 +9,7 @@ This area is separate from the catalogue itself: offers never change the catalog
 
 <!--T:3-->
 == Dealers ==
-A dealer is a seller with their own openCR login, linked to one [[Directory|directory]] entry, which is how the dealer appears to visitors. Dealers are set up and managed by the '''platform administrator''':
+A dealer is a seller with their own openCR login, linked to one [[Directory|directory]] entry, which is how the dealer appears to visitors. Dealers are set up and managed by the '''[[Glossary#PlatformAdministrator|platform administrator]]''':
 * the role of the dealer's account, ''Advertiser'' or ''Advertiser unlimited'';
 * the '''Login user''' and the '''Directory record''' of the dealer (one login and one directory entry per dealer);
 * whether the dealer is '''Active''', and optionally the period of the agreement (''Active from'', ''Active to'');
@@ -21,13 +21,13 @@ An ''Advertiser'' can offer public works by the public artists on that list only
 
 <!--T:5-->
 == Offers ==
-Offers are made on the editors' site, artist.open.cr.
-* '''One work:''' on the work's page, the plus icon next to '''My offerings''' (''Add to my offerings'') creates an offer and opens it in a pop-up; ''Cancel'' removes it again as long as nothing has been saved in it. The offers of the work, its editions and its parts are listed there, each with a pencil to change it, an icon to copy it and a bin to delete it. ''Copy this offering'' is meant for a second copy of the same work: prices and texts are copied, the copy number and the stock number are not.
+Offers are made on the [[Glossary#EditorsSite|editors' site]], artist.open.cr.
+* '''One work:''' on the work's page, the plus icon next to '''My offerings''' (''Add to my offerings'') creates an offer and opens it in a pop-up; ''Cancel'' removes it again as long as nothing has been saved in it. The offers of the work, its [[Glossary#Edition|editions]] and its parts are listed there, each with a pencil to change it, an icon to copy it and a bin to delete it. ''Copy this offering'' is meant for a second copy of the same work: prices and texts are copied, the copy number and the stock number are not.
 * '''Several works:''' put them in the [[Your account#Cart|cart]], tick them there and click ''Add to my offerings''. Each becomes one offer and leaves the cart.
 * '''An artist's work in general:''' ''My works for sale'' on the dashboard opens the page '''My offerings''' (in English only), which lists all your offers. ''New general advert (whole artist)'' there makes an advert for the artist.
 A new offer is '''not public''': visitors see it only once you tick ''Public: visitors see this offer''. Who can make and manage which offers:
 * a '''dealer''': their own;
-* an '''artist administrator''': those in which their artists sell their own work. An '''artist editor''' cannot sell;
+* an '''[[Building a catalogue raisonné#Who can do what|artist administrator]]''': those in which their artists sell their own work. An '''artist editor''' cannot sell;
 * the '''platform administrator''': all of them.
 
 <!--T:6-->

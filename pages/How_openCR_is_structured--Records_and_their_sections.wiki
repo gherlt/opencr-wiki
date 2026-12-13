@@ -2,10 +2,10 @@
 {{Draft}}
 <translate>
 <!--T:1-->
-Every record in openCR has '''main data''' with its basic information, and '''sections''' for information that can occur more than once. An artwork, for example, can have several titles, several measurements (image, sheet, frame) and a long ownership history; each of these is a list of entries in its own section.
+Every [[Glossary#Record|record]] in openCR has '''main data''' with its basic information, and '''sections''' for information that can occur more than once. An artwork, for example, can have several titles, several measurements (image, sheet, frame) and a long [[Objects#Provenance|ownership history]]; each of these is a list of entries in its own section.
 
 <!--T:2-->
-This page lists the sections of each entity, named as they appear on the record's page. In ''Edit Mode'', a pencil at the top of the page opens the main data in a pop-up; the plus icon next to a section's heading adds an entry, the pencil before an entry changes it, and the bin after it deletes it. Most pages also have the blocks ''Sources'' and ''Notes'' (see [[Sources and citations]]). For the overall picture, see [[How openCR is structured]].
+This page lists the sections of each entity, named as they appear on the record's page. In ''[[Glossary#EditMode|Edit Mode]]'', a pencil at the top of the page opens the main data in a pop-up; the plus icon next to a section's heading adds an entry, the pencil before an entry changes it, and the bin after it deletes it. Most pages also have the blocks ''Sources'' and ''Notes'' (see [[Sources and citations]]). For the overall picture, see [[How openCR is structured]].
 
 <!--T:3-->
 == Objects (artworks) ==
@@ -20,19 +20,19 @@ This page lists the sections of each entity, named as they appear on the record'
 |-
 | Dimensions || The dimensions, one row per measured part (for example image, sheet, frame)
 |-
-| Parts of the object || The named parts of a multi-part work, such as the panels of a triptych
+| Parts of the object || The named parts of a multi-part work, such as the panels of a [[Glossary#MultiPartWork|triptych]]
 |-
-| Editions || The editions of a print: regular edition, artist's proofs, trial proofs and so on
+| [[Glossary#Edition|Editions]] || The editions of a print: regular edition, [[Glossary#ArtistsProof|artist's proofs]], [[Glossary#TrialProof|trial proofs]] and so on
 |-
-| Copies || The casts or copies of a sculpture or multiple
+| Copies || The [[Glossary#Cast|casts]] or copies of a sculpture or multiple
 |-
 | Individual copies || Single physical copies, such as one cast or one impression, each entered on a page of its own
 |-
 | Other Titles || Further titles of the work: alternative, translated, or as used in a particular publication
 |-
-| Agents || People and institutions involved with the work: printer, publisher, foundry, photographer, co-author
+| [[Glossary#Agent|Agents]] || People and institutions involved with the work: printer, publisher, foundry, photographer, co-author
 |-
-| Attribution || The opinions on whether the work is by the artist
+| [[Objects#Attribution|Attribution]] || The opinions on whether the work is by the artist
 |-
 | Dates || Dated events in the life of the work, such as signing, printing or restoration
 |-
@@ -44,13 +44,13 @@ This page lists the sections of each entity, named as they appear on the record'
 |-
 | References || The literature that mentions or reproduces the work
 |-
-| Tags || The artist's tags and the general tags that apply to this work
+| [[Artists#Tags|Tags]] || The artist's tags and the general tags that apply to this work
 |-
 | Related objects || Links to other works: study for, copy of, version of and similar
 |-
 | Notes || Remarks on the work, public or private
 |-
-| Corrections and supplements || Records with what another source corrects or adds
+| [[Objects#Classification|Corrections and supplements]] || Records with what another source corrects or adds
 |}
 The images are shown in the left-hand column of the page. In ''Edit Mode'', ''Upload an image'' adds one and ''Images management'' lists them (see [[Objects#Images|Images]]).
 
@@ -70,9 +70,9 @@ The artist's home page shows the main data. The sections are on the details page
 |-
 | Artist - selected languages || The languages the artist's catalogue is meant to be published in (shown in ''Edit Mode'' only)
 |-
-| Template Management || Templates with materials and techniques for new artworks (shown to the artist's editors only)
+| Template Management || [[Artists#Templates|Templates]] with materials and techniques for new artworks (shown to the artist's editors only)
 |-
-| Definition of categories || The object types that this catalogue assigns to another category than the general mapping, used for filtering the catalogue
+| Definition of categories || The object types that this catalogue assigns to another [[Artists#Definition of categories|category]] than the general mapping, used for filtering the catalogue
 |-
 | Artist-specific tags || The artist's own keywords for grouping artworks
 |-

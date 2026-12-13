@@ -2,7 +2,7 @@
 openCR besuchen
 
 <!--T:1-->
-[https://open.cr/deu/index openCR] veröffentlicht die Werkverzeichnisse mehrerer Künstler: vollständige, dokumentierte Verzeichnisse ihrer Werke mit Abbildungen, Materialien, Maßen, Provenienz, Ausstellungen und Literatur. Alles, was Sie auf der Website sehen, können Sie frei einsehen; ein Konto ist dafür nicht nötig.
+[https://open.cr/deu/index openCR] veröffentlicht die [[Glossary/de#CatalogueRaisonne|Werkverzeichnisse]] mehrerer Künstler: vollständige, dokumentierte Verzeichnisse ihrer Werke mit Abbildungen, Materialien, Maßen, [[Glossary/de#Provenance|Provenienz]], Ausstellungen und Literatur. Alles, was Sie auf der Website sehen, können Sie frei einsehen; ein Konto ist dafür nicht nötig.
 
 <!--T:2-->
 Diese Seite ist ein kurzer Rundgang. Die folgenden Seiten gehen ins Detail: [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]], [[Reading an artwork page/de|Eine Werkseite lesen]] und [[Biography, bibliography and exhibitions/de|Biographie, Bibliographie und Ausstellungen]].
@@ -47,7 +47,7 @@ Die Seite jedes Künstlers beginnt mit einem Menü, das durch das Werkverzeichni
 |-
 | '''Werke zum Verkauf''' || Die Werke des Künstlers, die Galerien, Händler oder der Künstler selbst zum Verkauf anbieten (siehe [[Reading an artwork page/de#Werke zum Verkauf|Werke zum Verkauf]])
 |-
-| '''PRO-Menü''' || Weitere Listen und Filter für eingeloggte Benutzer; für die Bearbeiter des Werkverzeichnisses ihr Arbeitsbereich. Wird nur angezeigt, wenn Sie eingeloggt sind.
+| '''[[Glossary/de#PROMenu|PRO-Menü]]''' || Weitere Listen und Filter für eingeloggte Benutzer; für die Bearbeiter des Werkverzeichnisses ihr Arbeitsbereich. Wird nur angezeigt, wenn Sie eingeloggt sind.
 |}
 
 <!--T:8-->

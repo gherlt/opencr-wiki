@@ -1,10 +1,10 @@
 <languages/>
 __NOTOC__
 <div style="font-size:1.15em; margin-bottom:1em;">
-<translate><!--T:1--> '''openCR''' is a platform for compiling, publishing and consulting '''catalogues raisonnés''': complete, scholarly records of an artist's work. For every artwork, a catalogue raisonné documents its images, materials, measurements, inscriptions, ownership history, exhibitions and the literature that mentions it.</translate>
+<translate><!--T:1--> '''openCR''' is a platform for compiling, publishing and consulting '''[[Glossary#CatalogueRaisonne|catalogues raisonnés]]''': complete, scholarly records of an artist's work. For every artwork, a catalogue raisonné documents its images, materials, measurements, inscriptions, [[Glossary#Provenance|ownership history]], exhibitions and the literature that mentions it.</translate>
 </div>
 
-<translate><!--T:2--> This wiki explains how openCR works. It is written for the people who build catalogues on openCR, the '''artist administrators''', and for the visitors who consult them. The page '''[[Features]]''' sums up what openCR can do. A catalogue does not have to be complete or scholarly: you can also start much more simply, with photos and a few facts. See [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]</translate>
+<translate><!--T:2--> This wiki explains how openCR works. It is written for the people who build catalogues on openCR, the '''[[Building a catalogue raisonné#Who can do what|artist administrators]]''', and for the visitors who consult them. The page '''[[Features]]''' sums up what openCR can do. A catalogue does not have to be complete or scholarly: you can also start much more simply, with photos and a few facts. See [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]</translate>
 
 <div style="border:1px solid #a2a9b1; background:#f8f9fa; color:#202122; padding:0.5em 1em; margin:1em 0;"><translate><!--T:3--> The wiki is under construction. Pages marked as ''draft'' may still change. The texts of this wiki are written by Claude, an AI model. [[OpenCR Wiki:About|More about this]]</translate></div>
 

@@ -2,7 +2,7 @@
 Werke
 
 <!--T:1-->
-'''Werke''' sind die Kunstwerke eines Werkverzeichnisses: jedes Gemälde, jede Grafik, Skulptur, Zeichnung und Fotografie, jedes Buch und jede Installation, die der Künstler geschaffen hat. Sie sind das Herz eines Werkverzeichnisses und der Datensatz mit den meisten Details. Jedes Werk gehört zum Werkverzeichnis eines Künstlers.
+'''Werke''' sind die Kunstwerke eines Werkverzeichnisses: jedes Gemälde, jede Grafik, Skulptur, Zeichnung und Fotografie, jedes Buch und jede Installation, die der Künstler geschaffen hat. Sie sind das Herz eines Werkverzeichnisses und der [[Glossary/de#Record|Datensatz]] mit den meisten Details. Jedes Werk gehört zum Werkverzeichnis eines Künstlers.
 
 <!--T:2-->
 Diese Seite erklärt, wie ein Werk aufgebaut ist und worauf zu achten ist. Die Liste aller Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
@@ -10,18 +10,18 @@ Diese Seite erklärt, wie ein Werk aufgebaut ist und worauf zu achten ist. Die L
 <!--T:3-->
 == Ein Werk anlegen ==
 Es gibt mehrere Wege, die alle zum gleichen Datensatz führen:
-* '''Objekterstellung''' im ''PRO-Menü'': der schnelle Weg, ein einzelnes Werk mit seiner Abbildung hinzuzufügen.
+* '''Objekterstellung''' im ''[[Glossary/de#PROMenu|PRO-Menü]]'': der schnelle Weg, ein einzelnes Werk mit seiner Abbildung hinzuzufügen.
 * '''Objekterstellung – Schritt für Schritt''' im ''PRO-Menü'': dasselbe in einem Formular, das Schritt für Schritt durch die Daten des Werks führt.
-* '''Massen-Upload neuer Objekte''' unter ''Massen-Upload'': legt für einen ganzen Ordner auf einmal je hochgeladener Abbildung ein Werk an. Eine Seite mit Vorgabewerten gilt für den ganzen Stapel, darunter der Objekttyp, das Entstehungsjahr, der Titel, die Suite, eine Vorlage, Tags, die Maße, der Fotograf und die Bildeinstellungen, Attribute, bis zu zwei Beteiligte und eine Quelle, die bei jeder hochgeladenen Abbildung als Quellenangabe eingetragen wird; alles andere ergänzen Sie danach Werk für Werk.
+* '''Massen-Upload neuer Objekte''' unter ''Massen-Upload'': legt für einen ganzen Ordner auf einmal je hochgeladener Abbildung ein Werk an. Eine Seite mit Vorgabewerten gilt für den ganzen Stapel, darunter der Objekttyp, das Entstehungsjahr, der Titel, die [[Glossary/de#Suite|Suite]], eine Vorlage, [[Artists/de#Tags|Tags]], die Maße, der Fotograf und die Bildeinstellungen, Attribute, bis zu zwei [[Glossary/de#Agent|Beteiligte]] und eine Quelle, die bei jeder hochgeladenen Abbildung als Quellenangabe eingetragen wird; alles andere ergänzen Sie danach Werk für Werk.
 * '''Massen-Upload mit Dublettenprüfung''', ebenfalls unter ''Massen-Upload'', ist für einen Stapel verschiedener Werke gedacht. Er vergleicht die Fotos mit den Abbildungen im Werkverzeichnis des Künstlers und untereinander. Sobald Sie über die möglichen Dubletten entschieden haben, erfassen Sie jedes verbleibende Foto als eigenes Werk, mit der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular. Alle Bearbeiter des Künstlers sehen die offenen Stapel und können gemeinsam daran arbeiten.
-* '''Datensatzkopie erstellen''' oben auf der Seite eines Werks im ''Bearbeitungsmodus'' öffnet eine Seite in einem neuen Tab. Dort können Sie der Kopie einen Titel geben und anhaken, was kopiert wird: die Bestandteile, Auflagen und Zustände; die Daten des Werks und jedes dieser Teile, etwa Materialien, Maße, Attribute, Beteiligte, Daten und Notizen; und was nur zum Werk gehört, etwa sein Platz in einer Suite, weitere Titel, Tags, verknüpfte Werke, Referenzen und Provenienz. Geben Sie keinen Titel an, beginnt der Titel der Kopie mit „copy of“; ihre Referenz beginnt immer so. Zuschreibungen werden nicht kopiert.
+* '''Datensatzkopie erstellen''' oben auf der Seite eines Werks im ''[[Glossary/de#EditMode|Bearbeitungsmodus]]'' öffnet eine Seite in einem neuen Tab. Dort können Sie der Kopie einen Titel geben und anhaken, was kopiert wird: die Bestandteile, [[Glossary/de#Edition|Auflagen]] und Zustände; die Daten des Werks und jedes dieser Teile, etwa Materialien, Maße, Attribute, Beteiligte, Daten und Notizen; und was nur zum Werk gehört, etwa sein Platz in einer Suite, weitere Titel, Tags, verknüpfte Werke, Referenzen und Provenienz. Geben Sie keinen Titel an, beginnt der Titel der Kopie mit „copy of“; ihre Referenz beginnt immer so. Zuschreibungen werden nicht kopiert.
 
 <!--T:4-->
-Ein neues Werk ist zunächst '''öffentlich''': In der ''Objekterstellung'' und im Schritt-für-Schritt-Formular ist ''Öffentlich'' angehakt, unter den Werten der beiden Massen-Uploads ''Objekt öffentlich''. Entfernen Sie den Haken, wenn das Werk ein Entwurf bleiben soll, bis Sie es veröffentlichen. ''Datensatzkopie erstellen'' ist die Ausnahme: Dort ist ''Öffentlich'' zunächst nicht angehakt, auch wenn das Original öffentlich ist.
+Ein neues Werk ist zunächst '''öffentlich''': In der ''Objekterstellung'' und im Schritt-für-Schritt-Formular ist ''Öffentlich'' angehakt, unter den Werten der beiden Massen-Uploads ''Objekt öffentlich''. Entfernen Sie den Haken, wenn das Werk ein [[Building a catalogue raisonné/de#Vom Entwurf zur Veröffentlichung|Entwurf]] bleiben soll, bis Sie es veröffentlichen. ''Datensatzkopie erstellen'' ist die Ausnahme: Dort ist ''Öffentlich'' zunächst nicht angehakt, auch wenn das Original öffentlich ist.
 
 <!--T:5-->
 == Die Hauptdaten ==
-Die Hauptdaten des Werks werden in einem Pop-up bearbeitet: Im ''Bearbeitungsmodus'' öffnet der Stift vor der ID des Werks ''Hauptdaten des Werks''. Die Felder sind in Gruppen angeordnet; die Gruppen für Druckdaten, Gesamtauflage, Skulpturen und den aktuellen Standort erscheinen bei den Objekttypen, für die sie gelten, und bei jedem Werk, das darin bereits Werte hat.
+Die [[Glossary/de#MainData|Hauptdaten]] des Werks werden in einem Pop-up bearbeitet: Im ''Bearbeitungsmodus'' öffnet der Stift vor der ID des Werks ''Hauptdaten des Werks''. Die Felder sind in Gruppen angeordnet; die Gruppen für Druckdaten, Gesamtauflage, Skulpturen und den aktuellen Standort erscheinen bei den Objekttypen, für die sie gelten, und bei jedem Werk, das darin bereits Werte hat.
 
 <!--T:6-->
 === Identität und Titel ===
@@ -41,13 +41,13 @@ Die Hauptdaten des Werks werden in einem Pop-up bearbeitet: Im ''Bearbeitungsmod
 === Datum und Ort der Entstehung ===
 * Erfassen Sie, was bekannt ist: '''Jahr''' und, soweit bekannt, '''Monat''' und '''Tag'''. Ein Monat braucht ein Jahr, und ein Tag braucht einen Monat.
 * Für einen Zeitraum von mehreren Jahren enthält '''Ab Jahr''' das erste und ''Jahr'' das letzte Jahr.
-* Versehen Sie unsichere Datierungen mit einem '''Zusatz''' (ungefähr, vor, nach, frühestens, spätestens usw.), statt sie leer zu lassen. Ein Zusatz kann auch ohne Jahr stehen, zum Beispiel wenn das Datum unbekannt ist.
+* Versehen Sie unsichere Datierungen mit einem '''[[Glossary/de#Qualifier|Zusatz]]''' (ungefähr, vor, nach, frühestens, spätestens usw.), statt sie leer zu lassen. Ein Zusatz kann auch ohne Jahr stehen, zum Beispiel wenn das Datum unbekannt ist.
 * '''Ort''' und '''Land''' halten fest, wo das Werk entstanden ist.
 
 <!--T:9-->
 === Typspezifische Felder ===
 Je nach Objekttyp erscheinen weitere Gruppen:
-* '''Grafiken und Bücher:''' ''Druckdaten'' mit Papier, Wasserzeichen, Papiergewicht und der Zahl der Platten und Farben sowie ''Gesamtauflage'' mit der Auflagenhöhe und ihrem Zusatz.
+* '''Grafiken und Bücher:''' ''Druckdaten'' mit Papier, Wasserzeichen, Papiergewicht und der Zahl der Platten und Farben sowie ''Gesamtauflage'' mit der [[Glossary/de#PrintRun|Auflagenhöhe]] und ihrem Zusatz.
 * '''Skulpturen und Multiples:''' ''Skulptur und Multiple'' mit der Angabe, ob ein Modell vorhanden ist und ob es mehrere Exemplare gibt, sowie ''Gesamtauflage''.
 * '''Gemälde, Zeichnungen, Aquarelle, Fotografien, Skulpturen, Multiples, Installationen und einige andere Typen:''' ''Aktueller Standort'' mit dem Standort, dem Land und dem Erhaltungszustand. Der Erhaltungszustand wird auf der Seite nicht angezeigt.
 Monotypien, Plakate, Papierarbeiten, Entwürfe, Farbzeichnungen und Texte haben keine solche Gruppe.
@@ -63,17 +63,17 @@ Im ''Bearbeitungsmodus'' öffnet das Plus-Symbol neben der Überschrift eines Ab
 <!--T:11-->
 == Das Werk beschreiben ==
 * '''Materialien & Techniken''': woraus das Werk besteht, etwa Öl auf Leinwand oder Radierung auf Papier. Die Liste der Materialien ist lang; tippen Sie, um darin zu suchen. Jeder Eintrag hat eine Position, die die Reihenfolge bestimmt, und kann eine Menge mit ihrer Einheit, eine Marke, das Papier mit Modell und Gewicht und das Herkunftsland haben. ''Vorlage anwenden'' (nur für das Werk als Ganzes) fügt hinter den vorhandenen Zeilen die Zeilen einer Vorlage für diesen Objekttyp an, einer allgemeinen oder einer eigenen des Künstlers (siehe [[Artists/de#Vorlagen|Vorlagen]]).
-* '''Farben''': die Farben des Werks, eines Bestandteils oder einer Auflage oder eines einzelnen Eintrags unter ''Materialien & Techniken''. Sie werden aus den Farben des Art & Architecture Thesaurus (AAT) von Getty gewählt; jede kann eine Anmerkung haben, etwa eine Pantone-Nummer.
+* '''Farben''': die Farben des Werks, eines Bestandteils oder einer Auflage oder eines einzelnen Eintrags unter ''Materialien & Techniken''. Sie werden aus den Farben des [[Glossary/de#AAT|Art & Architecture Thesaurus (AAT)]] von Getty gewählt; jede kann eine Anmerkung haben, etwa eine Pantone-Nummer.
 * '''Maße''': eine Zeile je gemessenem Teil, zum Beispiel Bild, Blatt und Rahmen. Eine Zeile hat bis zu drei Werte (meist Höhe × Breite × Tiefe), jeder mit seinem Zusatz, und eine Einheit für die ganze Zeile: Zentimeter, sofern Sie keine andere wählen.
-* '''Attribute''': jedes Zeichen auf dem Werk: signiert, datiert, nummeriert, gestempelt, monogrammiert, mit Wasserzeichen und vieles mehr. Jeder Eintrag kann seine Stelle auf dem Werk, den Text auf dem Werk so, wie er geschrieben ist, und einen [[Directory/de|Adressbucheintrag]] haben, zum Beispiel die in einer Widmung genannte Person; dieser Eintrag ist nie der Künstler. Ein identischer Eintrag (gleiches Attribut, gleicher Text, gleiche Stelle und gleicher Adressbucheintrag) wird abgelehnt.
+* '''Attribute''': jedes Zeichen auf dem Werk: signiert, datiert, nummeriert, gestempelt, [[Glossary/de#Monogram|monogrammiert]], mit [[Glossary/de#Watermark|Wasserzeichen]] und vieles mehr. Jeder Eintrag kann seine Stelle auf dem Werk, den Text auf dem Werk so, wie er geschrieben ist, und einen [[Directory/de|Adressbucheintrag]] haben, zum Beispiel die in einer Widmung genannte Person; dieser Eintrag ist nie der Künstler. Ein identischer Eintrag (gleiches Attribut, gleicher Text, gleiche Stelle und gleicher Adressbucheintrag) wird abgelehnt.
 
 <!--T:12-->
 == Mehrteilige Werke, Suiten und Auflagen ==
 Mehrere Strukturen beschreiben Werke, die aus mehr als einem Stück bestehen oder zu einer Gruppe gehören. Die Seite [[Relations/de|Beziehungen]] erklärt sie im Einzelnen; kurz gesagt:
-* '''Bestandteile des Objektes''': ein Werk aus mehreren Stücken, etwa ein Triptychon. Jeder Bestandteil hat einen Namen, der auf Englisch eingegeben wird (eine Liste bietet gängige Namen mit ihren Übersetzungen an), und eigene Abschnitte für Materialien und Techniken, Attribute, Maße und Beteiligte. Legen Sie die Bestandteile '''zuerst''' an und fügen Sie diese Einträge dann unter dem Bestandteil hinzu, zu dem sie gehören.
+* '''Bestandteile des Objektes''': ein Werk aus mehreren Stücken, etwa ein [[Glossary/de#MultiPartWork|Triptychon]]. Jeder Bestandteil hat einen Namen, der auf Englisch eingegeben wird (eine Liste bietet gängige Namen mit ihren Übersetzungen an), und eigene Abschnitte für Materialien und Techniken, Attribute, Maße und Beteiligte. Legen Sie die Bestandteile '''zuerst''' an und fügen Sie diese Einträge dann unter dem Bestandteil hinzu, zu dem sie gehören.
 * '''Suiten''': einzeln verzeichnete Werke, die eine Serie bilden, etwa eine Grafikmappe. In den Hauptdaten macht ''Gruppe (Suite)'' den eigenen Datensatz der Suite zum ''Kopf einer Gruppe'' mit seiner ''Art der Gruppe'' (Suite, Mappe, Installation, Werkgruppe, Buch oder Serie), die auf den Seiten steht; jedes zugehörige Werk ist ein ''Mitglied einer Gruppe'', mit dem ''Kopf der Gruppe'' und seiner ''Position'' in der Serie.
-* '''Auflagen''' (Grafik): ein Eintrag je Auflage: die reguläre Auflage, Künstlerexemplare, Zustandsdrucke, das ''Bon à tirer'' usw., jeweils mit Art, Zahl der Abzüge und Nummerierung. Jede Auflage hat eigene Abschnitte für Materialien und Techniken, Attribute, Maße, Beteiligte, Daten und Anmerkungen.
-* '''Exemplare''': die Güsse oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine Auflage.
+* '''Auflagen''' (Grafik): ein Eintrag je Auflage: die reguläre Auflage, [[Glossary/de#ArtistsProof|Künstlerexemplare]], [[Glossary/de#TrialProof|Zustandsdrucke]], das ''[[Glossary/de#BonATirer|Bon à tirer]]'' usw., jeweils mit Art, Zahl der [[Glossary/de#Impression|Abzüge]] und Nummerierung. Jede Auflage hat eigene Abschnitte für Materialien und Techniken, Attribute, Maße, Beteiligte, Daten und Anmerkungen.
+* '''Exemplare''': die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multiples, mit denselben Abschnitten wie eine Auflage.
 * '''Einzelexemplare''': einzelne physische Exemplare, etwa ein Guss oder ein Abzug, mit ihrer Kennzeichnung, ihrer Inschrift und ihrem Besitzer. Sie werden auf einer eigenen Seite erfasst.
 * '''Verknüpfte Werke''': Verknüpfungen wie ''ist vorbereitende Studie für'', ''ist Kopie nach'', ''ist Version von'' oder ''ist Farbvariante von''. Erfassen Sie jede Verknüpfung einmal; die umgekehrte Richtung wird automatisch angezeigt, und das Pop-up lehnt dieselbe Verknüpfung ein zweites Mal ab. Nur Werke desselben Künstlers lassen sich verknüpfen.
 
@@ -91,7 +91,7 @@ Mehrere Strukturen beschreiben Werke, die aus mehr als einem Stück bestehen ode
 * '''Beteiligte''': die Personen und Institutionen, die mit dem Werk zu tun haben: Drucker, Verleger, Gießerei, Fotograf, Mitautor und andere. Eine Person kann mehrere Rollen haben, jede davon einmal.
 * '''Zuschreibung''': die Meinungen darüber, ob das Werk vom Künstler stammt (siehe [[#Zuschreibung|unten]]).
 * '''Provenienz''': die Geschichte der Eigentümer, ein Eintrag je Eigentümer mit dem Besitzzeitraum (siehe [[#Provenienz|unten]]).
-* '''Transaktionen''': Verkäufe und Auktionen, mit der Art des Verkaufs, Datum, Preis und Währung, Verkäufer, Käufer und Vermittler sowie dem Ereignis, bei dem der Verkauf stattfand, etwa einer Kunstmesse; bei Auktionen auch mit Losnummer, Startpreis und Schätzwerten. Die verfügbaren Arten sind Atelierverkauf, Ausstellungs- oder Messeverkauf, Privatverkauf, klassische oder Internet-Auktion, Galerieverkauf und Verkauf durch den Verleger.
+* '''Transaktionen''': Verkäufe und Auktionen, mit der Art des Verkaufs, Datum, Preis und Währung, Verkäufer, Käufer und Vermittler sowie dem Ereignis, bei dem der Verkauf stattfand, etwa einer Kunstmesse; bei Auktionen auch mit [[Glossary/de#LotNumber|Losnummer]], Startpreis und Schätzwerten. Die verfügbaren Arten sind Atelierverkauf, Ausstellungs- oder Messeverkauf, Privatverkauf, klassische oder Internet-Auktion, Galerieverkauf und Verkauf durch den Verleger.
 * '''Daten/Dauer''': datierte Ereignisse im Leben des Werks: fertiggestellt, gedruckt, signiert, ausgestellt, restauriert, zerstört und vieles mehr, jeweils mit Datum oder Zeitraum, dem Handelnden und dem Ort.
 
 <!--T:15-->
@@ -135,7 +135,7 @@ Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publi
 <!--T:19-->
 == Abbildungen ==
 Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Bearbeitungsmodus'' hoch oder für viele neue Werke auf einmal mit ''Massen-Upload neuer Objekte''. ''Bildermanagement'' listet die Abbildungen des Werks auf; dort öffnet ''Datensatz bearbeiten'' das Pop-up einer Abbildung. Für jede Abbildung gilt:
-* '''Als Hauptbild Web festlegen''' (nur bei öffentlichen Abbildungen) macht sie zum einzigen Hauptbild des Werks, zum Vorschaubild in Listen und Galerien, und stellt sie an den Anfang. Jedes Werk sollte '''genau eines''' haben. Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''Datenpflege'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
+* '''Als Hauptbild Web festlegen''' (nur bei öffentlichen Abbildungen) macht sie zum einzigen Hauptbild des Werks, zum Vorschaubild in Listen und Galerien, und stellt sie an den Anfang. Jedes Werk sollte '''genau eines''' haben. Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''[[#Vor dem Veröffentlichen|Datenpflege]]'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
 * '''Für Web benutzen''' und '''Für WVZ benutzen''' kennzeichnen die Abbildungen, die für die Website und für das gedruckte Werkverzeichnis bestimmt sind. Vorschaubilder in Suchergebnissen stammen nur von Abbildungen mit Haken bei ''Für Web benutzen''; die Seite des Werks selbst zeigt alle seine öffentlichen Abbildungen.
 * Wählen Sie den Fotografen unter '''Fotograf (Adressbuch)''' und haken Sie ''Fotografen unter dem Bild nennen'' an, um den Bildnachweis anzuzeigen. Beschreiben Sie, was die Abbildung zeigt (Vorderseite, Rückseite, Detail, Signatur), und verwenden Sie den eigenen Haken ''Öffentlich'' der Abbildung.
 * '''Beziehung des Bildes zum Werk''' gibt an, wenn eine Abbildung kein gewöhnliches Bild des Werks ist: ''Historische Ansicht'' (ein früherer Zustand), ''Vergleichsabbildung'', ''Rekonstruktion'', ''Restaurierungsaufnahme'' und andere. Sie steht in der Bildunterschrift. Für ein Bild des Werks, wie es heute ist, lassen Sie ''gewöhnliche Aufnahme'' stehen.
@@ -153,7 +153,7 @@ Wenn Sie in der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular ein F
 == Ein Werk löschen ==
 Der Papierkorb bei den Hauptdaten eines Werks öffnet die Seite '''Ganzen Datensatz löschen'''. Sie zeigt das Werk, führt alles auf, was mit ihm gelöscht wird, etwa Titel, Maße, Provenienz und Abbildungen, und nennt die Verknüpfungen, die verschwinden, während der andere Datensatz bleibt, etwa eine Ausstellung.
 * '''Zum Löschen''' tippen Sie ''LÖSCHEN'' und die ID des Werks ein, wie es die Seite zeigt, und geben Ihr Passwort ein. Die Bestätigung muss getippt werden; sie lässt sich nicht einfügen.
-* '''Was vorher zu klären ist:''' Ein Werk lässt sich nicht löschen, solange es Kopf einer Gruppe mit Mitgliedern ist oder Korrektur- oder Ergänzungsdatensätze, Einzelexemplare oder Angebote hat. Auch Uploads, die noch in seine Gruppe aufgenommen werden sollen, müssen vorher abgeschlossen sein. Die Seite nennt, was im Weg steht. Ein Werk mit einer Art Object ID kann nur der Plattform-Administrator löschen.
+* '''Was vorher zu klären ist:''' Ein Werk lässt sich nicht löschen, solange es Kopf einer Gruppe mit Mitgliedern ist oder Korrektur- oder Ergänzungsdatensätze, Einzelexemplare oder Angebote hat. Auch Uploads, die noch in seine Gruppe aufgenommen werden sollen, müssen vorher abgeschlossen sein. Die Seite nennt, was im Weg steht. Ein Werk mit einer Art Object ID kann nur der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]] löschen.
 * '''Wenn es ein Versehen war:''' Eine Kopie des Werks und seiner Abbildungen bleibt 60 Tage in einem Papierkorb. Bitten Sie den Plattform-Administrator, das Werk zurückzuholen; es kommt mit seiner alten ID und allem, was dazugehört, wieder.
 * '''Wenn das Werk doppelt erfasst wurde''', führen Sie die beiden Datensätze zusammen: Die Seite bringt Sie dorthin. Die Verweise anderer Datensätze gehen dann auf das verbleibende Werk über.
 

@@ -6,8 +6,8 @@ La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il c
 
 <!--T:2-->
 == In alto ==
-* Le '''immagini''' dell’opera. Faccia clic su un’immagine per ingrandirla. Nel caso di una suite, la pagina mostra le immagini delle opere che ne fanno parte.
-* L’'''artista''' e il '''Riferimento''' dell’opera: il suo numero nel catalogo ragionato.
+* Le '''immagini''' dell’opera. Faccia clic su un’immagine per ingrandirla. Nel caso di una [[Glossary/it#Suite|suite]], la pagina mostra le immagini delle opere che ne fanno parte.
+* L’'''artista''' e il '''Riferimento''' dell’opera: il suo numero nel [[Glossary/it#CatalogueRaisonne|catalogo ragionato]].
 * Il '''titolo''', il '''tipo di opera''' (quadro, opera grafica, scultura e così via), la '''data''' e il '''luogo''' di creazione. Le date possono essere approssimative; parole come ''approssimativo'', ''prima'' o ''dopo'' indicano il loro grado di certezza.
 * Per le opere di una '''suite''' o di un altro gruppo (una cartella, una serie, un libro): il gruppo a cui appartengono e la loro posizione al suo interno. Nella scheda del gruppo stesso: le opere che comprende.
 * I '''materiali e le tecniche''', per esempio olio su tela o incisione su carta, con i '''colori''', se sono registrati.
@@ -19,11 +19,11 @@ La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il c
 |-
 | '''Attributi''' || Firme, date, numeri, timbri e altri segni presenti sull’opera, con ciò che vi è scritto e il punto in cui si trovano, per esempio ''firmato e datato, recto, in basso a destra''
 |-
-| '''Dimensioni''' || Le misure, per esempio altezza × larghezza × profondità in cm, spesso più di una: dell’immagine, del foglio o della cornice. Le precisazioni tra parentesi, come ''a vista'' (misura presa all’interno della cornice) o ''approssimativo'', indicano come sono state prese.
+| '''Dimensioni''' || Le misure, per esempio altezza × larghezza × profondità in cm, spesso più di una: dell’immagine, del foglio o della cornice. Le [[Glossary/it#Qualifier|precisazioni]] tra parentesi, come ''a vista'' (misura presa all’interno della cornice) o ''approssimativo'', indicano come sono state prese.
 |-
-| '''Parti dell’opera''' || Per le opere composte da più elementi, come un trittico: ogni parte con i propri dati
+| '''Parti dell’opera''' || Per le opere composte da più elementi, come un [[Glossary/it#MultiPartWork|trittico]]: ogni parte con i propri dati
 |-
-| '''Edizioni''' || Per le opere grafiche e le sculture: le edizioni, come l’edizione regolare, le prove d’artista o le fusioni, con il numero di esemplari e la numerazione
+| '''[[Glossary/it#Edition|Edizioni]]''' || Per le opere grafiche e le sculture: le edizioni, come l’edizione regolare, le [[Glossary/it#ArtistsProof|prove d’artista]] o le [[Glossary/it#Cast|fusioni]], con il numero di esemplari e la numerazione
 |-
 | '''Collocazione''' || Dove si trova oggi l’opera, se questo dato può essere pubblicato
 |-
@@ -37,21 +37,21 @@ La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il c
 {| class="wikitable"
 ! Sezione !! Che cosa contiene
 |-
-| '''Persone ed enti''' || Persone e istituzioni che hanno partecipato alla realizzazione dell’opera: stampatore, editore, fonderia, collaboratori
+| '''[[Glossary/it#Agent|Persone ed enti]]''' || Persone e istituzioni che hanno partecipato alla realizzazione dell’opera: stampatore, editore, fonderia, collaboratori
 |-
-| '''Attribuzione''' || Le opinioni sulla paternità dell’opera: la decisione (''accettato'', ''incerto'', ''respinto'' o ''in revisione''), la relazione con l’artista, come ''attribuito a'' o ''bottega di'', e la data. L’indicazione ''opinione precedente'' segnala un’opinione non più valida. Il punto interrogativo dopo una voce spiega i termini.
+| '''[[Glossary/it#Attribution|Attribuzione]]''' || Le opinioni sulla paternità dell’opera: la decisione (''accettato'', ''incerto'', ''respinto'' o ''in revisione''), la relazione con l’artista, come ''attribuito a'' o ''bottega di'', e la data. L’indicazione ''opinione precedente'' segnala un’opinione non più valida. Il punto interrogativo dopo una voce spiega i termini.
 |-
 | '''Date''' || Avvenimenti datati nella vita dell’opera: quando è stata finita, stampata, firmata, restaurata e così via
 |-
 | '''Mostre''' || Le mostre in cui l’opera è stata esposta
 |-
-| '''Provenienza''' || I proprietari precedenti e quelli attuali, con i rispettivi periodi di proprietà, nella misura in cui possono essere pubblicati; se è noto, anche dove si trovavano e in che modo sono entrati in possesso dell’opera, per esempio ''acquisto'', ''dono'' o ''eredità''. Davanti a un proprietario non certo si legge ''probabilmente'' o ''forse'', davanti a chi ha avuto l’opera senza esserne proprietario ''Prestito''. ''[...]'' segnala una lacuna: lì manca qualcuno, e nessuno sa chi.
+| '''[[Glossary/it#Provenance|Provenienza]]''' || I proprietari precedenti e quelli attuali, con i rispettivi periodi di proprietà, nella misura in cui possono essere pubblicati; se è noto, anche dove si trovavano e in che modo sono entrati in possesso dell’opera, per esempio ''acquisto'', ''dono'' o ''eredità''. Davanti a un proprietario non certo si legge ''probabilmente'' o ''forse'', davanti a chi ha avuto l’opera senza esserne proprietario ''Prestito''. ''[...]'' segnala una lacuna: lì manca qualcuno, e nessuno sa chi.
 |-
 | '''Riferimenti''' || Le pubblicazioni in cui l’opera è citata o riprodotta, con il numero di pagina e dell’illustrazione
 |-
 | '''Opere correlate''' || Collegamenti ad altre opere: studi, versioni, copie, modelli e simili
 |-
-| '''Tag''' || Le parole chiave dell’artista per l’opera; faccia clic su una di esse per vedere tutte le opere che la portano
+| '''[[Glossary/it#Tag|Tag]]''' || Le parole chiave dell’artista per l’opera; faccia clic su una di esse per vedere tutte le opere che la portano
 |}
 
 <!--T:5-->

@@ -2,10 +2,10 @@
 Les fiches et leurs sections
 
 <!--T:1-->
-Chaque fiche d’openCR a des '''données principales''', avec ses informations de base, et des '''sections''' pour les informations qui peuvent être multiples. Une œuvre, par exemple, peut avoir plusieurs titres, plusieurs mesures (image, feuille, cadre) et une longue provenance ; chacune de ces informations est une liste d’entrées dans sa propre section.
+Chaque [[Glossary/fr#Record|fiche]] d’openCR a des '''données principales''', avec ses informations de base, et des '''sections''' pour les informations qui peuvent être multiples. Une œuvre, par exemple, peut avoir plusieurs titres, plusieurs mesures (image, feuille, cadre) et une longue [[Objects/fr#Provenance|provenance]] ; chacune de ces informations est une liste d’entrées dans sa propre section.
 
 <!--T:2-->
-Cette page énumère les sections de chaque entité, sous le nom qu’elles portent sur la page de la fiche. En ''Mode édition'', un crayon en haut de la page ouvre les données principales dans une fenêtre contextuelle ; l’icône « + » à côté du titre d’une section ajoute une entrée, le crayon devant une entrée la modifie et la corbeille derrière elle la supprime. La plupart des pages ont aussi les blocs ''Sources'' et ''Notes'' (voir [[Sources and citations/fr|Sources et citations]]). Pour une vue d’ensemble, voir [[How openCR is structured/fr|La structure d’openCR]].
+Cette page énumère les sections de chaque entité, sous le nom qu’elles portent sur la page de la fiche. En ''[[Glossary/fr#EditMode|Mode édition]]'', un crayon en haut de la page ouvre les données principales dans une fenêtre contextuelle ; l’icône « + » à côté du titre d’une section ajoute une entrée, le crayon devant une entrée la modifie et la corbeille derrière elle la supprime. La plupart des pages ont aussi les blocs ''Sources'' et ''Notes'' (voir [[Sources and citations/fr|Sources et citations]]). Pour une vue d’ensemble, voir [[How openCR is structured/fr|La structure d’openCR]].
 
 <!--T:3-->
 == Œuvres ==
@@ -20,19 +20,19 @@ Cette page énumère les sections de chaque entité, sous le nom qu’elles port
 |-
 | Dimensions || Les dimensions, une ligne par partie mesurée (par exemple image, feuille, cadre)
 |-
-| Parties de l’œuvre || Les parties nommées d’une œuvre qui en compte plusieurs, comme les panneaux d’un triptyque
+| Parties de l’œuvre || Les parties nommées d’une œuvre qui en compte plusieurs, comme les panneaux d’un [[Glossary/fr#MultiPartWork|triptyque]]
 |-
-| Éditions || Les éditions d’une estampe : édition courante, épreuves d’artiste, épreuves d’essai, etc.
+| [[Glossary/fr#Edition|Éditions]] || Les éditions d’une estampe : édition courante, [[Glossary/fr#ArtistsProof|épreuves d’artiste]], [[Glossary/fr#TrialProof|épreuves d’essai]], etc.
 |-
-| Exemplaires || Les fontes ou les exemplaires d’une sculpture ou d’un multiple
+| Exemplaires || Les [[Glossary/fr#Cast|fontes]] ou les exemplaires d’une sculpture ou d’un multiple
 |-
 | Exemplaires individuels || Des exemplaires physiques pris un par un, comme une fonte ou une épreuve, saisis chacun sur sa propre page
 |-
 | Autres titres || Les autres titres de l’œuvre : alternatifs, traduits, ou tels qu’ils sont utilisés dans une publication
 |-
-| Intervenants || Les personnes et les institutions qui ont participé à l’œuvre : imprimeur, éditeur, fonderie, photographe, coauteur
+| [[Glossary/fr#Agent|Intervenants]] || Les personnes et les institutions qui ont participé à l’œuvre : imprimeur, éditeur, fonderie, photographe, coauteur
 |-
-| Attribution || Les opinions sur la question de savoir si l’œuvre est de l’artiste
+| [[Objects/fr#Attribution|Attribution]] || Les opinions sur la question de savoir si l’œuvre est de l’artiste
 |-
 | Dates || Les événements datés de la vie de l’œuvre, comme la signature, l’impression ou la restauration
 |-
@@ -44,13 +44,13 @@ Cette page énumère les sections de chaque entité, sous le nom qu’elles port
 |-
 | Références || Les publications qui mentionnent ou reproduisent l’œuvre
 |-
-| Mots-clés || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à cette œuvre
+| [[Artists/fr#Mots-clés|Mots-clés]] || Les mots-clés de l’artiste et les mots-clés généraux qui s’appliquent à cette œuvre
 |-
 | Œuvres liées || Les liens vers d’autres œuvres : étude pour, copie d’après, version de, etc.
 |-
 | Notes || Les remarques sur l’œuvre, publiques ou privées
 |-
-| Corrections et compléments || Les fiches avec ce qu’une autre source corrige ou ajoute
+| [[Objects/fr#Classification|Corrections et compléments]] || Les fiches avec ce qu’une autre source corrige ou ajoute
 |}
 Les images figurent dans la colonne de gauche de la page. En ''Mode édition'', ''Téléverser une image'' en ajoute une et ''Gestion des images'' en donne la liste (voir [[Objects/fr#Images|Images]]).
 
@@ -70,9 +70,9 @@ La page principale de l’artiste montre les données principales. Les sections 
 |-
 | Artiste - langues choisies || Les langues dans lesquelles le catalogue de l’artiste doit être publié (visible seulement en ''Mode édition'')
 |-
-| Gestion des modèles || Les modèles de matériaux et de techniques pour les nouvelles œuvres (visibles seulement pour les rédacteurs de l’artiste)
+| Gestion des modèles || Les [[Artists/fr#Modèles|modèles]] de matériaux et de techniques pour les nouvelles œuvres (visibles seulement pour les rédacteurs de l’artiste)
 |-
-| Définition des catégories || Les types d’œuvres que ce catalogue range dans une autre catégorie que le classement général, pour filtrer le catalogue
+| Définition des catégories || Les types d’œuvres que ce catalogue range dans une autre [[Artists/fr#Définition des catégories|catégorie]] que le classement général, pour filtrer le catalogue
 |-
 | Mots-clés propres à l’artiste || Les mots-clés de l’artiste pour regrouper les œuvres
 |-

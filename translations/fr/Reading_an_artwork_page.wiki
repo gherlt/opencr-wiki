@@ -6,8 +6,8 @@ La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catal
 
 <!--T:2-->
 == En haut de la page ==
-* Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. Pour une suite, la page montre les images des œuvres qui la composent.
-* L’'''artiste''' et la '''Référence''' de l’œuvre : son numéro dans le catalogue raisonné.
+* Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. Pour une [[Glossary/fr#Suite|suite]], la page montre les images des œuvres qui la composent.
+* L’'''artiste''' et la '''Référence''' de l’œuvre : son numéro dans le [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]].
 * Le '''titre''', le '''type d’œuvre''' (tableau, estampe, sculpture, etc.), la '''date''' et le '''lieu''' de création. Les dates peuvent être approximatives ; des mots comme ''approximatif'', ''avant'' ou ''après'' indiquent leur degré de certitude.
 * Pour les œuvres qui font partie d’une '''suite''' ou d’un autre groupe (un portfolio, une série, un livre) : le groupe auquel elles appartiennent et leur position dans celui-ci. Sur la fiche du groupe lui-même : les œuvres qu’il comprend.
 * Les '''matériaux et techniques''', par exemple huile sur toile ou gravure sur papier, avec les '''couleurs''' lorsqu’elles sont enregistrées.
@@ -19,11 +19,11 @@ La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catal
 |-
 | '''Attributs''' || Les signatures, les dates, les numéros, les cachets et les autres marques sur l’œuvre, avec leur texte et leur emplacement, par exemple ''signé et daté au recto, en bas à droite''
 |-
-| '''Dimensions''' || Les mesures, par exemple hauteur × largeur × profondeur en cm, souvent plusieurs : pour l’image, la feuille ou le cadre. Des précisions entre parenthèses, comme ''à vue'' (mesuré à l’intérieur du cadre) ou ''approximatif'', indiquent comment elles ont été prises.
+| '''Dimensions''' || Les mesures, par exemple hauteur × largeur × profondeur en cm, souvent plusieurs : pour l’image, la feuille ou le cadre. Des [[Glossary/fr#Qualifier|précisions]] entre parenthèses, comme ''à vue'' (mesuré à l’intérieur du cadre) ou ''approximatif'', indiquent comment elles ont été prises.
 |-
-| '''Parties de l’œuvre''' || Pour les œuvres composées de plusieurs éléments, comme un triptyque : chaque partie avec ses propres données
+| '''Parties de l’œuvre''' || Pour les œuvres composées de plusieurs éléments, comme un [[Glossary/fr#MultiPartWork|triptyque]] : chaque partie avec ses propres données
 |-
-| '''Éditions''' || Pour les estampes et les sculptures : les éditions, comme l’édition courante, les épreuves d’artiste ou les fontes, avec leur nombre et leur numérotation
+| '''[[Glossary/fr#Edition|Éditions]]''' || Pour les estampes et les sculptures : les éditions, comme l’édition courante, les [[Glossary/fr#ArtistsProof|épreuves d’artiste]] ou les [[Glossary/fr#Cast|fontes]], avec leur nombre et leur numérotation
 |-
 | '''Lieu de conservation''' || L’endroit où se trouve l’œuvre aujourd’hui, lorsque cela peut être publié
 |-
@@ -37,21 +37,21 @@ La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catal
 {| class="wikitable"
 ! Section !! Ce qu’elle contient
 |-
-| '''Intervenants''' || Les personnes et les institutions qui ont participé à la réalisation de l’œuvre : imprimeur, éditeur, fonderie, collaborateurs
+| '''[[Glossary/fr#Agent|Intervenants]]''' || Les personnes et les institutions qui ont participé à la réalisation de l’œuvre : imprimeur, éditeur, fonderie, collaborateurs
 |-
-| '''Attribution''' || Les opinions sur la question de savoir si l’œuvre est de l’artiste : la décision (''accepté'', ''incertain'', ''rejeté'' ou ''en cours d’examen''), la relation avec l’artiste, comme ''attribué à'' ou ''atelier de'', et la date. ''opinion antérieure'' signale une opinion qui n’est plus valable. Le point d’interrogation après une entrée explique les termes.
+| '''[[Glossary/fr#Attribution|Attribution]]''' || Les opinions sur la question de savoir si l’œuvre est de l’artiste : la décision (''accepté'', ''incertain'', ''rejeté'' ou ''en cours d’examen''), la relation avec l’artiste, comme ''attribué à'' ou ''atelier de'', et la date. ''opinion antérieure'' signale une opinion qui n’est plus valable. Le point d’interrogation après une entrée explique les termes.
 |-
 | '''Dates''' || Les événements datés de la vie de l’œuvre : quand elle a été terminée, imprimée, signée, restaurée, etc.
 |-
 | '''Expositions''' || Les expositions où l’œuvre a été présentée
 |-
-| '''Provenance''' || Les propriétaires passés et présents, avec leurs périodes de propriété, dans la mesure où ils peuvent être publiés ; si on le sait, aussi l’endroit où ils se trouvaient et la façon dont ils ont acquis l’œuvre, par exemple ''achat'', ''cadeau'' ou ''héritage''. ''Probablement'' ou ''Peut-être'' précède un propriétaire qui n’est pas certain, ''Prêt'' une personne qui a eu l’œuvre sans en être propriétaire. ''[...]'' marque une lacune : il manque quelqu’un à cet endroit, et personne ne sait qui.
+| '''[[Glossary/fr#Provenance|Provenance]]''' || Les propriétaires passés et présents, avec leurs périodes de propriété, dans la mesure où ils peuvent être publiés ; si on le sait, aussi l’endroit où ils se trouvaient et la façon dont ils ont acquis l’œuvre, par exemple ''achat'', ''cadeau'' ou ''héritage''. ''Probablement'' ou ''Peut-être'' précède un propriétaire qui n’est pas certain, ''Prêt'' une personne qui a eu l’œuvre sans en être propriétaire. ''[...]'' marque une lacune : il manque quelqu’un à cet endroit, et personne ne sait qui.
 |-
 | '''Références''' || Les publications où l’œuvre est mentionnée ou reproduite, avec la page et le numéro de l’illustration
 |-
 | '''Œuvres liées''' || Les liens vers d’autres œuvres : études, versions, copies, modèles, etc.
 |-
-| '''Mots-clés''' || Les mots-clés de l’artiste pour cette œuvre ; cliquez sur l’un d’eux pour voir toutes les œuvres qui le portent
+| '''[[Glossary/fr#Tag|Mots-clés]]''' || Les mots-clés de l’artiste pour cette œuvre ; cliquez sur l’un d’eux pour voir toutes les œuvres qui le portent
 |}
 
 <!--T:5-->

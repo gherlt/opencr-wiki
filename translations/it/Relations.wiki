@@ -14,7 +14,7 @@ Per gli elementi di base veri e propri si veda [[How openCR is structured/it|Com
 
 <!--T:4-->
 == Due regole per tutti i collegamenti ==
-'''Inserisca ogni collegamento una sola volta.''' Un collegamento tra due schede viene salvato una volta sola, e openCR lo mostra da entrambi i lati. Se un collegamento ha una direzione, l’altro lato mostra automaticamente la formula inversa: se un disegno ''è studio preparatorio per'' un dipinto, il dipinto mostra la formula inversa, ''ha come studio preparatorio''. Le finestre rifiutano lo stesso collegamento una seconda volta, da entrambi i lati.
+'''Inserisca ogni collegamento una sola volta.''' Un collegamento tra due [[Glossary/it#Record|schede]] viene salvato una volta sola, e openCR lo mostra da entrambi i lati. Se un collegamento ha una direzione, l’altro lato mostra automaticamente la formula inversa: se un disegno ''è studio preparatorio per'' un dipinto, il dipinto mostra la formula inversa, ''ha come studio preparatorio''. Le finestre rifiutano lo stesso collegamento una seconda volta, da entrambi i lati.
 
 <!--T:5-->
 '''Faccia attenzione alla direzione.''' «A ''è studio preparatorio per'' B» significa che lo studio è A. Se lo si inserisce al contrario, ogni frase mostrata risulta invertita. Per i collegamenti simmetrici, come ''è simile a'', la direzione non conta, ma anche questi si inseriscono una sola volta.
@@ -27,17 +27,17 @@ Le opere hanno tra loro la gamma più ricca di collegamenti. Ogni tipo ha il pro
 {| class="wikitable"
 ! Tipo di collegamento !! Dove !! A che cosa serve
 |-
-| '''Parti''' || Sezione ''Parti dell’opera'' || Una sola opera composta da più elementi, come un trittico o un assemblaggio
+| '''Parti''' || [[Glossary/it#Section|Sezione]] ''Parti dell’opera'' || Una sola opera composta da più elementi, come un [[Glossary/it#MultiPartWork|trittico]] o un assemblaggio
 |-
-| '''Suite''' || ''Gruppo (suite)'' nei dati principali: ''Testa di un gruppo'' nella suite; ''Membro di un gruppo'', con la ''Testa del gruppo'' e la ''Posizione'', in ogni membro. ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie) si imposta solo nella testa. || Opere catalogate separatamente che formano una serie, come una cartella di stampe
+| '''[[Glossary/it#Suite|Suite]]''' || ''Gruppo (suite)'' nei [[Glossary/it#MainData|dati principali]]: ''Testa di un gruppo'' nella suite; ''Membro di un gruppo'', con la ''Testa del gruppo'' e la ''Posizione'', in ogni membro. ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie) si imposta solo nella testa. || Opere catalogate separatamente che formano una serie, come una cartella di stampe
 |-
-| '''Edizioni grafiche''' || Sezione ''Edizioni'' || Gli esemplari di una stampa: edizione regolare, prove d’artista, prove di stato e così via
+| '''Edizioni grafiche''' || Sezione ''[[Glossary/it#Edition|Edizioni]]'' || Gli [[Glossary/it#Impression|esemplari]] di una stampa: edizione regolare, [[Glossary/it#ArtistsProof|prove d’artista]], [[Glossary/it#TrialProof|prove di stato]] e così via
 |-
-| '''Esemplari''' || Sezione ''Esemplari'' || Le fusioni o gli esemplari di una scultura o di un multiplo
+| '''Esemplari''' || Sezione ''Esemplari'' || Le [[Glossary/it#Cast|fusioni]] o gli esemplari di una scultura o di un multiplo
 |-
 | '''Relazioni di catalogo''' || ''Opere correlate'' || Collegamenti storico-artistici: studio, versione, copia, modello e così via
 |-
-| '''Schede di correzione e integrazione''' || Sezione ''Correzioni e integrazioni''; mostrate sotto la scheda principale || Schede aggiuntive che correggono o completano una scheda principale
+| '''Schede di correzione e integrazione''' || Sezione ''[[Objects/it#Classificazione|Correzioni e integrazioni]]''; mostrate sotto la scheda principale || Schede aggiuntive che correggono o completano una scheda principale
 |}
 
 <!--T:8-->
@@ -123,7 +123,7 @@ Molte sezioni di un’opera possono riferirsi all’opera intera oppure a una de
 |-
 | Dimensioni || ✓ || ✓ || ✓
 |-
-| Persone ed enti || ✓ || ✓ || ✓
+| [[Glossary/it#Agent|Persone ed enti]] || ✓ || ✓ || ✓
 |-
 | Date || – || ✓ || ✓
 |-
@@ -162,7 +162,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | [[Directory/it|Rubrica]] || ''Persone ed enti'' || Stampatore, editore, fonderia, fotografo, coautore e altre persone coinvolte
 |-
-| Rubrica || ''Provenienza'' || I proprietari e chi ha avuto l’opera in prestito
+| Rubrica || ''[[Objects/it#Provenienza|Provenienza]]'' || I proprietari e chi ha avuto l’opera in prestito
 |-
 | Rubrica || ''Transazioni'' || Venditore, acquirente e intermediario di una vendita
 |-
@@ -186,7 +186,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | Eventi || ''Transazioni'' || L’asta o la fiera in cui è avvenuta una vendita
 |-
-| Tag || ''Tag'' || Le parole chiave dell’artista e i tag generali che si applicano all’opera
+| [[Artists/it#Tag|Tag]] || ''Tag'' || Le parole chiave dell’artista e i tag generali che si applicano all’opera
 |}
 
 <!--T:19-->
@@ -228,7 +228,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | Rubrica || ''Opere in collezioni'' (lo stesso collegamento di ''Artisti nella collezione'' della voce della rubrica) || Istituzioni che possiedono opere dell’artista
 |-
-| Rubrica || ''Società di gestione collettiva'' (dati principali) || La società che gestisce i diritti dell’artista
+| Rubrica || ''[[Glossary/it#CollectingSociety|Società di gestione collettiva]]'' (dati principali) || La società che gestisce i diritti dell’artista
 |-
 | Rubrica || ''Voce propria della rubrica'' (dati principali) || La persona nella rubrica che corrisponde all’artista
 |-
@@ -244,7 +244,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi a cui la voce ha partecipato, con il suo ruolo (lo stesso collegamento di ''Persone ed enti correlati'' dell’evento)
 |-
-| [[Artists/it|Artisti]] || (collegamento al catalogo) || Permette ai curatori di questi artisti di modificare la voce e di vederla e usarla anche finché non è pubblica; si imposta con ''Creazione semplice di una voce della rubrica'' o nella pagina ''Rubrica''. Non esprime un rapporto.
+| [[Artists/it|Artisti]] || (collegamento al catalogo) || Permette ai curatori di questi artisti di modificare la voce e di vederla e usarla anche finché non è pubblica; si imposta con ''[[Directory/it#La scheda principale|Creazione semplice di una voce della rubrica]]'' o nella pagina ''Rubrica''. Non esprime un rapporto.
 |}
 La pagina della voce della rubrica elenca anche i collegamenti che altre schede hanno con essa: le relazioni degli artisti (''Relazioni con l’artista''), le sue pubblicazioni, la sua collezione, le opere che possiede o ha posseduto, le opere a cui ha partecipato e le opere i cui segni la nominano.
 

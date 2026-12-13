@@ -5,111 +5,179 @@ Glosario
 Términos usados en los catálogos razonados y en openCR, ordenados alfabéticamente según el término inglés, que se indica entre paréntesis.
 
 <!--T:2-->
-; Partícipe (''agent'')
+; <span id="Agent"></span>Partícipe (''agent'')
 : Una persona o institución que interviene en la realización o la publicación de una obra: imprenta, editorial, fundición, fotógrafo, colaborador. En openCR, los partícipes son entradas del [[#Directory|directorio]].
+
+<!--T:34-->
+; <span id="Alias"></span>Alias
+: En openCR, el nombre corto de un artista, de una persona o institución, de una publicación o de un evento. Aparece en las listas en las que se elige uno de ellos, por ejemplo al añadir una exposición a una obra.
+
+<!--T:35-->
+; <span id="AAT"></span>Art & Architecture Thesaurus (AAT)
+: Una lista de términos artísticos en varios idiomas, publicada por el Getty Research Institute. De ella proceden los colores de openCR.
 
 <!--T:32-->
 ; <span id="ArtObjectID"></span>Art Object ID
 : Un número que pertenece a una sola obra, edición o parte. Aparece en la página de la obra, y el enlace permanente de la obra (''open.cr permalink'') lo contiene.
 
 <!--T:3-->
-; Prueba de artista (''artist's proof'')
+; <span id="ArtistsProof"></span>Prueba de artista (''artist's proof'')
 : Ejemplares de una estampa reservados para el artista, fuera de la tirada numerada. Se marcan ''P.A.'' (prueba de artista), ''E.A.'' (épreuve d'artiste) o ''A.P.'' (artist's proof).
 
 <!--T:4-->
-; Atributo (''attribute'')
+; <span id="Attribute"></span>Atributo (''attribute'')
 : En openCR, cualquier marca de una obra: firma, monograma, fecha, número, sello, sello seco, filigrana, inscripción. Se registra con su posición en la obra y, cuando es posible, una transcripción.
 
 <!--T:33-->
-; Atribución (''attribution'')
+; <span id="Attribution"></span>Atribución (''attribution'')
 : La opinión sobre si una obra es del artista. En openCR consta de dos partes: una decisión (''aceptado'', ''incierto'', ''rechazado'' o ''en revisión'') y, cuando la obra no es simplemente del artista, su relación con él, como ''atribuido a'', ''taller de'', ''círculo de'' o ''según''.
 
 <!--T:5-->
-; Bon à tirer (BAT)
+; <span id="BonATirer"></span>Bon à tirer (BAT)
 : «Bueno para estampar»: la prueba que el artista aprueba como modelo para toda la tirada.
 
 <!--T:6-->
-; Fundición (''cast'')
+; <span id="Cast"></span>Fundición (''cast'')
 : Un ejemplar de una escultura obtenido de un molde, por ejemplo en bronce. Una edición de escultura consta de un número de fundiciones.
 
 <!--T:7-->
-; Catálogo razonado (''catalogue raisonné'')
+; <span id="CatalogueRaisonne"></span>Catálogo razonado (''catalogue raisonné'')
 : Un registro completo y científico de todas las obras conocidas de un artista (o de todas las obras de un tipo, como la obra gráfica), con imágenes, datos técnicos, fechas, procedencia, exposiciones y bibliografía de cada obra.
 
+<!--T:36-->
+; <span id="Category"></span>Categoría (''category'')
+: En openCR, un grupo amplio de obras, como pinturas, obra gráfica o esculturas, por el que se puede filtrar un catálogo. Cada tipo de obra pertenece a una categoría. Véase [[Artists/es#Definición de categorías|Definición de categorías]].
+
 <!--T:30-->
-; Cita (''citation'')
+; <span id="Citation"></span>Cita (''citation'')
 : En openCR, el vínculo entre un dato, o un registro entero, y la [[#Source|fuente]] de la que procede, con el lugar dentro de la fuente, como una página. Un pequeño icono de libro detrás de un dato señala sus citas; si son varias, indica cuántas. Véase [[Sources and citations/es|Fuentes y citas]].
 
+<!--T:37-->
+; <span id="CollectingSociety"></span>Entidad de gestión (''collecting society'')
+: Una organización que gestiona los derechos de autor de muchos artistas, como VEGAP o VG Bild-Kunst. Las imágenes de las obras de sus miembros no se muestran en open.cr.
+
 <!--T:8-->
-; Componente (''component'')
+; <span id="Component"></span>Componente (''component'')
 : En openCR, un material, soporte o técnica de una obra, por ejemplo óleo, lienzo, papel o aguafuerte.
+
+<!--T:38-->
+; <span id="Correction"></span>Correcciones y suplementos (''corrections and supplements'')
+: En openCR, registros adicionales que recogen lo que otra fuente dice de manera distinta sobre una obra, o lo que añade. Se muestran debajo de la obra. Véase [[Objects/es#Clasificación|Clasificación]].
+
+<!--T:39-->
+; <span id="DataMaintenance"></span>Mantenimiento de datos (''data maintenance'')
+: En openCR, listas para editores que muestran lo que falta o está mal en un catálogo, por ejemplo obras sin título o sin imagen. Véase [[Objects/es#Antes de publicar|Antes de publicar]].
 
 <!--T:9-->
 ; <span id="Directory"></span>Directorio (''directory'')
 : En openCR, el registro de todas las personas e instituciones: propietarios, galerías, museos, imprentas, editoriales, fotógrafos, autores. Una misma entrada puede aparecer en varios catálogos.
 
+<!--T:40-->
+; <span id="Draft"></span>Borrador (''draft'')
+: En openCR, un registro que todavía no es público. Solo lo ven los editores y los lectores del artista, no los visitantes. Véase [[Building a catalogue raisonné/es#Del borrador a la publicación|Del borrador a la publicación]].
+
+<!--T:41-->
+; <span id="EditMode"></span>Modo de edición (''Edit Mode'')
+: En openCR, la vista de una página en la que sus editores pueden modificarla. Se activa con el botón ''Modo de edición'', arriba en la página. Entonces un signo más añade una entrada, un lápiz la modifica y una papelera la elimina.
+
 <!--T:10-->
-; Edición (''edition'')
+; <span id="Edition"></span>Edición (''edition'')
 : El conjunto de ejemplares estampados con una misma plancha, piedra o taco (en la obra gráfica), o de fundiciones obtenidas de un mismo modelo (en las esculturas), normalmente limitado y numerado, por ejemplo ''1/75 a 75/75''.
 
+<!--T:42-->
+; <span id="EditorsSite"></span>Sitio de los editores (''editors' site'')
+: El sitio web artist.open.cr, donde se editan los catálogos. Los visitantes usan open.cr, que solo muestra lo publicado.
+
 <!--T:11-->
-; Hors commerce (H.C.)
+; <span id="HorsCommerce"></span>Hors commerce (H.C.)
 : «Fuera de comercio»: ejemplares fuera de la tirada numerada, destinados originalmente al impresor, al editor o a la promoción.
 
 <!--T:12-->
-; Ejemplar (''impression'')
+; <span id="Impression"></span>Ejemplar (''impression'')
 : Una estampa individual obtenida de una plancha, piedra o taco.
 
 <!--T:13-->
-; Referencia, referencia interna (''reference'')
+; <span id="Reference"></span>Referencia, referencia interna (''reference'')
 : El número de una obra en el catálogo razonado. Los formularios y la página de la obra la llaman ''Referencia''; las listas de obras pueden ordenarse ''por referencia interna''.
 
 <!--T:14-->
-; LIDO
+; <span id="LIDO"></span>LIDO
 : Un formato de datos para intercambiar información sobre objetos de museo. Algunos registros de openCR se importaron de archivos LIDO.
 
+<!--T:43-->
+; <span id="LotNumber"></span>Número de lote (''lot number'')
+: El número de una obra en una subasta y en su catálogo.
+
+<!--T:44-->
+; <span id="MainData"></span>Datos principales (''main data'')
+: En openCR, la información básica de un registro. En una obra son, entre otros, el título, el tipo de obra, la fecha y el número de catálogo.
+
+<!--T:45-->
+; <span id="MainImage"></span>Imagen principal (''main image'')
+: La imagen que representa una obra en las listas y galerías. Cada obra debería tener exactamente una. Véase [[Objects/es#Imágenes|Imágenes]].
+
+<!--T:46-->
+; <span id="MassUpload"></span>Carga masiva (''mass upload'')
+: Subir muchas fotos de una vez. openCR puede crear una obra nueva con cada foto. Véase [[Objects/es#Crear una obra|Crear una obra]].
+
 <!--T:15-->
-; Alcance de medida (''measurement extent'')
+; <span id="MeasurementExtent"></span>Alcance de medida (''measurement extent'')
 : A qué se refiere una medida: la imagen, la hoja, la plancha, el marco, etc. Una estampa puede tener varias medidas, una por alcance.
 
 <!--T:16-->
-; Monograma (''monogram'')
+; <span id="Monogram"></span>Monograma (''monogram'')
 : Iniciales del artista usadas en lugar de la firma completa.
 
 <!--T:17-->
-; Múltiple (''multiple'')
+; <span id="Multiple"></span>Múltiple (''multiple'')
 : Una obra producida intencionadamente en varios ejemplares idénticos, a menudo en una edición.
 
 <!--T:18-->
-; Obra de varias partes (''multi-part work'')
+; <span id="MultiPartWork"></span>Obra de varias partes (''multi-part work'')
 : Una obra compuesta de varias piezas, como un díptico o un tríptico. En openCR, sus piezas son ''partes''.
 
+<!--T:47-->
+; <span id="PlatformAdministrator"></span>Administrador de la plataforma (''platform administrator'')
+: La persona responsable de openCR en su conjunto, que da de alta a los artistas nuevos y decide quién puede editar un catálogo. Escriba a info @ open.cr.
+
 <!--T:19-->
-; Edición póstuma (''posthumous edition'')
+; <span id="PosthumousEdition"></span>Edición póstuma (''posthumous edition'')
 : Una edición estampada o fundida tras la muerte del artista, normalmente autorizada por los herederos o la sucesión.
 
 <!--T:20-->
-; Prueba de impresor, P.P. (''printer's proof'')
+; <span id="PrintersProof"></span>Prueba de impresor, P.P. (''printer's proof'')
 : Un ejemplar reservado para el impresor.
 
 <!--T:21-->
-; Tirada total, tiraje (''print run'', ''tirage'')
+; <span id="PrintRun"></span>Tirada total, tiraje (''print run'', ''tirage'')
 : El número total de ejemplares de una estampa.
 
+<!--T:48-->
+; <span id="PROMenu"></span>Menú PRO (''PRO menu'')
+: En openCR, un menú con más listas y filtros para todos los que han iniciado sesión. Para los editores de un catálogo es también el lugar donde se añaden obras, personas, publicaciones y eventos.
+
 <!--T:22-->
-; Proveniencia, procedencia (''provenance'')
+; <span id="Provenance"></span>Proveniencia, procedencia (''provenance'')
 : La historia de la propiedad de una obra, desde el artista hasta el propietario actual. Una laguna, cuando nadie sabe quién tuvo la obra, se muestra como ''[...]''.
 
 <!--T:23-->
-; Calificador (''qualifier'')
+; <span id="Qualifier"></span>Calificador (''qualifier'')
 : Una palabra que indica lo seguro o lo exacto que es un valor: ''aproximado'', ''antes de'', ''después de'', ''como muy pronto'', ''como muy tarde'' en las fechas; ''a la vista'', ''máximo'', ''enmarcado'' y otras en las medidas; ''probablemente'' y ''posiblemente'' en los propietarios.
 
+<!--T:49-->
+; <span id="Record"></span>Registro (''record'')
+: En openCR, todo lo que se ha introducido sobre una sola cosa: una obra, una persona, una publicación o un evento. Es como una ficha de un fichero. Véase [[How openCR is structured/es|Cómo está estructurado openCR]].
+
 <!--T:24-->
-; Recto, verso
+; <span id="Recto"></span>Recto, verso
 : El anverso y el reverso de una hoja o de una pintura.
 
+<!--T:50-->
+; <span id="Section"></span>Sección (''section'')
+: En openCR, una parte de un registro para un tipo de información, como las dimensiones o las exposiciones de una obra. Una sección puede tener cualquier número de entradas, o ninguna. Véase [[How openCR is structured/Records and their sections/es|Registros y sus secciones]].
+
 <!--T:25-->
-; Medida vista (''sight size'')
+; <span id="SightSize"></span>Medida vista (''sight size'')
 : La medida de la parte visible de una obra enmarcada, tomada dentro del marco o del paspartú.
 
 <!--T:31-->
@@ -117,17 +185,29 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 : El lugar del que procede una información: una publicación, una carta, un informe pericial, una entrevista, una conversación con el artista, un sitio web. En openCR, una fuente se introduce una sola vez y puede citarse en cualquier catálogo. Véase [[Sources and citations/es|Fuentes y citas]].
 
 <!--T:26-->
-; Suite
+; <span id="Suite"></span>Suite
 : Una serie de obras catalogadas por separado y concebidas como un conjunto, como una carpeta de estampas. En openCR, una suite es un registro propio, y cada obra que forma parte de ella muestra su posición en la suite.
 
 <!--T:27-->
-; Marcador de contenido (''tag'')
+; <span id="Tag"></span>Marcador de contenido (''tag'')
 : Una palabra clave que el catálogo del artista usa para agrupar obras, por ejemplo un periodo, un estilo, un tema o un lugar.
 
+<!--T:51-->
+; <span id="Template"></span>Plantilla (''template'')
+: En openCR, un conjunto preparado de materiales y técnicas, por ejemplo «Aguafuerte sobre Arches 300 g». Se aplica a las obras nuevas en lugar de introducir una y otra vez las mismas líneas. Véase [[Artists/es#Plantillas|Plantillas]].
+
 <!--T:28-->
-; Prueba de estado (''trial proof'')
+; <span id="TrialProof"></span>Prueba de estado (''trial proof'')
 : Un ejemplar estampado mientras la plancha aún se está trabajando, para comprobar su estado.
 
+<!--T:52-->
+; <span id="UTC"></span>UTC
+: La hora universal, la misma en todo el mundo. En Europa central, los relojes van una hora por delante en invierno y dos en verano.
+
+<!--T:53-->
+; <span id="Vocabulary"></span>Vocabulario (''vocabulary'')
+: En openCR, una lista fija de términos entre los que se elige, como materiales, tipos de obra o países. openCR muestra los términos en el idioma de la página.
+
 <!--T:29-->
-; Filigrana, marca de agua (''watermark'')
+; <span id="Watermark"></span>Filigrana, marca de agua (''watermark'')
 : Un dibujo en el papel, visible al trasluz, que identifica al fabricante del papel o el propio papel.

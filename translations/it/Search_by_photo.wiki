@@ -26,7 +26,7 @@ La foto può essere un file JPEG, PNG o WebP, su open.cr anche TIFF; le foto HEI
 
 <!--T:6-->
 == I risultati ==
-Dopo qualche secondo la pagina elenca fino a 15 opere in due gruppi, a partire dalla più simile. Ogni opera compare con la sua immagine e i dati principali. Faccia clic su un’opera per aprirne la pagina.
+Dopo qualche secondo la pagina elenca fino a 15 opere in due gruppi, a partire dalla più simile. Ogni opera compare con la sua immagine e i [[Glossary/it#MainData|dati principali]]. Faccia clic su un’opera per aprirne la pagina.
 
 <!--T:7-->
 === Probabilmente la sua opera ===
@@ -41,7 +41,7 @@ Il resto dell’elenco: opere di aspetto simile alla sua foto, non corrispondenz
 
 <!--T:9-->
 == Se la sua opera non è nell’elenco ==
-Riprovi innanzitutto con una foto ripresa perfettamente di fronte e ritagliata esattamente lungo i bordi dell’opera: con una foto in cui si vede la parete o la cornice, o in cui manca una parte, l’opera non si trova quasi mai. Se l’opera continua a non comparire, forse non è ancora nel catalogo o non ha nessuna foto pubblicata. Su open.cr può scrivere all’artista o agli autori del catalogo (si vedano le [[FAQ/it|Domande frequenti]]). Su enriquebrinkmann.es, '''La mia opera non è in questo elenco''' indica a chi scrivere. Invii buone immagini del recto e del verso dell’opera, il titolo, le dimensioni, il supporto e la tecnica, l’anno di creazione e la provenienza.
+Riprovi innanzitutto con una foto ripresa perfettamente di fronte e ritagliata esattamente lungo i bordi dell’opera: con una foto in cui si vede la parete o la cornice, o in cui manca una parte, l’opera non si trova quasi mai. Se l’opera continua a non comparire, forse non è ancora nel catalogo o non ha nessuna foto pubblicata. Su open.cr può scrivere all’artista o agli autori del catalogo (si vedano le [[FAQ/it|Domande frequenti]]). Su enriquebrinkmann.es, '''La mia opera non è in questo elenco''' indica a chi scrivere. Invii buone immagini del recto e del verso dell’opera, il titolo, le dimensioni, il supporto e la tecnica, l’anno di creazione e la [[Glossary/it#Provenance|provenienza]].
 
 <!--T:10-->
 == Che cosa non dimostra una corrispondenza ==

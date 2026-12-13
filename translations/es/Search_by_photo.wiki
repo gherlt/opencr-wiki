@@ -26,7 +26,7 @@ La foto puede ser un archivo JPEG, PNG o WebP, y en open.cr también TIFF; las f
 
 <!--T:6-->
 == Los resultados ==
-Tras unos segundos, la página muestra hasta 15 obras en dos grupos, la más parecida primero. Cada obra aparece con su imagen y sus datos principales. Haga clic en una obra para abrir su página.
+Tras unos segundos, la página muestra hasta 15 obras en dos grupos, la más parecida primero. Cada obra aparece con su imagen y sus [[Glossary/es#MainData|datos principales]]. Haga clic en una obra para abrir su página.
 
 <!--T:7-->
 === Probablemente su obra ===
@@ -41,7 +41,7 @@ El resto de la lista: obras que se parecen a su foto, no coincidencias. Están o
 
 <!--T:9-->
 == Si su obra no aparece ==
-Pruebe primero otra vez con una foto tomada de frente y recortada exactamente por los bordes de la obra: una foto con pared, marco o una parte cortada casi nunca encuentra la obra. Si la obra sigue sin aparecer, puede que aún no figure en el catálogo o que no tenga foto publicada. En open.cr puede escribir al artista o a los autores del catálogo (véanse las [[FAQ/es|Preguntas frecuentes]]). En enriquebrinkmann.es, '''Mi obra no está en esta lista''' indica a quién escribir. Envíe buenas imágenes del anverso y del reverso de la obra, su título, medidas, soporte y técnica, año de creación y procedencia.
+Pruebe primero otra vez con una foto tomada de frente y recortada exactamente por los bordes de la obra: una foto con pared, marco o una parte cortada casi nunca encuentra la obra. Si la obra sigue sin aparecer, puede que aún no figure en el catálogo o que no tenga foto publicada. En open.cr puede escribir al artista o a los autores del catálogo (véanse las [[FAQ/es|Preguntas frecuentes]]). En enriquebrinkmann.es, '''Mi obra no está en esta lista''' indica a quién escribir. Envíe buenas imágenes del anverso y del reverso de la obra, su título, medidas, soporte y técnica, año de creación y [[Glossary/es#Provenance|procedencia]].
 
 <!--T:10-->
 == Lo que una coincidencia no demuestra ==

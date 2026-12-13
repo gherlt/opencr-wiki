@@ -2,7 +2,7 @@
 Visitare openCR
 
 <!--T:1-->
-[https://open.cr openCR] pubblica i cataloghi ragionati di diversi artisti: repertori completi e documentati delle loro opere, con immagini, materiali, misure, storia della proprietà, mostre e bibliografia. Tutto ciò che si vede sul sito si può consultare gratuitamente; non occorre un account.
+[https://open.cr openCR] pubblica i [[Glossary/it#CatalogueRaisonne|cataloghi ragionati]] di diversi artisti: repertori completi e documentati delle loro opere, con immagini, materiali, misure, [[Glossary/it#Provenance|storia della proprietà]], mostre e bibliografia. Tutto ciò che si vede sul sito si può consultare gratuitamente; non occorre un account.
 
 <!--T:2-->
 Questa pagina offre un breve giro del sito. Le pagine seguenti entrano nei dettagli: [[Browsing a catalogue/it|Sfogliare un catalogo]], [[Reading an artwork page/it|Leggere la pagina di un’opera]] e [[Biography, bibliography and exhibitions/it|Biografia, bibliografia e mostre]].
@@ -47,7 +47,7 @@ La pagina di ogni artista si apre con un menu che guida attraverso il catalogo:
 |-
 | '''Opere in vendita''' || Le opere dell’artista messe in vendita da gallerie, da mercanti d’arte o dall’artista (si veda [[Reading an artwork page/it#Opere in vendita|Opere in vendita]])
 |-
-| '''Menu PRO''' || Altri elenchi e filtri per gli utenti che hanno effettuato l’accesso; per i curatori del catalogo, la loro area di lavoro. Compare solo dopo l’accesso.
+| '''[[Glossary/it#PROMenu|Menu PRO]]''' || Altri elenchi e filtri per gli utenti che hanno effettuato l’accesso; per i curatori del catalogo, la loro area di lavoro. Compare solo dopo l’accesso.
 |}
 
 <!--T:8-->

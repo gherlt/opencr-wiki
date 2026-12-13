@@ -26,7 +26,7 @@ Das Foto kann eine JPEG-, PNG- oder WebP-Datei sein, auf open.cr auch eine TIFF-
 
 <!--T:6-->
 == Die Ergebnisse ==
-Nach einigen Sekunden zeigt die Seite bis zu 15 Werke in zwei Gruppen, das ähnlichste zuerst. Jedes Werk erscheint mit seinem Bild und seinen Hauptdaten. Klicken Sie auf ein Werk, um seine Seite zu öffnen.
+Nach einigen Sekunden zeigt die Seite bis zu 15 Werke in zwei Gruppen, das ähnlichste zuerst. Jedes Werk erscheint mit seinem Bild und seinen [[Glossary/de#MainData|Hauptdaten]]. Klicken Sie auf ein Werk, um seine Seite zu öffnen.
 
 <!--T:7-->
 === Wahrscheinlich Ihr Werk ===
@@ -41,7 +41,7 @@ Der Rest der Liste: Werke, die Ihrem Foto ähneln, keine Treffer. Sie sind nach 
 
 <!--T:9-->
 == Wenn Ihr Werk nicht dabei ist ==
-Versuchen Sie es zuerst noch einmal mit einem Foto, das von vorn aufgenommen und genau an den Kanten des Werks zugeschnitten ist: Ein Foto mit Wand, Rahmen oder abgeschnittenem Teil findet das Werk fast nie. Erscheint das Werk auch dann nicht, steht es vielleicht noch nicht im Werkverzeichnis oder hat kein veröffentlichtes Foto. Auf open.cr können Sie dem Künstler oder den Autoren des Werkverzeichnisses schreiben (siehe [[FAQ/de|Häufige Fragen]]). Auf enriquebrinkmann.es steht unter '''Mein Werk ist nicht in dieser Liste''', wohin Sie schreiben können. Schicken Sie gute Bilder der Vorder- und der Rückseite des Werks, Titel, Maße, Bildträger und Technik, Entstehungsjahr und Provenienz.
+Versuchen Sie es zuerst noch einmal mit einem Foto, das von vorn aufgenommen und genau an den Kanten des Werks zugeschnitten ist: Ein Foto mit Wand, Rahmen oder abgeschnittenem Teil findet das Werk fast nie. Erscheint das Werk auch dann nicht, steht es vielleicht noch nicht im Werkverzeichnis oder hat kein veröffentlichtes Foto. Auf open.cr können Sie dem Künstler oder den Autoren des Werkverzeichnisses schreiben (siehe [[FAQ/de|Häufige Fragen]]). Auf enriquebrinkmann.es steht unter '''Mein Werk ist nicht in dieser Liste''', wohin Sie schreiben können. Schicken Sie gute Bilder der Vorder- und der Rückseite des Werks, Titel, Maße, Bildträger und Technik, Entstehungsjahr und [[Glossary/de#Provenance|Provenienz]].
 
 <!--T:10-->
 == Was ein Treffer nicht beweist ==

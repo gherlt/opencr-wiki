@@ -2,10 +2,10 @@
 Hauptseite
 
 <!--T:1-->
-'''openCR''' ist eine Plattform, auf der '''Werkverzeichnisse''' erarbeitet, veröffentlicht und eingesehen werden: vollständige, wissenschaftliche Dokumentationen des Werks eines Künstlers. Zu jedem Werk dokumentiert ein Werkverzeichnis Abbildungen, Materialien, Maße, Inschriften, Provenienz, Ausstellungen und die Literatur, in der es erwähnt wird.
+'''openCR''' ist eine Plattform, auf der '''[[Glossary/de#CatalogueRaisonne|Werkverzeichnisse]]''' erarbeitet, veröffentlicht und eingesehen werden: vollständige, wissenschaftliche Dokumentationen des Werks eines Künstlers. Zu jedem Werk dokumentiert ein Werkverzeichnis Abbildungen, Materialien, Maße, Inschriften, [[Glossary/de#Provenance|Provenienz]], Ausstellungen und die Literatur, in der es erwähnt wird.
 
 <!--T:2-->
-Dieses Wiki erklärt, wie openCR funktioniert. Es richtet sich an alle, die auf openCR Werkverzeichnisse aufbauen, die '''Künstler-Admins''', und an die Besucher, die sie nutzen. Die Seite '''[[Features/de|Funktionen]]''' fasst zusammen, was openCR kann. Ein Werkverzeichnis muss nicht vollständig oder wissenschaftlich sein: Sie können auch viel einfacher anfangen, mit Fotos und ein paar Angaben. Siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]
+Dieses Wiki erklärt, wie openCR funktioniert. Es richtet sich an alle, die auf openCR Werkverzeichnisse aufbauen, die '''[[Building a catalogue raisonné/de#Wer was darf|Künstler-Admins]]''', und an die Besucher, die sie nutzen. Die Seite '''[[Features/de|Funktionen]]''' fasst zusammen, was openCR kann. Ein Werkverzeichnis muss nicht vollständig oder wissenschaftlich sein: Sie können auch viel einfacher anfangen, mit Fotos und ein paar Angaben. Siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]
 
 <!--T:3-->
 Das Wiki ist im Aufbau. Seiten, die als ''Entwurf'' gekennzeichnet sind, können sich noch ändern. Die Texte dieses Wikis werden von Claude geschrieben, einem KI-Modell. [[OpenCR Wiki:About/de|Mehr dazu]]

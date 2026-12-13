@@ -2,10 +2,10 @@
 Datensätze und ihre Abschnitte
 
 <!--T:1-->
-Jeder Datensatz in openCR hat '''Hauptdaten''' mit seinen grundlegenden Informationen und '''Abschnitte''' für Angaben, die mehr als einmal vorkommen können. Ein Werk kann zum Beispiel mehrere Titel, mehrere Maße (Bild, Blatt, Rahmen) und eine lange Provenienz haben; jede dieser Angaben ist eine Liste von Einträgen in einem eigenen Abschnitt.
+Jeder [[Glossary/de#Record|Datensatz]] in openCR hat '''Hauptdaten''' mit seinen grundlegenden Informationen und '''Abschnitte''' für Angaben, die mehr als einmal vorkommen können. Ein Werk kann zum Beispiel mehrere Titel, mehrere Maße (Bild, Blatt, Rahmen) und eine lange [[Objects/de#Provenienz|Provenienz]] haben; jede dieser Angaben ist eine Liste von Einträgen in einem eigenen Abschnitt.
 
 <!--T:2-->
-Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf der Seite des Datensatzes erscheinen. Im ''Bearbeitungsmodus'' öffnet ein Stift oben auf der Seite die Hauptdaten in einem Pop-up; das Plus-Symbol neben der Überschrift eines Abschnitts fügt einen Eintrag hinzu, der Stift vor einem Eintrag ändert ihn, und der Papierkorb dahinter löscht ihn. Die meisten Seiten haben außerdem die Blöcke ''Quellen'' und ''Notizen'' (siehe [[Sources and citations/de|Quellen und Quellenangaben]]). Für den Überblick siehe [[How openCR is structured/de|Wie openCR aufgebaut ist]].
+Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf der Seite des Datensatzes erscheinen. Im ''[[Glossary/de#EditMode|Bearbeitungsmodus]]'' öffnet ein Stift oben auf der Seite die Hauptdaten in einem Pop-up; das Plus-Symbol neben der Überschrift eines Abschnitts fügt einen Eintrag hinzu, der Stift vor einem Eintrag ändert ihn, und der Papierkorb dahinter löscht ihn. Die meisten Seiten haben außerdem die Blöcke ''Quellen'' und ''Notizen'' (siehe [[Sources and citations/de|Quellen und Quellenangaben]]). Für den Überblick siehe [[How openCR is structured/de|Wie openCR aufgebaut ist]].
 
 <!--T:3-->
 == Werke ==
@@ -20,19 +20,19 @@ Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf de
 |-
 | Maße || Die Maße, eine Zeile je gemessenem Teil (zum Beispiel Bild, Blatt, Rahmen)
 |-
-| Bestandteile des Objektes || Die benannten Teile eines mehrteiligen Werks, etwa die Tafeln eines Triptychons
+| Bestandteile des Objektes || Die benannten Teile eines mehrteiligen Werks, etwa die Tafeln eines [[Glossary/de#MultiPartWork|Triptychons]]
 |-
-| Auflagen || Die Auflagen einer Grafik: reguläre Auflage, Künstlerexemplare, Zustandsdrucke usw.
+| [[Glossary/de#Edition|Auflagen]] || Die Auflagen einer Grafik: reguläre Auflage, [[Glossary/de#ArtistsProof|Künstlerexemplare]], [[Glossary/de#TrialProof|Zustandsdrucke]] usw.
 |-
-| Exemplare || Die Güsse oder Exemplare einer Skulptur oder eines Multiples
+| Exemplare || Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multiples
 |-
 | Einzelexemplare || Einzelne physische Exemplare, etwa ein Guss oder ein Abzug, jedes auf einer eigenen Seite erfasst
 |-
 | Weitere Titel || Weitere Titel des Werks: alternative, übersetzte oder in einer bestimmten Publikation verwendete
 |-
-| Beteiligte || Personen und Institutionen, die am Werk beteiligt sind: Drucker, Verleger, Gießerei, Fotograf, Mitautor
+| [[Glossary/de#Agent|Beteiligte]] || Personen und Institutionen, die am Werk beteiligt sind: Drucker, Verleger, Gießerei, Fotograf, Mitautor
 |-
-| Zuschreibung || Die Meinungen darüber, ob das Werk vom Künstler stammt
+| [[Objects/de#Zuschreibung|Zuschreibung]] || Die Meinungen darüber, ob das Werk vom Künstler stammt
 |-
 | Daten/Dauer || Datierte Ereignisse im Leben des Werks, etwa Signieren, Drucken oder Restaurieren
 |-
@@ -44,13 +44,13 @@ Diese Seite listet die Abschnitte jeder Entität auf, so benannt, wie sie auf de
 |-
 | Referenzen || Die Literatur, die das Werk erwähnt oder abbildet
 |-
-| Tags (Inhaltsmarkierungen) || Die Tags des Künstlers und die allgemeinen Tags, die auf dieses Werk zutreffen
+| [[Artists/de#Tags|Tags (Inhaltsmarkierungen)]] || Die Tags des Künstlers und die allgemeinen Tags, die auf dieses Werk zutreffen
 |-
 | Verknüpfte Werke || Links zu anderen Werken: Studie für, Kopie von, Version von und Ähnliches
 |-
 | Anmerkungen || Notizen zum Werk, öffentlich oder nicht
 |-
-| Korrekturen und Ergänzungen || Datensätze mit dem, was eine andere Quelle korrigiert oder ergänzt
+| [[Objects/de#Klassifizierung|Korrekturen und Ergänzungen]] || Datensätze mit dem, was eine andere Quelle korrigiert oder ergänzt
 |}
 Die Abbildungen erscheinen in der linken Spalte der Seite. Im ''Bearbeitungsmodus'' fügt ''Ein Bild hochladen'' eine hinzu, und ''Bildermanagement'' listet sie auf (siehe [[Objects/de#Abbildungen|Abbildungen]]).
 
@@ -70,9 +70,9 @@ Die Startseite des Künstlers zeigt die Hauptdaten. Die Abschnitte stehen auf de
 |-
 | Künstler - ausgewählte Sprachen || Die Sprachen, in denen das Werkverzeichnis des Künstlers veröffentlicht werden soll (nur im ''Bearbeitungsmodus'' angezeigt)
 |-
-| Vorlagenverwaltung || Vorlagen mit Materialien und Techniken für neue Werke (nur den Bearbeitern des Künstlers angezeigt)
+| Vorlagenverwaltung || [[Artists/de#Vorlagen|Vorlagen]] mit Materialien und Techniken für neue Werke (nur den Bearbeitern des Künstlers angezeigt)
 |-
-| Kategoriendefinition || Die Objekttypen, die dieses Werkverzeichnis abweichend von der allgemeinen Zuordnung einer anderen Kategorie zuordnet; nach den Kategorien wird das Werkverzeichnis gefiltert
+| Kategoriendefinition || Die Objekttypen, die dieses Werkverzeichnis abweichend von der allgemeinen Zuordnung einer anderen [[Artists/de#Kategoriendefinition|Kategorie]] zuordnet; nach den Kategorien wird das Werkverzeichnis gefiltert
 |-
 | Künstlerspezifische Tags/Inhaltsmarkierungen || Die eigenen Schlagwörter des Künstlers, um Werke zu gruppieren
 |-

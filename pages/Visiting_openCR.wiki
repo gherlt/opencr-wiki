@@ -2,7 +2,7 @@
 {{Draft}}
 <translate>
 <!--T:1-->
-[https://open.cr openCR] publishes the catalogues raisonnés of several artists: complete, documented records of their works, with images, materials, measurements, ownership history, exhibitions and literature. Everything you can see on the site is free to consult; you do not need an account.
+[https://open.cr openCR] publishes the [[Glossary#CatalogueRaisonne|catalogues raisonnés]] of several artists: complete, documented records of their works, with images, materials, measurements, [[Glossary#Provenance|ownership history]], exhibitions and literature. Everything you can see on the site is free to consult; you do not need an account.
 
 <!--T:2-->
 This page is a short tour. The following pages go into detail: [[Browsing a catalogue]], [[Reading an artwork page]] and [[Biography, bibliography and exhibitions]].
@@ -47,7 +47,7 @@ Each artist's page opens with a menu that leads through their catalogue:
 |-
 | '''Works for sale''' || The artist's works that galleries, dealers or the artist offer for sale (see [[Reading an artwork page#Works for sale|Works for sale]])
 |-
-| '''PRO menu''' || More lists and filters for logged-in users; for the catalogue's editors, their working area. Shown only when you are logged in.
+| '''[[Glossary#PROMenu|PRO menu]]''' || More lists and filters for logged-in users; for the catalogue's editors, their working area. Shown only when you are logged in.
 |}
 
 <!--T:8-->

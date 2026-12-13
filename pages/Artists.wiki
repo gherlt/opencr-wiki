@@ -2,21 +2,21 @@
 {{Draft}}
 <translate>
 <!--T:1-->
-The '''artist''' record is the starting point of every catalogue. It holds the artist's names, life dates and biographies, and it carries the settings that shape the whole catalogue: its languages, its categories, its tags and its templates for new artworks. Artworks, events and the artist's tags all belong to the artist.
+The '''artist''' record is the starting point of every catalogue. It holds the artist's names, life dates and biographies, and it carries the settings that shape the whole catalogue: its languages, its [[#Definition of categories|categories]], its [[#Tags|tags]] and its [[#Templates|templates]] for new artworks. Artworks, events and the artist's tags all belong to the artist.
 
 <!--T:2-->
 This page explains what the artist record holds and how to set it up. For the list of sections, see [[How openCR is structured/Records and their sections#Artists|Records and their sections]]; for every single field, see the [[Field reference]].
 
 <!--T:3-->
 == Who works on an artist ==
-Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). To add or remove someone for an artist, contact the platform administrator.
+Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). To add or remove someone for an artist, contact the [[Glossary#PlatformAdministrator|platform administrator]].
 
 <!--T:4-->
-New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the main data show it as ''Image folder'', which cannot be changed.
+New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the [[Glossary#MainData|main data]] show it as ''Image folder'', which cannot be changed.
 
 <!--T:25-->
 == The artist's pages ==
-An artist has three pages. The home page shows the main data: the names, the life dates and the address. ''More artist details'' leads to the details page with the other sections. ''About the artist'' holds the texts about the artist. Each page has its own ''Edit Mode'' button. In ''Edit Mode'', most sections have a plus icon next to their heading that adds an entry in a pop-up, a pencil before each entry and a bin after it. Tags and templates are edited on pages of their own (see below).
+An artist has three pages. The home page shows the main data: the names, the life dates and the address. ''More artist details'' leads to the details page with the other sections. ''About the artist'' holds the texts about the artist. Each page has its own ''[[Glossary#EditMode|Edit Mode]]'' button. In ''Edit Mode'', most sections have a plus icon next to their heading that adds an entry in a pop-up, a pencil before each entry and a bin after it. Tags and templates are edited on pages of their own (see below).
 
 <!--T:5-->
 == The main data ==
@@ -28,7 +28,7 @@ The main data of an artist are edited in a pop-up: on the artist's home page in 
 
 <!--T:6-->
 === Birth and death ===
-* Birth and death each have a day, a month, a year and a qualifier, plus city and country. Enter what is known and qualify uncertain dates (approximate, before, after and so on) instead of leaving them empty.
+* Birth and death each have a day, a month, a year and a [[Glossary#Qualifier|qualifier]], plus city and country. Enter what is known and qualify uncertain dates (approximate, before, after and so on) instead of leaving them empty.
 * A month needs a year, and a day needs a month. A qualifier can stand without a year. The date of death cannot be before the date of birth.
 
 <!--T:8-->
@@ -47,10 +47,10 @@ The main data of an artist are edited in a pop-up: on the artist's home page in 
 === Catalogue settings ===
 Only the platform administrator can change these settings; other editors see them as text.
 * '''Public (shown on open.cr)''' publishes the artist. While it is unticked, open.cr shows neither the artist's pages nor the pages and images of their works; in the editors' view, the artist's editors still see everything.
-* '''Alias''' is the artist's short name in lists and drop-down menus. Each artist has their own: the pop-up refuses an alias another artist already has.
+* '''[[Glossary#Alias|Alias]]''' is the artist's short name in lists and drop-down menus. Each artist has their own: the pop-up refuses an alias another artist already has.
 * '''Default language''' is the main language of the artist's catalogue. No page uses it at present.
 * '''Duplicate check of images''' sets how strictly new images are compared with the artist's other images.
-* '''Member of a collecting society''' and '''Collecting society''' record whether, and with which society, the artist's rights are managed (for example VG Bild-Kunst). The society is a [[Directory|directory]] entry with the activity ''Collecting society''. Images of a member's works are not shown on open.cr.
+* '''Member of a collecting society''' and '''[[Glossary#CollectingSociety|Collecting society]]''' record whether, and with which society, the artist's rights are managed (for example VG Bild-Kunst). The society is a [[Directory|directory]] entry with the activity ''Collecting society''. Images of a member's works are not shown on open.cr.
 * '''Own address-book entry''' is the person in the [[Directory|directory]] who is the artist.
 
 <!--T:9-->
@@ -129,7 +129,7 @@ Then ask the platform administrator to tick ''Public (shown on open.cr)''.
 * '''Address published with the artist.''' ''Public (shown on open.cr)'' and ''Address public'' are separate switches; check both.
 * '''Relations versus catalogue links.''' A relation (gallerist, publisher and so on) is entered in ''Artist - Relations with the directory''. Linking a directory entry to the catalogue only lets the artist's editors edit and use it.
 * '''Biographies in one language only.''' Without a translation, visitors who read the catalogue in another language get a foreign-language text.
-* '''Deleting an artist.''' Only the platform administrator can delete an artist, and only while no artworks or other records refer to it. To take a catalogue off open.cr, ask the platform administrator to untick ''Public (shown on open.cr)'' instead.
+* '''Deleting an artist.''' Only the platform administrator can delete an artist, and only while no artworks or other [[Glossary#Record|records]] refer to it. To take a catalogue off open.cr, ask the platform administrator to untick ''Public (shown on open.cr)'' instead.
 
 <!--T:24-->
 == See also ==

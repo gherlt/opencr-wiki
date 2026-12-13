@@ -2,21 +2,21 @@
 Artistas
 
 <!--T:1-->
-El registro del '''artista''' es el punto de partida de cada catálogo. Contiene los nombres, las fechas de vida y las biografías del artista, y lleva los ajustes que dan forma a todo el catálogo: sus idiomas, sus categorías, sus marcadores de contenido y sus plantillas para obras nuevas. Las obras, los eventos y los marcadores de contenido del artista pertenecen todos al artista.
+El registro del '''artista''' es el punto de partida de cada catálogo. Contiene los nombres, las fechas de vida y las biografías del artista, y lleva los ajustes que dan forma a todo el catálogo: sus idiomas, sus [[#Definición de categorías|categorías]], sus [[#Marcadores de contenido|marcadores de contenido]] y sus [[#Plantillas|plantillas]] para obras nuevas. Las obras, los eventos y los marcadores de contenido del artista pertenecen todos al artista.
 
 <!--T:2-->
 Esta página explica qué contiene el registro del artista y cómo configurarlo. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Artistas|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
 <!--T:3-->
 == Quién trabaja en un artista ==
-Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''redactor de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Un '''lector de artista''' ve el catálogo completo, también lo que aún no está publicado, pero no puede cambiar nada (véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]]). Para añadir o quitar a alguien de un artista, póngase en contacto con el administrador de la plataforma.
+Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''redactor de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Un '''lector de artista''' ve el catálogo completo, también lo que aún no está publicado, pero no puede cambiar nada (véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]]). Para añadir o quitar a alguien de un artista, póngase en contacto con el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]].
 
 <!--T:4-->
-Los artistas nuevos los da de alta el administrador de la plataforma. En ese momento se fija también el nombre de la carpeta para los archivos de imagen del artista. Se gestiona en segundo plano y nunca se renombra, para que las imágenes existentes sigan funcionando; los datos principales la muestran como ''Carpeta de imágenes'', que no puede modificarse.
+Los artistas nuevos los da de alta el administrador de la plataforma. En ese momento se fija también el nombre de la carpeta para los archivos de imagen del artista. Se gestiona en segundo plano y nunca se renombra, para que las imágenes existentes sigan funcionando; los [[Glossary/es#MainData|datos principales]] la muestran como ''Carpeta de imágenes'', que no puede modificarse.
 
 <!--T:25-->
 == Las páginas del artista ==
-Un artista tiene tres páginas. La página de inicio muestra los datos principales: los nombres, las fechas de vida y la dirección. ''Más detalles del artista'' lleva a la página de detalles con las demás secciones. ''Sobre el artista'' contiene los textos sobre el artista. Cada página tiene su propio botón ''Modo de edición''. En el ''Modo de edición'', la mayoría de las secciones tienen junto a su encabezado un icono de más que añade una entrada en una ventana emergente, un lápiz delante de cada entrada y una papelera detrás de ella. Los marcadores de contenido y las plantillas se editan en páginas propias (véase más abajo).
+Un artista tiene tres páginas. La página de inicio muestra los datos principales: los nombres, las fechas de vida y la dirección. ''Más detalles del artista'' lleva a la página de detalles con las demás secciones. ''Sobre el artista'' contiene los textos sobre el artista. Cada página tiene su propio botón ''[[Glossary/es#EditMode|Modo de edición]]''. En el ''Modo de edición'', la mayoría de las secciones tienen junto a su encabezado un icono de más que añade una entrada en una ventana emergente, un lápiz delante de cada entrada y una papelera detrás de ella. Los marcadores de contenido y las plantillas se editan en páginas propias (véase más abajo).
 
 <!--T:5-->
 == Los datos principales ==
@@ -28,7 +28,7 @@ Los datos principales de un artista se editan en una ventana emergente: en la p�
 
 <!--T:6-->
 === Nacimiento y fallecimiento ===
-* El nacimiento y el fallecimiento tienen cada uno día, mes, año y calificador, además de ciudad y país. Introduzca lo que se sabe y califique las fechas inciertas (aproximado, antes de, después de, etc.) en lugar de dejarlas vacías.
+* El nacimiento y el fallecimiento tienen cada uno día, mes, año y [[Glossary/es#Qualifier|calificador]], además de ciudad y país. Introduzca lo que se sabe y califique las fechas inciertas (aproximado, antes de, después de, etc.) en lugar de dejarlas vacías.
 * Un mes necesita un año, y un día necesita un mes. Un calificador puede ir sin año. La fecha de fallecimiento no puede ser anterior a la de nacimiento.
 
 <!--T:8-->
@@ -47,10 +47,10 @@ Los datos principales de un artista se editan en una ventana emergente: en la p�
 === Ajustes del catálogo ===
 Solo el administrador de la plataforma puede cambiar estos ajustes; los demás editores los ven como texto.
 * '''Público (se muestra en open.cr)''' publica al artista. Mientras está sin marcar, open.cr no muestra ni las páginas del artista ni las páginas e imágenes de sus obras; en la vista de los editores, los editores del artista lo siguen viendo todo.
-* '''Alias''' es el nombre corto del artista en listas y menús desplegables. Cada artista tiene el suyo: la ventana emergente rechaza un alias que ya tiene otro artista.
+* '''[[Glossary/es#Alias|Alias]]''' es el nombre corto del artista en listas y menús desplegables. Cada artista tiene el suyo: la ventana emergente rechaza un alias que ya tiene otro artista.
 * '''Idioma predeterminado''' es el idioma principal del catálogo del artista. Actualmente ninguna página lo usa.
 * '''Control de duplicados de imágenes''' fija con qué rigor se comparan las imágenes nuevas con las demás imágenes del artista.
-* '''Miembro de una entidad de gestión''' y '''Entidad de gestión''' registran si los derechos del artista los gestiona una entidad de gestión, y cuál (por ejemplo VG Bild-Kunst). La entidad es una entrada del [[Directory/es|directorio]] con la actividad ''Entidad de gestión de derechos''. Las imágenes de las obras de un miembro no se muestran en open.cr.
+* '''Miembro de una entidad de gestión''' y '''[[Glossary/es#CollectingSociety|Entidad de gestión]]''' registran si los derechos del artista los gestiona una entidad de gestión, y cuál (por ejemplo VG Bild-Kunst). La entidad es una entrada del [[Directory/es|directorio]] con la actividad ''Entidad de gestión de derechos''. Las imágenes de las obras de un miembro no se muestran en open.cr.
 * '''Entrada propia en el directorio''' es la persona del [[Directory/es|directorio]] que es el artista.
 
 <!--T:9-->
@@ -129,7 +129,7 @@ Después pida al administrador de la plataforma que marque ''Público (se muestr
 * '''Dirección publicada junto con el artista.''' ''Público (se muestra en open.cr)'' y ''Dirección pública'' son interruptores separados; compruebe ambos.
 * '''Relaciones frente a vínculos con el catálogo.''' Una relación (galerista, editor, etc.) se introduce en ''Artista - Relaciones con el directorio''. Vincular una entrada del directorio al catálogo solo permite a los editores del artista editarla y usarla.
 * '''Biografías en un solo idioma.''' Sin traducción, los visitantes que leen el catálogo en otro idioma encuentran un texto en lengua extranjera.
-* '''Borrar un artista.''' Solo el administrador de la plataforma puede borrar un artista, y solo mientras ninguna obra ni ningún otro registro se refiera a él. Para retirar un catálogo de open.cr, pida en su lugar al administrador de la plataforma que desmarque ''Público (se muestra en open.cr)''.
+* '''Borrar un artista.''' Solo el administrador de la plataforma puede borrar un artista, y solo mientras ninguna obra ni ningún otro [[Glossary/es#Record|registro]] se refiera a él. Para retirar un catálogo de open.cr, pida en su lugar al administrador de la plataforma que desmarque ''Público (se muestra en open.cr)''.
 
 <!--T:24-->
 == Véase también ==

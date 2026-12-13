@@ -2,10 +2,10 @@
 Registros y sus secciones
 
 <!--T:1-->
-Cada registro de openCR tiene '''datos principales''' con su información básica, y '''secciones''' para la información que puede aparecer más de una vez. Una obra, por ejemplo, puede tener varios títulos, varias medidas (imagen, hoja, marco) y un largo historial de propiedad; cada una de estas informaciones es una lista de entradas en su propia sección.
+Cada [[Glossary/es#Record|registro]] de openCR tiene '''datos principales''' con su información básica, y '''secciones''' para la información que puede aparecer más de una vez. Una obra, por ejemplo, puede tener varios títulos, varias medidas (imagen, hoja, marco) y un largo [[Objects/es#Proveniencia|historial de propiedad]]; cada una de estas informaciones es una lista de entradas en su propia sección.
 
 <!--T:2-->
-Esta página enumera las secciones de cada entidad, con el nombre que tienen en la página del registro. En el ''Modo de edición'', un lápiz en la parte superior de la página abre los datos principales en una ventana emergente; el icono de más junto al encabezado de una sección añade una entrada, el lápiz delante de una entrada la modifica y la papelera detrás de ella la borra. La mayoría de las páginas tienen además los bloques ''Fuentes'' y ''Notas'' (véase [[Sources and citations/es|Fuentes y citas]]). Para la visión de conjunto, véase [[How openCR is structured/es|Cómo está estructurado openCR]].
+Esta página enumera las secciones de cada entidad, con el nombre que tienen en la página del registro. En el ''[[Glossary/es#EditMode|Modo de edición]]'', un lápiz en la parte superior de la página abre los datos principales en una ventana emergente; el icono de más junto al encabezado de una sección añade una entrada, el lápiz delante de una entrada la modifica y la papelera detrás de ella la borra. La mayoría de las páginas tienen además los bloques ''Fuentes'' y ''Notas'' (véase [[Sources and citations/es|Fuentes y citas]]). Para la visión de conjunto, véase [[How openCR is structured/es|Cómo está estructurado openCR]].
 
 <!--T:3-->
 == Obras ==
@@ -20,19 +20,19 @@ Esta página enumera las secciones de cada entidad, con el nombre que tienen en 
 |-
 | Dimensiones || Las dimensiones, una fila por cada parte medida (por ejemplo imagen, hoja, marco)
 |-
-| Partes del objeto || Las partes con nombre de una obra de varias partes, como las tablas de un tríptico
+| Partes del objeto || Las partes con nombre de una obra de varias partes, como las tablas de un [[Glossary/es#MultiPartWork|tríptico]]
 |-
-| Ediciones || Las ediciones de una estampa: tirada normal, pruebas de artista, pruebas de estado, etc.
+| [[Glossary/es#Edition|Ediciones]] || Las ediciones de una estampa: tirada normal, [[Glossary/es#ArtistsProof|pruebas de artista]], [[Glossary/es#TrialProof|pruebas de estado]], etc.
 |-
-| Ejemplares || Las fundiciones o copias de una escultura o de un múltiple
+| Ejemplares || Las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple
 |-
 | Ejemplares individuales || Ejemplares físicos concretos, como una fundición o una estampa, cada uno introducido en una página propia
 |-
 | Otros títulos || Otros títulos de la obra: alternativos, traducidos o tal como se usan en una publicación determinada
 |-
-| Partícipes || Personas e instituciones que intervienen en la obra: imprenta, editorial, fundición, fotógrafo, coautor
+| [[Glossary/es#Agent|Partícipes]] || Personas e instituciones que intervienen en la obra: imprenta, editorial, fundición, fotógrafo, coautor
 |-
-| Atribución || Las opiniones sobre si la obra es del artista
+| [[Objects/es#Atribución|Atribución]] || Las opiniones sobre si la obra es del artista
 |-
 | Fechas || Acontecimientos fechados de la vida de la obra, como la firma, la estampación o la restauración
 |-
@@ -44,13 +44,13 @@ Esta página enumera las secciones de cada entidad, con el nombre que tienen en 
 |-
 | Referencias || La bibliografía que menciona o reproduce la obra
 |-
-| Marcadores de contenido || Los marcadores de contenido del artista y los marcadores generales que corresponden a esta obra
+| [[Artists/es#Marcadores de contenido|Marcadores de contenido]] || Los marcadores de contenido del artista y los marcadores generales que corresponden a esta obra
 |-
 | Obras relacionadas || Enlaces a otras obras: estudio para, copia de, versión de y similares
 |-
 | Observaciones || Notas sobre la obra, públicas o privadas
 |-
-| Correcciones y suplementos || Registros con lo que otra fuente corrige o añade
+| [[Objects/es#Clasificación|Correcciones y suplementos]] || Registros con lo que otra fuente corrige o añade
 |}
 Las imágenes se muestran en la columna izquierda de la página. En el ''Modo de edición'', ''Subir una imagen'' añade una y ''Gestión imágenes'' las enumera (véase [[Objects/es#Imágenes|Imágenes]]).
 
@@ -70,9 +70,9 @@ La página de inicio del artista muestra los datos principales. Las secciones es
 |-
 | Artista - idiomas seleccionados || Los idiomas en los que se quiere publicar el catálogo del artista (solo se muestra en el ''Modo de edición'')
 |-
-| Gestión de plantillas || Plantillas con materiales y técnicas para obras nuevas (solo se muestra a los editores del artista)
+| Gestión de plantillas || [[Artists/es#Plantillas|Plantillas]] con materiales y técnicas para obras nuevas (solo se muestra a los editores del artista)
 |-
-| Definición de categorías || Los tipos de objeto que este catálogo asigna a una categoría distinta de la asignación general, usados para filtrar el catálogo
+| Definición de categorías || Los tipos de objeto que este catálogo asigna a una [[Artists/es#Definición de categorías|categoría]] distinta de la asignación general, usados para filtrar el catálogo
 |-
 | Marcadores de contenido específicos del artista || Las palabras clave propias del artista para agrupar las obras
 |-

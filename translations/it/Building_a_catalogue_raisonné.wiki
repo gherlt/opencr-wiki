@@ -9,7 +9,7 @@ Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare 
 '''Il modo rilassato: mostrare ciò che ha fatto.''' Raccolga le sue foto e aggiunga ciò che sa: l’anno, se si tratta di un dipinto o di un’opera grafica, le dimensioni. Così tutte le sue opere si trovano in un unico posto, e chiunque può sfogliarle. Questo modo fa per lei se non ama le scartoffie o se vuole semplicemente cominciare.
 
 <!--T:21-->
-'''Il modo organizzato: preparare un catalogo a stampa.''' Aggiunga le pubblicazioni, le mostre e le persone legate alle opere, e una biografia. Avrà così la base per un catalogo ragionato a stampa.
+'''Il modo organizzato: preparare un catalogo a stampa.''' Aggiunga le pubblicazioni, le mostre e le persone legate alle opere, e una [[Artists/it#Biografie|biografia]]. Avrà così la base per un [[Glossary/it#CatalogueRaisonne|catalogo ragionato]] a stampa.
 
 <!--T:22-->
 '''Il modo scientifico: documentare tutto.''' Registri ogni dato con il maggior dettaglio possibile, e anche da dove viene. Per esempio: chi ha misurato l’opera e rilevato 294 × 122 cm, o quale fattura e quale lettera dimostrano che un collezionista ne è stato il proprietario da dicembre 1972 a gennaio 1989. Si veda [[Sources and citations/it|Fonti e citazioni]].
@@ -18,7 +18,7 @@ Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare 
 {| class="wikitable"
 ! !! Rilassato !! Il modo organizzato aggiunge !! Il modo scientifico aggiunge
 |-
-| '''[[Objects/it|Opere]]''' || foto, tipo di opera, titolo o «senza titolo»; anno e dimensioni, se noti || numero di catalogo, materiali, firma, bibliografia, mostre || storia della proprietà, edizioni e prove, attribuzione
+| '''[[Objects/it|Opere]]''' || foto, tipo di opera, titolo o «senza titolo»; anno e dimensioni, se noti || numero di catalogo, materiali, firma, bibliografia, mostre || [[Objects/it#Provenienza|storia della proprietà]], [[Glossary/it#Edition|edizioni]] e prove, [[Objects/it#Attribuzione|attribuzione]]
 |-
 | '''[[Artists/it|Artista]]''' || nome || biografia || altre forme del nome, relazioni con persone e istituzioni
 |-
@@ -32,13 +32,13 @@ Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare 
 |}
 
 <!--T:24-->
-'''Si possono combinare.''' Alcune opere importanti possono essere documentate per intero, mentre le altre hanno solo una foto e un anno. I visitatori non vedono le sezioni senza voci: un’opera con pochi dati non sembra quindi incompiuta. Se in seguito vuole andare oltre, non deve inserire nulla due volte.
+'''Si possono combinare.''' Alcune opere importanti possono essere documentate per intero, mentre le altre hanno solo una foto e un anno. I visitatori non vedono le [[Glossary/it#Section|sezioni]] senza voci: un’opera con pochi dati non sembra quindi incompiuta. Se in seguito vuole andare oltre, non deve inserire nulla due volte.
 
 <!--T:25-->
 == Pianificare il lavoro ==
 
 <!--T:1-->
-openCR non impone un ordine di lavoro: ogni scheda e ogni sezione si può modificare in qualsiasi momento. Le schede però rimandano l’una all’altra. La storia della proprietà rimanda ai collezionisti della rubrica, una voce bibliografica a una pubblicazione, una voce di mostra a un evento. Se queste schede esistono già, basta sceglierle da un elenco; altrimenti bisogna interrompere il lavoro per crearle prima.
+openCR non impone un ordine di lavoro: ogni [[Glossary/it#Record|scheda]] e ogni sezione si può modificare in qualsiasi momento. Le schede però rimandano l’una all’altra. La storia della proprietà rimanda ai collezionisti della rubrica, una voce bibliografica a una pubblicazione, una voce di mostra a un evento. Se queste schede esistono già, basta sceglierle da un elenco; altrimenti bisogna interrompere il lavoro per crearle prima.
 
 <!--T:2-->
 Il resto di questa pagina descrive un ordine di lavoro che evita queste interruzioni, due modi di affrontare il materiale e il passaggio dalla bozza alla pubblicazione. Presuppone che si conoscano gli elementi di base descritti in [[How openCR is structured/it|Com’è strutturato openCR]].
@@ -49,9 +49,9 @@ Alcune decisioni sono difficili da cambiare quando esistono già centinaia di sc
 
 <!--T:4-->
 * '''Numerazione.''' Ogni opera ha un campo ''Riferimento'', usato di norma per il numero del catalogo ragionato. Si può cercare ed è mostrato in evidenza. Scelga uno schema di numerazione stabile prima di inserire la prima opera.
-* '''Nomi brevi.''' Artisti, pubblicazioni, eventi e voci della rubrica hanno ciascuno un ''Alias'': un nome breve che compare ovunque negli elenchi a discesa. Concordi uno schema coerente (per esempio ''Cognome, Nome'' per le persone, ''Autore Anno'' per le pubblicazioni).
+* '''Nomi brevi.''' Artisti, pubblicazioni, eventi e voci della rubrica hanno ciascuno un ''[[Glossary/it#Alias|Alias]]'': un nome breve che compare ovunque negli elenchi a discesa. Concordi uno schema coerente (per esempio ''Cognome, Nome'' per le persone, ''Autore Anno'' per le pubblicazioni).
 * '''Lingue.''' Online le schede sono mostrate nelle lingue attuali di openCR. Le note pubbliche sulle opere vengono tradotte automaticamente la prima volta che si aprono in una lingua in cui non esistono ancora. Può indicare le lingue di un catalogo ragionato a stampa e controllare così se i testi sono completi. Registri la decisione in ''Artista - lingue scelte''.
-* '''Date incerte.''' Registri ciò che è noto con una precisazione (''approssimativo'', ''prima'', ''dopo'' e simili) invece di lasciare vuota una data. I visitatori vedono la precisazione; un campo vuoto non dice loro nulla.
+* '''Date incerte.''' Registri ciò che è noto con una [[Glossary/it#Qualifier|precisazione]] (''approssimativo'', ''prima'', ''dopo'' e simili) invece di lasciare vuota una data. I visitatori vedono la precisazione; un campo vuoto non dice loro nulla.
 * '''Che cosa sarà pubblico.''' Concordi con l’artista o con i suoi eredi quali tipi di informazioni si possono pubblicare, in particolare per la storia della proprietà e le vendite.
 
 <!--T:5-->
@@ -59,15 +59,15 @@ Alcune decisioni sono difficili da cambiare quando esistono già centinaia di sc
 {| class="wikitable"
 ! Passo !! Che cosa inserire !! Perché a questo punto
 |-
-| 1 || '''L’artista''': dati principali, biografie, lingue scelte, tag, categorie, modelli || Tutto il resto appartiene al catalogo dell’artista; tag, categorie e modelli velocizzano l’inserimento delle opere.
+| 1 || '''[[Artists/it|L’artista]]''': [[Glossary/it#MainData|dati principali]], biografie, [[Artists/it#Lingue scelte|lingue scelte]], [[Artists/it#Tag|tag]], [[Artists/it#Definizione delle categorie|categorie]], [[Artists/it#Modelli|modelli]] || Tutto il resto appartiene al catalogo dell’artista; tag, categorie e modelli velocizzano l’inserimento delle opere.
 |-
-| 2 || '''La rubrica''': collezionisti, gallerie, musei, stampatori, editori, fotografi, autori || Opere, pubblicazioni ed eventi rimandano tutti a persone e istituzioni.
+| 2 || '''[[Directory/it|La rubrica]]''': collezionisti, gallerie, musei, stampatori, editori, fotografi, autori || Opere, pubblicazioni ed eventi rimandano tutti a persone e istituzioni.
 |-
-| 3 || '''Pubblicazioni ed eventi''': la bibliografia e le mostre || Le opere rimandano alle pubblicazioni e vengono esposte nelle mostre; per collegarle, entrambe devono già esistere.
+| 3 || '''[[Publications/it|Pubblicazioni]] ed [[Events/it|eventi]]''': la bibliografia e le mostre || Le opere rimandano alle pubblicazioni e vengono esposte nelle mostre; per collegarle, entrambe devono già esistere.
 |-
-| 4 || '''Le opere''': prima i dati principali, poi le sezioni || Il nucleo del catalogo; una volta completati i passi 1–3, la maggior parte delle sezioni si compila scegliendo da elenchi.
+| 4 || '''[[Objects/it|Le opere]]''': prima i dati principali, poi le sezioni || Il nucleo del catalogo; una volta completati i passi 1–3, la maggior parte delle sezioni si compila scegliendo da elenchi.
 |-
-| 5 || '''I collegamenti''': relazioni tra opere, suite, opere esposte, citazioni || Alcuni collegamenti hanno senso solo quando esistono entrambi i lati.
+| 5 || '''[[Relations/it|I collegamenti]]''': relazioni tra opere, [[Glossary/it#Suite|suite]], opere esposte, [[Sources and citations/it|citazioni]] || Alcuni collegamenti hanno senso solo quando esistono entrambi i lati.
 |-
 | 6 || '''Revisione e pubblicazione''' || Si veda [[#Dalla bozza alla pubblicazione|sotto]].
 |}
@@ -78,13 +78,13 @@ L’ordine è un orientamento, non una regola. In pratica la rubrica cresce per 
 <!--T:7-->
 === Inserire un’opera ===
 All’interno di una singola opera funziona bene quest’ordine:
-# '''Dati principali:''' il titolo (oppure deselezioni ''L’opera ha un titolo'' per le opere senza titolo), ''Tipo di opera'', la data di creazione, ''Riferimento''. Nel modulo di creazione, la casella ''Pubblica'' è selezionata all’inizio: la deselezioni per tenere per ora l’opera come bozza.
-# '''Parti dell’opera''', se l’opera è composta da più parti. Altre sezioni possono riferirsi a una singola parte, perciò le parti devono esistere prima.
-# '''Descrizione fisica:''' ''Materiali e tecniche'', ''Dimensioni'', ''Attributi'' (firme e iscrizioni).
-# '''Persone e storia:''' ''Persone ed enti'', ''Attribuzione'', ''Provenienza'', ''Transazioni'', ''Date''.
-# '''Bibliografia e mostre:''' ''Riferimenti'', ''Mostre''.
-# '''Immagini''', con un’immagine impostata come principale per il web.
-# '''Edizioni''' per le opere grafiche, '''Esemplari''' per le sculture e i multipli.
+# '''[[Objects/it#I dati principali|Dati principali]]:''' il titolo (oppure deselezioni ''L’opera ha un titolo'' per le opere senza titolo), ''Tipo di opera'', la data di creazione, ''Riferimento''. Nel modulo di creazione, la casella ''Pubblica'' è selezionata all’inizio: la deselezioni per tenere per ora l’opera come bozza.
+# '''[[Objects/it#Opere in più parti, suite ed edizioni|Parti dell’opera]]''', se l’opera è composta da più parti. Altre sezioni possono riferirsi a una singola parte, perciò le parti devono esistere prima.
+# '''[[Objects/it#Descrivere l’opera|Descrizione fisica]]:''' ''Materiali e tecniche'', ''Dimensioni'', ''Attributi'' (firme e iscrizioni).
+# '''[[Objects/it#Persone e storia|Persone e storia]]:''' ''[[Glossary/it#Agent|Persone ed enti]]'', ''Attribuzione'', ''Provenienza'', ''Transazioni'', ''Date''.
+# '''[[Objects/it#Bibliografia e mostre|Bibliografia e mostre]]:''' ''Riferimenti'', ''Mostre''.
+# '''[[Objects/it#Immagini|Immagini]]''', con un’immagine impostata come principale per il web.
+# '''[[Objects/it#Opere in più parti, suite ed edizioni|Edizioni]]''' per le opere grafiche, '''Esemplari''' per le sculture e i [[Glossary/it#Multiple|multipli]].
 
 <!--T:8-->
 == Due modi di affrontare il materiale ==
@@ -96,7 +96,7 @@ Questo metodo è adatto ai cataloghi basati soprattutto su bibliografia e archiv
 
 <!--T:10-->
 === A partire dalle immagini ===
-Parta da una raccolta di fotografie, per esempio dall’archivio dello studio o degli eredi. '''Caricamento in massa di nuove opere''' crea una nuova scheda di opera per ogni immagine caricata. Poi completi ogni scheda e aggiunga le fonti man mano che le individua. Per aggiungere singole opere, '''Creazione semplice di un’opera''' nel ''Menu PRO'' è la via più rapida.
+Parta da una raccolta di fotografie, per esempio dall’archivio dello studio o degli eredi. '''[[Objects/it#Creare un’opera|Caricamento in massa di nuove opere]]''' crea una nuova scheda di opera per ogni immagine caricata. Poi completi ogni scheda e aggiunga le fonti man mano che le individua. Per aggiungere singole opere, '''Creazione semplice di un’opera''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'' è la via più rapida.
 
 <!--T:11-->
 Questo metodo è adatto ai cataloghi in cui le opere sono note prima della loro documentazione.
@@ -118,16 +118,16 @@ Una scheda è una bozza finché la casella ''Pubblica'' (o ''Pubblico'') non è 
 <!--T:15-->
 == Correggere ed eliminare ==
 * '''Meglio nascondere che eliminare.''' Per togliere una scheda da open.cr, deselezioni ''Pubblica''; non va perso nulla e i collegamenti alla scheda restano.
-* Le '''opere intere''' si eliminano in una pagina propria, che elenca ciò che viene eliminato con l’opera e chiede una conferma scritta e la password. Per 60 giorni l’amministratore della piattaforma può ripristinare l’opera (si veda [[Objects/it#Eliminare un’opera|Eliminare un’opera]]). Tutto il resto, come una singola voce, un’immagine o un evento, una volta eliminato è perso per sempre.
+* Le '''opere intere''' si eliminano in una pagina propria, che elenca ciò che viene eliminato con l’opera e chiede una conferma scritta e la password. Per 60 giorni l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] può ripristinare l’opera (si veda [[Objects/it#Eliminare un’opera|Eliminare un’opera]]). Tutto il resto, come una singola voce, un’immagine o un evento, una volta eliminato è perso per sempre.
 * Le '''opere inserite due volte''' si uniscono, non si eliminano (si veda [[Objects/it#Trovare e unire i doppioni|Trovare e unire i doppioni]]).
 * '''Schede comuni''': una pubblicazione, un evento o una voce della rubrica usati dai cataloghi di più artisti possono essere eliminati solo da chi ha i diritti di modifica per tutti. In pratica, si rivolga all’amministratore della piattaforma.
 * Le '''immagini''' si rimuovono con gli strumenti appositi, perché i file e il catalogo restino allineati.
 
 <!--T:18-->
 == Seguire le modifiche ==
-* '''Nella scheda:''' in ''Modalità di modifica'', la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte indica quando la scheda è stata creata e modificata l’ultima volta, e da chi.
-* '''Per un artista:''' ''Elenco delle schede modificate di recente'', nella pagina iniziale del ''Menu PRO'', elenca le opere, gli eventi e le pubblicazioni modificati per ultimi, a partire dai più recenti, con l’ora (in UTC) e la persona. L’elenco si può limitare a un tipo di scheda e a un periodo.
-* '''Per e-mail:''' in ''E-mail sulle modifiche'' nelle sue ''Impostazioni'' sul sito dei curatori, artist.open.cr, scelga ''Ogni giorno'' per ricevere la mattina un messaggio se nei cataloghi dei suoi artisti è cambiato qualcosa. Può scegliere i tipi di schede e decidere se contano anche le sue modifiche.
+* '''Nella scheda:''' in ''[[Glossary/it#EditMode|Modalità di modifica]]'', la pagina di un’opera, di un artista, di una voce della rubrica, di un evento, di una pubblicazione o di una fonte indica quando la scheda è stata creata e modificata l’ultima volta, e da chi.
+* '''Per un artista:''' ''Elenco delle schede modificate di recente'', nella pagina iniziale del ''Menu PRO'', elenca le opere, gli eventi e le pubblicazioni modificati per ultimi, a partire dai più recenti, con l’ora (in [[Glossary/it#UTC|UTC]]) e la persona. L’elenco si può limitare a un tipo di scheda e a un periodo.
+* '''Per e-mail:''' in ''E-mail sulle modifiche'' nelle sue ''Impostazioni'' sul [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr, scelga ''Ogni giorno'' per ricevere la mattina un messaggio se nei cataloghi dei suoi artisti è cambiato qualcosa. Può scegliere i tipi di schede e decidere se contano anche le sue modifiche.
 
 <!--T:16-->
 == Chi può fare che cosa ==
