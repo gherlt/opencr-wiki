@@ -7,6 +7,14 @@
 <!--T:2-->
 This page explains how an object is built up and what to watch for. For the list of all its sections, see [[How openCR is structured/Records and their sections]]; for every single field, see the [[Field reference]].
 
+<!--T:31-->
+== What is enough, what is extra ==
+How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+* '''Enough:''' a photo, the ''Type of work'' and a title. For an untitled work, untick ''The work has a title'' instead. Add the year and the dimensions if you know them.
+* '''For a printed catalogue, also:''' the catalogue number in ''Reference'', ''Materials & Techniques'', the signature in ''Attributes'', the literature in ''References'', and ''Exhibitions''.
+* '''To document everything, also:''' the owners in ''[[#Provenance|Provenance]]'', ''[[#Attribution|Attribution]]'', ''Dates'', the proofs of each edition, and a [[Sources and citations|source]] for each single fact.
+Visitors see only the sections that have entries.
+
 <!--T:3-->
 == Creating an object ==
 There are several ways in, all leading to the same kind of record:

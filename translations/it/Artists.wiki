@@ -7,6 +7,14 @@ La scheda dell’'''artista''' è il punto di partenza di ogni catalogo. Contien
 <!--T:2-->
 Questa pagina spiega che cosa contiene la scheda dell’artista e come si imposta. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Artisti|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
+<!--T:29-->
+== Che cosa basta, che cosa è in più ==
+È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+* '''Basta questo:''' il nome e il sesso, che sono obbligatori. Li inserisce l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] quando crea l’artista, e lei può cominciare dalle opere.
+* '''Per un catalogo a stampa, inoltre:''' le date di nascita e di morte, la nazionalità e una [[#Biografie|biografia]].
+* '''Per documentare tutto, inoltre:''' altre forme del nome in ''Alias dell’artista'', ''Artista - Relazioni con la rubrica'', ''Opere in collezioni'' e ''Pubblicazioni usate come riferimento''.
+I [[#Tag|tag]], i [[#Modelli|modelli]] e le categorie proprie fanno risparmiare lavoro, ma nessun catalogo è obbligato a usarli.
+
 <!--T:3-->
 == Chi lavora su un artista ==
 Ogni curatore è assegnato a uno o più artisti, come '''amministratore dell’artista''' o come '''curatore dell’artista'''. I due ruoli hanno gli stessi diritti nei cataloghi dei loro artisti, con una sola eccezione: solo gli amministratori dell’artista possono mettere in vendita opere a nome dell’artista (si veda [[Dealers and offers/it|Mercanti d’arte e offerte]]). Un '''lettore dell’artista''' vede l’intero catalogo, compreso ciò che non è ancora pubblicato, ma non può modificare nulla (si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]]). Per aggiungere o rimuovere qualcuno per un artista, si rivolga all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]].
@@ -117,6 +125,7 @@ I modelli per le nuove opere si trovano nella sezione ''Gestione dei modelli'', 
 
 <!--T:22-->
 == Prima della pubblicazione ==
+Controlli questi punti nella misura in cui servono al suo catalogo (si veda [[#Che cosa basta, che cosa è in più|Che cosa basta, che cosa è in più]]):
 * I nomi, le date di nascita e di morte e la nazionalità sono completi, per quanto noti.
 * Esiste una biografia in ogni lingua in cui viene pubblicato il catalogo.
 * Solo i recapiti, i nomi alternativi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'' o ''Pubblica''.

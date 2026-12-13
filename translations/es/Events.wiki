@@ -7,6 +7,13 @@ Los '''eventos''' son todo lo que en un catálogo ocurrió en un momento determi
 <!--T:2-->
 Un evento se crea para un artista; otros artistas pueden participar en él. Esta página explica cómo se registra un evento. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Eventos|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
+<!--T:20-->
+== Qué basta y qué es adicional ==
+Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita ningún evento.
+* '''Basta con:''' para una exposición, el ''Tipo de evento'', el ''[[Glossary/es#Alias|Alias]]'' y el año en que empezó. Estos tres son obligatorios.
+* '''Para un catálogo impreso, además:''' el nombre, el lugar con sus fechas y las obras expuestas.
+* '''Para documentarlo todo, además:''' cada sede de una exposición itinerante, los organizadores y comisarios, el prestador de cada obra y el título utilizado allí, y el catálogo de la exposición.
+
 <!--T:3-->
 == Antes de crear un evento ==
 * '''Busque primero.''' Puede que una exposición colectiva ya exista, introducida para otro artista participante. En el sitio de edición usted solo ve los eventos de sus propios artistas, así que búsquela en open.cr o pregunte al [[Glossary/es#PlatformAdministrator|administrador de la plataforma]]. Si existe, el administrador puede añadir a su artista en ''Artistas relacionados''; no cree un segundo [[Glossary/es#Record|registro]].
@@ -74,6 +81,7 @@ Los bloques ''Fuentes'' y ''Notas'' de la página del evento registran de dónde
 
 <!--T:14-->
 == Antes de publicar ==
+Compruebe estos puntos en la medida en que su catálogo los necesite (véase [[#Qué basta y qué es adicional|Qué basta y qué es adicional]]):
 * Están registrados el tipo, el nombre, el alias y al menos un lugar con fechas.
 * En las exposiciones: los artistas participantes y, en la medida en que se conozcan, las obras mostradas.
 * Existe una descripción en los idiomas en que se publica el catálogo.

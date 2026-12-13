@@ -7,6 +7,14 @@ The '''artist''' record is the starting point of every catalogue. It holds the a
 <!--T:2-->
 This page explains what the artist record holds and how to set it up. For the list of sections, see [[How openCR is structured/Records and their sections#Artists|Records and their sections]]; for every single field, see the [[Field reference]].
 
+<!--T:29-->
+== What is enough, what is extra ==
+How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]).
+* '''Enough:''' the name and the gender, which are required. The [[Glossary#PlatformAdministrator|platform administrator]] enters them when setting up the artist, and you can start with the works.
+* '''For a printed catalogue, also:''' the dates of birth and death, the nationality and a [[#Biographies|biography]].
+* '''To document everything, also:''' other forms of the name in ''Alias of the artist'', ''Artist - Relations with the directory'', ''Works in collections'' and ''Publications used as reference''.
+[[#Tags|Tags]], [[#Templates|templates]] and categories of your own save work, but no catalogue has to use them.
+
 <!--T:3-->
 == Who works on an artist ==
 Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). To add or remove someone for an artist, contact the [[Glossary#PlatformAdministrator|platform administrator]].
@@ -117,6 +125,7 @@ Templates for new artworks are kept in the section ''Template Management'', whic
 
 <!--T:22-->
 == Before publishing ==
+Check these points as far as your catalogue needs them (see [[#What is enough, what is extra|What is enough, what is extra]]):
 * The names, life dates and nationality are complete, as far as they are known.
 * A biography exists in every language the catalogue is published in.
 * Only the contact details, alternative names and relations that may be public are ticked ''Public''.

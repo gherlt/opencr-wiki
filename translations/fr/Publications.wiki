@@ -7,6 +7,13 @@ Les '''publications''' sont la bibliographie d’un catalogue : livres, articles
 <!--T:2-->
 Les publications sont communes à tous les catalogues : un livre sur trois artistes est une seule [[Glossary/fr#Record|fiche]], reliée à chacun d’eux. Cette page explique comment s’enregistre une publication et comment elle est reliée. Pour la liste des sections, voir [[How openCR is structured/Records and their sections/fr#Publications|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
 
+<!--T:22-->
+== Ce qui suffit, ce qui est en plus ==
+C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]). Un catalogue simple n’a besoin d’aucune publication.
+* '''Cela suffit :''' pour une publication, le ''Type de publication'', le ''Titre'' et l’''[[Glossary/fr#Alias|Alias]]''. Ces trois champs sont obligatoires.
+* '''Pour un catalogue imprimé, en plus :''' l’année, la ville, ainsi que les auteurs et l’éditeur sous ''Intervenants''. Cochez ''Utilisation dans le CR'' sous [[#Artistes liés|Artistes liés]] ; les maquettes du catalogue imprimé omettent les publications pour lesquelles cette case n’est pas cochée.
+* '''Pour tout documenter, en plus :''' pour chaque œuvre, la page et l’illustration ; l’édition, le volume et l’ISBN ; toutes les personnes qui ont contribué à une partie de la publication ; les publications et les événements liés.
+
 <!--T:3-->
 == Avant de créer une publication ==
 * '''Cherchez d’abord.''' La publication existe peut-être déjà, saisie pour un autre artiste. Utilisez la fiche existante au lieu de créer un doublon. Si vous avez le droit de la modifier, ajoutez votre artiste sous [[#Artistes liés|Artistes liés]] ; si elle n’appartient qu’à des artistes d’autres catalogues, demandez à l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] d’ajouter le vôtre.
@@ -97,6 +104,7 @@ Les images de la publication, comme sa couverture, se téléversent avec le tél
 
 <!--T:15-->
 == Avant de publier ==
+Vérifiez ces points dans la mesure où votre catalogue en a besoin (voir [[#Ce qui suffit, ce qui est en plus|Ce qui suffit, ce qui est en plus]]) :
 * Le type, le titre, la date et le lieu sont complets, dans la mesure où on les connaît.
 * Les auteurs et les éditeurs scientifiques sont enregistrés avec ces rôles.
 * Chaque artiste dont traite la publication figure sous ''Artistes liés''.

@@ -7,6 +7,13 @@ Publikationen
 <!--T:2-->
 Publikationen sind gemeinsam: Ein Buch über drei Künstler ist ein einziger [[Glossary/de#Record|Datensatz]], der mit jedem von ihnen verknüpft ist. Diese Seite erklärt, wie eine Publikation erfasst und verknüpft wird. Die Liste der Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de#Publikationen|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
+<!--T:22-->
+== Was genügt, was zusätzlich möglich ist ==
+Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]). Ein einfaches Werkverzeichnis braucht gar keine Publikationen.
+* '''Das genügt:''' für eine Publikation die ''Publikationsform'', der ''Titel'' und der ''[[Glossary/de#Alias|Alias]]''. Diese drei sind Pflicht.
+* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' das Jahr, die Stadt sowie die Autoren und der Verlag unter ''Beteiligte''. Haken Sie unter [[#Erwähnte Künstler|Erwähnte Künstler]] ''Verwendung in WVZ'' an; ohne diesen Haken lassen die Entwürfe des gedruckten Werkverzeichnisses die Publikation weg.
+* '''Um alles zu belegen, zusätzlich:''' zu jedem Werk die Seite und die Abbildung; die Ausgabe, der Band und die ISBN; alle, die zu einem Teil der Publikation beigetragen haben; die verwandten Publikationen und Ereignisse.
+
 <!--T:3-->
 == Bevor Sie eine Publikation anlegen ==
 * '''Zuerst suchen.''' Die Publikation existiert vielleicht schon, für einen anderen Künstler erfasst. Verwenden Sie den vorhandenen Datensatz, statt ein Duplikat anzulegen. Wenn Sie ihn bearbeiten dürfen, fügen Sie Ihren Künstler unter [[#Erwähnte Künstler|Erwähnte Künstler]] hinzu; gehört er nur zu Künstlern anderer Werkverzeichnisse, bitten Sie den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]], Ihren hinzuzufügen.
@@ -97,6 +104,7 @@ Abbildungen der Publikation, etwa ihr Umschlag, werden mit dem Bild-Upload hochg
 
 <!--T:15-->
 == Vor dem Veröffentlichen ==
+Prüfen Sie diese Punkte, soweit Ihr Werkverzeichnis sie braucht (siehe [[#Was genügt, was zusätzlich möglich ist|Was genügt, was zusätzlich möglich ist]]):
 * Art, Titel, Datum und Ort sind vollständig, soweit bekannt.
 * Autoren und Herausgeber sind mit diesen Rollen erfasst.
 * Jeder Künstler, von dem die Publikation handelt, steht in ''Erwähnte Künstler''.

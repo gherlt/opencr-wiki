@@ -7,6 +7,13 @@ Les '''événements''' sont tout ce qui, dans un catalogue, s’est passé à un
 <!--T:2-->
 Un événement est créé pour un artiste ; d’autres artistes peuvent y participer. Cette page explique comment s’enregistre un événement. Pour la liste des sections, voir [[How openCR is structured/Records and their sections/fr#Événements|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
 
+<!--T:20-->
+== Ce qui suffit, ce qui est en plus ==
+C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]). Un catalogue simple n’a besoin d’aucun événement.
+* '''Cela suffit :''' pour une exposition, le ''Type d’événement'', l’''[[Glossary/fr#Alias|Alias]]'' et l’année où elle a commencé. Ces trois champs sont obligatoires.
+* '''Pour un catalogue imprimé, en plus :''' le nom, le lieu avec ses dates et les œuvres exposées.
+* '''Pour tout documenter, en plus :''' chaque étape d’une exposition itinérante, les organisateurs et les commissaires, le prêteur de chaque œuvre et le titre utilisé, ainsi que le catalogue de l’exposition.
+
 <!--T:3-->
 == Avant de créer un événement ==
 * '''Cherchez d’abord.''' Une exposition collective existe peut-être déjà, saisie pour un autre artiste participant. Sur le site des rédacteurs, vous ne voyez que les événements de vos propres artistes ; cherchez-la donc sur open.cr ou demandez à l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]]. Si elle existe, l’administrateur peut ajouter votre artiste sous ''Artistes liés'' ; ne créez pas de deuxième [[Glossary/fr#Record|fiche]].
@@ -74,6 +81,7 @@ Les blocs ''Sources'' et ''Notes'' de la page de l’événement enregistrent d�
 
 <!--T:14-->
 == Avant de publier ==
+Vérifiez ces points dans la mesure où votre catalogue en a besoin (voir [[#Ce qui suffit, ce qui est en plus|Ce qui suffit, ce qui est en plus]]) :
 * Le type, le nom, l’alias et au moins un lieu avec ses dates sont enregistrés.
 * Pour les expositions : les artistes participants et, dans la mesure où on les connaît, les œuvres présentées.
 * Une description existe dans les langues dans lesquelles le catalogue est publié.

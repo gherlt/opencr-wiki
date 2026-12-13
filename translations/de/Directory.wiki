@@ -7,6 +7,14 @@ Das '''Adressbuch''' ist das zentrale Verzeichnis aller Personen, Organisationen
 <!--T:2-->
 Das Adressbuch teilen alle Werkverzeichnisse. Ein Museum mit Werken mehrerer Künstler existiert nur einmal. Diese Seite erklärt, wie Adressbucheinträge erfasst werden und wie Sie steuern, was die Öffentlichkeit davon sieht. Die Liste der Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de#Adressbuch|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
+<!--T:18-->
+== Was genügt, was zusätzlich möglich ist ==
+Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]). Ein einfaches Werkverzeichnis braucht hier keine Einträge. Sie brauchen einen, sobald ein anderer Datensatz eine Person oder Institution nennt, etwa den Autor eines Buches.
+* '''Das genügt:''' der ''Typ'', ''Name 1'', der ''[[Glossary/de#Alias|Alias]]'' und eine Aktivität. Diese vier sind Pflicht, wenn Sie einen Eintrag anlegen.
+* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' die Stadt und das Land der Museen, Galerien und Verlage.
+* '''Um alles zu belegen, zusätzlich:''' die Eigentümer der Werke, frühere Adressen mit ihren Daten, Kontaktdaten, Beziehungen zu anderen Einträgen und eine Quelle für jede einzelne Angabe.
+Auch wenn Sie über eine Privatperson nur wenig erfassen: Prüfen Sie die drei Haken zum Datenschutz (siehe [[#Was die Öffentlichkeit sieht|Was die Öffentlichkeit sieht]]).
+
 <!--T:3-->
 == Bevor Sie einen Eintrag anlegen ==
 * '''Zuerst suchen.''' Die Person oder Institution existiert vielleicht schon, für einen anderen Künstler erfasst. Duplikate verteilen die Informationen über einen Eigentümer oder eine Galerie auf zwei [[Glossary/de#Record|Datensätze]].

@@ -7,6 +7,14 @@ Le '''opere''' sono le opere d’arte di un catalogo: ogni dipinto, stampa, scul
 <!--T:2-->
 Questa pagina spiega com’è composta la scheda di un’opera e a che cosa fare attenzione. Per l’elenco di tutte le sezioni si veda [[How openCR is structured/Records and their sections/it|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
+<!--T:31-->
+== Che cosa basta, che cosa è in più ==
+È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]).
+* '''Basta questo:''' una foto, il ''Tipo di opera'' e un titolo. Per un’opera senza titolo, deselezioni invece ''L’opera ha un titolo''. Aggiunga l’anno e le dimensioni, se li conosce.
+* '''Per un catalogo a stampa, inoltre:''' il numero di catalogo in ''Riferimento'', ''Materiali e tecniche'', la firma in ''Attributi'', la bibliografia in ''Riferimenti'' e ''Mostre''.
+* '''Per documentare tutto, inoltre:''' i proprietari in ''[[#Provenienza|Provenienza]]'', ''[[#Attribuzione|Attribuzione]]'', ''Date'', le prove di ogni edizione e una [[Sources and citations/it|fonte]] per ogni singolo dato.
+I visitatori vedono solo le sezioni che hanno voci.
+
 <!--T:3-->
 == Creare un’opera ==
 Ci sono diverse vie, che portano tutte allo stesso tipo di scheda:

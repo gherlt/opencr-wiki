@@ -7,6 +7,14 @@ La '''rubrica''' è il registro unico di ogni persona, organizzazione e istituzi
 <!--T:2-->
 La rubrica è comune a tutti i cataloghi. Un museo che possiede opere di più artisti esiste una volta sola. Questa pagina spiega come si registrano le voci della rubrica e come si stabilisce che cosa ne vede il pubblico. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Rubrica|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
+<!--T:18-->
+== Che cosa basta, che cosa è in più ==
+È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di voci qui. Ne serve una non appena un’altra scheda nomina una persona o un’istituzione, per esempio l’autore di un libro.
+* '''Basta questo:''' il ''Tipo'', ''Nome 1'', l’''[[Glossary/it#Alias|Alias]]'' e un’attività. Questi quattro sono obbligatori quando si crea una voce.
+* '''Per un catalogo a stampa, inoltre:''' la città e il paese di musei, gallerie ed editori.
+* '''Per documentare tutto, inoltre:''' i proprietari delle opere, gli indirizzi precedenti con le relative date, i recapiti, le relazioni con altre voci e una fonte per ogni singolo dato.
+Anche se inserisce poco su una persona privata, controlli le tre caselle sulla privacy (si veda [[#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
+
 <!--T:3-->
 == Prima di creare una voce ==
 * '''Prima cerchi.''' La persona o l’istituzione potrebbe esistere già, inserita per un altro artista. I doppioni dividono tra due [[Glossary/it#Record|schede]] le informazioni su uno stesso proprietario o su una stessa galleria.

@@ -7,6 +7,13 @@ Las '''publicaciones''' son la bibliografía de un catálogo: libros, artículos
 <!--T:2-->
 Las publicaciones son compartidas: un libro sobre tres artistas es un único [[Glossary/es#Record|registro]], enlazado con cada uno de ellos. Esta página explica cómo se registra y se conecta una publicación. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Publicaciones|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
+<!--T:22-->
+== Qué basta y qué es adicional ==
+Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita ninguna publicación.
+* '''Basta con:''' para una publicación, el ''Tipo de publicación'', el ''Título'' y el ''[[Glossary/es#Alias|Alias]]''. Estos tres son obligatorios.
+* '''Para un catálogo impreso, además:''' el año, la ciudad, y los autores y la editorial en ''Partícipes''. Marque ''Usar en el CR'' en [[#Artistas relacionados|Artistas relacionados]]; los borradores del catálogo impreso omiten las publicaciones que no lo tienen marcado.
+* '''Para documentarlo todo, además:''' para cada obra, la página y la ilustración; la edición, el volumen y el ISBN; todas las personas que contribuyeron a una parte de la publicación; las publicaciones y los eventos relacionados.
+
 <!--T:3-->
 == Antes de crear una publicación ==
 * '''Busque primero.''' Puede que la publicación ya exista, introducida para otro artista. Use el registro existente en lugar de crear un duplicado. Si puede editarlo, añada a su artista en [[#Artistas relacionados|Artistas relacionados]]; si solo pertenece a artistas de otros catálogos, pida al [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] que añada el suyo.
@@ -97,6 +104,7 @@ Las imágenes de la publicación, como su cubierta, se suben con la carga de im�
 
 <!--T:15-->
 == Antes de publicar ==
+Compruebe estos puntos en la medida en que su catálogo los necesite (véase [[#Qué basta y qué es adicional|Qué basta y qué es adicional]]):
 * El tipo, el título, la fecha y el lugar están completos, en la medida en que se conocen.
 * Los autores y los editores están registrados con esas funciones.
 * Cada artista del que trata la publicación figura en ''Artistas relacionados''.

@@ -7,6 +7,14 @@ The '''directory''' is the single register of every person, organisation and ins
 <!--T:2-->
 The directory is shared by all catalogues. A museum holding works by several artists exists only once. This page explains how directory entries are recorded and how to control what the public sees of them. For the list of sections, see [[How openCR is structured/Records and their sections#Directory|Records and their sections]]; for every single field, see the [[Field reference]].
 
+<!--T:18-->
+== What is enough, what is extra ==
+How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]). A simple catalogue needs no entries here. You need one as soon as another record names a person or an institution, such as the author of a book.
+* '''Enough:''' the ''Type'', ''Name 1'', the ''[[Glossary#Alias|Alias]]'' and one activity. These four are required when you create an entry.
+* '''For a printed catalogue, also:''' the city and the country of museums, galleries and publishers.
+* '''To document everything, also:''' the owners of the works, earlier addresses with their dates, contact details, relations with other entries, and a source for each single fact.
+However little you enter about a private person, check the three privacy ticks (see [[#What the public sees|What the public sees]]).
+
 <!--T:3-->
 == Before creating an entry ==
 * '''Search first.''' The person or institution may already exist, entered for another artist. Duplicates split the information about one owner or gallery across two [[Glossary#Record|records]].

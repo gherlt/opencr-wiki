@@ -7,6 +7,13 @@ Le '''pubblicazioni''' sono la bibliografia di un catalogo: libri, articoli, cat
 <!--T:2-->
 Le pubblicazioni sono comuni: un libro su tre artisti è un’unica [[Glossary/it#Record|scheda]], collegata a ciascuno di loro. Questa pagina spiega come si registra e si collega una pubblicazione. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Pubblicazioni|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
+<!--T:22-->
+== Che cosa basta, che cosa è in più ==
+È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di alcuna pubblicazione.
+* '''Basta questo:''' per una pubblicazione, il ''Tipo di pubblicazione'', il ''Titolo'' e l’''[[Glossary/it#Alias|Alias]]''. Questi tre sono obbligatori.
+* '''Per un catalogo a stampa, inoltre:''' l’anno, la città, gli autori e l’editore in ''Persone ed enti''. Selezioni ''Utilizzo nel CR'' in [[#Artisti correlati|Artisti correlati]]; le bozze del catalogo a stampa tralasciano le pubblicazioni senza questa spunta.
+* '''Per documentare tutto, inoltre:''' per ogni opera, la pagina e l’illustrazione; l’edizione, il volume e l’ISBN; tutti coloro che hanno contribuito a una parte della pubblicazione; le pubblicazioni e gli eventi correlati.
+
 <!--T:3-->
 == Prima di creare una pubblicazione ==
 * '''Prima cerchi.''' La pubblicazione potrebbe esistere già, inserita per un altro artista. Usi la scheda esistente invece di creare un doppione. Se può modificarla, aggiunga il suo artista in [[#Artisti correlati|Artisti correlati]]; se appartiene solo ad artisti di altri cataloghi, chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] di aggiungere il suo.
@@ -97,6 +104,7 @@ Le immagini della pubblicazione, come la copertina, si caricano con il caricamen
 
 <!--T:15-->
 == Prima della pubblicazione ==
+Controlli questi punti nella misura in cui servono al suo catalogo (si veda [[#Che cosa basta, che cosa è in più|Che cosa basta, che cosa è in più]]):
 * Tipo, titolo, data e luogo sono completi, per quanto noti.
 * Autori e curatori sono registrati con questi ruoli.
 * Ogni artista di cui tratta la pubblicazione è elencato in ''Artisti correlati''.

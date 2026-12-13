@@ -7,6 +7,13 @@ Ereignisse
 <!--T:2-->
 Ein Ereignis wird für einen Künstler angelegt; andere Künstler können daran teilnehmen. Diese Seite erklärt, wie ein Ereignis erfasst wird. Die Liste der Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de#Ereignisse|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
+<!--T:20-->
+== Was genügt, was zusätzlich möglich ist ==
+Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]). Ein einfaches Werkverzeichnis braucht gar keine Ereignisse.
+* '''Das genügt:''' für eine Ausstellung die ''Art der Veranstaltung'', der ''[[Glossary/de#Alias|Alias]]'' und das Jahr, in dem sie begann. Diese drei sind Pflicht.
+* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' der Name, der Ort mit den Daten und die gezeigten Werke.
+* '''Um alles zu belegen, zusätzlich:''' jede Station einer Wanderausstellung, die Veranstalter und Kuratoren, der Leihgeber jedes Werks und der dort verwendete Titel sowie der Ausstellungskatalog.
+
 <!--T:3-->
 == Bevor Sie ein Ereignis anlegen ==
 * '''Zuerst suchen.''' Eine Gruppenausstellung existiert vielleicht schon, für einen anderen teilnehmenden Künstler erfasst. Auf der Website der Bearbeiter sehen Sie nur die Ereignisse Ihrer eigenen Künstler; suchen Sie daher auf open.cr danach oder fragen Sie den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]]. Existiert sie, kann der Administrator Ihren Künstler unter ''In Beziehung stehende Künstler'' hinzufügen; legen Sie keinen zweiten [[Glossary/de#Record|Datensatz]] an.
@@ -74,6 +81,7 @@ Die Blöcke ''Quellen'' und ''Notizen'' auf der Seite des Ereignisses halten fes
 
 <!--T:14-->
 == Vor dem Veröffentlichen ==
+Prüfen Sie diese Punkte, soweit Ihr Werkverzeichnis sie braucht (siehe [[#Was genügt, was zusätzlich möglich ist|Was genügt, was zusätzlich möglich ist]]):
 * Art, Name, Alias und mindestens ein Ort mit Daten sind erfasst.
 * Bei Ausstellungen: die teilnehmenden Künstler und, soweit bekannt, die gezeigten Werke.
 * Eine Beschreibung gibt es in den Sprachen, in denen das Werkverzeichnis veröffentlicht wird.

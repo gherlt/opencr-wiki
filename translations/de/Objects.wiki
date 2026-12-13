@@ -7,6 +7,14 @@ Werke
 <!--T:2-->
 Diese Seite erklärt, wie ein Werk aufgebaut ist und worauf zu achten ist. Die Liste aller Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
+<!--T:31-->
+== Was genügt, was zusätzlich möglich ist ==
+Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]).
+* '''Das genügt:''' ein Foto, der ''Objekttyp'' und ein Titel. Bei einem Werk ohne Titel entfernen Sie stattdessen den Haken bei ''Das Werk hat einen Titel''. Ergänzen Sie Jahr und Maße, wenn Sie sie kennen.
+* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' die Werkverzeichnisnummer in ''Referenz'', ''Materialien & Techniken'', die Signatur in ''Attribute'', die Literatur in ''Referenzen'' und ''Ausstellungen''.
+* '''Um alles zu belegen, zusätzlich:''' die Eigentümer in ''[[#Provenienz|Provenienz]]'', ''[[#Zuschreibung|Zuschreibung]]'', ''Daten/Dauer'', die Künstlerexemplare und Zustandsdrucke jeder Auflage und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe.
+Besucher sehen nur die Abschnitte, die Einträge haben.
+
 <!--T:3-->
 == Ein Werk anlegen ==
 Es gibt mehrere Wege, die alle zum gleichen Datensatz führen:

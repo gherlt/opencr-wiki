@@ -7,6 +7,13 @@ Gli '''eventi''' sono tutto ciò che, in un catalogo, è accaduto in un determin
 <!--T:2-->
 Un evento viene creato per un artista; altri artisti possono parteciparvi. Questa pagina spiega come si registra un evento. Per l’elenco delle sezioni si veda [[How openCR is structured/Records and their sections/it#Eventi|Le schede e le loro sezioni]]; per ogni singolo campo si veda la [[Field reference/it|Guida ai campi]].
 
+<!--T:20-->
+== Che cosa basta, che cosa è in più ==
+È lei a decidere quanto inserire (si veda [[Building a catalogue raisonné/it#Quanti dettagli vuole inserire?|Quanti dettagli vuole inserire?]]). Un catalogo semplice non ha bisogno di alcun evento.
+* '''Basta questo:''' per una mostra, il ''Tipo di evento'', l’''[[Glossary/it#Alias|Alias]]'' e l’anno in cui è iniziata. Questi tre sono obbligatori.
+* '''Per un catalogo a stampa, inoltre:''' il nome, il luogo con le date e le opere esposte.
+* '''Per documentare tutto, inoltre:''' ogni tappa di una mostra itinerante, gli organizzatori e i curatori, il prestatore di ogni opera e il titolo usato in quell’occasione, e il catalogo della mostra.
+
 <!--T:3-->
 == Prima di creare un evento ==
 * '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti correlati''; non crei una seconda [[Glossary/it#Record|scheda]].
@@ -74,6 +81,7 @@ I blocchi ''Fonti'' e ''Note'' della pagina dell’evento registrano da dove pro
 
 <!--T:14-->
 == Prima della pubblicazione ==
+Controlli questi punti nella misura in cui servono al suo catalogo (si veda [[#Che cosa basta, che cosa è in più|Che cosa basta, che cosa è in più]]):
 * Sono registrati il tipo, il nome, l’alias e almeno un luogo con le date.
 * Per le mostre: gli artisti partecipanti e, per quanto note, le opere esposte.
 * Esiste una descrizione nelle lingue in cui viene pubblicato il catalogo.

@@ -7,6 +7,14 @@ Der '''Künstler'''-Datensatz ist der Ausgangspunkt jedes Werkverzeichnisses. Er
 <!--T:2-->
 Diese Seite erklärt, was der Künstler-Datensatz enthält und wie man ihn einrichtet. Die Liste der Abschnitte finden Sie unter [[How openCR is structured/Records and their sections/de#Künstler|Datensätze und ihre Abschnitte]], jedes einzelne Feld in der [[Field reference/de|Feldreferenz]].
 
+<!--T:29-->
+== Was genügt, was zusätzlich möglich ist ==
+Wie viel Sie erfassen, entscheiden Sie (siehe [[Building a catalogue raisonné/de#Wie ausführlich soll es sein?|Wie ausführlich soll es sein?]]).
+* '''Das genügt:''' der Name und das Geschlecht; beides ist Pflicht. Der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]] trägt sie ein, wenn er den Künstler anlegt, und Sie können mit den Werken beginnen.
+* '''Für ein gedrucktes Werkverzeichnis zusätzlich:''' Geburts- und Sterbedatum, die Staatsangehörigkeit und eine [[#Biographien|Biographie]].
+* '''Um alles zu belegen, zusätzlich:''' weitere Namensformen in ''Alias des Künstlers'', ''Künstler - Beziehungen Adressbuch'', ''Werke in Sammlungen'' und ''Als Referenz benutzte Publikationen''.
+[[#Tags|Tags]], [[#Vorlagen|Vorlagen]] und eigene Kategorien sparen Arbeit, aber kein Werkverzeichnis muss sie verwenden.
+
 <!--T:3-->
 == Wer an einem Künstler arbeitet ==
 Jeder Bearbeiter ist einem oder mehreren Künstlern zugeordnet, als '''Künstler-Admin''' oder '''Künstler-Bearbeiter'''. Beide Rollen haben die gleichen Rechte in den Werkverzeichnissen ihrer Künstler; nur Künstler-Admins können jedoch Werke im Namen des Künstlers zum Verkauf anbieten (siehe [[Dealers and offers/de|Händler und Angebote]]). Ein '''Künstler-Leser''' sieht das ganze Werkverzeichnis, auch das noch nicht Veröffentlichte, kann aber nichts ändern (siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]]). Um jemanden für einen Künstler hinzuzufügen oder zu entfernen, wenden Sie sich an den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]].
@@ -117,6 +125,7 @@ Vorlagen für neue Werke liegen im Abschnitt ''Vorlagenverwaltung'', den nur die
 
 <!--T:22-->
 == Vor dem Veröffentlichen ==
+Prüfen Sie diese Punkte, soweit Ihr Werkverzeichnis sie braucht (siehe [[#Was genügt, was zusätzlich möglich ist|Was genügt, was zusätzlich möglich ist]]):
 * Die Namen, Lebensdaten und die Staatsangehörigkeit sind vollständig, soweit bekannt.
 * In jeder Sprache, in der das Werkverzeichnis veröffentlicht wird, gibt es eine Biographie.
 * Nur die Kontaktdaten, alternativen Namen und Beziehungen, die öffentlich sein dürfen, sind bei ''Öffentlich'' angehakt.

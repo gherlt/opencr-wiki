@@ -7,6 +7,14 @@ El registro del '''artista''' es el punto de partida de cada catálogo. Contiene
 <!--T:2-->
 Esta página explica qué contiene el registro del artista y cómo configurarlo. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Artistas|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
+<!--T:29-->
+== Qué basta y qué es adicional ==
+Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]).
+* '''Basta con:''' el nombre y el género, que son obligatorios. El [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] los introduce al dar de alta al artista, y usted puede empezar con las obras.
+* '''Para un catálogo impreso, además:''' las fechas de nacimiento y muerte, la nacionalidad y una [[#Biografías|biografía]].
+* '''Para documentarlo todo, además:''' otras formas del nombre en ''Alias del artista'', ''Artista - Relaciones con el directorio'', ''Obras en colecciones'' y ''Publicaciones usadas como referencia''.
+Los [[#Marcadores de contenido|marcadores de contenido]], las [[#Plantillas|plantillas]] y las categorías propias ahorran trabajo, pero ningún catálogo está obligado a usarlos.
+
 <!--T:3-->
 == Quién trabaja en un artista ==
 Cada editor está asignado a uno o varios artistas, como '''administrador de artista''' o '''redactor de artista'''. Ambos roles tienen los mismos derechos dentro de los catálogos de sus artistas, salvo que solo los administradores de artista pueden ofrecer obras en venta en nombre del artista (véase [[Dealers and offers/es|Marchantes y ofertas]]). Un '''lector de artista''' ve el catálogo completo, también lo que aún no está publicado, pero no puede cambiar nada (véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]]). Para añadir o quitar a alguien de un artista, póngase en contacto con el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]].
@@ -117,6 +125,7 @@ Las plantillas para obras nuevas se guardan en la sección ''Gestión de plantil
 
 <!--T:22-->
 == Antes de publicar ==
+Compruebe estos puntos en la medida en que su catálogo los necesite (véase [[#Qué basta y qué es adicional|Qué basta y qué es adicional]]):
 * Los nombres, las fechas de vida y la nacionalidad están completos, en la medida en que se conocen.
 * Existe una biografía en cada idioma en que se publica el catálogo.
 * Solo tienen marcada la casilla ''Público'' los datos de contacto, los nombres alternativos y las relaciones que pueden ser públicos.

@@ -7,6 +7,14 @@ El '''directorio''' es el registro único de todas las personas, organizaciones 
 <!--T:2-->
 El directorio lo comparten todos los catálogos. Un museo que posee obras de varios artistas existe una sola vez. Esta página explica cómo se registran las entradas del directorio y cómo controlar lo que el público ve de ellas. Para la lista de secciones, véase [[How openCR is structured/Records and their sections/es#Directorio|Registros y sus secciones]]; para cada campo, la [[Field reference/es|Referencia de campos]].
 
+<!--T:18-->
+== Qué basta y qué es adicional ==
+Usted decide cuánto introduce (véase [[Building a catalogue raisonné/es#¿Cuánto detalle quiere?|¿Cuánto detalle quiere?]]). Un catálogo sencillo no necesita entradas aquí. Hace falta una en cuanto otro registro menciona a una persona o una institución, como el autor de un libro.
+* '''Basta con:''' el ''Tipo'', el ''Nombre 1'', el ''[[Glossary/es#Alias|Alias]]'' y una actividad. Estos cuatro son obligatorios al crear una entrada.
+* '''Para un catálogo impreso, además:''' la ciudad y el país de los museos, las galerías y las editoriales.
+* '''Para documentarlo todo, además:''' los propietarios de las obras, las direcciones anteriores con sus fechas, los datos de contacto, las relaciones con otras entradas y una fuente para cada dato.
+Por poco que introduzca sobre una persona privada, compruebe las tres casillas de privacidad (véase [[#Lo que ve el público|Lo que ve el público]]).
+
 <!--T:3-->
 == Antes de crear una entrada ==
 * '''Busque primero.''' Puede que la persona o la institución ya exista, introducida para otro artista. Los duplicados reparten la información sobre un mismo propietario o una misma galería entre dos [[Glossary/es#Record|registros]].

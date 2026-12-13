@@ -7,6 +7,13 @@
 <!--T:2-->
 An event is created for an artist; other artists can take part in it. This page explains how an event is recorded. For the list of sections, see [[How openCR is structured/Records and their sections#Events|Records and their sections]]; for every single field, see the [[Field reference]].
 
+<!--T:20-->
+== What is enough, what is extra ==
+How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]). A simple catalogue needs no events at all.
+* '''Enough:''' for an exhibition, the ''Kind of event'', the ''[[Glossary#Alias|Alias]]'' and the year in which it began. These three are required.
+* '''For a printed catalogue, also:''' the name, the place with its dates, and the works shown.
+* '''To document everything, also:''' every stop of a touring exhibition, the organisers and curators, the lender of each work and the title used there, and the exhibition catalogue.
+
 <!--T:3-->
 == Before creating an event ==
 * '''Search first.''' A group exhibition may already exist, entered for another participating artist. On the editing site you see only the events of your own artists, so look for it on open.cr or ask the [[Glossary#PlatformAdministrator|platform administrator]]. If it exists, the administrator can add your artist under ''Related artists''; do not create a second [[Glossary#Record|record]].
@@ -74,6 +81,7 @@ The ''Sources'' and ''Notes'' blocks of the event's page record where the inform
 
 <!--T:14-->
 == Before publishing ==
+Check these points as far as your catalogue needs them (see [[#What is enough, what is extra|What is enough, what is extra]]):
 * Kind, name, alias and at least one place with dates are recorded.
 * For exhibitions: the participating artists and, as far as known, the works shown.
 * A description exists in the languages the catalogue is published in.

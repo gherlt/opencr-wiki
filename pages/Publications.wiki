@@ -7,6 +7,13 @@
 <!--T:2-->
 Publications are shared: one book about three artists is a single [[Glossary#Record|record]], linked to each of them. This page explains how a publication is recorded and connected. For the list of sections, see [[How openCR is structured/Records and their sections#Publications|Records and their sections]]; for every single field, see the [[Field reference]].
 
+<!--T:22-->
+== What is enough, what is extra ==
+How much you enter is up to you (see [[Building a catalogue raisonné#How much detail do you want?|How much detail do you want?]]). A simple catalogue needs no publications at all.
+* '''Enough:''' for a publication, the ''Type of publication'', the ''Title'' and the ''[[Glossary#Alias|Alias]]''. These three are required.
+* '''For a printed catalogue, also:''' the year, the city, and the authors and the publisher under ''Agents''. Tick ''Use in CR'' under [[#Related artists|Related artists]]; the drafts of the printed catalogue leave out publications without it.
+* '''To document everything, also:''' for each work, the page and the illustration; the edition, the volume and the ISBN; everyone who contributed to a part of the publication; the related publications and events.
+
 <!--T:3-->
 == Before creating a publication ==
 * '''Search first.''' The publication may already exist, entered for another artist. Use the existing record rather than creating a duplicate. If you may edit it, add your artist under [[#Related artists|Related artists]]; if it belongs only to artists of other catalogues, ask the [[Glossary#PlatformAdministrator|platform administrator]] to add yours.
@@ -97,6 +104,7 @@ Images of the publication, such as its cover, are uploaded with the image upload
 
 <!--T:15-->
 == Before publishing ==
+Check these points as far as your catalogue needs them (see [[#What is enough, what is extra|What is enough, what is extra]]):
 * Type, title, date and place are complete, as far as they are known.
 * Authors and editors are recorded with those roles.
 * Each artist the publication is about is listed in ''Related artists''.

@@ -7,6 +7,14 @@ Les '''œuvres''' sont le contenu d’un catalogue : chaque tableau, estampe, sc
 <!--T:2-->
 Cette page explique comment la fiche d’une œuvre est construite et à quoi il faut faire attention. Pour la liste de toutes ses sections, voir [[How openCR is structured/Records and their sections/fr|Les fiches et leurs sections]] ; pour chaque champ, voir la [[Field reference/fr|Référence des champs]].
 
+<!--T:31-->
+== Ce qui suffit, ce qui est en plus ==
+C’est vous qui décidez jusqu’où aller (voir [[Building a catalogue raisonné/fr#Jusqu’où voulez-vous aller dans le détail ?|Jusqu’où voulez-vous aller dans le détail ?]]).
+* '''Cela suffit :''' une photo, le ''Type d’œuvre'' et un titre. Pour une œuvre sans titre, décochez plutôt ''L’œuvre a un titre''. Ajoutez l’année et les dimensions si vous les connaissez.
+* '''Pour un catalogue imprimé, en plus :''' le numéro de catalogue dans ''Référence'', ''Matériaux et techniques'', la signature dans ''Attributs'', la bibliographie dans ''Références'', et ''Expositions''.
+* '''Pour tout documenter, en plus :''' les propriétaires dans ''[[#Provenance|Provenance]]'', ''[[#Attribution|Attribution]]'', ''Dates'', les épreuves de chaque édition et une [[Sources and citations/fr|source]] pour chaque information.
+Les visiteurs ne voient que les sections qui ont des entrées.
+
 <!--T:3-->
 == Créer une œuvre ==
 Il y a plusieurs voies, qui mènent toutes au même type de fiche :
