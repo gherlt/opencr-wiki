@@ -42,10 +42,10 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Locators (where in the source)|Locators (where in the source)]] (9)
 * [[#Measurement extents|Measurement extents]] (45)
 * [[#Measurement types|Measurement types]] (20)
-* [[#Note types|Note types]] (4)
+* [[#Note types|Note types]] (5)
 * [[#Object categories|Object categories]] (20)
 * [[#Object conditions|Object conditions]] (8)
-* [[#Object types|Object types]] (25)
+* [[#Object types|Object types]] (26)
 * [[#Positions on the work|Positions on the work]] (35)
 * [[#Print papers|Print papers]] (115)
 * [[#Publication parts|Publication parts]] (9)
@@ -2053,12 +2053,13 @@ Most locators have an abbreviation per language, which is put in front of the va
 == Note types ==
 '''Used in:''' Objects ([[Field reference/Objects#Notes|Notes]]).
 
-4 entries:
+5 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Comment
 * Context
 * Reception history
 * Description
+* Revision request
 </div>
 
 == Object categories ==
@@ -2106,7 +2107,7 @@ Most locators have an abbreviation per language, which is put in front of the va
 == Object types ==
 '''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]]); Artists ([[Field reference/Artists#Definition of categories|Definition of categories]], [[Field reference/Artists#Template Management|Template Management]]).
 
-25 entries:
+26 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Painting
 * Print
@@ -2133,6 +2134,7 @@ Most locators have an abbreviation per language, which is put in front of the va
 * Draft
 * Monotype
 * Colour drawing
+* Type unknown
 </div>
 
 == Positions on the work ==

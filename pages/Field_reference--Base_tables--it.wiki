@@ -44,8 +44,8 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Tipi di gruppi di opere|Tipi di gruppi di opere]] (6)
 * [[#Tipi di indirizzo|Tipi di indirizzo]] (8)
 * [[#Tipi di nomi alternativi|Tipi di nomi alternativi]] (4)
-* [[#Tipi di note|Tipi di note]] (4)
-* [[#Tipi di opere|Tipi di opere]] (25)
+* [[#Tipi di note|Tipi di note]] (5)
+* [[#Tipi di opere|Tipi di opere]] (26)
 * [[#Tipi di provenienza|Tipi di provenienza]] (3)
 * [[#Tipi di pubblicazioni|Tipi di pubblicazioni]] (23)
 * [[#Tipi di punti della fonte|Tipi di punti della fonte]] (9)
@@ -2286,18 +2286,19 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 == Tipi di note ==
 '''Usato in:''' Opere ([[Field reference/Objects/it#Note|Note]]).
 
-4 voci:
+5 voci:
 <div style="column-width:15em; column-gap:2em;">
 * Commento
 * Contesto
 * Storia della ricezione
 * Descrizione
+* Richiesta di verifica
 </div>
 
 == Tipi di opere ==
 '''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]]); Artisti ([[Field reference/Artists/it#Definizione delle categorie|Definizione delle categorie]], [[Field reference/Artists/it#Gestione dei modelli|Gestione dei modelli]]).
 
-25 voci:
+26 voci:
 <div style="column-width:15em; column-gap:2em;">
 * Quadro
 * Opera grafica
@@ -2324,6 +2325,7 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 * Bozzetto
 * Monotipo
 * Disegno a colori
+* Tipo sconosciuto
 </div>
 
 == Tipi di provenienza ==

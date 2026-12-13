@@ -17,7 +17,7 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Das Werk hat einen Titel''' || Anhaken, wenn das Werk einen Titel hat. Bei einem Werk ohne Titel den Haken entfernen: Das Werkverzeichnis zeigt dann „Ohne Titel“. || Ankreuzfeld || 
 |-
-| '''Objekttyp''' || Um welche Art von Werk es sich handelt. Entscheidet, welche der Felder für Grafiken, Skulpturen oder Unikate gelten. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+| '''Objekttyp''' || Um welche Art von Werk es sich handelt. Entscheidet, welche der Felder für Grafiken, Skulpturen oder Unikate gelten. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung, Objekttyp unbekannt
 |-
 | '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um das Werk zu veröffentlichen. Solange der Haken fehlt, sehen es nur die Bearbeiter und Leser des Künstlers. || Ankreuzfeld || 
 |-
@@ -500,7 +500,7 @@ Notizen lassen sich zu Werken, Künstlern, Adressbucheinträgen, Ereignissen, Pu
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Art''' || Um welche Art von Notiz es sich handelt. || Liste || Kommentar, Kontext, Wirkungsgeschichte, Beschreibung
+| '''Art''' || Um welche Art von Notiz es sich handelt. || Liste || Kommentar, Kontext, Wirkungsgeschichte, Beschreibung, Prüfanfrage
 |-
 | '''Feld''' || Das Feld, zu dem die Notiz gehört, oder der ganze Datensatz. Darüber entscheidet die Schaltfläche, die das Pop-up öffnet; steht sie für mehrere Felder, wählen Sie eines davon. || durch die Schaltfläche festgelegt oder eine Liste || 
 |-

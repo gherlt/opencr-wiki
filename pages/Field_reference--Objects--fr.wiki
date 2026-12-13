@@ -17,7 +17,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''L’œuvre a un titre''' || Cochez si l’œuvre a un titre. Décochez pour les œuvres sans titre : le catalogue affiche alors « Sans titre ». || case à cocher || 
 |-
-| '''Type d’œuvre''' || De quel genre d’œuvre il s’agit. Détermine lesquels des champs pour les estampes, les sculptures ou les œuvres uniques s’appliquent. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
+| '''Type d’œuvre''' || De quel genre d’œuvre il s’agit. Détermine lesquels des champs pour les estampes, les sculptures ou les œuvres uniques s’appliquent. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur, Type inconnu
 |-
 | '''Publique (affichée sur open.cr)''' || Cochez pour publier l’œuvre. Tant que la case n’est pas cochée, seuls les rédacteurs et les lecteurs de l’artiste la voient. || case à cocher || 
 |-
@@ -500,7 +500,7 @@ Des notes peuvent être ajoutées aux œuvres, aux artistes, aux entrées du car
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type''' || De quel type de note il s’agit. || liste || Commentaire, Contexte, Histoire de la réception, Description
+| '''Type''' || De quel type de note il s’agit. || liste || Commentaire, Contexte, Histoire de la réception, Description, Demande de vérification
 |-
 | '''Champ''' || Le champ auquel se rapporte la note, ou la fiche entière. C’est le bouton qui ouvre la fenêtre contextuelle qui le détermine ; s’il vaut pour plusieurs champs, choisissez l’un d’eux. || fixé par le bouton, ou liste || 
 |-

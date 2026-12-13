@@ -154,7 +154,7 @@ Jedes Feld der Formulare im Bereich [[Artists/de|Künstler]], geordnet nach den 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Objekttyp''' || Ein Objekttyp, den der Künstler verwendet. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+| '''Objekttyp''' || Ein Objekttyp, den der Künstler verwendet. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung, Objekttyp unbekannt
 |-
 | '''Kategorie''' || Eine [[Artists/de#Kategoriendefinition|Kategorie]], nach der sich die Werke des Künstlers mit diesem Objekttyp filtern lassen. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Grafik (Lithographie), Grafik (Radierung), Grafik (Serigraphie), Grafik (Linolschnitt), Grafik (Holzschnitt), Multiple
 |}

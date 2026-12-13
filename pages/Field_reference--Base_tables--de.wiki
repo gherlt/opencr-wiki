@@ -39,8 +39,8 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Länder|Länder]] (264)
 * [[#Maßeinheiten|Maßeinheiten]] (21)
 * [[#Messtypen|Messtypen]] (20)
-* [[#Notiztypen|Notiztypen]] (4)
-* [[#Objekttypen|Objekttypen]] (25)
+* [[#Notiztypen|Notiztypen]] (5)
+* [[#Objekttypen|Objekttypen]] (26)
 * [[#Positionen auf dem Werk|Positionen auf dem Werk]] (35)
 * [[#Publikationsbeziehungstypen|Publikationsbeziehungstypen]] (9)
 * [[#Publikationsteile|Publikationsteile]] (9)
@@ -1982,18 +1982,19 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 == Notiztypen ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Notizen|Notizen]]).
 
-4 Einträge:
+5 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Kommentar
 * Kontext
 * Wirkungsgeschichte
 * Beschreibung
+* Prüfanfrage
 </div>
 
 == Objekttypen ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]]); Künstler ([[Field reference/Artists/de#Kategoriendefinition|Kategoriendefinition]], [[Field reference/Artists/de#Vorlagenverwaltung|Vorlagenverwaltung]]).
 
-25 Einträge:
+26 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Gemälde
 * Grafik
@@ -2020,6 +2021,7 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 * Entwurf
 * Monotypie
 * Farbzeichnung
+* Objekttyp unbekannt
 </div>
 
 == Positionen auf dem Werk ==

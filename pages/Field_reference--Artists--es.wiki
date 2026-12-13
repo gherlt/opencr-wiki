@@ -154,7 +154,7 @@ Todos los campos de los formularios de [[Artists/es|Artistas]], bajo los encabez
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Tipo de objeto''' || Un tipo de objeto que usa el artista. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Litografía, Grabado, Serigrafía, Linograbado, Grabado en madera, Múltiple, Impresión digital, Cartel, Boceto, Monotipo, Dibujo en color
+| '''Tipo de objeto''' || Un tipo de objeto que usa el artista. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Litografía, Grabado, Serigrafía, Linograbado, Grabado en madera, Múltiple, Impresión digital, Cartel, Boceto, Monotipo, Dibujo en color, Tipo desconocido
 |-
 | '''Categoría''' || Una [[Artists/es#Definición de categorías|categoría]] que se ofrece para filtrar las obras del artista de ese tipo de objeto. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Obra gráfica (litografía), Obra gráfica (grabado), Obra gráfica (serigrafía), Obra gráfica (linograbado), Obra gráfica (xilografía), Múltiple
 |}

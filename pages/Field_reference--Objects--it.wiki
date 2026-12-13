@@ -17,7 +17,7 @@ Tutti i campi dei moduli «[[Objects/it|Opere]]», sotto i titoli della pagina. 
 |-
 | '''L’opera ha un titolo''' || Selezionare se l’opera ha un titolo. Deselezionare per le opere senza titolo: il catalogo mostra allora «Senza titolo». || casella di spunta || 
 |-
-| '''Tipo di opera''' || Di che tipo di opera si tratta. Determina quali campi sono disponibili tra quelli per le opere grafiche, le sculture o le opere uniche. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori
+| '''Tipo di opera''' || Di che tipo di opera si tratta. Determina quali campi sono disponibili tra quelli per le opere grafiche, le sculture o le opere uniche. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori, Tipo sconosciuto
 |-
 | '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare l’opera. Finché non è selezionato, la vedono solo i curatori e i lettori dell’artista. || casella di spunta || 
 |-
@@ -500,7 +500,7 @@ Si possono aggiungere note a opere, artisti, voci della rubrica, eventi, pubblic
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo''' || Di che tipo di nota si tratta. || elenco || Commento, Contesto, Storia della ricezione, Descrizione
+| '''Tipo''' || Di che tipo di nota si tratta. || elenco || Commento, Contesto, Storia della ricezione, Descrizione, Richiesta di verifica
 |-
 | '''Campo''' || Il campo a cui appartiene la nota, oppure l’intera scheda. Lo determina il pulsante che apre la finestra pop-up; se il pulsante vale per più campi, sceglierne uno. || stabilito dal pulsante, oppure un elenco || 
 |-

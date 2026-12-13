@@ -17,7 +17,7 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''The work has a title''' || Tick if the work has a title. Untick for untitled works: the catalogue then shows "Untitled". || tick box || 
 |-
-| '''Type of work''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
+| '''Type of work''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing, Type unknown
 |-
 | '''Public (shown on open.cr)''' || Tick to publish the artwork. As long as it is unticked, only the artist's editors and readers see it. || tick box || 
 |-
@@ -500,7 +500,7 @@ Notes can be added to works, artists, directory entries, events, publications an
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Type''' || What kind of note it is. || list || Comment, Context, Reception history, Description
+| '''Type''' || What kind of note it is. || list || Comment, Context, Reception history, Description, Revision request
 |-
 | '''Field''' || The field the note belongs to, or the whole record. The button that opens the pop-up decides it; where it stands for several fields, choose one of them. || set by the button, or a list || 
 |-

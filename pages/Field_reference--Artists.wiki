@@ -154,7 +154,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Object type''' || An object type used by the artist. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
+| '''Object type''' || An object type used by the artist. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing, Type unknown
 |-
 | '''Category''' || A [[Artists#Definition of categories|category]] offered for filtering the artist's works of that object type. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Print (Lithography), Print (Etching), Print (Serigraphy), Print (Linocut), Print (Woodcut), Multiple
 |}

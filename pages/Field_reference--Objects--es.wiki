@@ -17,7 +17,7 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''La obra tiene título''' || Marque si la obra tiene título. Desmarque en las obras sin título: el catálogo muestra entonces «Sin título». || casilla || 
 |-
-| '''Tipo de obra''' || Qué clase de obra es. Decide qué campos se aplican: los de obra gráfica, los de esculturas o los de obras únicas. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Litografía, Grabado, Serigrafía, Linograbado, Grabado en madera, Múltiple, Impresión digital, Cartel, Boceto, Monotipo, Dibujo en color
+| '''Tipo de obra''' || Qué clase de obra es. Decide qué campos se aplican: los de obra gráfica, los de esculturas o los de obras únicas. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Litografía, Grabado, Serigrafía, Linograbado, Grabado en madera, Múltiple, Impresión digital, Cartel, Boceto, Monotipo, Dibujo en color, Tipo desconocido
 |-
 | '''Público (se muestra en open.cr)''' || Marque para publicar la obra. Mientras esté sin marcar, solo la ven los editores y los lectores del artista. || casilla || 
 |-
@@ -500,7 +500,7 @@ Se pueden añadir notas a obras, artistas, entradas del directorio, eventos, pub
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Tipo''' || Qué clase de nota es. || lista || Comentario, Contexto, Historia de la recepción, Descripción
+| '''Tipo''' || Qué clase de nota es. || lista || Comentario, Contexto, Historia de la recepción, Descripción, Solicitud de revisión
 |-
 | '''Campo''' || El campo al que pertenece la nota, o el registro completo. Lo decide el botón que abre la ventana emergente; cuando el botón representa varios campos, elija uno de ellos. || fijado por el botón, o una lista || 
 |-

@@ -154,7 +154,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type d’œuvre''' || Un type d’œuvre que l’artiste utilise. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
+| '''Type d’œuvre''' || Un type d’œuvre que l’artiste utilise. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur, Type inconnu
 |-
 | '''Catégorie''' || Une [[Artists/fr#Définition des catégories|catégorie]] proposée pour filtrer les œuvres de l’artiste de ce type. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Estampe (lithographie), Estampe (gravure), Estampe (sérigraphie), Estampe (linogravure), Estampe (gravure sur bois), Multiple
 |}

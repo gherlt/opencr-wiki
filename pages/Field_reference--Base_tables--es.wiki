@@ -51,8 +51,8 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Tipos de fuente|Tipos de fuente]] (16)
 * [[#Tipos de medida|Tipos de medida]] (20)
 * [[#Tipos de nombres alternativos|Tipos de nombres alternativos]] (4)
-* [[#Tipos de nota|Tipos de nota]] (4)
-* [[#Tipos de obra|Tipos de obra]] (25)
+* [[#Tipos de nota|Tipos de nota]] (5)
+* [[#Tipos de obra|Tipos de obra]] (26)
 * [[#Tipos de publicación|Tipos de publicación]] (23)
 * [[#Tipos de registro|Tipos de registro]] (3)
 * [[#Tipos de relación artista–directorio|Tipos de relación artista–directorio]] (22)
@@ -2372,18 +2372,19 @@ Cada tipo tiene sus propios papeles y decide qué campos muestra el formulario d
 == Tipos de nota ==
 '''Se usa en:''' Obras ([[Field reference/Objects/es#Notas|Notas]]).
 
-4 entradas:
+5 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * Comentario
 * Contexto
 * Historia de la recepción
 * Descripción
+* Solicitud de revisión
 </div>
 
 == Tipos de obra ==
 '''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]]); Artistas ([[Field reference/Artists/es#Definición de categorías|Definición de categorías]], [[Field reference/Artists/es#Gestión de plantillas|Gestión de plantillas]]).
 
-25 entradas:
+26 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * Cuadro
 * Obra gráfica
@@ -2410,6 +2411,7 @@ Cada tipo tiene sus propios papeles y decide qué campos muestra el formulario d
 * Boceto
 * Monotipo
 * Dibujo en color
+* Tipo desconocido
 </div>
 
 == Tipos de publicación ==

@@ -43,7 +43,7 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Types de fiches|Types de fiches]] (3)
 * [[#Types de groupes|Types de groupes]] (6)
 * [[#Types de mots-clés|Types de mots-clés]] (5)
-* [[#Types de notes|Types de notes]] (4)
+* [[#Types de notes|Types de notes]] (5)
 * [[#Types de provenance|Types de provenance]] (3)
 * [[#Types de publications|Types de publications]] (23)
 * [[#Types de relations du carnet d’adresses|Types de relations du carnet d’adresses]] (20)
@@ -59,7 +59,7 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Types d’entrées du carnet d’adresses|Types d’entrées du carnet d’adresses]] (3)
 * [[#Types d’épreuves|Types d’épreuves]] (53)
 * [[#Types d’événements|Types d’événements]] (63)
-* [[#Types d’œuvres|Types d’œuvres]] (25)
+* [[#Types d’œuvres|Types d’œuvres]] (26)
 * [[#Unités de mesure|Unités de mesure]] (21)
 * [[#États de conservation|États de conservation]] (8)
 
@@ -2173,12 +2173,13 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 == Types de notes ==
 '''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Notes|Notes]]).
 
-4 entrées :
+5 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * Commentaire
 * Contexte
 * Histoire de la réception
 * Description
+* Demande de vérification
 </div>
 
 == Types de provenance ==
@@ -2590,7 +2591,7 @@ La plupart des emplacements ont une abréviation par langue, placée devant la v
 == Types d’œuvres ==
 '''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Données principales|Données principales]]); Artistes ([[Field reference/Artists/fr#Définition des catégories|Définition des catégories]], [[Field reference/Artists/fr#Gestion des modèles|Gestion des modèles]]).
 
-25 entrées :
+26 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * Tableau
 * Estampe
@@ -2617,6 +2618,7 @@ La plupart des emplacements ont une abréviation par langue, placée devant la v
 * Ébauche
 * Monotype
 * Dessin en couleur
+* Type inconnu
 </div>
 
 == Unités de mesure ==
