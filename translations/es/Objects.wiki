@@ -13,7 +13,7 @@ Son dos preguntas distintas: qué introduce sobre cada obra, y qué obras introd
 {| class="wikitable"
 ! !! Qué contiene cada obra !! Qué obras introduce
 |-
-| '''Mínimo''' || una foto, el ''Tipo de obra'' y un título (en una obra sin título, desmarque en su lugar ''La obra tiene título''); el año y las dimensiones, si los conoce || las obras de las que tiene una foto, o una selección de ellas
+| '''Mínimo''' || una foto, el ''Tipo de obra'' (''Tipo desconocido'' si aún no lo sabe) y un título (en una obra sin título, desmarque en su lugar ''La obra tiene título''); el año y las dimensiones, si los conoce || las obras de las que tiene una foto, o una selección de ellas
 |-
 | '''Máximo''' || además, el número de catálogo en ''Referencia'', ''Materiales & Técnicas'', la firma y todas las demás marcas en ''Atributos'', la bibliografía en ''Referencias'', ''Exposiciones'', todos los propietarios en ''[[#Proveniencia|Proveniencia]]'', ''Transacciones'', ''[[#Atribución|Atribución]]'', ''Fechas'', las pruebas de cada [[Glossary/es#Edition|edición]] y una [[Sources and citations/es|fuente]] para cada dato || todas las obras conocidas: también estudios y bocetos, cada estampa de una [[Glossary/es#Suite|suite]], obras perdidas y destruidas, y obras cuya autoría se discute
 |}
@@ -25,11 +25,24 @@ Hay varias vías, y todas llevan al mismo tipo de registro:
 * '''Creación rápida de objeto''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'': la vía rápida para añadir una sola obra con su imagen.
 * '''Creación rápida de objeto – paso a paso''' en el ''Menú PRO'': lo mismo, en un formulario que recorre los datos de la obra paso a paso.
 * '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la [[Glossary/es#Suite|suite]], una plantilla, los [[Artists/es#Marcadores de contenido|marcadores de contenido]], las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos [[Glossary/es#Agent|partícipes]] y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
-* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
+* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. O bien crea todas las obras de una vez y les asigna el tipo más adelante (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]). Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
 * '''Duplicar registro''', en la parte superior de la página de una obra en el ''[[Glossary/es#EditMode|Modo de edición]]'', abre una página en una pestaña nueva. Allí puede dar un título a la copia y marcar qué se copia: las partes, las [[Glossary/es#Edition|ediciones]] y los estados; los datos de la obra y de cada uno de ellos, como materiales, dimensiones, atributos, partícipes, fechas y notas; y lo que pertenece solo a la obra, como su lugar en una suite, otros títulos, marcadores, obras relacionadas, referencias y proveniencia. Si no da ningún título, el de la copia empieza por «copy of»; su referencia, siempre. Las atribuciones no se copian.
 
 <!--T:4-->
 Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un [[Building a catalogue raisonné/es#Del borrador a la publicación|borrador]] hasta que la publique. ''Duplicar registro'' es la excepción: allí ''Público'' está sin marcar al principio, aunque el original sea público.
+
+<!--T:32-->
+=== Obras de tipo desconocido ===
+Puede introducir una obra sin saber qué clase de objeto muestra la imagen. Elija '''Tipo desconocido''', la primera entrada de la lista de tipos; en el formulario paso a paso, haga clic en ''No lo sé''. La obra admite los datos de todos los tipos y puede ser pública: los visitantes leen entonces «Tipo desconocido» (véase [https://open.cr/spa/object_viewdetail?objectID=12386 un ejemplo]). ''Otro'' significa otra cosa: el tipo se conoce, pero no está en la lista.
+
+<!--T:33-->
+'''Muchas imágenes a la vez.''' Si tiene toda una colección de imágenes, openCR puede crear todas las obras de una vez:
+# Suba las imágenes con ''Carga masiva con comprobación de duplicados'' y decida sobre los posibles duplicados.
+# En el paso 4, ''Obras nuevas'', haga clic en ''Crear … obras de tipo desconocido''. openCR crea una obra por cada imagen, sin título; las fotos marcadas como la misma obra van juntas en una sola. Las obras son públicas si ''Objeto Público'' estaba marcado en el paso 1. Deje la página abierta hasta que termine.
+# Se abre el listado '''Obras de tipo desconocido'''. Marque las imágenes que muestran el mismo tipo de obra, elija el tipo y haga clic en ''Asignar tipo''. Esas obras desaparecen entonces del listado. ''Deshacer'', en el mensaje que aparece, las devuelve al tipo desconocido.
+
+<!--T:34-->
+No hace falta completar el listado de una vez, y las obras pueden quedarse en él. Lo encontrará en ''[[#Antes de publicar|Mantenimiento de datos]]'', en ''Obras'', con el número de obras que contiene. En una sola obra también puede cambiar el ''Tipo de obra'' en los [[#Los datos principales|datos principales]]. Al elegir el tipo no se borra nada de lo que haya introducido. Todo lo demás, como el título, el año y las dimensiones, es opcional y puede añadirse en cualquier momento.
 
 <!--T:5-->
 == Los datos principales ==
@@ -44,7 +57,7 @@ Los [[Glossary/es#MainData|datos principales]] de la obra se editan en una venta
 
 <!--T:7-->
 === Clasificación ===
-* '''Tipo de obra''' indica qué clase de obra es: cuadro, obra gráfica, escultura, dibujo, fotografía, instalación, etc. Es obligatorio y determina qué campos y secciones específicos se aplican (véase más abajo).
+* '''Tipo de obra''' indica qué clase de obra es: cuadro, obra gráfica, escultura, dibujo, fotografía, instalación, etc. Es obligatorio y determina qué campos y secciones específicos se aplican (véase más abajo). Si aún no lo sabe, elija ''Tipo desconocido'' (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]).
 * Los '''registros de corrección y suplementarios''' corrigen o complementan una obra existente. Se muestran debajo de la obra a la que pertenecen, cada uno con su propio lápiz para sus datos principales, y nunca aparecen como obras propias. En el ''Modo de edición'', el icono de más junto a ''Correcciones y suplementos'' crea uno: elija el tipo, la fuente que lo justifica y, si lo desea, un comentario, y marque las secciones que se copian de la obra. Después cambie lo que la fuente dice de otro modo.
 * '''Estado web''' y '''Estado impresión''', bajo ''Estado editorial'', registran lo avanzada que está la obra para el sitio web y para el catálogo impreso. Son notas para el equipo: no publican ni ocultan nada. Las dos listas de selección de la parte superior de la página también los cambian.
 * De dónde procede la información se registra con '''fuentes''', para la obra en su conjunto, para campos concretos y para cada medida. Véase [[Sources and citations/es|Fuentes y citas]].
@@ -62,7 +75,7 @@ Según el tipo de obra, aparecen otros grupos:
 * '''Obra gráfica y libros:''' ''Datos de impresión'', con el papel, la marca de agua, el gramaje y el número de planchas y de colores, y ''Tiraje'', con la [[Glossary/es#PrintRun|tirada]] y su calificador.
 * '''Esculturas y múltiples:''' ''Escultura y múltiple'', con si existe un modelo y si hay varios ejemplares, y ''Tiraje''.
 * '''Cuadros, dibujos, acuarelas, fotografías, esculturas, múltiples, instalaciones y algunos otros tipos:''' ''Ubicación actual'', con la ubicación, el país y el estado de conservación. El estado de conservación no se muestra en la página.
-Los monotipos, los carteles, las obras sobre papel, los bocetos, los dibujos en color y los textos no tienen ningún grupo de este tipo.
+Los monotipos, los carteles, las obras sobre papel, los bocetos, los dibujos en color y los textos no tienen ningún grupo de este tipo. Una obra de ''Tipo desconocido'' los tiene todos.
 
 <!--T:10-->
 === Observaciones ===

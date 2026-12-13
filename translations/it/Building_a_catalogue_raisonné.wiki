@@ -8,6 +8,9 @@ Non tutti i cataloghi devono essere un lavoro scientifico. openCR si può usare 
 <!--T:20-->
 '''Il modo rilassato: mostrare ciò che ha fatto.''' Raccolga le sue foto e aggiunga ciò che sa: l’anno, se si tratta di un dipinto o di un’opera grafica, le dimensioni. Così tutte le sue opere si trovano in un unico posto, e chiunque può sfogliarle. Questo modo fa per lei se non ama le scartoffie o se vuole semplicemente cominciare.
 
+<!--T:26-->
+Non occorre nemmeno sapere già che genere di oggetto mostra ogni immagine. Carichi le sue immagini, crei tutte le opere in una volta e assegni il tipo più avanti, a molte opere insieme (si veda [[Objects/it#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]).
+
 <!--T:21-->
 '''Il modo organizzato: preparare un catalogo a stampa.''' Aggiunga le pubblicazioni, le mostre e le persone legate alle opere, e una [[Artists/it#Biografie|biografia]]. Avrà così la base per un [[Glossary/it#CatalogueRaisonne|catalogo ragionato]] a stampa.
 

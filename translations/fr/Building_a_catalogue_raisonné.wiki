@@ -8,6 +8,9 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 <!--T:20-->
 '''La voie décontractée : montrer ce que vous avez fait.''' Rassemblez vos photos et ajoutez ce que vous savez : l’année, s’il s’agit d’une peinture ou d’une estampe, les dimensions. Toutes vos œuvres sont alors réunies au même endroit, et chacun peut les parcourir. Cette voie vous convient si vous n’aimez pas la paperasse ou si vous voulez simplement commencer.
 
+<!--T:26-->
+Vous n’avez même pas besoin de savoir dès maintenant quel genre d’objet montre chaque image. Téléversez vos images, créez toutes les œuvres en une fois et attribuez-leur un type plus tard, à beaucoup d’œuvres à la fois (voir [[Objects/fr#Œuvres de type inconnu|Œuvres de type inconnu]]).
+
 <!--T:21-->
 '''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une [[Artists/fr#Biographies|biographie]]. Vous avez alors la base d’un [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]] imprimé.
 

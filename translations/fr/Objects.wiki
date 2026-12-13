@@ -13,7 +13,7 @@ Ce sont deux questions distinctes : ce que vous saisissez sur chaque œuvre, et 
 {| class="wikitable"
 ! !! Ce que contient chaque œuvre !! Quelles œuvres vous saisissez
 |-
-| '''Minimum''' || une photo, le ''Type d’œuvre'' et un titre (pour une œuvre sans titre, décochez plutôt ''L’œuvre a un titre'') ; l’année et les dimensions si vous les connaissez || les œuvres dont vous avez une photo, ou une sélection
+| '''Minimum''' || une photo, le ''Type d’œuvre'' (''Type inconnu'' si vous ne le connaissez pas encore) et un titre (pour une œuvre sans titre, décochez plutôt ''L’œuvre a un titre'') ; l’année et les dimensions si vous les connaissez || les œuvres dont vous avez une photo, ou une sélection
 |-
 | '''Maximum''' || en plus, le numéro de catalogue dans ''Référence'', ''Matériaux et techniques'', la signature et toutes les autres marques dans ''Attributs'', la bibliographie dans ''Références'', ''Expositions'', tous les propriétaires dans ''[[#Provenance|Provenance]]'', ''Transactions'', ''[[#Attribution|Attribution]]'', ''Dates'', les épreuves de chaque [[Glossary/fr#Edition|édition]] et une [[Sources and citations/fr|source]] pour chaque information || toutes les œuvres connues : aussi les études et les esquisses, chaque estampe d’une [[Glossary/fr#Suite|suite]], les œuvres perdues ou détruites et celles dont la paternité est contestée
 |}
@@ -25,11 +25,24 @@ Il y a plusieurs voies, qui mènent toutes au même type de fiche :
 * '''Création simple d’une œuvre''', dans le ''[[Glossary/fr#PROMenu|Menu PRO]]'' : la voie rapide pour ajouter une seule œuvre avec son image.
 * '''Création simple d’une œuvre – étape par étape''', dans le ''Menu PRO'' : la même chose, dans un formulaire qui guide à travers les données de l’œuvre une étape à la fois.
 * '''Téléversement en masse de nouvelles œuvres''', sous ''Téléversement en masse'' : crée une œuvre par image téléversée, pour tout un dossier à la fois. Un écran de valeurs par défaut s’applique à tout le lot, entre autres le type d’œuvre, l’année de création, le titre, la [[Glossary/fr#Suite|suite]], un modèle, des [[Artists/fr#Mots-clés|mots-clés]], les dimensions, le photographe et les réglages des images, des attributs, jusqu’à deux [[Glossary/fr#Agent|intervenants]] et une source citée pour chaque image téléversée ; tout le reste s’ajoute ensuite, œuvre par œuvre.
-* '''Téléversement en masse avec contrôle des doublons''', aussi sous ''Téléversement en masse'', est destiné à un lot d’œuvres différentes. Il compare les photos avec les images du catalogue de l’artiste et entre elles. Une fois que vous avez tranché pour les doublons possibles, vous saisissez chaque photo restante comme une œuvre à part, avec la Création simple d’une œuvre ou avec le formulaire étape par étape. Tous les rédacteurs de l’artiste voient les lots ouverts et peuvent y travailler ensemble.
+* '''Téléversement en masse avec contrôle des doublons''', aussi sous ''Téléversement en masse'', est destiné à un lot d’œuvres différentes. Il compare les photos avec les images du catalogue de l’artiste et entre elles. Une fois que vous avez tranché pour les doublons possibles, vous saisissez chaque photo restante comme une œuvre à part, avec la Création simple d’une œuvre ou avec le formulaire étape par étape. Ou bien vous créez toutes les œuvres en une fois et leur attribuez un type plus tard (voir [[#Œuvres de type inconnu|Œuvres de type inconnu]]). Tous les rédacteurs de l’artiste voient les lots ouverts et peuvent y travailler ensemble.
 * '''Dupliquer la fiche''', en haut de la page d’une œuvre en ''[[Glossary/fr#EditMode|Mode édition]]'', ouvre une page dans un nouvel onglet. Vous pouvez y donner un titre à la copie et cocher ce qu’il faut copier : les parties, les [[Glossary/fr#Edition|éditions]] et les états ; les données de l’œuvre et de chacun d’eux, comme les matériaux, les dimensions, les attributs, les intervenants, les dates et les notes ; et ce qui n’appartient qu’à l’œuvre, comme sa place dans une suite, les autres titres, les mots-clés, les œuvres liées, les références et la provenance. Si vous ne donnez pas de titre, celui de la copie commence par « copy of » ; sa référence commence toujours ainsi. Les attributions ne sont pas copiées.
 
 <!--T:4-->
 Une nouvelle œuvre est d’abord '''publique''' : ''Publique'' est coché dans la Création simple d’une œuvre et dans le formulaire étape par étape, et ''Œuvre publique'' parmi les valeurs des deux téléversements en masse. Décochez la case pour que l’œuvre reste un [[Building a catalogue raisonné/fr#Du brouillon à la publication|brouillon]] jusqu’à sa publication. ''Dupliquer la fiche'' fait exception : ''Publique'' n’y est pas coché au départ, même si l’original est public.
+
+<!--T:32-->
+=== Œuvres de type inconnu ===
+Vous pouvez saisir une œuvre sans savoir quel genre d’objet montre l’image. Choisissez '''Type inconnu''', la première entrée de la liste des types ; dans le formulaire étape par étape, cliquez sur ''Je ne sais pas''. L’œuvre peut recevoir les données de tous les types, et elle peut être publique : les visiteurs lisent alors « Type inconnu » (voir [https://open.cr/fra/object_viewdetail?objectID=12386 un exemple]). ''Autre'' veut dire autre chose : le type est connu, mais il ne figure pas dans la liste.
+
+<!--T:33-->
+'''Beaucoup d’images à la fois.''' Si vous avez toute une collection d’images, openCR peut créer toutes les œuvres en une fois :
+# Téléversez les images avec ''Téléversement en masse avec contrôle des doublons'' et tranchez pour les doublons possibles.
+# À l’étape 4, ''Nouvelles œuvres'', cliquez sur ''Créer … œuvres de type inconnu''. openCR crée une œuvre par image, sans titre ; les photos marquées comme une même œuvre sont réunies en une seule. Les œuvres sont publiques si ''Œuvre publique'' était coché à l’étape 1. Laissez la page ouverte jusqu’à la fin.
+# La liste '''Œuvres de type inconnu''' s’ouvre. Cochez les images qui montrent le même type d’œuvre, choisissez le type et cliquez sur ''Attribuer le type''. Ces œuvres quittent alors la liste. ''Annuler'', dans le message qui apparaît, leur rend le type inconnu.
+
+<!--T:34-->
+Rien ne vous oblige à terminer la liste en une fois, et des œuvres peuvent y rester. Vous la trouvez dans ''[[#Avant de publier|Maintenance des données]]'', sous ''Œuvres'', avec le nombre d’œuvres qu’elle contient. Pour une seule œuvre, vous pouvez aussi modifier le ''Type d’œuvre'' dans les [[#Les données principales|données principales]]. Choisir le type ne supprime rien de ce que vous avez saisi. Tout le reste, comme le titre, l’année et les dimensions, est facultatif et peut s’ajouter à tout moment.
 
 <!--T:5-->
 == Les données principales ==
@@ -44,7 +57,7 @@ Les [[Glossary/fr#MainData|données principales]] de l’œuvre se modifient dan
 
 <!--T:7-->
 === Classification ===
-* '''Type d’œuvre''' indique de quel genre d’œuvre il s’agit : tableau, estampe, sculpture, dessin, photographie, installation, etc. Ce champ est obligatoire, et il détermine quels champs et quelles sections propres au type s’appliquent (voir plus bas).
+* '''Type d’œuvre''' indique de quel genre d’œuvre il s’agit : tableau, estampe, sculpture, dessin, photographie, installation, etc. Ce champ est obligatoire, et il détermine quels champs et quelles sections propres au type s’appliquent (voir plus bas). Si vous ne le connaissez pas encore, choisissez ''Type inconnu'' (voir [[#Œuvres de type inconnu|Œuvres de type inconnu]]).
 * Les '''fiches de correction et supplémentaires''' corrigent ou complètent une œuvre existante. Elles sont affichées sous l’œuvre à laquelle elles appartiennent, chacune avec son propre crayon pour ses données principales, et n’apparaissent jamais comme des œuvres à part entière. En ''Mode édition'', l’icône « + » à côté de ''Corrections et compléments'' en crée une : choisissez le type, la source qui la justifie et, si vous le souhaitez, un commentaire, et cochez les sections à copier de l’œuvre. Modifiez ensuite ce que la source dit différemment.
 * '''Statut web''' et '''Statut impression''', sous ''Statut rédactionnel'', indiquent où en est l’œuvre pour le site web et pour le catalogue imprimé. Ce sont des notes pour l’équipe : elles ne publient et ne masquent rien. Les deux listes de choix en haut de la page les modifient aussi.
 * L’origine des informations s’enregistre avec des '''sources''', pour l’œuvre dans son ensemble, pour certains champs et pour chaque mesure. Voir [[Sources and citations/fr|Sources et citations]].
@@ -62,7 +75,7 @@ Selon le type d’œuvre, d’autres groupes apparaissent :
 * '''Estampes et livres :''' ''Données de l’estampe'', avec le papier, le filigrane, le grammage du papier et le nombre de plaques et de couleurs, et ''[[Glossary/fr#PrintRun|Tirage]]'', avec le tirage et sa précision.
 * '''Sculptures et multiples :''' ''Sculpture et multiple'', où l’on indique si un modèle existe et s’il y a plusieurs exemplaires, et ''Tirage''.
 * '''Tableaux, dessins, aquarelles, photographies, sculptures, multiples, installations et quelques autres types :''' ''Lieu de conservation actuel'', avec le lieu de conservation, le pays et l’état de conservation. L’état de conservation n’apparaît pas sur la page.
-Les monotypes, les affiches, les œuvres sur papier, les ébauches, les dessins en couleur et les textes n’ont pas de groupe de ce genre.
+Les monotypes, les affiches, les œuvres sur papier, les ébauches, les dessins en couleur et les textes n’ont pas de groupe de ce genre. Une œuvre de ''Type inconnu'' les a tous.
 
 <!--T:10-->
 === Notes ===

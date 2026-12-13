@@ -13,7 +13,7 @@ Das sind zwei getrennte Fragen: was Sie zu jedem Werk erfassen, und welche Werke
 {| class="wikitable"
 ! !! Was zu jedem Werk steht !! Welche Werke Sie erfassen
 |-
-| '''Minimum''' || ein Foto, der ''Objekttyp'' und ein Titel (bei einem Werk ohne Titel entfernen Sie stattdessen den Haken bei ''Das Werk hat einen Titel''); Jahr und Maße, wenn Sie sie kennen || die Werke, von denen Sie ein Foto haben, oder eine Auswahl davon
+| '''Minimum''' || ein Foto, der ''Objekttyp'' (''Objekttyp unbekannt'', wenn Sie ihn noch nicht kennen) und ein Titel (bei einem Werk ohne Titel entfernen Sie stattdessen den Haken bei ''Das Werk hat einen Titel''); Jahr und Maße, wenn Sie sie kennen || die Werke, von denen Sie ein Foto haben, oder eine Auswahl davon
 |-
 | '''Maximum''' || außerdem die Werkverzeichnisnummer in ''Referenz'', ''Materialien & Techniken'', die Signatur und alle anderen Zeichen in ''Attribute'', die Literatur in ''Referenzen'', ''Ausstellungen'', alle Eigentümer in ''[[#Provenienz|Provenienz]]'', ''Transaktionen'', ''[[#Zuschreibung|Zuschreibung]]'', ''Daten/Dauer'', die Künstlerexemplare und Zustandsdrucke jeder [[Glossary/de#Edition|Auflage]] und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || jedes bekannte Werk: auch Studien und Skizzen, jedes Blatt einer [[Glossary/de#Suite|Suite]], verlorene und zerstörte Werke sowie Werke, deren Urheberschaft umstritten ist
 |}
@@ -25,11 +25,24 @@ Es gibt mehrere Wege, die alle zum gleichen Datensatz führen:
 * '''Objekterstellung''' im ''[[Glossary/de#PROMenu|PRO-Menü]]'': der schnelle Weg, ein einzelnes Werk mit seiner Abbildung hinzuzufügen.
 * '''Objekterstellung – Schritt für Schritt''' im ''PRO-Menü'': dasselbe in einem Formular, das Schritt für Schritt durch die Daten des Werks führt.
 * '''Massen-Upload neuer Objekte''' unter ''Massen-Upload'': legt für einen ganzen Ordner auf einmal je hochgeladener Abbildung ein Werk an. Eine Seite mit Vorgabewerten gilt für den ganzen Stapel, darunter der Objekttyp, das Entstehungsjahr, der Titel, die [[Glossary/de#Suite|Suite]], eine Vorlage, [[Artists/de#Tags|Tags]], die Maße, der Fotograf und die Bildeinstellungen, Attribute, bis zu zwei [[Glossary/de#Agent|Beteiligte]] und eine Quelle, die bei jeder hochgeladenen Abbildung als Quellenangabe eingetragen wird; alles andere ergänzen Sie danach Werk für Werk.
-* '''Massen-Upload mit Dublettenprüfung''', ebenfalls unter ''Massen-Upload'', ist für einen Stapel verschiedener Werke gedacht. Er vergleicht die Fotos mit den Abbildungen im Werkverzeichnis des Künstlers und untereinander. Sobald Sie über die möglichen Dubletten entschieden haben, erfassen Sie jedes verbleibende Foto als eigenes Werk, mit der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular. Alle Bearbeiter des Künstlers sehen die offenen Stapel und können gemeinsam daran arbeiten.
+* '''Massen-Upload mit Dublettenprüfung''', ebenfalls unter ''Massen-Upload'', ist für einen Stapel verschiedener Werke gedacht. Er vergleicht die Fotos mit den Abbildungen im Werkverzeichnis des Künstlers und untereinander. Sobald Sie über die möglichen Dubletten entschieden haben, erfassen Sie jedes verbleibende Foto als eigenes Werk, mit der ''Objekterstellung'' oder im Schritt-für-Schritt-Formular. Oder Sie legen alle Werke auf einmal an und geben ihnen den Objekttyp später (siehe [[#Werke mit unbekanntem Objekttyp|Werke mit unbekanntem Objekttyp]]). Alle Bearbeiter des Künstlers sehen die offenen Stapel und können gemeinsam daran arbeiten.
 * '''Datensatzkopie erstellen''' oben auf der Seite eines Werks im ''[[Glossary/de#EditMode|Bearbeitungsmodus]]'' öffnet eine Seite in einem neuen Tab. Dort können Sie der Kopie einen Titel geben und anhaken, was kopiert wird: die Bestandteile, [[Glossary/de#Edition|Auflagen]] und Zustände; die Daten des Werks und jedes dieser Teile, etwa Materialien, Maße, Attribute, Beteiligte, Daten und Notizen; und was nur zum Werk gehört, etwa sein Platz in einer Suite, weitere Titel, Tags, verknüpfte Werke, Referenzen und Provenienz. Geben Sie keinen Titel an, beginnt der Titel der Kopie mit „copy of“; ihre Referenz beginnt immer so. Zuschreibungen werden nicht kopiert.
 
 <!--T:4-->
 Ein neues Werk ist zunächst '''öffentlich''': In der ''Objekterstellung'' und im Schritt-für-Schritt-Formular ist ''Öffentlich'' angehakt, unter den Werten der beiden Massen-Uploads ''Objekt öffentlich''. Entfernen Sie den Haken, wenn das Werk ein [[Building a catalogue raisonné/de#Vom Entwurf zur Veröffentlichung|Entwurf]] bleiben soll, bis Sie es veröffentlichen. ''Datensatzkopie erstellen'' ist die Ausnahme: Dort ist ''Öffentlich'' zunächst nicht angehakt, auch wenn das Original öffentlich ist.
+
+<!--T:32-->
+=== Werke mit unbekanntem Objekttyp ===
+Sie können ein Werk erfassen, ohne zu wissen, was für ein Objekt das Bild zeigt. Wählen Sie '''Objekttyp unbekannt''', den ersten Eintrag in der Liste der Objekttypen; im Schritt-für-Schritt-Formular klicken Sie auf ''Weiß ich nicht''. Das Werk kann die Daten aller Objekttypen aufnehmen, und es kann öffentlich sein: Besucher lesen dann „Objekttyp unbekannt“ (siehe [https://open.cr/deu/object_viewdetail?objectID=12386 dieses Beispiel]). ''Andere'' bedeutet etwas anderes: Der Objekttyp ist bekannt, steht aber nicht in der Liste.
+
+<!--T:33-->
+'''Viele Bilder auf einmal.''' Wenn Sie eine ganze Sammlung von Bildern haben, kann openCR alle Werke auf einmal anlegen:
+# Laden Sie die Bilder mit ''Massen-Upload mit Dublettenprüfung'' hoch und entscheiden Sie über die möglichen Dubletten.
+# Klicken Sie in Schritt 4, ''Neue Werke'', auf ''… Werke mit unbekanntem Objekttyp anlegen''. openCR legt für jedes Bild ein Werk ohne Titel an; Fotos, die als dasselbe Werk markiert sind, kommen in ein gemeinsames Werk. Die Werke sind öffentlich, wenn in Schritt 1 ''Objekt öffentlich'' angehakt war. Lassen Sie die Seite geöffnet, bis der Vorgang beendet ist.
+# Die Liste '''Werke mit unbekanntem Objekttyp''' öffnet sich. Markieren Sie die Werke, die denselben Objekttyp haben, wählen Sie den Objekttyp und klicken Sie auf ''Objekttyp setzen''. Diese Werke verschwinden dann aus der Liste. Mit ''Rückgängig'' in der Meldung, die dann erscheint, haben sie wieder einen unbekannten Objekttyp.
+
+<!--T:34-->
+Sie müssen die Liste nicht auf einmal abarbeiten, und Werke können auch darin bleiben. Sie finden sie in der ''[[#Vor dem Veröffentlichen|Datenpflege]]'' unter ''Werke'', mit der Zahl der Werke, die sie enthält. Bei einem einzelnen Werk können Sie den ''Objekttyp'' auch in den [[#Die Hauptdaten|Hauptdaten]] ändern. Wenn Sie den Objekttyp wählen, wird nichts gelöscht, was Sie erfasst haben. Alles andere, etwa Titel, Jahr und Maße, ist freiwillig und kann jederzeit folgen.
 
 <!--T:5-->
 == Die Hauptdaten ==
@@ -44,7 +57,7 @@ Die [[Glossary/de#MainData|Hauptdaten]] des Werks werden in einem Pop-up bearbei
 
 <!--T:7-->
 === Klassifizierung ===
-* '''Objekttyp''' gibt an, was für ein Werk es ist: Gemälde, Grafik, Skulptur, Zeichnung, Fotografie, Installation usw. Das Feld ist Pflicht und entscheidet, welche typspezifischen Felder und Abschnitte gelten (siehe unten).
+* '''Objekttyp''' gibt an, was für ein Werk es ist: Gemälde, Grafik, Skulptur, Zeichnung, Fotografie, Installation usw. Das Feld ist Pflicht und entscheidet, welche typspezifischen Felder und Abschnitte gelten (siehe unten). Wenn Sie den Objekttyp noch nicht kennen, wählen Sie ''Objekttyp unbekannt'' (siehe [[#Werke mit unbekanntem Objekttyp|Werke mit unbekanntem Objekttyp]]).
 * '''Korrektur- und Ergänzungsdatensätze''' korrigieren oder ergänzen ein bestehendes Werk. Sie werden unter dem Werk angezeigt, zu dem sie gehören, jeder mit einem eigenen Stift für seine Hauptdaten, und erscheinen nie als eigene Werke. Im ''Bearbeitungsmodus'' legt das Plus-Symbol neben ''Korrekturen und Ergänzungen'' einen an: Wählen Sie die Art, die Quelle, auf die er sich stützt, und auf Wunsch einen Kommentar, und haken Sie die Abschnitte an, die vom Werk kopiert werden. Ändern Sie danach, was die Quelle anders angibt.
 * '''Status Web''' und '''Status Druck''' unter ''Redaktioneller Status'' halten fest, wie weit das Werk für die Website und für das gedruckte Werkverzeichnis gediehen ist. Sie sind Notizen für das Team: Sie veröffentlichen und verbergen nichts. Die beiden Auswahllisten oben auf der Seite ändern sie ebenfalls.
 * Woher die Angaben stammen, wird mit '''Quellen''' festgehalten: für das Werk als Ganzes, für einzelne Felder und für jedes Maß. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].
@@ -62,7 +75,7 @@ Je nach Objekttyp erscheinen weitere Gruppen:
 * '''Grafiken und Bücher:''' ''Druckdaten'' mit Papier, Wasserzeichen, Papiergewicht und der Zahl der Platten und Farben sowie ''Gesamtauflage'' mit der [[Glossary/de#PrintRun|Auflagenhöhe]] und ihrem Zusatz.
 * '''Skulpturen und Multiples:''' ''Skulptur und Multiple'' mit der Angabe, ob ein Modell vorhanden ist und ob es mehrere Exemplare gibt, sowie ''Gesamtauflage''.
 * '''Gemälde, Zeichnungen, Aquarelle, Fotografien, Skulpturen, Multiples, Installationen und einige andere Typen:''' ''Aktueller Standort'' mit dem Standort, dem Land und dem Erhaltungszustand. Der Erhaltungszustand wird auf der Seite nicht angezeigt.
-Monotypien, Plakate, Papierarbeiten, Entwürfe, Farbzeichnungen und Texte haben keine solche Gruppe.
+Monotypien, Plakate, Papierarbeiten, Entwürfe, Farbzeichnungen und Texte haben keine solche Gruppe. Ein Werk mit ''Objekttyp unbekannt'' hat alle Gruppen.
 
 <!--T:10-->
 === Anmerkungen ===

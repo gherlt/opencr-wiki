@@ -8,6 +8,9 @@ Not every catalogue has to be a scholarly work. openCR can be used in three ways
 <!--T:20-->
 '''The relaxed way: show what you have made.''' Collect your photos and add what you know: the year, whether it is a painting or a print, the dimensions. All your works are then in one place, and anyone can look through them. This suits you if you don't enjoy paperwork, or just want to start.
 
+<!--T:26-->
+You don't even have to know yet what kind of object each picture shows. Upload your pictures, create all the works at once, and give them their type later, many at a time (see [[Objects#Works of unknown type|Works of unknown type]]).
+
 <!--T:21-->
 '''The organised way: prepare a printed catalogue.''' Add the publications, exhibitions and people that belong to the works, and a [[Artists#Biographies|biography]]. This gives you the basis for a printed [[Glossary#CatalogueRaisonne|catalogue raisonné]].
 

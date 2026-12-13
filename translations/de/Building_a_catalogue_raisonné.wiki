@@ -8,6 +8,9 @@ Nicht jedes Werkverzeichnis muss eine wissenschaftliche Arbeit sein. openCR läs
 <!--T:20-->
 '''Der lockere Weg: zeigen, was Sie geschaffen haben.''' Sammeln Sie Ihre Fotos und ergänzen Sie, was Sie wissen: das Jahr, ob es ein Gemälde oder eine Druckgrafik ist, die Maße. Dann sind alle Ihre Werke an einem Ort, und jeder kann sie durchsehen. Dieser Weg passt zu Ihnen, wenn Ihnen Papierkram nicht liegt oder Sie einfach anfangen möchten.
 
+<!--T:26-->
+Sie müssen noch nicht einmal wissen, was für ein Objekt die einzelnen Bilder zeigen. Laden Sie Ihre Bilder hoch, legen Sie alle Werke auf einmal an und geben Sie ihnen den Objekttyp später, vielen Werken auf einmal (siehe [[Objects/de#Werke mit unbekanntem Objekttyp|Werke mit unbekanntem Objekttyp]]).
+
 <!--T:21-->
 '''Der geordnete Weg: ein gedrucktes Werkverzeichnis vorbereiten.''' Ergänzen Sie die Publikationen, Ausstellungen und Personen, die zu den Werken gehören, und eine [[Artists/de#Biographien|Biographie]]. Damit haben Sie die Grundlage für ein gedrucktes [[Glossary/de#CatalogueRaisonne|Werkverzeichnis]].
 

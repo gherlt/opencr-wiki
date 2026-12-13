@@ -13,7 +13,7 @@ Sono due domande distinte: che cosa inserisce su ogni opera, e quali opere inser
 {| class="wikitable"
 ! !! Che cosa contiene ogni opera !! Quali opere inserisce
 |-
-| '''Minimo''' || una foto, il ''Tipo di opera'' e un titolo (per un’opera senza titolo, deselezioni invece ''L’opera ha un titolo''); l’anno e le dimensioni, se li conosce || le opere di cui ha una foto, o una loro selezione
+| '''Minimo''' || una foto, il ''Tipo di opera'' (''Tipo sconosciuto'' se non lo conosce ancora) e un titolo (per un’opera senza titolo, deselezioni invece ''L’opera ha un titolo''); l’anno e le dimensioni, se li conosce || le opere di cui ha una foto, o una loro selezione
 |-
 | '''Massimo''' || inoltre il numero di catalogo in ''Riferimento'', ''Materiali e tecniche'', la firma e ogni altro segno in ''Attributi'', la bibliografia in ''Riferimenti'', ''Mostre'', tutti i proprietari in ''[[#Provenienza|Provenienza]]'', ''Transazioni'', ''[[#Attribuzione|Attribuzione]]'', ''Date'', le prove di ogni [[Glossary/it#Edition|edizione]] e una [[Sources and citations/it|fonte]] per ogni singolo dato || tutte le opere conosciute: anche studi e schizzi, ogni stampa di una [[Glossary/it#Suite|suite]], opere perdute e distrutte e opere di paternità discussa
 |}
@@ -25,11 +25,24 @@ Ci sono diverse vie, che portano tutte allo stesso tipo di scheda:
 * '''Creazione semplice di un’opera''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'': il modo più rapido per aggiungere una singola opera con la sua immagine.
 * '''Creazione semplice di un’opera – passo per passo''' nel ''Menu PRO'': la stessa cosa, in un modulo che guida attraverso i dati dell’opera un passo alla volta.
 * '''Caricamento in massa di nuove opere''' in ''Caricamento in massa'': crea un’opera per ogni immagine caricata, per un’intera cartella in una volta. Una schermata di valori predefiniti si applica a tutto il lotto: tra gli altri il tipo di opera, l’anno di creazione, il titolo, la [[Glossary/it#Suite|suite]], un modello, i [[Artists/it#Tag|tag]], le misure, il fotografo e le impostazioni delle immagini, gli attributi, fino a due persone o enti e una fonte che viene citata in ogni immagine caricata; tutto il resto si aggiunge in seguito, opera per opera.
-* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
+* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Oppure si creano tutte le opere in una volta e si assegna il tipo più avanti (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]). Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
 * '''Duplica la scheda''', in alto nella pagina di un’opera in ''[[Glossary/it#EditMode|Modalità di modifica]]'', apre una pagina in una nuova scheda del browser. Lì si può dare un titolo alla copia e selezionare che cosa copiare: le parti, le [[Glossary/it#Edition|edizioni]] e gli stati; i dati dell’opera e di ciascuno di questi elementi, come materiali, dimensioni, attributi, [[Glossary/it#Agent|persone ed enti]], date e note; e ciò che appartiene solo all’opera, come il suo posto in una suite, gli altri titoli, i tag, le opere correlate, i riferimenti e la provenienza. Se non si indica un titolo, quello della copia inizia con «copy of»; il riferimento inizia sempre così. Le attribuzioni non vengono copiate.
 
 <!--T:4-->
 Una nuova opera nasce '''pubblica''': la casella ''Pubblica'' è già selezionata nella Creazione semplice di un’opera e nel modulo passo per passo, e così ''Opera pubblica'' tra i valori di entrambi i caricamenti in massa. La deselezioni per tenere l’opera come [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|bozza]] finché non decide di pubblicarla. ''Duplica la scheda'' fa eccezione: lì la casella ''Pubblica'' all’inizio non è selezionata, anche se l’originale è pubblico.
+
+<!--T:32-->
+=== Opere di tipo sconosciuto ===
+Può inserire un’opera senza sapere che genere di oggetto mostra l’immagine. Scelga '''Tipo sconosciuto''', la prima voce dell’elenco dei tipi; nel modulo passo per passo, faccia clic su ''Non lo so''. L’opera può contenere i dati di tutti i tipi e può essere pubblica: i visitatori leggono allora «Tipo sconosciuto» (si veda [https://open.cr/ita/object_viewdetail?objectID=12386 un esempio]). ''Altro'' significa un’altra cosa: il tipo è noto, ma non è nell’elenco.
+
+<!--T:33-->
+'''Molte immagini in una volta.''' Se ha un’intera raccolta di immagini, openCR può creare tutte le opere in una volta:
+# Carichi le immagini con ''Caricamento in massa con controllo dei doppioni'' e decida sui possibili doppioni.
+# Nel passo 4, ''Nuove opere'', faccia clic su ''Crea … opere di tipo sconosciuto''. openCR crea un’opera per ogni immagine, senza titolo; le foto contrassegnate come la stessa opera vanno insieme in una sola. Le opere sono pubbliche se nel passo 1 era selezionato ''Opera pubblica''. Lasci aperta la pagina fino alla fine.
+# Si apre l’elenco '''Opere di tipo sconosciuto'''. Spunti le immagini che mostrano lo stesso tipo di opera, scelga il tipo e faccia clic su ''Assegna tipo''. Queste opere escono allora dall’elenco. ''Annulla'', nel messaggio che compare, le riporta al tipo sconosciuto.
+
+<!--T:34-->
+Non occorre completare l’elenco in una volta, e le opere possono anche restarvi. Lo trova in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'', in ''Opere'', con il numero di opere che contiene. Per una singola opera può anche cambiare il ''Tipo di opera'' nei [[#I dati principali|dati principali]]. Quando sceglie il tipo, non viene eliminato nulla di ciò che ha inserito. Tutto il resto, come titolo, anno e dimensioni, è facoltativo e può essere aggiunto in qualsiasi momento.
 
 <!--T:5-->
 == I dati principali ==
@@ -44,7 +57,7 @@ I [[Glossary/it#MainData|dati principali]] dell’opera si modificano in una fin
 
 <!--T:7-->
 === Classificazione ===
-* '''Tipo di opera''' dice di che tipo di opera si tratta: quadro, opera grafica, scultura, disegno, fotografia, installazione e così via. È obbligatorio e determina quali campi e sezioni specifici sono disponibili (si veda sotto).
+* '''Tipo di opera''' dice di che tipo di opera si tratta: quadro, opera grafica, scultura, disegno, fotografia, installazione e così via. È obbligatorio e determina quali campi e sezioni specifici sono disponibili (si veda sotto). Se non lo conosce ancora, scelga ''Tipo sconosciuto'' (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]).
 * Le '''schede di correzione e integrazione''' correggono o completano un’opera esistente. Compaiono sotto l’opera a cui appartengono, ciascuna con la propria matita per i dati principali, e non figurano mai come opere a sé. In ''Modalità di modifica'', l’icona (+) accanto a ''Correzioni e integrazioni'' ne crea una: scelga il tipo, la fonte che la giustifica e, se vuole, un commento, e selezioni le sezioni da copiare dall’opera. Poi modifichi ciò che la fonte riporta diversamente.
 * '''Stato web''' e '''Stato stampa''' in ''Stato redazionale'' registrano a che punto è l’opera per il sito web e per il catalogo a stampa. Sono appunti per il team: non pubblicano e non nascondono nulla. Si possono modificare anche con i due elenchi di selezione in alto nella pagina.
 * La provenienza delle informazioni si registra con le '''fonti''', per l’opera nel suo insieme, per singoli campi e per ogni misura. Si veda [[Sources and citations/it|Fonti e citazioni]].
@@ -62,7 +75,7 @@ A seconda del tipo di opera compaiono altri gruppi:
 * '''Opere grafiche e libri:''' ''Dati della stampa'', con la carta, la filigrana, la grammatura della carta e il numero di lastre e di colori, e ''[[Glossary/it#PrintRun|Tiratura]]'', con la tiratura e la sua precisazione.
 * '''Sculture e multipli:''' ''Scultura e multiplo'', che indica se esiste un modello e se ci sono più esemplari, e ''Tiratura''.
 * '''Quadri, disegni, acquerelli, fotografie, sculture, multipli, installazioni e alcuni altri tipi:''' ''Collocazione attuale'', con la collocazione, il paese e lo stato di conservazione. Lo stato di conservazione non compare nella pagina.
-Monotipi, manifesti, opere su carta, bozzetti, disegni a colori e testi non hanno un gruppo di questo tipo.
+Monotipi, manifesti, opere su carta, bozzetti, disegni a colori e testi non hanno un gruppo di questo tipo. Un’opera di ''Tipo sconosciuto'' li ha tutti.
 
 <!--T:10-->
 === Note ===

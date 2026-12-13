@@ -8,6 +8,9 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 <!--T:20-->
 '''La manera relajada: enseñar lo que ha hecho.''' Reúna sus fotos y añada lo que sabe: el año, si es una pintura o una obra gráfica, las dimensiones. Así todas sus obras están en un solo sitio y cualquiera puede recorrerlas. Esta manera le conviene si no le gusta el papeleo o si simplemente quiere empezar.
 
+<!--T:26-->
+Ni siquiera hace falta que sepa ya qué clase de objeto muestra cada imagen. Suba sus imágenes, cree todas las obras de una vez y asígneles el tipo más adelante, a muchas a la vez (véase [[Objects/es#Obras de tipo desconocido|Obras de tipo desconocido]]).
+
 <!--T:21-->
 '''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una [[Artists/es#Biografías|biografía]]. Con ello tiene la base de un [[Glossary/es#CatalogueRaisonne|catálogo razonado]] impreso.
 
