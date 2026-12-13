@@ -172,6 +172,10 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 ; <span id="Recto"></span>Recto, Verso
 : Die Vorder- und die Rückseite eines Blatts oder eines Gemäldes.
 
+<!--T:54-->
+; <span id="RevisionRequest"></span>Prüfanfrage (''revision request'')
+: In openCR eine private Notiz, die sagt, was noch einmal geprüft werden muss, zum Beispiel ein Maß. Sie bleibt offen, bis ein Bearbeiter sie erledigt. Siehe [[Building a catalogue raisonné/de#Prüfanfragen|Prüfanfragen]].
+
 <!--T:50-->
 ; <span id="Section"></span>Abschnitt (''section'')
 : In openCR ein Teil eines Datensatzes für eine Art von Angaben, etwa die Maße oder die Ausstellungen eines Werks. Ein Abschnitt kann beliebig viele Einträge haben oder gar keinen. Siehe [[How openCR is structured/Records and their sections/de|Datensätze und ihre Abschnitte]].

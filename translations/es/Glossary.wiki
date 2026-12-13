@@ -172,6 +172,10 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 ; <span id="Recto"></span>Recto, verso
 : El anverso y el reverso de una hoja o de una pintura.
 
+<!--T:54-->
+; <span id="RevisionRequest"></span>Solicitud de revisión (''revision request'')
+: En openCR, una nota privada que dice qué hay que volver a comprobar, por ejemplo una medida. Sigue abierta hasta que un editor la resuelve. Véase [[Building a catalogue raisonné/es#Solicitudes de revisión|Solicitudes de revisión]].
+
 <!--T:50-->
 ; <span id="Section"></span>Sección (''section'')
 : En openCR, una parte de un registro para un tipo de información, como las dimensiones o las exposiciones de una obra. Una sección puede tener cualquier número de entradas, o ninguna. Véase [[How openCR is structured/Records and their sections/es|Registros y sus secciones]].

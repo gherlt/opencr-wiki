@@ -146,6 +146,48 @@ Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entw�
 * '''Für einen Künstler:''' ''Liste der zuletzt geänderten Datensätze'' auf der Startseite des ''PRO-Menüs'' zeigt die zuletzt geänderten Werke, Ereignisse und Publikationen, die neuesten zuerst, mit der Uhrzeit (in [[Glossary/de#UTC|UTC]]) und der Person. Sie lässt sich auf eine Art von Datensatz und auf einen Zeitraum beschränken.
 * '''Per E-Mail:''' Wählen Sie unter ''E-Mails über Änderungen'' in Ihren ''Einstellungen'' auf der [[Glossary/de#EditorsSite|Website der Bearbeiter]], artist.open.cr, die Option ''Täglich'', um morgens eine Nachricht zu erhalten, wenn sich in den Werkverzeichnissen Ihrer Künstler etwas geändert hat. Sie legen fest, um welche Arten von Datensätzen es geht und ob auch Ihre eigenen Änderungen zählen.
 
+<!--T:27-->
+== Prüfanfragen ==
+Eine '''Prüfanfrage''' besagt, dass etwas noch einmal geprüft werden muss. Misst das Blatt 65 × 50 oder 60 × 50 cm? Stimmt das Jahr 1972? Sie ist eine private Notiz, die offen bleibt, bis jemand sie erledigt. Für ein Werkverzeichnis sind Prüfanfragen nicht nötig. Sie helfen, wenn mehrere Personen daran arbeiten, und eignen sich auch als Erinnerung an sich selbst.
+
+<!--T:28-->
+'''Wer sie sieht:''' die Bearbeiter des Werkverzeichnisses und der Plattform-Administrator, auf der Website der Bearbeiter. Besucher und Künstler-Leser sehen sie nicht, und sie erscheinen nie in Werklisten, gedruckten Entwürfen oder exportierten Dateien. Manche Datensätze gehören zu mehreren Werkverzeichnissen, etwa ein Museum oder eine Gruppenausstellung. Eine Anfrage zu einem solchen Datensatz sehen nur die Bearbeiter des Werkverzeichnisses, für das sie geschrieben wurde.
+
+<!--T:29-->
+=== Eine Anfrage stellen ===
+Klicken Sie im ''Bearbeitungsmodus'' auf das Warndreieck neben dem, was zu prüfen ist, und schreiben Sie Ihre Frage unter ''Was ist zu prüfen''. Das Dreieck ist blass, solange dort nichts offen ist, orange, wenn eine Anfrage offen ist, und rot, wenn eine offene Anfrage dringend ist.
+* '''Auf der Seite eines Werks''' steht ein Dreieck bei den Werten, bei jeder Abschnittsüberschrift und bei den meisten Einträgen, etwa bei einer einzelnen Auflage. Für das Werk als Ganzes klicken Sie oben auf der Seite auf ''Prüfanfrage zum ganzen Werk''.
+* '''Auf den Seiten von Künstlern, Publikationen, Ereignissen, Adressbucheinträgen und Quellen''' steht ein Dreieck bei den Werten und bei manchen Einträgen, etwa bei einer Adresse. Das Dreieck neben der Überschrift ''Notizen'' gilt für den ganzen Datensatz.
+* '''Freiwillig:''' Unter ''Welches Feld ?'' können Sie angeben, um welches Feld es geht. ''Dringend'' bedeutet, dass die Frage vor der Veröffentlichung geklärt sein sollte; es sperrt nichts. Auf der Seite einer Suite sorgt ''Auch für die Werke dieser Suite'' dafür, dass die Anfrage auch auf den Seiten ihrer Werke steht.
+* '''Aus einer Notiz:''' Eine vorhandene Notiz wird zur Anfrage, wenn Sie ihre ''Art'' in ''Prüfanfrage'' ändern. War die Notiz öffentlich, sehen Besucher sie nicht mehr.
+
+<!--T:30-->
+=== Eine Anfrage erledigen ===
+Die Schaltflächen zu einer Anfrage finden Sie an drei Stellen: im Pop-up, das ein orangefarbenes oder rotes Dreieck öffnet, über den Notizen auf der Seite des Datensatzes und in der Liste aller Anfragen (siehe unten).
+{| class="wikitable"
+! Schaltfläche !! Wer sie benutzen kann !! Was sie bewirkt
+|-
+| ''Erledigen'' || alle Bearbeiter des Datensatzes || Schließt die Anfrage als ''Erledigt'' oder als ''Geprüft, es stimmt'' ab. Sie können einen Kommentar hinzufügen.
+|-
+| ''Wieder öffnen'' || alle Bearbeiter des Datensatzes || Öffnet eine abgeschlossene Anfrage wieder. Sie müssen angeben, warum.
+|-
+| ''Bearbeiten'' || wer die Anfrage gestellt hat, solange sie offen ist || Ändert den Text, das Feld oder die Dringlichkeit.
+|-
+| ''Löschen'' || wer die Anfrage gestellt hat, solange sie offen ist || Nimmt die Anfrage von der Seite. Sie wählen einen Grund.
+|-
+| ''Wiederherstellen'' || wer die Anfrage gestellt hat || Holt eine gelöschte Anfrage zurück. Sie finden sie in der Liste, mit ''Gelöscht'' unter ''Stand''.
+|}
+Der Plattform-Administrator kann diese Schaltflächen bei jeder Anfrage benutzen und eine Anfrage auch endgültig löschen. ''Verlauf'' zeigt, wer wann was getan hat.
+
+<!--T:31-->
+Eine Anfrage wird nie allein dadurch abgeschlossen, dass jemand den Wert ändert: Erledigen Sie sie selbst, wenn die Frage geklärt ist. Löschen Sie einen Eintrag, zu dem es eine offene Anfrage gibt, fragt openCR, was aus der Anfrage wird. ''Datensatzkopie erstellen'' kopiert keine Anfragen.
+
+<!--T:32-->
+=== Anfragen finden ===
+* '''Die Liste''' ''Prüfanfragen'' zeigt die offenen Anfragen zu allen Ihren Künstlern, die dringenden zuerst. Ein Dreieck mit ihrer Anzahl im oberen Menü führt dorthin; es ist nur da, solange Anfragen offen sind. Sie erreichen die Liste auch über Ihre Übersicht und über das ''PRO-Menü''. Sie können sie filtern, etwa nach Künstler, Abschnitt, Person oder Datum. ''Datensatz öffnen'' führt zur betreffenden Stelle.
+* '''Werke mit offenen Anfragen:''' Der Filter ''Prüfanfragen'' findet die Werke mit offenen Anfragen, mit dringenden oder ganz ohne offene Anfragen, etwa bevor ein Werkverzeichnis gedruckt wird. Er steht im ''PRO-Menü'' unter ''Werke'' und in der Liste ''Werke, die im Werkverzeichnis fehlen'' in der ''[[Objects/de#Vor dem Veröffentlichen|Datenpflege]]''.
+* '''Nachrichten:''' Wenn jemand anderes eine Ihrer Anfragen erledigt, bearbeitet, löscht oder wieder öffnet, erscheint im oberen Menü eine Glocke, und am nächsten Morgen erhalten Sie eine E-Mail. Die E-Mails können Sie in Ihren ''Einstellungen'' unter ''E-Mails über Ihre Prüfanfragen'' abschalten. Über eine neue Anfrage erhält niemand eine Nachricht: Sie zeigt sich an der Zahl im oberen Menü.
+
 <!--T:16-->
 == Wer was darf ==
 Der Plattform-Administrator ordnet einem Künstler Personen zu, jede mit einer Rolle:

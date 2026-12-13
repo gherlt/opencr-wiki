@@ -146,6 +146,48 @@ Una scheda è una bozza finché la casella ''Pubblica'' (o ''Pubblico'') non è 
 * '''Per un artista:''' ''Elenco delle schede modificate di recente'', nella pagina iniziale del ''Menu PRO'', elenca le opere, gli eventi e le pubblicazioni modificati per ultimi, a partire dai più recenti, con l’ora (in [[Glossary/it#UTC|UTC]]) e la persona. L’elenco si può limitare a un tipo di scheda e a un periodo.
 * '''Per e-mail:''' in ''E-mail sulle modifiche'' nelle sue ''Impostazioni'' sul [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr, scelga ''Ogni giorno'' per ricevere la mattina un messaggio se nei cataloghi dei suoi artisti è cambiato qualcosa. Può scegliere i tipi di schede e decidere se contano anche le sue modifiche.
 
+<!--T:27-->
+== Richieste di verifica ==
+Una '''richiesta di verifica''' segnala che qualcosa va controllato di nuovo. Il foglio misura 65 × 50 o 60 × 50 cm? Il 1972 è l’anno giusto? È una nota privata che resta aperta finché qualcuno non la risolve. Per creare un catalogo le richieste di verifica non sono necessarie. Sono utili quando ci lavorano più persone, e servono anche come promemoria per sé stessi.
+
+<!--T:28-->
+'''Chi le vede:''' i curatori del catalogo e l’amministratore della piattaforma, sul sito dei curatori. I visitatori e i lettori dell’artista non le vedono, e le richieste non compaiono mai negli elenchi di opere, nelle bozze di impaginazione o nei file esportati. Alcune schede sono comuni a più cataloghi, come quella di un museo o di una mostra collettiva. Una richiesta su una di queste schede è visibile solo ai curatori del catalogo per cui è stata scritta.
+
+<!--T:29-->
+=== Fare una richiesta ===
+In ''Modalità di modifica'', faccia clic sul triangolo di avviso accanto a ciò che va verificato e scriva la sua domanda in ''Che cosa va verificato''. Il triangolo è pallido finché in quel punto non c’è nulla di aperto, arancione quando una richiesta è aperta e rosso quando una richiesta aperta è urgente.
+* '''Nella pagina di un’opera''' c’è un triangolo accanto ai valori, al titolo di ogni sezione e alla maggior parte delle voci, per esempio accanto a una singola edizione. Per l’opera nel suo insieme, faccia clic su ''Richiesta di verifica per tutta l’opera'' in alto nella pagina.
+* '''Nelle pagine di artisti, pubblicazioni, eventi, voci della rubrica e fonti''' c’è un triangolo accanto ai valori e ad alcune voci, come un indirizzo. Quello accanto al titolo ''Note'' vale per l’intera scheda.
+* '''Facoltativo:''' in ''Quale campo ?'' può indicare il campo in questione. ''Urgente'' significa che la questione andrebbe risolta prima della pubblicazione; non blocca nulla. Nella pagina di una suite, ''Anche per le opere di questa suite'' mostra la richiesta anche nelle pagine delle sue opere.
+* '''Da una nota:''' una nota esistente diventa una richiesta se ne cambia il ''Tipo'' in ''Richiesta di verifica''. Se la nota era pubblica, i visitatori non la vedono più.
+
+<!--T:30-->
+=== Risolvere una richiesta ===
+I pulsanti di una richiesta si trovano in tre punti: nella finestra pop-up che si apre da un triangolo arancione o rosso, sopra le note nella pagina della scheda e nell’elenco di tutte le richieste (si veda sotto).
+{| class="wikitable"
+! Pulsante !! Chi può usarlo !! Che cosa fa
+|-
+| ''Risolvere'' || tutti i curatori della scheda || Chiude la richiesta come ''Risolta'' o come ''Verificato, è corretto''. Può aggiungere un commento.
+|-
+| ''Riaprire'' || tutti i curatori della scheda || Riapre una richiesta chiusa. Deve indicare perché.
+|-
+| ''Modificare'' || chi ha fatto la richiesta, finché è aperta || Modifica il testo, il campo o l’urgenza.
+|-
+| ''Eliminare'' || chi ha fatto la richiesta, finché è aperta || Toglie la richiesta dalla pagina. Lei sceglie un motivo.
+|-
+| ''Ripristinare'' || chi ha fatto la richiesta || Recupera una richiesta eliminata. La trova nell’elenco, con ''Eliminate'' in ''Stato''.
+|}
+L’amministratore della piattaforma può usare questi pulsanti per ogni richiesta e può anche eliminarne una definitivamente. ''Cronologia'' mostra chi ha fatto che cosa, e quando.
+
+<!--T:31-->
+Una richiesta non si chiude mai solo perché qualcuno modifica il valore: la deve risolvere lei quando la questione è chiarita. Se elimina una voce che ha una richiesta aperta, openCR le chiede che cosa ne è della richiesta. ''Duplica la scheda'' non copia le richieste.
+
+<!--T:32-->
+=== Trovare le richieste ===
+* '''L’elenco''' ''Richieste di verifica'' mostra le richieste aperte di tutti i suoi artisti, prima quelle urgenti. Vi porta un triangolo con il loro numero nel menu in alto, che c’è solo finché ci sono richieste aperte. All’elenco si arriva anche dal pannello personale e dal ''Menu PRO''. Lo può filtrare, per esempio per artista, sezione, persona o data. ''Apri la scheda'' porta al punto in questione.
+* '''Opere con richieste aperte:''' il filtro ''Richieste di verifica'' trova le opere con richieste aperte, con richieste urgenti o senza richieste aperte, per esempio prima della stampa di un catalogo. È nel ''Menu PRO'', in ''Opere'', e nell’elenco ''Opere mancanti in un catalogo ragionato'' in ''[[Objects/it#Prima della pubblicazione|Manutenzione dei dati]]''.
+* '''Messaggi:''' quando un’altra persona risolve, modifica, elimina o riapre una delle sue richieste, nel menu in alto compare una campanella, e la mattina dopo lei riceve un’e-mail. Può disattivare queste e-mail nelle sue ''Impostazioni'', in ''E-mail sulle Sue richieste di verifica''. Per una nuova richiesta nessuno riceve un messaggio: la segnala il numero nel menu in alto.
+
 <!--T:16-->
 == Chi può fare che cosa ==
 L’amministratore della piattaforma assegna le persone a un artista, ciascuna con un ruolo:

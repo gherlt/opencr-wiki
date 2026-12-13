@@ -145,6 +145,48 @@ A record is a draft as long as ''Public'' is not ticked. Drafts are visible only
 * '''For an artist:''' ''List of recently modified records'', on the start page of the ''PRO menu'', lists the works, events and publications that were changed last, newest first, with the time (in [[Glossary#UTC|UTC]]) and the person. You can limit it to one kind of record and to a period.
 * '''By email:''' under ''E-mails about changes'' in your ''Settings'' on the [[Glossary#EditorsSite|editors' site]], artist.open.cr, choose ''Daily'' to get a message in the morning if something has changed in your artists' catalogues. You choose the kinds of records, and whether your own changes count.
 
+<!--T:27-->
+== Revision requests ==
+A '''revision request''' says that something has to be checked again. Does the sheet measure 65 × 50 or 60 × 50 cm? Is 1972 the right year? It is a private note that stays open until someone resolves it. You don't need revision requests to build a catalogue. They help when several people work on one, and they also serve as reminders to yourself.
+
+<!--T:28-->
+'''Who sees them:''' the editors of the catalogue and the platform administrator, on the editors' site. Visitors and artist readers don't see them, and they never appear in lists of works, printed drafts or exported files. Some records are shared by several catalogues, such as a museum or a group exhibition. A request on one of these is seen only by the editors of the catalogue it was written for.
+
+<!--T:29-->
+=== Raising a request ===
+In ''Edit Mode'', click the warning triangle next to what has to be checked, and write your question under ''What has to be checked''. The triangle is pale while nothing is open there, orange when a request is open, and red when an open request is urgent.
+* '''On the page of a work''', there is a triangle at the values, at each section heading and at most entries, for example at a single edition. For the work as a whole, click ''Revision request for the whole work'' at the top of the page.
+* '''On the pages of artists, publications, events, directory entries and sources''', there is a triangle at the values and at some entries, such as an address. The one next to the heading ''Notes'' is for the whole record.
+* '''Optional:''' under ''Which field ?'' you can name the field in question. ''Urgent'' means that the question should be settled before publication; it does not block anything. On the page of a suite, ''Also for the works of this suite'' shows the request on the pages of its works, too.
+* '''From a note:''' an existing note becomes a request when you change its ''Type'' to ''Revision request''. If the note was public, visitors no longer see it.
+
+<!--T:30-->
+=== Resolving a request ===
+The buttons for a request are in three places: in the pop-up that an orange or red triangle opens, above the notes on the record's page, and in the list of all requests (see below).
+{| class="wikitable"
+! Button !! Who can use it !! What it does
+|-
+| ''Resolve'' || every editor of the record || Closes the request as ''Solved'' or as ''Checked, it is right''. You can add a comment.
+|-
+| ''Open again'' || every editor of the record || Opens a closed request again. You have to say why.
+|-
+| ''Edit'' || whoever raised the request, while it is open || Changes the text, the field or the urgency.
+|-
+| ''Delete'' || whoever raised the request, while it is open || Takes the request off the page. You choose a reason.
+|-
+| ''Restore'' || whoever raised the request || Brings a deleted request back. You find it in the list, with ''Deleted'' under ''State''.
+|}
+The platform administrator can use these buttons for every request, and can also delete one for good. ''History'' shows who did what, and when.
+
+<!--T:31-->
+A request is never closed just because somebody changes the value: resolve it yourself when the question is settled. If you delete an entry that has an open request, openCR asks what becomes of the request. ''Duplicate record'' does not copy requests.
+
+<!--T:32-->
+=== Finding requests ===
+* '''The list''' ''Revision requests'' shows the open requests of all your artists, the urgent ones first. A triangle with their number in the top menu leads to it; it is there only while requests are open. You also reach the list from your dashboard and from the ''PRO menu''. You can filter it, for example by artist, section, person or date. ''Open the record'' leads to the place in question.
+* '''Works with open requests:''' the filter ''Revision requests'' finds the works with open requests, with urgent ones or without any, for example before a catalogue is printed. It is in the ''PRO menu'' under ''Objects'', and in the list ''Objects missing from a catalogue raisonné'' in ''[[Objects#Before publishing|Data maintenance]]''.
+* '''Messages:''' when someone else resolves, edits, deletes or reopens one of your requests, a bell appears in the top menu, and you get an email the next morning. You can turn the emails off in your ''Settings'', under ''E-mails about your revision requests''. Nobody gets a message about a new request: the number in the top menu shows it.
+
 <!--T:16-->
 == Who can do what ==
 The platform administrator assigns people to an artist, each with a role:

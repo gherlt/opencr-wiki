@@ -146,6 +146,48 @@ Un registro es un borrador mientras ''Público'' no esté marcado. Los borradore
 * '''Por artista:''' ''Lista de registros modificados recientemente'', en la página de inicio del ''Menú PRO'', enumera las obras, los eventos y las publicaciones modificados por última vez, los más recientes primero, con la hora (en [[Glossary/es#UTC|UTC]]) y la persona. Puede limitarla a un tipo de registro y a un periodo.
 * '''Por correo electrónico:''' en ''Correos sobre cambios'', en su ''Configuración'' en el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr, elija ''Diarios'' para recibir por la mañana un mensaje si algo ha cambiado en los catálogos de sus artistas. Usted decide sobre qué tipos de registros y si cuentan también sus propios cambios.
 
+<!--T:27-->
+== Solicitudes de revisión ==
+Una '''solicitud de revisión''' indica que hay que volver a comprobar algo. ¿Mide la hoja 65 × 50 o 60 × 50 cm? ¿Es 1972 el año correcto? Es una nota privada que sigue abierta hasta que alguien la resuelve. Para elaborar un catálogo no hacen falta solicitudes de revisión. Son útiles cuando varias personas trabajan en él, y también sirven de recordatorio para uno mismo.
+
+<!--T:28-->
+'''Quién las ve:''' los editores del catálogo y el administrador de la plataforma, en el sitio de los editores. Los visitantes y los lectores de artista no las ven, y nunca aparecen en listados de obras, borradores maquetados ni ficheros exportados. Algunos registros pertenecen a varios catálogos a la vez, como un museo o una exposición colectiva. Una solicitud sobre uno de ellos solo la ven los editores del catálogo para el que se escribió.
+
+<!--T:29-->
+=== Hacer una solicitud ===
+En el ''Modo de edición'', haga clic en el triángulo de advertencia junto a lo que hay que comprobar y escriba su pregunta en ''Qué hay que comprobar''. El triángulo es pálido mientras no hay nada abierto en ese lugar, naranja cuando hay una solicitud abierta y rojo cuando una solicitud abierta es urgente.
+* '''En la página de una obra''' hay un triángulo junto a los valores, junto al encabezado de cada sección y junto a la mayoría de las entradas, por ejemplo junto a una edición concreta. Para la obra en su conjunto, haga clic en ''Solicitud de revisión de toda la obra'', en la parte superior de la página.
+* '''En las páginas de artistas, publicaciones, eventos, entradas del directorio y fuentes''' hay un triángulo junto a los valores y junto a algunas entradas, como una dirección. El que está junto al encabezado ''Notas'' es para todo el registro.
+* '''Opcional:''' en ''¿ Qué campo ?'' puede indicar de qué campo se trata. ''Urgente'' significa que la cuestión debería resolverse antes de la publicación; no bloquea nada. En la página de una suite, ''También para las obras de esta suite'' muestra la solicitud también en las páginas de sus obras.
+* '''A partir de una nota:''' una nota existente se convierte en solicitud si cambia su ''Tipo'' a ''Solicitud de revisión''. Si la nota era pública, los visitantes dejan de verla.
+
+<!--T:30-->
+=== Resolver una solicitud ===
+Los botones de una solicitud están en tres lugares: en la ventana emergente que abre un triángulo naranja o rojo, encima de las notas en la página del registro y en la lista de todas las solicitudes (véase más abajo).
+{| class="wikitable"
+! Botón !! Quién puede usarlo !! Qué hace
+|-
+| ''Resolver'' || todos los editores del registro || Cierra la solicitud como ''Resuelta'' o como ''Comprobado, es correcto''. Puede añadir un comentario.
+|-
+| ''Abrir de nuevo'' || todos los editores del registro || Vuelve a abrir una solicitud cerrada. Tiene que decir por qué.
+|-
+| ''Modificar'' || quien hizo la solicitud, mientras está abierta || Cambia el texto, el campo o la urgencia.
+|-
+| ''Eliminar'' || quien hizo la solicitud, mientras está abierta || Quita la solicitud de la página. Usted elige un motivo.
+|-
+| ''Restaurar'' || quien hizo la solicitud || Recupera una solicitud eliminada. La encuentra en la lista, con ''Eliminadas'' en ''Estado''.
+|}
+El administrador de la plataforma puede usar estos botones con todas las solicitudes y, además, eliminar una definitivamente. ''Historial'' muestra quién hizo qué y cuándo.
+
+<!--T:31-->
+Una solicitud nunca se cierra solo porque alguien cambie el valor: resuélvala usted cuando la cuestión esté aclarada. Si elimina una entrada que tiene una solicitud abierta, openCR pregunta qué pasa con la solicitud. ''Duplicar registro'' no copia las solicitudes.
+
+<!--T:32-->
+=== Encontrar las solicitudes ===
+* '''La lista''' ''Solicitudes de revisión'' muestra las solicitudes abiertas de todos sus artistas, primero las urgentes. A ella lleva un triángulo con su número en el menú superior; solo está ahí mientras hay solicitudes abiertas. También se llega a la lista desde su panel de control y desde el ''Menú PRO''. Puede filtrarla, por ejemplo por artista, sección, persona o fecha. ''Abrir el registro'' lleva al lugar en cuestión.
+* '''Obras con solicitudes abiertas:''' el filtro ''Solicitudes de revisión'' encuentra las obras con solicitudes abiertas, con solicitudes urgentes o sin ninguna, por ejemplo antes de imprimir un catálogo. Está en el ''Menú PRO'', en ''Obras'', y en el listado ''Obras que faltan en el catálogo razonado'', en ''[[Objects/es#Antes de publicar|Mantenimiento de datos]]''.
+* '''Mensajes:''' cuando otra persona resuelve, modifica, elimina o vuelve a abrir una de sus solicitudes, aparece una campana en el menú superior, y a la mañana siguiente recibe un correo. Puede desactivar los correos en su ''Configuración'', en ''Correos sobre sus solicitudes de revisión''. Nadie recibe un mensaje sobre una solicitud nueva: la indica el número del menú superior.
+
 <!--T:16-->
 == Quién puede hacer qué ==
 El administrador de la plataforma asigna personas a un artista, cada una con un rol:

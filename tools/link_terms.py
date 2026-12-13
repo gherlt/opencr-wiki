@@ -113,6 +113,8 @@ TERMS = [
      r"amministratore della piattaforma"),
     ([HOW, REC, "Objects", "Events", "Directory"], B + "#From draft to publication",
      r"drafts?", r"borrador(?:es)?", r"Entw[uü]rfe?n?", r"brouillons?", r"bozz[ae]"),
+    (EDITOR + ["Features"], B + "#Revision requests",
+     r"[Rr]evision requests?", r"[Ss]olicitud(?:es)? de revisión", r"Prüfanfragen?", r"[Dd]emandes? de vérification", r"[Rr]ichiest[ae] di verifica"),
     (EDITOR, "Objects#Before publishing",
      r"Data maintenance", r"Mantenimiento de datos", r"Datenpflege", r"Maintenance des données", r"Manutenzione dei dati"),
     (EDITOR, "Objects#Creating an object",

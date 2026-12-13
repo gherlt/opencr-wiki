@@ -146,6 +146,48 @@ Une fiche est un brouillon tant que la case ''Public'' ou ''Publique'' n’est p
 * '''Pour un artiste :''' ''Liste des fiches modifiées récemment'', sur la page de départ du ''Menu PRO'', énumère les œuvres, les événements et les publications modifiés en dernier, les plus récents d’abord, avec l’heure (en [[Glossary/fr#UTC|UTC]]) et la personne. Vous pouvez la limiter à un type de fiche et à une période.
 * '''Par e-mail :''' sous ''E-mails sur les modifications'', dans vos ''Paramètres'' sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr, choisissez ''Chaque jour'' pour recevoir un message le matin si quelque chose a changé dans les catalogues de vos artistes. Vous choisissez les types de fiches et si vos propres modifications comptent.
 
+<!--T:27-->
+== Demandes de vérification ==
+Une '''demande de vérification''' signale qu’il faut vérifier quelque chose encore une fois. La feuille mesure-t-elle 65 × 50 ou 60 × 50 cm ? L’année 1972 est-elle exacte ? C’est une note privée qui reste ouverte jusqu’à ce que quelqu’un la résolve. Les demandes de vérification ne sont pas nécessaires pour établir un catalogue. Elles sont utiles quand plusieurs personnes y travaillent, et servent aussi d’aide-mémoire pour soi-même.
+
+<!--T:28-->
+'''Qui les voit :''' les rédacteurs du catalogue et l’administrateur de la plateforme, sur le site des rédacteurs. Les visiteurs et les lecteurs de l’artiste ne les voient pas, et elles n’apparaissent jamais dans les listes d’œuvres, les maquettes imprimées ou les fichiers exportés. Certaines fiches sont communes à plusieurs catalogues, comme celle d’un musée ou d’une exposition collective. Seuls les rédacteurs du catalogue pour lequel la demande a été écrite voient une demande sur une telle fiche.
+
+<!--T:29-->
+=== Faire une demande ===
+En ''Mode édition'', cliquez sur le triangle d’avertissement à côté de ce qu’il faut vérifier et écrivez votre question sous ''Ce qu’il faut vérifier''. Le triangle est pâle tant que rien n’est ouvert à cet endroit, orange quand une demande est ouverte et rouge quand une demande ouverte est urgente.
+* '''Sur la page d’une œuvre''', il y a un triangle à côté des valeurs, de chaque titre de section et de la plupart des entrées, par exemple à côté d’une édition. Pour l’œuvre entière, cliquez sur ''Demande de vérification pour toute l’œuvre'' en haut de la page.
+* '''Sur les pages des artistes, des publications, des événements, des entrées du carnet d’adresses et des sources''', il y a un triangle à côté des valeurs et de certaines entrées, comme une adresse. Celui qui se trouve à côté du titre ''Notes'' concerne toute la fiche.
+* '''Facultatif :''' sous ''Quel champ ?'', vous pouvez indiquer le champ concerné. ''Urgente'' signifie que la question devrait être réglée avant la publication ; cela ne bloque rien. Sur la page d’une suite, ''Aussi pour les œuvres de cette suite'' affiche aussi la demande sur les pages de ses œuvres.
+* '''À partir d’une note :''' une note existante devient une demande quand vous changez son ''Type'' en ''Demande de vérification''. Si la note était publique, les visiteurs ne la voient plus.
+
+<!--T:30-->
+=== Résoudre une demande ===
+Les boutons d’une demande se trouvent à trois endroits : dans la fenêtre contextuelle qu’ouvre un triangle orange ou rouge, au-dessus des notes sur la page de la fiche et dans la liste de toutes les demandes (voir plus bas).
+{| class="wikitable"
+! Bouton !! Qui peut l’utiliser !! Ce qu’il fait
+|-
+| ''Résoudre'' || tous les rédacteurs de la fiche || Clôt la demande comme ''Résolue'' ou comme ''Vérifié, c’est exact''. Vous pouvez ajouter un commentaire.
+|-
+| ''Rouvrir'' || tous les rédacteurs de la fiche || Rouvre une demande close. Vous devez indiquer pourquoi.
+|-
+| ''Modifier'' || l’auteur de la demande, tant qu’elle est ouverte || Modifie le texte, le champ ou l’urgence.
+|-
+| ''Supprimer'' || l’auteur de la demande, tant qu’elle est ouverte || Retire la demande de la page. Vous choisissez un motif.
+|-
+| ''Restaurer'' || l’auteur de la demande || Remet en place une demande supprimée. Vous la trouvez dans la liste, avec ''Supprimées'' sous ''État''.
+|}
+L’administrateur de la plateforme peut utiliser ces boutons pour toutes les demandes, et aussi en supprimer une définitivement. ''Historique'' montre qui a fait quoi, et quand.
+
+<!--T:31-->
+Une demande n’est jamais close du seul fait que quelqu’un modifie la valeur : résolvez-la vous-même quand la question est réglée. Si vous supprimez une entrée qui a une demande ouverte, openCR vous demande ce que devient cette demande. ''Dupliquer la fiche'' ne copie pas les demandes.
+
+<!--T:32-->
+=== Trouver les demandes ===
+* '''La liste''' ''Demandes de vérification'' montre les demandes ouvertes de tous vos artistes, les urgentes d’abord. Un triangle avec leur nombre, dans le menu du haut, y mène ; il n’apparaît que s’il y a des demandes ouvertes. On accède aussi à la liste depuis le tableau de bord et depuis le ''Menu PRO''. Vous pouvez la filtrer, par exemple par artiste, section, personne ou date. ''Ouvrir la fiche'' mène à l’endroit concerné.
+* '''Œuvres avec des demandes ouvertes :''' le filtre ''Demandes de vérification'' trouve les œuvres avec des demandes ouvertes, avec des demandes urgentes ou sans aucune, par exemple avant l’impression d’un catalogue. Il se trouve dans le ''Menu PRO'' sous ''Œuvres'', et dans la liste ''Œuvres absentes d’un catalogue raisonné'' de la ''[[Objects/fr#Avant de publier|Maintenance des données]]''.
+* '''Messages :''' quand une autre personne résout, modifie, supprime ou rouvre une de vos demandes, une cloche apparaît dans le menu du haut, et vous recevez un e-mail le lendemain matin. Vous pouvez désactiver ces e-mails dans vos ''Paramètres'', sous ''E-mails sur vos demandes de vérification''. Personne ne reçoit de message pour une nouvelle demande : c’est le nombre dans le menu du haut qui l’indique.
+
 <!--T:16-->
 == Qui peut faire quoi ==
 L’administrateur de la plateforme rattache des personnes à un artiste, chacune avec un rôle :

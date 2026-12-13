@@ -172,6 +172,10 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 ; <span id="Recto"></span>Recto, verso
 : Le devant et le dos d’une feuille ou d’un tableau.
 
+<!--T:54-->
+; <span id="RevisionRequest"></span>Demande de vérification (''revision request'')
+: Sur openCR, une note privée qui indique ce qu’il faut vérifier encore une fois, par exemple une mesure. Elle reste ouverte jusqu’à ce qu’un rédacteur la résolve. Voir [[Building a catalogue raisonné/fr#Demandes de vérification|Demandes de vérification]].
+
 <!--T:50-->
 ; <span id="Section"></span>Section
 : Sur openCR, une partie d’une fiche pour un type d’informations, comme les dimensions ou les expositions d’une œuvre. Une section peut avoir autant d’entrées que l’on veut, ou aucune. Voir [[How openCR is structured/Records and their sections/fr|Les fiches et leurs sections]].

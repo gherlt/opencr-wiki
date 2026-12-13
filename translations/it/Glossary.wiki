@@ -172,6 +172,10 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 ; <span id="Recto"></span>Recto, verso
 : La parte anteriore e quella posteriore di un foglio o di un dipinto.
 
+<!--T:54-->
+; <span id="RevisionRequest"></span>Richiesta di verifica (''revision request'')
+: Su openCR, una nota privata che dice che cosa va controllato di nuovo, per esempio una misura. Resta aperta finché un curatore non la risolve. Si veda [[Building a catalogue raisonné/it#Richieste di verifica|Richieste di verifica]].
+
 <!--T:50-->
 ; <span id="Section"></span>Sezione (''section'')
 : Su openCR, una parte di una scheda per un tipo di informazioni, come le dimensioni o le mostre di un’opera. Una sezione può avere un numero qualsiasi di voci, o nessuna. Si veda [[How openCR is structured/Records and their sections/it|Le schede e le loro sezioni]].

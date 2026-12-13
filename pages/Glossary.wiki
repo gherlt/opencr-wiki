@@ -172,6 +172,10 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 ; <span id="Recto"></span>Recto, verso
 : The front and the back of a sheet or a painting.
 
+<!--T:54-->
+; <span id="RevisionRequest"></span>Revision request
+: On openCR, a private note that says what has to be checked again, for example a measurement. It stays open until an editor resolves it. See [[Building a catalogue raisonné#Revision requests|Revision requests]].
+
 <!--T:50-->
 ; <span id="Section"></span>Section
 : On openCR, a part of a record for one kind of information, such as the dimensions or the exhibitions of a work. A section can have any number of entries, or none. See [[How openCR is structured/Records and their sections|Records and their sections]].
