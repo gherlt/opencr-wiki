@@ -47,7 +47,7 @@ Les données principales de l’œuvre se modifient dans une fenêtre contextuel
 <!--T:9-->
 === Champs propres à certains types ===
 Selon le type d’œuvre, d’autres groupes apparaissent :
-* '''Estampes et livres :''' ''Données de l’estampe'', avec le papier, le filigrane, le grammage du papier et le nombre de planches et de couleurs, et ''Tirage'', avec le tirage et sa précision.
+* '''Estampes et livres :''' ''Données de l’estampe'', avec le papier, le filigrane, le grammage du papier et le nombre de plaques et de couleurs, et ''Tirage'', avec le tirage et sa précision.
 * '''Sculptures et multiples :''' ''Sculpture et multiple'', où l’on indique si un modèle existe et s’il y a plusieurs exemplaires, et ''Tirage''.
 * '''Tableaux, dessins, aquarelles, photographies, sculptures, multiples, installations et quelques autres types :''' ''Lieu de conservation actuel'', avec le lieu de conservation, le pays et l’état de conservation. L’état de conservation n’apparaît pas sur la page.
 Les monotypes, les affiches, les œuvres sur papier, les ébauches, les dessins en couleur et les textes n’ont pas de groupe de ce genre.

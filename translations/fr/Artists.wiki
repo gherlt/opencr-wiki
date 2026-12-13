@@ -68,8 +68,8 @@ Rédigez une biographie pour chaque langue dans laquelle le catalogue est publi�
 Toute autre forme connue du nom de l’artiste s’enregistre comme '''autre nom''', dans la section ''Alias de l’artiste'' de la page de détail. Chacune a son ''Type de nom'' :
 * ''Traduit'' : le nom dans une autre langue ou une autre écriture ;
 * ''Pseudonyme'' ;
-* ''Alternative (par l’artiste)'' : une graphie que l’artiste a utilisée ;
-* ''Alternative (par des tiers)'' : une graphie utilisée par d’autres, par exemple dans des publications.
+* ''Alternatif (par l’artiste)'' : une graphie que l’artiste a utilisée ;
+* ''Alternatif (par des tiers)'' : une graphie utilisée par d’autres, par exemple dans des publications.
 
 <!--T:12-->
 Chaque autre nom a sa propre case ''Public'', cochée au départ pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le bouton ''Ajouter une source'' après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].

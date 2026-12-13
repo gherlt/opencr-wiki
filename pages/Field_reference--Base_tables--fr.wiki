@@ -2080,7 +2080,7 @@ Statut rédactionnel pour les équipes qui suivent les étapes de relecture. Il 
 * Terminé
 * Bon à tirer (BAT)
 * Imprimé
-* Planche créée
+* Plaque créée
 * Ébauché
 * Créé
 * Émis
@@ -2202,7 +2202,7 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 * Article dans un magazine
 * Article de presse
 * Internet (blog, critique, etc.)
-* Video
+* Vidéo
 * Audio
 * Autres médias
 * Catalogue raisonné
@@ -2289,9 +2289,9 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 * est liée à
 * est une version de
 * est similaire à
-* est basé sur
+* est basée sur
 * est préparatoire à
-* dérivé de
+* dérivée de
 * fac-similé de
 </div>
 
@@ -2309,19 +2309,19 @@ Chaque lien a une formulation inverse, que l’autre œuvre affiche. La liste co
 * est une étude préparatoire pour
 * est une visualisation de
 * est une copie d'après
-* est lié à
+* est liée à
 * est une version de
 * est similaire à
 * faisait partie de
 * avait pour partie
-* est basé sur une œuvre préparatoire
+* est basée sur une œuvre préparatoire
 * est préparatoire à
 * est le plan de
 * a pour plan
 * est le carton pour
 * a pour carton
 * est une surface d'impression pour
-* est imprimé à partir de la surface d'impression
+* est imprimée à partir de la surface d'impression
 * a pour étude préparatoire
 * a pour copie
 * a pour version
@@ -2330,8 +2330,8 @@ Chaque lien a une formulation inverse, que l’autre œuvre affiche. La liste co
 * est le contexte de
 * est le pendant de
 * représente
-* est représenté dans
-* est dérivé de
+* est représentée dans
+* est dérivée de
 * est la source de
 * est un fac-similé de
 * a pour fac-similé
@@ -2425,8 +2425,8 @@ Chaque type a ses propres rôles et détermine quels champs le formulaire de sou
 <div style="column-width:15em; column-gap:2em;">
 * Traduit
 * Pseudonyme
-* Alternative (par l'artiste)
-* Alternative (par des tiers)
+* Alternatif (par l'artiste)
+* Alternatif (par des tiers)
 </div>
 
 == Types d’emplacements (endroit dans la source) ==
@@ -2537,7 +2537,7 @@ La plupart des emplacements ont une abréviation par langue, placée devant la v
 * Déménagement / Émigration
 * Professionnel
 * Maladie
-* Coopération
+* Collaboration
 * Religion
 * Autre
 * Commande
@@ -2596,7 +2596,7 @@ La plupart des emplacements ont une abréviation par langue, placée devant la v
 * Estampe
 * Sculpture
 * Dessin
-* Multimedia
+* Multimédia
 * Photographie
 * Audio
 * Aquarelle

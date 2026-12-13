@@ -2169,7 +2169,7 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 * Trasloco / Emigrazione
 * Professionale
 * Malattia
-* Cooperazione
+* Collaborazione
 * Religione
 * Altro
 * Commissione
@@ -2208,7 +2208,7 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 * Borsa di studio
 * Attività di docente
 * Illustrazione
-* Omaggio
+* Onorificenza
 * Conferenza
 * Partecipazione a una giuria
 * Dibattito
@@ -2279,8 +2279,8 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 <div style="column-width:15em; column-gap:2em;">
 * Tradotto
 * Pseudonimo
-* Alternativa (dell'artista)
-* Alternativa (da terzi)
+* Alternativo (dell'artista)
+* Alternativo (da terzi)
 </div>
 
 == Tipi di note ==
@@ -2501,19 +2501,19 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 * è studio preparatorio per
 * è visualizzazione di
 * è copia da
-* è correlato a
+* è correlata a
 * è una versione di
 * è simile a
 * faceva parte di
 * aveva come parte
 * si basa su un'opera preparatoria
-* è preparatorio per
+* è preparatoria per
 * è il piano di
 * ha come piano
 * è cartone per
 * ha come cartone
 * è superficie di stampa per
-* è stampato dalla superficie di stampa
+* è stampata dalla superficie di stampa
 * ha come studio preparatorio
 * ha come copia
 * ha come versione
@@ -2522,7 +2522,7 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 * è il contesto di
 * è il pendant di
 * raffigura
-* è raffigurato in
+* è raffigurata in
 * deriva da
 * è fonte per
 * è un facsimile di
@@ -2546,12 +2546,12 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 <div style="column-width:15em; column-gap:2em;">
 * è parte di
 * è copia di
-* è correlato a
+* è correlata a
 * è una versione di
 * è simile a
-* è basato su
-* è preparatorio per
-* derivato da
+* è basata su
+* è preparatoria per
+* derivata da
 * facsimile di
 </div>
 

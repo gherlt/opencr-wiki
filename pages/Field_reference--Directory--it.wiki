@@ -19,11 +19,11 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare la voce. || casella di spunta || 
 |-
-| '''Collezione privata''' || Selezionare per nascondere di quali artisti la voce colleziona opere. || casella di spunta || 
+| '''Collezione: privata''' || Selezionare per nascondere di quali artisti la voce colleziona opere. || casella di spunta || 
 |-
-| '''Provenienza privata''' || Selezionare per nascondere il nome nella storia della proprietà di tutte le opere: i visitatori leggono «Collezione privata» e il paese. || casella di spunta || 
+| '''Provenienza: privata''' || Selezionare per nascondere il nome nella storia della proprietà di tutte le opere: i visitatori leggono «Collezione privata» e il paese. || casella di spunta || 
 |-
-| '''Transazioni private''' || Selezionare per nascondere il nome nelle vendite di tutte le opere. || casella di spunta || 
+| '''Transazioni: private''' || Selezionare per nascondere il nome nelle vendite di tutte le opere. || casella di spunta || 
 |}
 
 == Attività ==
@@ -117,7 +117,7 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''A: Anno''' || Anno in cui è finita la relazione. || numero || 
 |-
-| '''Pubblica''' || Selezionare per pubblicare questa relazione. || casella di spunta || 
+| '''Mostra nelle pagine pubbliche''' || Selezionare per pubblicare questa relazione. || casella di spunta || 
 |}
 
 == Si veda anche ==

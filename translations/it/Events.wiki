@@ -21,7 +21,7 @@ Un evento viene creato per un artista; altri artisti possono parteciparvi. Quest
 == I dati principali ==
 I dati principali di un evento si modificano in una finestra pop-up: in ''Modalità di modifica'', la matita prima dell’ID dell’evento apre ''Dati principali dell’evento''. La finestra è volutamente breve:
 * '''Pubblico (visibile su open.cr)''': pubblica l’evento. Lo lasci deselezionato finché la scheda non è completa.
-* '''Tipo di evento''': ce ne sono circa 60, per esempio Mostra personale, Mostra collettiva, Esposizione in fiera, Premio, Borsa di studio, Omaggio, Commissione, Conferenza, Performance, Pubblicazione, Nascita, Decesso, Matrimonio, Viaggio e Trasloco / Emigrazione. È obbligatorio. Si possono aggiungere opere solo ai tipi di evento che possono comprendere opere: le mostre e le fiere, ma anche, per esempio, Premio, Vendita, Commissione, Performance e Pubblicazione; non, per esempio, Esposizione (solo per la biografia), Borsa di studio, Omaggio, Conferenza, Viaggio, Nascita o Matrimonio (si veda [[#Opere esposte|sotto]]).
+* '''Tipo di evento''': ce ne sono circa 60, per esempio Mostra personale, Mostra collettiva, Esposizione in fiera, Premio, Borsa di studio, Onorificenza, Commissione, Conferenza, Performance, Pubblicazione, Nascita, Decesso, Matrimonio, Viaggio e Trasloco / Emigrazione. È obbligatorio. Si possono aggiungere opere solo ai tipi di evento che possono comprendere opere: le mostre e le fiere, ma anche, per esempio, Premio, Vendita, Commissione, Performance e Pubblicazione; non, per esempio, Esposizione (solo per la biografia), Borsa di studio, Onorificenza, Conferenza, Viaggio, Nascita o Matrimonio (si veda [[#Opere esposte|sotto]]).
 * '''Nome dell’evento''': un solo nome per tutte le lingue. Senza nome, la pagina mostra soltanto il tipo di evento.
 * '''Alias''': il nome breve (si veda sopra). È obbligatorio. Se un altro evento ha già lo stesso alias, la finestra indica quell’evento e ne chiede uno diverso.
 * '''Riferimento''': una sigla di citazione o un codice di riferimento, se ne usa uno. Compare solo in ''Modalità di modifica'', sotto l’alias.
@@ -36,7 +36,7 @@ Il cestino dopo i dati principali elimina l’intero evento, con i suoi luoghi, 
 
 <!--T:6-->
 == Dove e quando ==
-'''Luoghi e date''' registra dove e quando si è svolto l’evento: la sede (''Luogo''), la città e il paese, e le date di inizio e di fine. Ogni data ha giorno, mese e anno e una precisazione per le date incerte (approssimativo, prima e così via); lasci vuoti il giorno e il mese se non sono noti. Un luogo può avere anche una durata con la sua unità di tempo, per esempio per una performance; la pagina la mostra dopo le date. Va compilato almeno uno tra la sede, la città, il paese e l’anno di inizio.
+'''Luoghi e date''' registra dove e quando si è svolto l’evento: la ''Sede'', la città e il paese, e le date di inizio e di fine. Ogni data ha giorno, mese e anno e una precisazione per le date incerte (approssimativo, prima e così via); lasci vuoti il giorno e il mese se non sono noti. Un luogo può avere anche una durata con la sua unità di tempo, per esempio per una performance; la pagina la mostra dopo le date. Va compilato almeno uno tra la sede, la città, il paese e l’anno di inizio.
 
 <!--T:7-->
 Una mostra itinerante è '''un solo''' evento con più luoghi, uno per ogni sede e con le proprie date. Non è un evento separato per ogni sede.

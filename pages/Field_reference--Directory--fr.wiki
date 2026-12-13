@@ -19,11 +19,11 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 |-
 | '''Publique (affichée sur open.cr)''' || Cochez pour publier l’entrée. || case à cocher || 
 |-
-| '''Collection privée''' || Cochez pour cacher de quels artistes l’entrée collectionne les œuvres. || case à cocher || 
+| '''Collection : privée''' || Cochez pour cacher de quels artistes l’entrée collectionne les œuvres. || case à cocher || 
 |-
-| '''Provenance privée''' || Cochez pour cacher le nom dans la provenance de toutes les œuvres : les visiteurs lisent « Collection privée » et le pays. || case à cocher || 
+| '''Provenance : privée''' || Cochez pour cacher le nom dans la provenance de toutes les œuvres : les visiteurs lisent « Collection privée » et le pays. || case à cocher || 
 |-
-| '''Transactions privées''' || Cochez pour cacher le nom dans les ventes de toutes les œuvres. || case à cocher || 
+| '''Transactions : privées''' || Cochez pour cacher le nom dans les ventes de toutes les œuvres. || case à cocher || 
 |}
 
 == Activités ==
@@ -117,7 +117,7 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 |-
 | '''À: Année''' || Année où la relation s’est terminée. || nombre || 
 |-
-| '''Publique''' || Cochez pour publier cette relation. || case à cocher || 
+| '''Afficher sur les pages publiques''' || Cochez pour publier cette relation. || case à cocher || 
 |}
 
 == Voir aussi ==

@@ -30,7 +30,7 @@ Le nuove voci si creano con '''Creazione semplice di una voce della rubrica''' n
 In ''Modalità di modifica'', l’icona (+) accanto al titolo di una sezione apre una finestra pop-up per una nuova voce, la matita prima di una voce la apre e il cestino dopo la voce la elimina.
 * '''Recapiti''': telefono, cellulare, fax, e-mail, sito web, social media e altri. Ogni recapito ha la propria casella ''Pubblico'', così un sito web pubblico e un numero di telefono privato possono stare uno accanto all’altro. Il nuovo recapito di una persona è all’inizio deselezionato, quello di un’organizzazione selezionato. Gli indirizzi e-mail e web vengono verificati, e lo stesso recapito non si può inserire due volte.
 * '''Attività''': che cosa fa la voce. L’elenco comprende sia ruoli di persone sia tipi di istituzioni: Galleria, Casa editrice, Fotografo, Curatore, Stampatore, Scrittore, Museo, Casa d’aste, Fonderia, Fondazione, Università e molti altri. Una voce può avere più attività, per esempio sia ''Galleria'' sia ''Casa editrice'', ciascuna una sola volta. Un commento facoltativo compare solo in ''Modalità di modifica''. Le attività non hanno una casella ''Pubblica''; sono sempre visibili.
-* '''Persone e organizzazioni correlate''': collegamenti ad altre voci della rubrica: lavora per, è membro di, è fondatore di, è proprietario di, è sponsor di, è insegnante di, è collega di, è il successore di, ha rilevato, ha assorbito, è imparentato (famiglia), conosce e altri. La finestra pop-up cerca l’altra voce per nome o alias e mostra come si leggerà il collegamento in entrambe le pagine. Una relazione può riportare il periodo in cui è esistita, con inizio e fine, ciascuno con giorno, mese, anno e una precisazione; sono possibili anche anni avanti Cristo. ''Pubblica'' rende la relazione visibile nelle pagine pubbliche; la casella si seleziona da sola quando entrambe le voci sono pubbliche. Inserisca ogni relazione una sola volta; la direzione inversa (come ''è allievo di'' per ''è insegnante di'') viene mostrata automaticamente, e la finestra rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. La stessa relazione per un altro periodo è ammessa.
+* '''Persone e organizzazioni correlate''': collegamenti ad altre voci della rubrica: lavora per, è membro di, è fondatore di, è proprietario di, è sponsor di, è insegnante di, è collega di, è il successore di, ha rilevato, ha assorbito, è imparentato (famiglia), conosce e altri. La finestra pop-up cerca l’altra voce per nome o alias e mostra come si leggerà il collegamento in entrambe le pagine. Una relazione può riportare il periodo in cui è esistita, con inizio e fine, ciascuno con giorno, mese, anno e una precisazione; sono possibili anche anni avanti Cristo. ''Mostra nelle pagine pubbliche'' pubblica la relazione; la casella si seleziona da sola quando entrambe le voci sono pubbliche. Inserisca ogni relazione una sola volta; la direzione inversa (come ''è allievo di'' per ''è insegnante di'') viene mostrata automaticamente, e la finestra rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. La stessa relazione per un altro periodo è ammessa.
 * '''Eventi correlati''': gli eventi a cui partecipa la voce, ciascuno con il suo ruolo, come organizzatore, curatore o galleria espositrice. La finestra ''Aggiungi a un evento'' cerca tra gli eventi che può modificare; un ruolo si può limitare a un solo luogo di una mostra itinerante. È lo stesso elenco di ''Persone ed enti correlati'' nell’[[Events/it|evento]]. La vista pubblica elenca solo gli eventi pubblici.
 * '''Descrizione''', '''Fonti''' e '''Note''': un testo sulla voce, la provenienza delle informazioni e le osservazioni (si veda [[Sources and citations/it|Fonti e citazioni]]).
 
@@ -65,17 +65,17 @@ La rubrica contiene informazioni delicate: chi possiede che cosa, chi ha comprat
 |-
 | '''Pubblica (visibile su open.cr)''' || Deselezionato: open.cr non mostra la pagina della voce, e le pagine pubbliche indicano ''Collezione privata'', ''Le transazioni sono private'' o ''dati privati'' al posto del suo nome. Nella vista dei curatori la vedono i curatori dei cataloghi a cui è collegata.
 |-
-| '''Collezione privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata come destinataria di una dedica.
+| '''Collezione: privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata come destinataria di una dedica.
 |-
-| '''Provenienza privata''' || Se la voce possiede o ha posseduto un’opera, la storia della proprietà mostra ''Collezione privata'' e il paese al posto del suo nome e nasconde le fonti di quella voce. La sua pagina pubblica non mostra le sue ''Opere possedute'', e la voce non viene nominata come destinataria di una dedica.
+| '''Provenienza: privata''' || Se la voce possiede o ha posseduto un’opera, la storia della proprietà mostra ''Collezione privata'' e il paese al posto del suo nome e nasconde le fonti di quella voce. La sua pagina pubblica non mostra le sue ''Opere possedute'', e la voce non viene nominata come destinataria di una dedica.
 |-
-| '''Transazioni private''' || Se la voce ha venduto o comprato un’opera, o ha fatto da intermediario, la vendita mostra ''Le transazioni sono private'' al posto del suo nome.
+| '''Transazioni: private''' || Se la voce ha venduto o comprato un’opera, o ha fatto da intermediario, la vendita mostra ''Le transazioni sono private'' al posto del suo nome.
 |-
-| ''Pubblico'' o ''Pubblica'' nelle singole voci || Recapiti, indirizzi e relazioni si possono nascondere uno per uno; lo stesso vale per una singola voce della storia della proprietà di un’opera.
+| ''Pubblico'', ''Pubblica'' o ''Mostra nelle pagine pubbliche'' nelle singole voci || Recapiti, indirizzi e relazioni si possono nascondere uno per uno; lo stesso vale per una singola voce della storia della proprietà di un’opera.
 |}
 
 <!--T:11-->
-Le impostazioni si possono combinare liberamente. Un caso tipico: un collezionista accetta di essere nominato come proprietario di opere, ma non che i suoi acquisti vengano pubblicati. Allora la voce è pubblica e ''Transazioni private'' è selezionato.
+Le impostazioni si possono combinare liberamente. Un caso tipico: un collezionista accetta di essere nominato come proprietario di opere, ma non che i suoi acquisti vengano pubblicati. Allora la voce è pubblica e ''Transazioni: private'' è selezionato.
 
 <!--T:12-->
 Le caselle di privacy valgono per tutte le opere contemporaneamente. Per nascondere una sola voce della storia della proprietà di una sola opera, deselezioni invece ''Mostra nelle pagine pubbliche'' in quella voce.
@@ -93,7 +93,7 @@ Le modifiche a una voce comune compaiono in tutti i cataloghi che la usano. Le v
 * Il tipo, i nomi e l’alias sono completi.
 * Le attività sono registrate.
 * Le caselle di privacy corrispondono a ciò che la persona o l’istituzione ha accettato.
-* Solo i recapiti, gli indirizzi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'' o ''Pubblica''.
+* Solo i recapiti, gli indirizzi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'', ''Pubblica'' o ''Mostra nelle pagine pubbliche''.
 Poi selezioni ''Pubblica (visibile su open.cr)'' nella scheda principale.
 
 <!--T:16-->

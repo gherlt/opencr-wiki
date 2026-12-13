@@ -15,7 +15,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''L’œuvre a un titre''' || Cochez si l’œuvre a un titre. Décochez pour les œuvres sans titre : le catalogue affiche alors « Sans titre ». || case à cocher || 
 |-
-| '''Type d’œuvre''' || De quel genre d’œuvre il s’agit. Détermine lesquels des champs pour les estampes, les sculptures ou les œuvres uniques s’appliquent. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimedia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
+| '''Type d’œuvre''' || De quel genre d’œuvre il s’agit. Détermine lesquels des champs pour les estampes, les sculptures ou les œuvres uniques s’appliquent. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur
 |-
 | '''Publique (affichée sur open.cr)''' || Cochez pour publier l’œuvre. Tant que la case n’est pas cochée, seuls les rédacteurs et les lecteurs de l’artiste la voient. || case à cocher || 
 |-
@@ -47,7 +47,7 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''Grammage du papier (g/m²)''' || Pour les estampes : le grammage du papier en grammes par mètre carré. || nombre || 
 |-
-| '''Nombre de planches''' || Pour les estampes : le nombre de planches, de pierres ou de bois utilisés. || nombre || 
+| '''Nombre de plaques''' || Pour les estampes : le nombre de plaques, de pierres ou de bois utilisés. || nombre || 
 |-
 | '''Nombre de couleurs''' || Pour les estampes : le nombre de couleurs imprimées. || nombre || 
 |-
@@ -150,7 +150,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Partie mesurée''' || Ce qui a été mesuré : image, feuille, planche, cadre, etc. || liste || 45 entrées, voir [[Field reference/Base tables/fr#Parties mesurées|Parties mesurées]]
+| '''Partie mesurée''' || Ce qui a été mesuré : image, feuille, plaque, cadre, etc. || liste || 45 entrées, voir [[Field reference/Base tables/fr#Parties mesurées|Parties mesurées]]
 |-
 | '''Précision de toute la ligne''' || Une précision pour la mesure dans son ensemble, par exemple à vue ou encadré. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-
@@ -301,7 +301,7 @@ Les fontes ou les exemplaires d’une sculpture ou d’un multiple, avec les mê
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Événement''' || Le type d’événement : terminé, imprimé, signé, exposé, restauré, etc. || liste || Terminé, Bon à tirer (BAT), Imprimé, Planche créée, Ébauché, Créé, Émis, Survenu, Réalisé, Produit, Montré, Exposé, Publié, Rencontré, Détruit, Mise en vente, Signé, Modifié, Diffusé, Commandé, Découvert, Exécuté, Restauré, Conçu, Vu, Autre, Plaque détruite
+| '''Événement''' || Le type d’événement : terminé, imprimé, signé, exposé, restauré, etc. || liste || Terminé, Bon à tirer (BAT), Imprimé, Plaque créée, Ébauché, Créé, Émis, Survenu, Réalisé, Produit, Montré, Exposé, Publié, Rencontré, Détruit, Mise en vente, Signé, Modifié, Diffusé, Commandé, Découvert, Exécuté, Restauré, Conçu, Vu, Autre, Plaque détruite
 |-
 | '''De: Précision''' || Degré de certitude de la date de début. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-

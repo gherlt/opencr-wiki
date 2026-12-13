@@ -68,7 +68,7 @@ La sezione ''Opere correlate'' offre questi collegamenti. La finestra pop-up mos
 |-
 | è cartone per || ha come cartone
 |-
-| è superficie di stampa per || è stampato dalla superficie di stampa
+| è superficie di stampa per || è stampata dalla superficie di stampa
 |-
 | è una versione di || ha come versione
 |-
@@ -82,7 +82,7 @@ La sezione ''Opere correlate'' offre questi collegamenti. La finestra pop-up mos
 |-
 | deriva da || è fonte per
 |-
-| si basa su un’opera preparatoria || è preparatorio per
+| si basa su un’opera preparatoria || è preparatoria per
 |-
 | è basata su || è la base di
 |-
@@ -94,13 +94,13 @@ La sezione ''Opere correlate'' offre questi collegamenti. La finestra pop-up mos
 |-
 | ha come contesto || è il contesto di
 |-
-| raffigura || è raffigurato in
+| raffigura || è raffigurata in
 |-
 | è simile a || è simile a
 |-
 | è il pendant di || è il pendant di
 |-
-| è correlato a || è correlato a
+| è correlata a || è correlata a
 |}
 
 <!--T:27-->
@@ -139,7 +139,7 @@ Le immagini (a parte quelle di un singolo esemplare), la proprietà, le vendite 
 
 <!--T:14-->
 == Collegamenti tra pubblicazioni ==
-''Pubblicazioni correlate'' collega una pubblicazione a un’altra: è parte di, è una versione di, è copia di, facsimile di, è basato su, è preparatorio per, derivato da, è simile a, è correlato a. Valgono le stesse regole: una sola voce per collegamento, la formula inversa compare automaticamente, e lo stesso collegamento viene rifiutato una seconda volta. Si veda [[Publications/it#Eventi, lingue e pubblicazioni correlate|Pubblicazioni]].
+''Pubblicazioni correlate'' collega una pubblicazione a un’altra: è parte di, è una versione di, è copia di, facsimile di, è basata su, è preparatoria per, derivata da, è simile a, è correlata a. Valgono le stesse regole: una sola voce per collegamento, la formula inversa compare automaticamente, e lo stesso collegamento viene rifiutato una seconda volta. Si veda [[Publications/it#Eventi, lingue e pubblicazioni correlate|Pubblicazioni]].
 
 <!--T:15-->
 == Collegamenti tra voci della rubrica ==

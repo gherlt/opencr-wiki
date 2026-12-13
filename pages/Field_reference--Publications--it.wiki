@@ -129,7 +129,7 @@ Tutti i campi dei moduli «[[Publications/it|Pubblicazioni]]», sotto i titoli d
 |-
 | '''Altra pubblicazione''' || L’altra pubblicazione. || collegamento a una pubblicazione<br />'''obbligatorio''' || 
 |-
-| '''Tipo di relazione''' || In che relazione stanno le due pubblicazioni, dal punto di vista di questa pubblicazione. Inserire ogni collegamento una sola volta. || elenco<br />'''obbligatorio''' || è parte di, è copia di, è correlato a, è una versione di, è simile a, è basato su, è preparatorio per, derivato da, facsimile di
+| '''Tipo di relazione''' || In che relazione stanno le due pubblicazioni, dal punto di vista di questa pubblicazione. Inserire ogni collegamento una sola volta. || elenco<br />'''obbligatorio''' || è parte di, è copia di, è correlata a, è una versione di, è simile a, è basata su, è preparatoria per, derivata da, facsimile di
 |}
 
 == Si veda anche ==

@@ -85,7 +85,7 @@ Se una pubblicazione tratta di più artisti in pagine diverse, le pagine per art
 == Eventi, lingue e pubblicazioni correlate ==
 * '''Eventi correlati''': gli eventi che la pubblicazione documenta, per esempio la mostra accompagnata da un catalogo, con i riferimenti a pagine e illustrazioni quando sono utili. La finestra pop-up cerca gli eventi per nome, luogo, città, anno o numero.
 * '''Lingue utilizzate''': le lingue in cui è scritta la pubblicazione, ciascuna una sola volta. La finestra elenca prima le lingue del sito, poi tutte le lingue. Questo dato descrive la pubblicazione stessa e non ha nulla a che vedere con le lingue del catalogo su openCR.
-* '''Pubblicazioni correlate''': collegamenti ad altre pubblicazioni: è parte di, è una versione di, è copia di, facsimile di, è basato su, è preparatorio per, derivato da, è simile a, è correlato a. Inserisca ogni collegamento una sola volta, in una delle due pubblicazioni; la pagina di ciascuna mostra il collegamento dal proprio lato. openCR rifiuta lo stesso collegamento una seconda volta, in entrambe le direzioni, e una pubblicazione non può essere correlata a sé stessa.
+* '''Pubblicazioni correlate''': collegamenti ad altre pubblicazioni: è parte di, è una versione di, è copia di, facsimile di, è basata su, è preparatoria per, derivata da, è simile a, è correlata a. Inserisca ogni collegamento una sola volta, in una delle due pubblicazioni; la pagina di ciascuna mostra il collegamento dal proprio lato. openCR rifiuta lo stesso collegamento una seconda volta, in entrambe le direzioni, e una pubblicazione non può essere correlata a sé stessa.
 
 <!--T:13-->
 == Opere citate ==

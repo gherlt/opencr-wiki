@@ -85,7 +85,7 @@ Si une publication traite de plusieurs artistes à des pages différentes, les p
 == Événements, langues et publications liées ==
 * '''Événements liés''' : les événements que documente la publication, par exemple l’exposition qu’accompagne un catalogue d’exposition, avec la page et l’illustration si c’est utile. La fenêtre contextuelle recherche les événements par nom, lieu, ville, année ou numéro.
 * '''Langues utilisées''' : les langues dans lesquelles la publication est écrite, chacune une seule fois. La fenêtre contextuelle propose d’abord les langues du site, puis toutes les langues. Cela décrit la publication elle-même et n’a rien à voir avec les langues du catalogue sur openCR.
-* '''Publications liées''' : les liens vers d’autres publications : fait partie de, est une version de, est copie de, fac-similé de, est basé sur, est préparatoire à, dérivé de, est similaire à, est liée à. Saisissez chaque lien une seule fois, sur l’une des deux publications ; la page de chacune montre le lien de son propre point de vue. openCR refuse une deuxième fois le même lien, dans un sens comme dans l’autre, et une publication ne peut pas être liée à elle-même.
+* '''Publications liées''' : les liens vers d’autres publications : fait partie de, est une version de, est copie de, fac-similé de, est basée sur, est préparatoire à, dérivée de, est similaire à, est liée à. Saisissez chaque lien une seule fois, sur l’une des deux publications ; la page de chacune montre le lien de son propre point de vue. openCR refuse une deuxième fois le même lien, dans un sens comme dans l’autre, et une publication ne peut pas être liée à elle-même.
 
 <!--T:13-->
 == Œuvres citées ==

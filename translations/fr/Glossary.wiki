@@ -50,7 +50,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:10-->
 ; Édition (''edition'')
-: L’ensemble des épreuves tirées d’une même planche, d’une même pierre ou d’un même bois (pour les estampes) ou des fontes réalisées d’après un même modèle (pour les sculptures), généralement limité et numéroté, par exemple ''1/75 à 75/75''.
+: L’ensemble des épreuves tirées d’une même plaque, d’une même pierre ou d’un même bois (pour les estampes) ou des fontes réalisées d’après un même modèle (pour les sculptures), généralement limité et numéroté, par exemple ''1/75 à 75/75''.
 
 <!--T:11-->
 ; Hors commerce (H.C.)
@@ -58,7 +58,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:12-->
 ; Épreuve (''impression'')
-: Une feuille tirée d’une planche, d’une pierre ou d’un bois.
+: Une feuille tirée d’une plaque, d’une pierre ou d’un bois.
 
 <!--T:13-->
 ; Référence, référence interne (''reference, internal reference'')
@@ -70,7 +70,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:15-->
 ; Partie mesurée (''measurement extent'')
-: Ce à quoi se rapporte une mesure : l’image, la feuille, la planche, le cadre, etc. Une estampe peut avoir plusieurs mesures, une par partie mesurée.
+: Ce à quoi se rapporte une mesure : l’image, la feuille, la plaque, le cadre, etc. Une estampe peut avoir plusieurs mesures, une par partie mesurée.
 
 <!--T:16-->
 ; Monogramme (''monogram'')
@@ -126,7 +126,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:28-->
 ; Épreuve d’essai (''trial proof'')
-: Une épreuve tirée alors que la planche est encore en cours de travail, pour en vérifier l’état.
+: Une épreuve tirée alors que la plaque est encore en cours de travail, pour en vérifier l’état.
 
 <!--T:29-->
 ; Filigrane (''watermark'')

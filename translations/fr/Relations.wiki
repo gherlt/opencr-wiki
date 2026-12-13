@@ -68,7 +68,7 @@ La section ''Œuvres liées'' propose ces liens. La fenêtre contextuelle montre
 |-
 | est le carton pour || a pour carton
 |-
-| est une surface d’impression pour || est imprimé à partir de la surface d’impression
+| est une surface d’impression pour || est imprimée à partir de la surface d’impression
 |-
 | est une version de || a pour version
 |-
@@ -80,9 +80,9 @@ La section ''Œuvres liées'' propose ces liens. La fenêtre contextuelle montre
 |-
 | est un fac-similé de || a pour fac-similé
 |-
-| est dérivé de || est la source de
+| est dérivée de || est la source de
 |-
-| est basé sur une œuvre préparatoire || est préparatoire à
+| est basée sur une œuvre préparatoire || est préparatoire à
 |-
 | est basée sur || est la base de
 |-
@@ -94,17 +94,17 @@ La section ''Œuvres liées'' propose ces liens. La fenêtre contextuelle montre
 |-
 | a pour contexte || est le contexte de
 |-
-| représente || est représenté dans
+| représente || est représentée dans
 |-
 | est similaire à || est similaire à
 |-
 | est le pendant de || est le pendant de
 |-
-| est lié à || est lié à
+| est liée à || est liée à
 |}
 
 <!--T:27-->
-'''Variantes de couleur.''' Utilisez ''est une variante de couleur de'' lorsque deux œuvres proviennent de la même surface d’impression, par exemple de la même planche, et que seule la couleur diffère : elles sont encrées différemment, l’une est imprimée en noir seulement, ou l’une est coloriée à la main. La surface d’impression elle-même n’a pas été modifiée ; ce n’est donc ni un nouvel état de l’estampe ni une version : n’utilisez pas ''est une version de'' dans ce cas. Le lien réunit deux œuvres cataloguées séparément. Exemple : la [https://open.cr/eng/object_viewdetail?objectID=11924 ''Salomé'' coloriée à la main] de Fernando Bellver ''est une variante de couleur de'' la [https://open.cr/eng/object_viewdetail?objectID=11923 ''Salomé'' non coloriée], dont la page affiche ''a pour variante de couleur''.
+'''Variantes de couleur.''' Utilisez ''est une variante de couleur de'' lorsque deux œuvres proviennent de la même surface d’impression, par exemple de la même plaque, et que seule la couleur diffère : elles sont encrées différemment, l’une est imprimée en noir seulement, ou l’une est coloriée à la main. La surface d’impression elle-même n’a pas été modifiée ; ce n’est donc ni un nouvel état de l’estampe ni une version : n’utilisez pas ''est une version de'' dans ce cas. Le lien réunit deux œuvres cataloguées séparément. Exemple : la [https://open.cr/eng/object_viewdetail?objectID=11924 ''Salomé'' coloriée à la main] de Fernando Bellver ''est une variante de couleur de'' la [https://open.cr/eng/object_viewdetail?objectID=11923 ''Salomé'' non coloriée], dont la page affiche ''a pour variante de couleur''.
 
 <!--T:10-->
 Une étude pour un tableau est une relation dans le catalogue, pas un membre d’une suite. La planche 3 d’un portfolio qui en compte douze est un membre d’une suite, pas une relation dans le catalogue.
@@ -139,7 +139,7 @@ Les images (sauf celles d’un exemplaire individuel), les propriétaires, les v
 
 <!--T:14-->
 == Liens entre les publications ==
-''Publications liées'' relie une publication à une autre : fait partie de, est une version de, est copie de, fac-similé de, est basé sur, est préparatoire à, dérivé de, est similaire à, est liée à. Les mêmes règles s’appliquent : une seule entrée par lien, la formulation inverse s’affiche automatiquement, et le même lien est refusé une deuxième fois. Voir [[Publications/fr#Événements, langues et publications liées|Publications]].
+''Publications liées'' relie une publication à une autre : fait partie de, est une version de, est copie de, fac-similé de, est basée sur, est préparatoire à, dérivée de, est similaire à, est liée à. Les mêmes règles s’appliquent : une seule entrée par lien, la formulation inverse s’affiche automatiquement, et le même lien est refusé une deuxième fois. Voir [[Publications/fr#Événements, langues et publications liées|Publications]].
 
 <!--T:15-->
 == Liens entre les entrées du carnet d’adresses ==

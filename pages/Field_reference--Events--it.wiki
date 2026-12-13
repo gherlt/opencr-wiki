@@ -33,7 +33,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Luogo''' || La sede, per esempio un museo o una galleria. || testo || 
+| '''Sede''' || La sede, per esempio un museo o una galleria. || testo || 
 |-
 | '''Città''' || Città della sede. || testo || 
 |-

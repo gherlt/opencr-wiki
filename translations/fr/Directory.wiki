@@ -30,7 +30,7 @@ Les nouvelles entrées se créent avec '''Création simple d’une entrée du ca
 En ''Mode édition'', l’icône « + » à côté du titre d’une section ouvre une fenêtre contextuelle pour une nouvelle entrée, le crayon devant une entrée l’ouvre et la corbeille derrière elle la supprime.
 * '''Coordonnées''' : téléphone, portable, fax, e-mail, site web, réseaux sociaux, etc. Chaque contact a sa propre case ''Public'' ; un site web public et un numéro de téléphone privé peuvent donc se côtoyer. Au départ, la case n’est pas cochée pour un nouveau contact d’une personne, et elle l’est pour celui d’une organisation. Les adresses e-mail et web sont vérifiées, et le même contact ne peut pas être saisi deux fois.
 * '''Activités''' : ce que fait l’entrée. La liste mêle des rôles de personnes et des types d’institutions : Galerie, Éditeur, Photographe, Commissaire d’exposition, Imprimeur, Écrivain, Musée, Société de vente aux enchères, Fonderie, Fondation, Université et beaucoup d’autres. Une entrée peut avoir plusieurs activités, par exemple à la fois ''Galerie'' et ''Éditeur'', chacune une seule fois. Un commentaire facultatif ne s’affiche qu’en ''Mode édition''. Les activités n’ont pas de case ''Public'' ; elles sont toujours affichées.
-* '''Personnes et organisations liées''' : les liens vers d’autres entrées du carnet d’adresses : travaille pour, est membre de, est le fondateur de, est propriétaire de, est le sponsor de, est professeur de, est collègue de, est le successeur de, a repris, a absorbé, est apparenté (famille), connaît, etc. La fenêtre contextuelle recherche l’autre entrée par nom ou par alias et montre comment les deux pages liront le lien. Une relation peut porter la période pendant laquelle elle a existé, du début à la fin, chacun avec jour, mois, année et une précision ; les années avant Jésus-Christ sont possibles. ''Publique'' publie la relation ; la case se coche d’elle-même lorsque les deux entrées sont publiques. Saisissez chaque relation une seule fois ; le sens inverse (comme ''est élève de'' pour ''est professeur de'') s’affiche automatiquement, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. La même relation pour une autre période est permise.
+* '''Personnes et organisations liées''' : les liens vers d’autres entrées du carnet d’adresses : travaille pour, est membre de, est le fondateur de, est propriétaire de, est le sponsor de, est professeur de, est collègue de, est le successeur de, a repris, a absorbé, est apparenté (famille), connaît, etc. La fenêtre contextuelle recherche l’autre entrée par nom ou par alias et montre comment les deux pages liront le lien. Une relation peut porter la période pendant laquelle elle a existé, du début à la fin, chacun avec jour, mois, année et une précision ; les années avant Jésus-Christ sont possibles. ''Afficher sur les pages publiques'' publie la relation ; la case se coche d’elle-même lorsque les deux entrées sont publiques. Saisissez chaque relation une seule fois ; le sens inverse (comme ''est élève de'' pour ''est professeur de'') s’affiche automatiquement, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. La même relation pour une autre période est permise.
 * '''Événements liés''' : les événements auxquels l’entrée participe, chacun avec son rôle, comme organisateur, commissaire d’exposition ou galerie exposante. La fenêtre contextuelle ''Ajouter à un événement'' recherche parmi les événements que vous pouvez modifier ; un rôle peut être limité à un seul lieu d’une exposition itinérante. C’est la même liste que ''Intervenants liés'' sur l’[[Events/fr|événement]]. La vue publique ne montre que les événements publics.
 * '''Description''', '''Sources''' et '''Notes''' : un texte sur l’entrée, l’origine des informations et des remarques (voir [[Sources and citations/fr|Sources et citations]]).
 
@@ -65,17 +65,17 @@ Le carnet d’adresses contient des informations sensibles : qui possède quoi, 
 |-
 | '''Publique (affichée sur open.cr)''' || Non coché : open.cr n’affiche pas la page de l’entrée, et les pages publiques montrent ''Collection privée'', ''Les transactions sont privées'' ou ''données privées'' au lieu de son nom. Dans la vue des rédacteurs, les rédacteurs des catalogues auxquels elle est associée la voient.
 |-
-| '''Collection privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+| '''Collection : privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
 |-
-| '''Provenance privée''' || Là où l’entrée possède ou a possédé une œuvre, la provenance affiche ''Collection privée'' et le pays au lieu de son nom, et cache les sources de cette entrée. Sa page publique n’affiche pas ses ''Œuvres possédées'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+| '''Provenance : privée''' || Là où l’entrée possède ou a possédé une œuvre, la provenance affiche ''Collection privée'' et le pays au lieu de son nom, et cache les sources de cette entrée. Sa page publique n’affiche pas ses ''Œuvres possédées'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
 |-
-| '''Transactions privées''' || Là où l’entrée a vendu ou acheté une œuvre, ou est intervenue comme intermédiaire, la vente affiche ''Les transactions sont privées'' au lieu de son nom.
+| '''Transactions : privées''' || Là où l’entrée a vendu ou acheté une œuvre, ou est intervenue comme intermédiaire, la vente affiche ''Les transactions sont privées'' au lieu de son nom.
 |-
-| ''Public'' ou ''Publique'' dans les entrées || Les coordonnées, les adresses et les relations peuvent être cachées une par une ; de même pour une entrée de la provenance d’une œuvre.
+| ''Public'', ''Publique'' ou ''Afficher sur les pages publiques'' dans les entrées || Les coordonnées, les adresses et les relations peuvent être cachées une par une ; de même pour une entrée de la provenance d’une œuvre.
 |}
 
 <!--T:11-->
-Ces réglages se combinent librement. Un cas typique : un collectionneur accepte d’être nommé comme propriétaire d’œuvres, mais pas que ses achats soient publiés. L’entrée est alors publique, tandis que ''Transactions privées'' est coché.
+Ces réglages se combinent librement. Un cas typique : un collectionneur accepte d’être nommé comme propriétaire d’œuvres, mais pas que ses achats soient publiés. L’entrée est alors publique, tandis que ''Transactions : privées'' est coché.
 
 <!--T:12-->
 Les cases de confidentialité agissent sur toutes les œuvres à la fois. Pour ne cacher qu’une seule entrée de la provenance d’une œuvre, décochez plutôt ''Afficher sur les pages publiques'' dans cette entrée.
@@ -93,7 +93,7 @@ Les modifications d’une entrée commune se répercutent dans tous les catalogu
 * Le type, les noms et l’alias sont complets.
 * Les activités sont enregistrées.
 * Les cases de confidentialité correspondent à ce que la personne ou l’institution a accepté.
-* ''Public'' ou ''Publique'' n’est coché que pour les coordonnées, les adresses et les relations qui peuvent être publiques.
+* ''Public'', ''Publique'' ou ''Afficher sur les pages publiques'' n’est coché que pour les coordonnées, les adresses et les relations qui peuvent être publiques.
 Cochez ensuite ''Publique (affichée sur open.cr)'' dans la fiche principale.
 
 <!--T:16-->
