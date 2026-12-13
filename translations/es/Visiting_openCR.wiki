@@ -23,7 +23,7 @@ La línea al pie de cada página lleva a la política de privacidad, las condici
 
 <!--T:5-->
 == Idiomas ==
-El sitio puede mostrarse en '''inglés''', '''español''' o '''alemán'''; el idioma se cambia con la entrada de idioma del menú. La interfaz, los nombres de los tipos y materiales y la mayoría de los demás términos estándar cambian con el idioma. Los textos escritos por los autores del catálogo, como títulos, biografías y descripciones, aparecen en los idiomas en que se redactaron. Un texto sobre el artista que no se ha redactado en su idioma se muestra en inglés o, en su defecto, en otro idioma.
+El sitio puede mostrarse en '''inglés''', '''español''', '''alemán''', '''francés''' o '''italiano'''; el idioma se cambia con la entrada de idioma del menú. La interfaz, los nombres de los tipos y materiales y la mayoría de los demás términos estándar cambian con el idioma. Los textos escritos por los autores del catálogo, como títulos, biografías y descripciones, aparecen en los idiomas en que se redactaron. Un texto sobre el artista que no se ha redactado en su idioma se muestra en inglés o, en su defecto, en otro idioma.
 
 <!--T:6-->
 == El catálogo de un artista ==

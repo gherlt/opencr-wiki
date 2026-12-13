@@ -23,7 +23,7 @@ Die Zeile am Ende jeder Seite führt zur Datenschutzerklärung, zu den Nutzungsb
 
 <!--T:5-->
 == Sprachen ==
-Die Website kann auf '''Englisch''', '''Spanisch''' oder '''Deutsch''' angezeigt werden; die Sprache wechseln Sie über den Spracheintrag im Menü. Die Oberfläche, die Bezeichnungen von Typen und Materialien und die meisten anderen Standardbegriffe wechseln mit der Sprache. Texte, die die Autoren des Werkverzeichnisses geschrieben haben, etwa Titel, Biographien und Beschreibungen, erscheinen in den Sprachen, in denen sie verfasst wurden. Ein Text über den Künstler, der nicht in Ihrer Sprache verfasst wurde, wird auf Englisch oder ersatzweise in einer anderen Sprache angezeigt.
+Die Website kann auf '''Englisch''', '''Spanisch''', '''Deutsch''', '''Französisch''' oder '''Italienisch''' angezeigt werden; die Sprache wechseln Sie über den Spracheintrag im Menü. Die Oberfläche, die Bezeichnungen von Typen und Materialien und die meisten anderen Standardbegriffe wechseln mit der Sprache. Texte, die die Autoren des Werkverzeichnisses geschrieben haben, etwa Titel, Biographien und Beschreibungen, erscheinen in den Sprachen, in denen sie verfasst wurden. Ein Text über den Künstler, der nicht in Ihrer Sprache verfasst wurde, wird auf Englisch oder ersatzweise in einer anderen Sprache angezeigt.
 
 <!--T:6-->
 == Das Werkverzeichnis eines Künstlers ==

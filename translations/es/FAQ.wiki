@@ -21,7 +21,7 @@ Preguntas frecuentes
 <!--T:5-->
 == Uso de los catálogos ==
 ; ¿En qué idiomas puedo usar openCR?
-: El sitio puede mostrarse en inglés, español y alemán. Los términos estándar, como los tipos de obras y los materiales, siguen el idioma que elija; los textos escritos por los autores del catálogo aparecen en los idiomas en que se redactaron.
+: El sitio puede mostrarse en inglés, español, alemán, francés e italiano. Los términos estándar, como los tipos de obras y los materiales, siguen el idioma que elija; los textos escritos por los autores del catálogo aparecen en los idiomas en que se redactaron.
 
 <!--T:6-->
 ; ¿Por qué algunas entradas del menú de un artista están en gris?

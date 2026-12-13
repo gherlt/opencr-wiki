@@ -21,7 +21,7 @@ Domande frequenti
 <!--T:5-->
 == Usare i cataloghi ==
 ; In quali lingue si può usare openCR?
-: Il sito può essere visualizzato in inglese, spagnolo e tedesco. I termini standard, come i tipi di opere e i materiali, seguono la lingua scelta; i testi scritti dagli autori del catalogo compaiono nelle lingue in cui sono stati scritti.
+: Il sito può essere visualizzato in inglese, spagnolo, tedesco, francese e italiano. I termini standard, come i tipi di opere e i materiali, seguono la lingua scelta; i testi scritti dagli autori del catalogo compaiono nelle lingue in cui sono stati scritti.
 
 <!--T:6-->
 ; Perché alcune voci del menu di un artista sono grigie?

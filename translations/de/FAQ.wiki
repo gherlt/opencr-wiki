@@ -21,7 +21,7 @@ Häufige Fragen
 <!--T:5-->
 == Die Werkverzeichnisse nutzen ==
 ; In welchen Sprachen kann ich openCR nutzen?
-: Die Website kann auf Englisch, Spanisch und Deutsch angezeigt werden. Standardbegriffe wie die Objekttypen und Materialien folgen der gewählten Sprache; Texte der Autoren eines Werkverzeichnisses erscheinen in den Sprachen, in denen sie verfasst wurden.
+: Die Website kann auf Englisch, Spanisch, Deutsch, Französisch und Italienisch angezeigt werden. Standardbegriffe wie die Objekttypen und Materialien folgen der gewählten Sprache; Texte der Autoren eines Werkverzeichnisses erscheinen in den Sprachen, in denen sie verfasst wurden.
 
 <!--T:6-->
 ; Warum sind manche Punkte im Menü eines Künstlers grau?

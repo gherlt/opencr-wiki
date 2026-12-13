@@ -21,7 +21,7 @@
 <!--T:5-->
 == Using the catalogues ==
 ; In which languages can I use openCR?
-: The site can be shown in English, Spanish and German. Standard terms, such as the types of works and materials, follow the language you choose; texts written by the catalogue's authors appear in the languages in which they were written.
+: The site can be shown in English, Spanish, German, French and Italian. Standard terms, such as the types of works and materials, follow the language you choose; texts written by the catalogue's authors appear in the languages in which they were written.
 
 <!--T:6-->
 ; Why are some items of an artist's menu grey?

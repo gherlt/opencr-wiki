@@ -23,7 +23,7 @@ La riga in fondo a ogni pagina porta all’informativa sulla privacy, alle condi
 
 <!--T:5-->
 == Lingue ==
-Il sito può essere visualizzato in '''inglese''', '''spagnolo''' o '''tedesco'''; la lingua si cambia con la voce corrispondente del menu. L’interfaccia, i nomi dei tipi di opera e dei materiali e la maggior parte degli altri termini standard cambiano con la lingua. I testi scritti dagli autori del catalogo, come titoli, biografie e descrizioni, compaiono nelle lingue in cui sono stati scritti. Se un testo sull’artista non è stato scritto nella sua lingua, viene mostrato in inglese o, in mancanza, in un’altra lingua.
+Il sito può essere visualizzato in '''inglese''', '''spagnolo''', '''tedesco''', '''francese''' o '''italiano'''; la lingua si cambia con la voce corrispondente del menu. L’interfaccia, i nomi dei tipi di opera e dei materiali e la maggior parte degli altri termini standard cambiano con la lingua. I testi scritti dagli autori del catalogo, come titoli, biografie e descrizioni, compaiono nelle lingue in cui sono stati scritti. Se un testo sull’artista non è stato scritto nella sua lingua, viene mostrato in inglese o, in mancanza, in un’altra lingua.
 
 <!--T:6-->
 == Il catalogo di un artista ==

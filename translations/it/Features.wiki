@@ -7,7 +7,7 @@ Funzionalità
 <!--T:2-->
 == Per i visitatori ==
 * '''Consultazione gratuita.''' Ogni catalogo pubblicato è aperto a tutti, senza account. Si veda [[Visiting openCR/it|Visitare openCR]].
-* '''Tre lingue.''' Il sito si può leggere in inglese, spagnolo e tedesco; i termini standard, come i tipi di opere e i materiali, cambiano con la lingua. Si veda [[Visiting openCR/it#Lingue|Lingue]].
+* '''Cinque lingue.''' Il sito si può leggere in inglese, spagnolo, tedesco, francese e italiano; i termini standard, come i tipi di opere e i materiali, cambiano con la lingua. Si veda [[Visiting openCR/it#Lingue|Lingue]].
 * '''Ricerca e filtri.''' Un’unica ricerca comprende tutti i cataloghi. Le opere di un artista si possono filtrare per tipo, anno, tag e titolo, e visualizzare come elenco di testo, elenco con immagini o galleria. Si veda [[Browsing a catalogue/it|Sfogliare un catalogo]].
 * '''Ricerca per foto.''' Carichi la foto di un’opera e openCR mostra le opere più simili nel catalogo dell’artista. Si veda [[Search by photo/it|Ricerca per foto]].
 * '''Le novità.''' La pagina di ogni artista mostra le ultime opere aggiunte e porta a un elenco delle ultime schede modificate. Si veda [[Browsing a catalogue/it#Accessi rapidi dalla pagina dell’artista|Accessi rapidi dalla pagina dell’artista]].

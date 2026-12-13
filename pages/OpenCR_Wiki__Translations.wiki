@@ -79,7 +79,6 @@ As of 13 December 2026:
 
 == How the translations are made ==
 * The translations use the terms that openCR shows in each language: the names of menus, sections and fields as they appear on the site and in the forms, and the entries of the lists. The address is formal (''usted'', ''Sie'', ''vous'', ''Lei'').
-* '''French and Italian:''' the menus of openCR are not offered in these two languages yet. The French and Italian pages use the names prepared for them; the English page gives the names shown today.
 * German follows the Duden spelling, for example ''Werkverzeichnis''.
 * Pages that exist only in English, such as ''My offerings'', are quoted with their English names.
 

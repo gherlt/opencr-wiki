@@ -23,7 +23,7 @@ The line at the bottom of every page leads to the privacy policy, the terms of u
 
 <!--T:5-->
 == Languages ==
-The site can be shown in '''English''', '''Spanish''' or '''German'''; switch with the language entry in the menu. The interface, the names of types and materials and most other standard terms change with the language. Texts written by the catalogue's authors, such as titles, biographies and descriptions, appear in the languages in which they were written. A text about the artist that has not been written in your language is shown in English or, failing that, in another language.
+The site can be shown in '''English''', '''Spanish''', '''German''', '''French''' or '''Italian'''; switch with the language entry in the menu. The interface, the names of types and materials and most other standard terms change with the language. Texts written by the catalogue's authors, such as titles, biographies and descriptions, appear in the languages in which they were written. A text about the artist that has not been written in your language is shown in English or, failing that, in another language.
 
 <!--T:6-->
 == An artist's catalogue ==

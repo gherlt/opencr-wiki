@@ -21,7 +21,7 @@ FAQ
 <!--T:5-->
 == Utiliser les catalogues ==
 ; Dans quelles langues puis-je utiliser openCR ?
-: Le site peut être affiché en anglais, en espagnol et en allemand. Les termes courants, comme les types d’œuvres et les matériaux, suivent la langue que vous choisissez ; les textes rédigés par les auteurs du catalogue apparaissent dans les langues dans lesquelles ils ont été écrits.
+: Le site peut être affiché en anglais, en espagnol, en allemand, en français et en italien. Les termes courants, comme les types d’œuvres et les matériaux, suivent la langue que vous choisissez ; les textes rédigés par les auteurs du catalogue apparaissent dans les langues dans lesquelles ils ont été écrits.
 
 <!--T:6-->
 ; Pourquoi certaines entrées du menu d’un artiste sont-elles grises ?

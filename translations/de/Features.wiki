@@ -7,7 +7,7 @@ Funktionen
 <!--T:2-->
 == Für Besucher ==
 * '''Kostenlos einsehbar.''' Jedes veröffentlichte Werkverzeichnis steht allen offen, ohne Konto. Siehe [[Visiting openCR/de|openCR besuchen]].
-* '''Drei Sprachen.''' Die Website lässt sich auf Englisch, Spanisch und Deutsch lesen; Standardbegriffe wie Objekttypen und Materialien wechseln mit der Sprache. Siehe [[Visiting openCR/de#Sprachen|Sprachen]].
+* '''Fünf Sprachen.''' Die Website lässt sich auf Englisch, Spanisch, Deutsch, Französisch und Italienisch lesen; Standardbegriffe wie Objekttypen und Materialien wechseln mit der Sprache. Siehe [[Visiting openCR/de#Sprachen|Sprachen]].
 * '''Suche und Filter.''' Eine einzige Suche umfasst alle Werkverzeichnisse. Die Werke eines Künstlers lassen sich nach Typ, Jahr, Tags und Titel filtern und als Textliste, als Liste mit Abbildungen oder als Galerie anzeigen. Siehe [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]].
 * '''Suche per Foto.''' Laden Sie ein Foto eines Werks hoch, und openCR zeigt die ähnlichsten Werke im Werkverzeichnis des Künstlers. Siehe [[Search by photo/de|Suche per Foto]].
 * '''Was neu ist.''' Die Seite jedes Künstlers zeigt die zuletzt hinzugefügten Werke und führt zu einer Liste der zuletzt geänderten Datensätze. Siehe [[Browsing a catalogue/de#Abkürzungen von der Künstlerseite|Abkürzungen von der Künstlerseite]].

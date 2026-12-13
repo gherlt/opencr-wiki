@@ -23,7 +23,7 @@ La ligne au bas de chaque page mène à la politique de confidentialité, aux co
 
 <!--T:5-->
 == Langues ==
-Le site peut être affiché en '''anglais''', en '''espagnol''' ou en '''allemand''' ; changez de langue avec l’entrée du menu prévue à cet effet. L’interface, les noms des types d’œuvres et des matériaux et la plupart des autres termes courants changent avec la langue. Les textes rédigés par les auteurs du catalogue, comme les titres, les biographies et les descriptions, apparaissent dans les langues dans lesquelles ils ont été écrits. Un texte sur l’artiste qui n’a pas été écrit dans votre langue s’affiche en anglais ou, à défaut, dans une autre langue.
+Le site peut être affiché en '''anglais''', en '''espagnol''', en '''allemand''', en '''français''' ou en '''italien''' ; changez de langue avec l’entrée du menu prévue à cet effet. L’interface, les noms des types d’œuvres et des matériaux et la plupart des autres termes courants changent avec la langue. Les textes rédigés par les auteurs du catalogue, comme les titres, les biographies et les descriptions, apparaissent dans les langues dans lesquelles ils ont été écrits. Un texte sur l’artiste qui n’a pas été écrit dans votre langue s’affiche en anglais ou, à défaut, dans une autre langue.
 
 <!--T:6-->
 == Le catalogue d’un artiste ==
