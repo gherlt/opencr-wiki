@@ -260,11 +260,40 @@ Les deux listes peuvent aussi se remplir de l’autre côté : depuis la [[Publi
 Téléversez les images avec ''Téléverser une image'' sur la page de l’œuvre en ''Mode édition'', ou pour de nombreuses nouvelles œuvres à la fois avec ''Téléversement en masse de nouvelles œuvres''. ''Gestion des images'' énumère les images de l’œuvre ; ''Modifier la fiche'' y ouvre la fenêtre contextuelle d’une image. Pour chaque image :
 * '''Définir comme image principale pour le web''' (images publiques seulement) en fait la seule image principale de l’œuvre, la vignette dans les listes et les galeries, et la place en tête. Chaque œuvre devrait en avoir '''exactement une'''. La liste ''Œuvres avec plusieurs images principales ou aucune'', dans ''[[#Avant de publier|Maintenance des données]]'', trouve les œuvres dont les images ne comptent aucune image principale, ou plusieurs.
 * '''Utiliser pour le web''' et '''Utiliser pour le CR''' désignent les images destinées au site web et au catalogue raisonné imprimé. Les vignettes des résultats de recherche ne viennent que des images pour lesquelles ''Utiliser pour le web'' est coché ; la page de l’œuvre montre toutes ses images publiques.
-* Choisissez le photographe sous '''Photographe (carnet d’adresses)''' et cochez ''Nommer le photographe sous l’image'' pour afficher la mention. Décrivez ce que montre l’image (recto, verso, détail, signature) et utilisez la case ''Publique'' de l’image.
+* '''Photographe (carnet d’adresses)''' et ''Nommer le photographe sous l’image'' indiquent qui a pris la photo et si les visiteurs lisent son nom (voir [[#Le photographe|Le photographe]]).
+* Décrivez ce que montre l’image (recto, verso, détail, signature) et utilisez la case ''Publique'' de l’image.
 * '''Relation entre l’image et l’œuvre''' indique qu’une image n’est pas une reproduction ordinaire de l’œuvre : ''Vue historique'' (un état antérieur), ''Image comparative'', ''Reconstitution'', ''Image de conservation'' et d’autres. Cette indication s’affiche dans la légende. Laissez ''image ordinaire'' pour une image de l’œuvre telle qu’elle est aujourd’hui.
 * Les images se téléversent et se gèrent pour l’œuvre dans son ensemble ; un exemplaire individuel peut aussi avoir ses propres images. La page ''Exemplaires individuels'' les montre sous chaque exemplaire ; cliquez sur l’une d’elles pour l’agrandir.
 * Les flèches ▲ et ▼ dans ''Gestion des images'' changent l’ordre des images.
 * Ne renommez jamais un fichier image à la main, et ne retirez des images qu’avec les outils d’images. Sinon, le catalogue et les fichiers enregistrés ne concordent plus.
+
+<!--T:49-->
+=== Le photographe ===
+Une photo peut être elle-même protégée par le droit d’auteur, indépendamment de l’œuvre qu’elle montre. Indiquer le photographe est facultatif : un catalogue qui montre seulement des œuvres n’en a pas besoin, tandis que pour un catalogue imprimé il est utile de savoir qui a pris chaque photo.
+
+<!--T:50-->
+Le photographe est une entrée du [[Directory/fr|carnet d’adresses]]. Choisissez-le en téléversant l’image, sous ''ID du photographe'', ou plus tard dans la fenêtre contextuelle de l’image, sous ''Photographe (carnet d’adresses)''. Une case décide si le nom est affiché : ''Afficher le photographe'' lors du téléversement, ''Nommer le photographe sous l’image'' dans la fenêtre contextuelle. Sur la page de la fiche, les visiteurs lisent alors sous l’image :
+
+<!--T:51-->
+{| class="wikitable"
+! Ce que vous avez enregistré !! Ce que lisent les visiteurs
+|-
+| Le photographe, case cochée ; l’entrée du carnet d’adresses est publique || ''© Photographie:'' et le nom, qui renvoie à l’entrée
+|-
+| Le photographe, case cochée ; l’entrée du carnet d’adresses n’est pas publique || ''© Image protégée par le droit d’auteur''
+|-
+| Le photographe, case non cochée || ''© Image protégée par le droit d’auteur''
+|-
+| Pas de photographe || rien
+|}
+
+<!--T:52-->
+* '''Une personne privée''' n’est pas nommée par mégarde : dans le formulaire d’une nouvelle entrée du carnet d’adresses, la case ''Publique'' d’une personne n’est pas cochée au départ. Si le photographe accepte d’être nommé, rendez l’entrée publique ; l’adresse et les coordonnées ont leurs propres cases et peuvent rester privées (voir [[Directory/fr#Ce que voit le public|Ce que voit le public]]).
+* '''Les rédacteurs''' qui peuvent voir une entrée non publique lisent le nom sous l’image en ''Mode édition''. Si la case n’est pas cochée, le nom ne figure que dans la fenêtre contextuelle de l’image.
+* '''Sources de l’image''' : lorsque le nom n’est pas affiché, les visiteurs ne voient pas non plus les [[Sources and citations/fr|sources]] de l’image, car une source comme « Information de M. X » révélerait le nom.
+
+<!--T:53-->
+Il en va de même pour les images des artistes, des entrées du carnet d’adresses, des événements, des publications et des sources.
 
 <!--T:26-->
 == Trouver et fusionner les doublons ==

@@ -6,7 +6,7 @@ La página de una obra (''Detalle obra'') reúne todo lo que el catálogo sabe s
 
 <!--T:2-->
 == En la parte superior ==
-* '''Imágenes''' de la obra. Haga clic en una imagen para ampliarla. En una [[Glossary/es#Suite|suite]], la página muestra las imágenes de las obras de la suite.
+* '''Imágenes''' de la obra. Haga clic en una imagen para ampliarla. La línea bajo una imagen nombra a su fotógrafo; ''© Imagen protegida por derechos de autor'' significa que se conoce al fotógrafo, pero no se le nombra. En una [[Glossary/es#Suite|suite]], la página muestra las imágenes de las obras de la suite.
 * El '''artista''' y la '''Referencia''' de la obra: su número en el [[Glossary/es#CatalogueRaisonne|catálogo razonado]].
 * El '''título''', el '''tipo de obra''' (cuadro, obra gráfica, escultura, etc.), la '''fecha''' y el '''lugar''' de creación. Las fechas pueden ser aproximadas; palabras como ''aproximado'', ''antes de'' o ''después de'' indican su grado de certeza.
 * En las obras de una '''suite''' o de otro grupo (una carpeta, una serie, un libro): el grupo al que pertenecen y su posición en él. En el registro del propio grupo: las obras que incluye.

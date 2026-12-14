@@ -6,7 +6,7 @@ Die Seite eines Werks (''Details Werk'') vereint alles, was das Werkverzeichnis 
 
 <!--T:2-->
 == Oben ==
-* '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Bei einer [[Glossary/de#Suite|Suite]] zeigt die Seite die Abbildungen der Werke der Suite.
+* '''Abbildungen''' des Werks. Klicken Sie auf eine Abbildung, um sie zu vergrößern. Die Zeile unter einer Abbildung nennt ihren Fotografen; ''© Abbildung urheberrechtlich geschützt'' bedeutet, dass der Fotograf bekannt ist, aber nicht genannt wird. Bei einer [[Glossary/de#Suite|Suite]] zeigt die Seite die Abbildungen der Werke der Suite.
 * Der '''Künstler''' und die '''Referenz''' des Werks: seine Nummer im [[Glossary/de#CatalogueRaisonne|Werkverzeichnis]].
 * Der '''Titel''', der '''Objekttyp''' (Gemälde, Grafik, Skulptur usw.), das '''Datum''' und der '''Ort''' der Entstehung. Datumsangaben können ungefähr sein; Wörter wie ''ungefähr'', ''vor'' oder ''nach'' zeigen, wie sicher sie sind.
 * Bei Werken einer '''Suite''' oder einer anderen Gruppe (einer Mappe, einer Serie, eines Buchs): die Gruppe, zu der sie gehören, und ihre Position darin. Beim Datensatz der Gruppe selbst: die Werke, die sie umfasst.

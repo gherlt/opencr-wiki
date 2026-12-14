@@ -104,7 +104,7 @@ Jede Art hat ihre eigenen Rollen. Eine als ''Pflicht'' markierte Rolle muss eine
 Jeder Bearbeiter kann eine Quelle anlegen. Sie wird sofort gespeichert (''Quelle speichern und verwenden'' im Quellenangaben-Fenster, ''Quelle speichern'' beim Hochladen von Abbildungen), unabhängig vom gerade bearbeiteten Datensatz, und kann von da an in jedem Werkverzeichnis angeführt werden. Ändern können eine Quelle nur der Bearbeiter, der sie angelegt hat, und der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]].
 
 <!--T:11-->
-Scans oder Fotos einer Quelle, etwa eines Briefs oder eines Zertifikats, werden auf der Seite der Quelle mit ''Scans hinzufügen'' ergänzt, von denen, die die Quelle ändern dürfen.
+Scans oder Fotos einer Quelle, etwa eines Briefs oder eines Zertifikats, werden auf der Seite der Quelle mit ''Scans hinzufügen'' ergänzt, von denen, die die Quelle ändern dürfen. Unter jedem Bild zeigt die Seite seine Beschreibung, seinen Fotografen (siehe [[Objects/de#Der Fotograf|Der Fotograf]]) und woher es stammt.
 
 <!--T:12-->
 == Quellenangaben ==
@@ -172,7 +172,7 @@ Im Fenster:
 
 <!--T:16-->
 An zwei weiteren Stellen lassen sich Quellen zuordnen:
-* '''Beim Hochladen von Abbildungen''': Der ''[[Objects/de#Ein Werk anlegen|Massen-Upload neuer Objekte]]'' und das Hochladen einer einzelnen Abbildung haben das optionale Feld ''Quelle dieser Bilder''. Jedes Bild des Uploads erhält eine Quellenangabe zu dieser Quelle, die festhält, woher die Dateien stammen. Die Quelle ist nicht der Fotograf; dieser wird bei der Abbildung selbst genannt.
+* '''Beim Hochladen von Abbildungen''': Der ''[[Objects/de#Ein Werk anlegen|Massen-Upload neuer Objekte]]'' und das Hochladen einer einzelnen Abbildung haben das optionale Feld ''Quelle dieser Bilder''. Jedes Bild des Uploads erhält eine Quellenangabe zu dieser Quelle, die festhält, woher die Dateien stammen. Die Quelle ist nicht der [[Objects/de#Der Fotograf|Fotograf]]; dieser wird bei der Abbildung selbst genannt.
 * '''Beim Kopieren eines Werks''': ''Datensatzkopie erstellen'' führt jede Quelle des Originals auf, jede mit einem eigenen Häkchen. Die zum ganzen Werk und zu ganzen Bestandteilen, Auflagen und Zuständen sind zu Beginn angehakt, die übrigen nicht (siehe [[Objects/de#Ein Werk anlegen|Ein Werk anlegen]]).
 
 <!--T:17-->

@@ -75,7 +75,7 @@ The directory holds sensitive information: who owns what, who bought what and fo
 {| class="wikitable"
 ! Setting !! Effect
 |-
-| '''Public (shown on open.cr)''' || Unticked: open.cr does not show the entry's page, and public pages show ''Private collection'', ''Transactions are private'' or ''private data'' instead of its name. In the editors' view, the editors of the catalogues it is linked to see it.
+| '''Public (shown on open.cr)''' || Unticked: open.cr does not show the entry's page, and public pages show ''Private collection'', ''Transactions are private'' or ''private data'' instead of its name; under a photo that the entry took, ''© Image protected by copyright'' (see [[Objects#The photographer|The photographer]]). In the editors' view, the editors of the catalogues it is linked to see it.
 |-
 | '''Collection private''' || The entry's public page does not show the list ''Artists in the collection'', and the entry is not named as the recipient of a dedication.
 |-

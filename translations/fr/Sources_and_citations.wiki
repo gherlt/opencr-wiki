@@ -104,7 +104,7 @@ Chaque type a ses propres rôles. Un rôle marqué ''obligatoire'' doit nommer u
 Tout rédacteur peut créer une source. Elle est enregistrée aussitôt (''Enregistrer la source et l’utiliser'' dans la fenêtre de citation, ''Enregistrer la source'' lors du téléversement d’images), indépendamment de la fiche en cours de modification, et elle peut dès lors être citée dans n’importe quel catalogue. Seuls le rédacteur qui l’a créée et l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] peuvent modifier une source.
 
 <!--T:11-->
-Les scans ou les photographies d’une source, comme une lettre ou un certificat, s’ajoutent sur la page de la source avec ''Ajouter des scans'' ; seuls ceux qui peuvent modifier la source peuvent le faire.
+Les scans ou les photographies d’une source, comme une lettre ou un certificat, s’ajoutent sur la page de la source avec ''Ajouter des scans'' ; seuls ceux qui peuvent modifier la source peuvent le faire. Sous chacune de ces images, la page montre sa description, son photographe (voir [[Objects/fr#Le photographe|Le photographe]]) et sa provenance.
 
 <!--T:12-->
 == Citations ==
@@ -172,7 +172,7 @@ Dans la fenêtre :
 
 <!--T:16-->
 Deux autres endroits permettent d’ajouter des sources :
-* '''Téléverser des images''' : ''[[Objects/fr#Créer une œuvre|Téléversement en masse de nouvelles œuvres]]'' et le téléversement d’une seule image ont le champ facultatif ''Source de ces images''. Chaque image du téléversement reçoit une citation de cette source, qui indique d’où viennent les fichiers. Il ne s’agit pas du photographe, qui est mentionné sur l’image elle-même.
+* '''Téléverser des images''' : ''[[Objects/fr#Créer une œuvre|Téléversement en masse de nouvelles œuvres]]'' et le téléversement d’une seule image ont le champ facultatif ''Source de ces images''. Chaque image du téléversement reçoit une citation de cette source, qui indique d’où viennent les fichiers. Il ne s’agit pas du [[Objects/fr#Le photographe|photographe]], qui est mentionné sur l’image elle-même.
 * '''Copier une œuvre''' : ''Dupliquer la fiche'' énumère toutes les sources de l’original, chacune avec sa propre case. Celles de l’œuvre entière et celles des parties, éditions et états entiers sont cochées au départ, les autres non (voir [[Objects/fr#Créer une œuvre|Créer une œuvre]]).
 
 <!--T:17-->

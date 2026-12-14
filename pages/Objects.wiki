@@ -260,11 +260,40 @@ Both lists can also be filled from the other side: from the [[Publications|publi
 Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', or for many new works at once with ''Mass New Objects Upload''. ''Images management'' lists the work's images; there, ''Edit record'' opens an image's pop-up. For each image:
 * '''Set as main image for web''' (public images only) makes it the work's only main image, the thumbnail in lists and galleries, and moves it to the front. Each work should have '''exactly one'''. The list ''Objects with several or no main image'' in ''[[#Before publishing|Data maintenance]]'' finds works whose images include no main image, or several.
 * '''Use for web''' and '''Use for CR''' mark the images meant for the website and for the printed catalogue raisonné. Thumbnails in search results come only from images with ''Use for web'' ticked; the artwork's own page shows all its public images.
-* Choose the photographer in '''Photographer (directory)''' and tick ''Name the photographer under the image'' to show the credit. Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
+* '''Photographer (directory)''' and ''Name the photographer under the image'' record who took the photo and whether visitors read the name (see [[#The photographer|The photographer]]).
+* Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
 * '''Relationship of the image to the work''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it at ''ordinary picture'' for a picture of the work as it is now.
 * Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own. The page ''Individual copies'' shows them under each copy; click one to enlarge it.
 * The arrows ▲ and ▼ in ''Images management'' change the order of the images.
 * Never rename an image file by hand, and remove images only through the image tools. Otherwise the catalogue and the stored files drift apart.
+
+<!--T:49-->
+=== The photographer ===
+A photo can be protected by copyright itself, apart from the work it shows. Recording the photographer is optional: a catalogue that only shows works does not need it, while for a printed catalogue it helps to know who took each photo.
+
+<!--T:50-->
+The photographer is an entry of the [[Directory|directory]]. Choose it when you upload the image, under ''Photographer ID'', or later in the image's pop-up, under ''Photographer (directory)''. A tick says whether the name is shown: ''Show Photographer'' in the upload, ''Name the photographer under the image'' in the pop-up. On the record's page, visitors then read under the image:
+
+<!--T:51-->
+{| class="wikitable"
+! What you recorded !! What visitors read
+|-
+| The photographer, with the tick; the directory entry is public || ''© Photography:'' and the name, which links to the entry
+|-
+| The photographer, with the tick; the directory entry is not public || ''© Image protected by copyright''
+|-
+| The photographer, without the tick || ''© Image protected by copyright''
+|-
+| No photographer || nothing
+|}
+
+<!--T:52-->
+* '''A private person''' is not named by accident: the form for a new directory entry leaves a person's ''Public'' unticked at first. If the photographer agrees to be named, make the entry public; the address and the contact details have ''Public'' ticks of their own and can stay private (see [[Directory#What the public sees|What the public sees]]).
+* '''Editors''' who may see an entry that is not public read the name under the image in ''Edit Mode''. Without the tick, the name is only in the image's pop-up.
+* '''Sources of the image''': when the name is not shown, visitors do not see the image's [[Sources and citations|sources]] either, because a source such as "Information from Mr X" would give the name away.
+
+<!--T:53-->
+The same holds for the images of artists, directory entries, events, publications and sources.
 
 <!--T:26-->
 == Finding and merging duplicates ==

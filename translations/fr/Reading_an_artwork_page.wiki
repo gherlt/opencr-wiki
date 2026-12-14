@@ -6,7 +6,7 @@ La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catal
 
 <!--T:2-->
 == En haut de la page ==
-* Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. Pour une [[Glossary/fr#Suite|suite]], la page montre les images des œuvres qui la composent.
+* Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. La ligne sous une image nomme son photographe ; ''© Image protégée par le droit d’auteur'' signifie que le photographe est connu, mais n’est pas nommé. Pour une [[Glossary/fr#Suite|suite]], la page montre les images des œuvres qui la composent.
 * L’'''artiste''' et la '''Référence''' de l’œuvre : son numéro dans le [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]].
 * Le '''titre''', le '''type d’œuvre''' (tableau, estampe, sculpture, etc.), la '''date''' et le '''lieu''' de création. Les dates peuvent être approximatives ; des mots comme ''approximatif'', ''avant'' ou ''après'' indiquent leur degré de certitude.
 * Pour les œuvres qui font partie d’une '''suite''' ou d’un autre groupe (un portfolio, une série, un livre) : le groupe auquel elles appartiennent et leur position dans celui-ci. Sur la fiche du groupe lui-même : les œuvres qu’il comprend.

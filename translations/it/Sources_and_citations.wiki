@@ -104,7 +104,7 @@ Ogni tipo ha i propri ruoli. Un ruolo contrassegnato come ''obbligatorio'' deve 
 Ogni curatore può creare una fonte. La fonte viene salvata subito (''Salva la fonte e usala'' nella finestra delle citazioni, ''Salva la fonte'' nel caricamento delle immagini), indipendentemente dalla scheda che si sta modificando, e da quel momento può essere citata in qualsiasi catalogo. Una fonte può essere modificata solo dal curatore che l’ha creata e dall’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]].
 
 <!--T:11-->
-Le scansioni o le fotografie di una fonte, per esempio di una lettera o di un certificato, si aggiungono nella pagina della fonte con ''Aggiungi scansioni''; può farlo chi ha il diritto di modificare la fonte.
+Le scansioni o le fotografie di una fonte, per esempio di una lettera o di un certificato, si aggiungono nella pagina della fonte con ''Aggiungi scansioni''; può farlo chi ha il diritto di modificare la fonte. Sotto ciascuna, la pagina mostra la descrizione, il fotografo (si veda [[Objects/it#Il fotografo|Il fotografo]]) e la provenienza.
 
 <!--T:12-->
 == Citazioni ==
@@ -172,7 +172,7 @@ Nella finestra:
 
 <!--T:16-->
 Le fonti si collegano anche in altri due punti:
-* '''Caricamento di immagini''': ''[[Objects/it#Creare un’opera|Caricamento in massa di nuove opere]]'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del fotografo, che è indicato nell’immagine stessa.
+* '''Caricamento di immagini''': ''[[Objects/it#Creare un’opera|Caricamento in massa di nuove opere]]'' e il caricamento di una singola immagine hanno il campo facoltativo ''Fonte di queste immagini''. Ogni immagine del caricamento riceve una citazione di quella fonte, che registra da dove provengono i file. Non si tratta del [[Objects/it#Il fotografo|fotografo]], che è indicato nell’immagine stessa.
 * '''Copia di un’opera''': ''Duplica la scheda'' elenca tutte le fonti dell’originale, ciascuna con la propria casella. Quelle dell’opera intera e quelle di parti, edizioni e stati interi sono selezionate all’inizio, le altre no (si veda [[Objects/it#Creare un’opera|Creare un’opera]]).
 
 <!--T:17-->

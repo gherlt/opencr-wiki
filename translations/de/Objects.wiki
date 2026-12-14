@@ -260,11 +260,40 @@ Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publi
 Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Bearbeitungsmodus'' hoch oder für viele neue Werke auf einmal mit ''Massen-Upload neuer Objekte''. ''Bildermanagement'' listet die Abbildungen des Werks auf; dort öffnet ''Datensatz bearbeiten'' das Pop-up einer Abbildung. Für jede Abbildung gilt:
 * '''Als Hauptbild Web festlegen''' (nur bei öffentlichen Abbildungen) macht sie zum einzigen Hauptbild des Werks, zum Vorschaubild in Listen und Galerien, und stellt sie an den Anfang. Jedes Werk sollte '''genau eines''' haben. Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''[[#Vor dem Veröffentlichen|Datenpflege]]'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
 * '''Für Web benutzen''' und '''Für WVZ benutzen''' kennzeichnen die Abbildungen, die für die Website und für das gedruckte Werkverzeichnis bestimmt sind. Vorschaubilder in Suchergebnissen stammen nur von Abbildungen mit Haken bei ''Für Web benutzen''; die Seite des Werks selbst zeigt alle seine öffentlichen Abbildungen.
-* Wählen Sie den Fotografen unter '''Fotograf (Adressbuch)''' und haken Sie ''Fotografen unter dem Bild nennen'' an, um den Bildnachweis anzuzeigen. Beschreiben Sie, was die Abbildung zeigt (Vorderseite, Rückseite, Detail, Signatur), und verwenden Sie den eigenen Haken ''Öffentlich'' der Abbildung.
+* '''Fotograf (Adressbuch)''' und ''Fotografen unter dem Bild nennen'' halten fest, wer das Foto gemacht hat und ob Besucher den Namen lesen (siehe [[#Der Fotograf|Der Fotograf]]).
+* Beschreiben Sie, was die Abbildung zeigt (Vorderseite, Rückseite, Detail, Signatur), und verwenden Sie den eigenen Haken ''Öffentlich'' der Abbildung.
 * '''Beziehung des Bildes zum Werk''' gibt an, wenn eine Abbildung kein gewöhnliches Bild des Werks ist: ''Historische Ansicht'' (ein früherer Zustand), ''Vergleichsabbildung'', ''Rekonstruktion'', ''Restaurierungsaufnahme'' und andere. Sie steht in der Bildunterschrift. Für ein Bild des Werks, wie es heute ist, lassen Sie ''gewöhnliche Aufnahme'' stehen.
 * Abbildungen werden für das Werk als Ganzes hochgeladen und verwaltet; ein Einzelexemplar kann auch eigene Abbildungen haben. Die Seite ''Einzelexemplare'' zeigt sie unter jedem Exemplar; ein Klick vergrößert sie.
 * Die Pfeile ▲ und ▼ im ''Bildermanagement'' ändern die Reihenfolge der Abbildungen.
 * Benennen Sie eine Bilddatei nie von Hand um, und entfernen Sie Abbildungen nur über die Bildwerkzeuge. Sonst laufen Werkverzeichnis und gespeicherte Dateien auseinander.
+
+<!--T:49-->
+=== Der Fotograf ===
+Ein Foto kann selbst urheberrechtlich geschützt sein, unabhängig von dem Werk, das es zeigt. Den Fotografen zu erfassen ist freiwillig: Ein Werkverzeichnis, das nur Werke zeigt, braucht ihn nicht; für ein gedrucktes Werkverzeichnis hilft es zu wissen, wer jedes Foto gemacht hat.
+
+<!--T:50-->
+Der Fotograf ist ein Eintrag im [[Directory/de|Adressbuch]]. Wählen Sie ihn beim Hochladen der Abbildung unter ''ID Fotograf'' oder später im Pop-up der Abbildung unter ''Fotograf (Adressbuch)''. Ein Haken bestimmt, ob der Name gezeigt wird: ''Fotograf anzeigen'' beim Hochladen, ''Fotografen unter dem Bild nennen'' im Pop-up. Auf der Seite des Datensatzes lesen Besucher dann unter der Abbildung:
+
+<!--T:51-->
+{| class="wikitable"
+! Was Sie erfasst haben !! Was Besucher lesen
+|-
+| Der Fotograf, mit Haken; der Adressbucheintrag ist öffentlich || ''© Fotografie:'' und der Name, der zum Eintrag führt
+|-
+| Der Fotograf, mit Haken; der Adressbucheintrag ist nicht öffentlich || ''© Abbildung urheberrechtlich geschützt''
+|-
+| Der Fotograf, ohne Haken || ''© Abbildung urheberrechtlich geschützt''
+|-
+| Kein Fotograf || nichts
+|}
+
+<!--T:52-->
+* '''Eine Privatperson''' wird nicht aus Versehen genannt: Im Formular für einen neuen Adressbucheintrag ist der Haken ''Öffentlich'' bei einer Person zunächst nicht gesetzt. Ist der Fotograf damit einverstanden, genannt zu werden, machen Sie den Eintrag öffentlich; die Adresse und die Kontaktdaten haben eigene Haken ''Öffentlich'' und können privat bleiben (siehe [[Directory/de#Was die Öffentlichkeit sieht|Was die Öffentlichkeit sieht]]).
+* '''Bearbeiter''', die einen nicht öffentlichen Eintrag sehen dürfen, lesen den Namen im ''Bearbeitungsmodus'' unter der Abbildung. Ohne Haken steht der Name nur im Pop-up der Abbildung.
+* '''Quellen der Abbildung''': Wird der Name nicht gezeigt, sehen Besucher auch die [[Sources and citations/de|Quellen]] der Abbildung nicht, denn eine Quelle wie „Auskunft von Herrn X“ würde den Namen verraten.
+
+<!--T:53-->
+Dasselbe gilt für die Abbildungen von Künstlern, Adressbucheinträgen, Ereignissen, Publikationen und Quellen.
 
 <!--T:26-->
 == Dubletten finden und zusammenführen ==

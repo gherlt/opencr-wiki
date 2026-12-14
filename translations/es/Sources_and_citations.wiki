@@ -104,7 +104,7 @@ Cada tipo tiene sus propios papeles. Un papel marcado como ''obligatorio'' debe 
 Cualquier editor puede crear una fuente. Se guarda en el acto (''Guardar fuente y usarla'' en la ventana emergente de citas, ''Guardar fuente'' al subir imágenes), con independencia del registro que se está editando, y a partir de entonces puede citarse en cualquier catálogo. Una fuente solo pueden modificarla el editor que la creó y el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]].
 
 <!--T:11-->
-Los escaneos o fotografías de una fuente, como una carta o un certificado, se añaden en la página de la fuente con ''Añadir escaneos'', por quienes pueden modificar la fuente.
+Los escaneos o fotografías de una fuente, como una carta o un certificado, se añaden en la página de la fuente con ''Añadir escaneos'', por quienes pueden modificar la fuente. Bajo cada uno, la página muestra su descripción, su fotógrafo (véase [[Objects/es#El fotógrafo|El fotógrafo]]) y de dónde procede.
 
 <!--T:12-->
 == Citas ==
@@ -172,7 +172,7 @@ En la ventana:
 
 <!--T:16-->
 Hay otros dos lugares que asignan fuentes:
-* '''Al subir imágenes''': la ''[[Objects/es#Crear una obra|Carga masiva de nuevos objetos]]'' y la carga de una sola imagen tienen el campo opcional ''Fuente de estas imágenes''. Cada imagen de la carga recibe una cita de esa fuente, que deja constancia de dónde proceden los archivos. La fuente no es el fotógrafo, que figura en la propia imagen.
+* '''Al subir imágenes''': la ''[[Objects/es#Crear una obra|Carga masiva de nuevos objetos]]'' y la carga de una sola imagen tienen el campo opcional ''Fuente de estas imágenes''. Cada imagen de la carga recibe una cita de esa fuente, que deja constancia de dónde proceden los archivos. La fuente no es el [[Objects/es#El fotógrafo|fotógrafo]], que figura en la propia imagen.
 * '''Al copiar una obra''': ''Duplicar registro'' enumera todas las fuentes del original, cada una con su propia casilla. Las de la obra entera y las de partes, ediciones y estados enteros están marcadas al principio; las demás, no (véase [[Objects/es#Crear una obra|Crear una obra]]).
 
 <!--T:17-->

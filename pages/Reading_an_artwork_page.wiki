@@ -6,7 +6,7 @@ The page of an artwork (''Object details'') brings together everything the catal
 
 <!--T:2-->
 == At the top ==
-* '''Images''' of the work. Click an image to enlarge it. For a [[Glossary#Suite|suite]], the page shows the images of the works in the suite.
+* '''Images''' of the work. Click an image to enlarge it. The line under an image names its photographer; ''© Image protected by copyright'' means that the photographer is known, but not named. For a [[Glossary#Suite|suite]], the page shows the images of the works in the suite.
 * The '''artist''' and the work's '''Reference''': its number in the [[Glossary#CatalogueRaisonne|catalogue raisonné]].
 * The '''title''', the '''type of work''' (painting, print, sculpture and so on), the '''date''' and the '''place''' of creation. Dates can be approximate; words such as ''approximate'', ''before'' or ''after'' say how certain they are.
 * For works in a '''suite''' or another group (a portfolio, a series, a book): the group they belong to and their position in it. On the record of the group itself: the works it includes.

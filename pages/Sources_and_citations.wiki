@@ -104,7 +104,7 @@ Each type has its own roles. A role marked ''required'' must name a person or be
 Any editor can create a source. It is saved at once (''Save source and use it'' in the citation pop-up, ''Save source'' in image uploads), independently of the record being edited, and from then on it can be cited in any catalogue. A source can be changed only by the editor who created it and by the [[Glossary#PlatformAdministrator|platform administrator]].
 
 <!--T:11-->
-Scans or photographs of a source, such as a letter or a certificate, are added on the source's page with ''Add scans'', by those who may change the source.
+Scans or photographs of a source, such as a letter or a certificate, are added on the source's page with ''Add scans'', by those who may change the source. Under each of them, the page shows its description, its photographer (see [[Objects#The photographer|The photographer]]) and where it came from.
 
 <!--T:12-->
 == Citations ==
@@ -172,7 +172,7 @@ In the pop-up:
 
 <!--T:16-->
 Two other places attach sources:
-* '''Uploading images''': ''[[Objects#Creating an object|Mass New Objects Upload]]'' and the upload of a single image have the optional field ''Source of these images''. Every image of the upload gets a citation to that source, which records where the files came from. This is not the photographer, who is credited on the image itself.
+* '''Uploading images''': ''[[Objects#Creating an object|Mass New Objects Upload]]'' and the upload of a single image have the optional field ''Source of these images''. Every image of the upload gets a citation to that source, which records where the files came from. This is not the [[Objects#The photographer|photographer]], who is credited on the image itself.
 * '''Copying an artwork''': ''Duplicate record'' lists every source of the original, each with its own tick. Those on the whole work and on whole parts, editions and states are ticked at first, the others are not (see [[Objects#Creating an object|Creating an object]]).
 
 <!--T:17-->

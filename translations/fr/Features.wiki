@@ -55,7 +55,7 @@ Les fonctionnalités ci-dessous s’adressent à ceux qui élaborent un catalogu
 * '''Plusieurs langues.''' Les biographies, les descriptions, les titres et les notes peuvent être rédigés dans chaque langue ; les notes publiques sans traduction sont traduites automatiquement. Voir [[How openCR is structured/fr#Langues|Langues]].
 * '''Des lecteurs sans droits de modification.''' Un commissaire d’exposition ou un héritier peut être autorisé à voir tout le catalogue, avec les œuvres qui ne sont pas encore publiées, sans pouvoir rien modifier. Voir [[Building a catalogue raisonné/fr#Qui peut faire quoi|Qui peut faire quoi]].
 * '''La mention des catalogueurs.''' La page de chaque œuvre peut nommer les personnes qui ont établi le catalogue. Voir [[Artists/fr#Catalogueurs|Catalogueurs]].
-* '''Les images et les droits.''' Chaque image peut mentionner son photographe. Les images des artistes dont les droits sont gérés par une [[Glossary/fr#CollectingSociety|société de gestion collective]] ne sont pas affichées sur open.cr. Voir [[Objects/fr#Images|Images]].
+* '''Les images et les droits.''' Chaque image peut mentionner son photographe, ou indiquer seulement qu’elle est protégée par le droit d’auteur. Les images des artistes dont les droits sont gérés par une [[Glossary/fr#CollectingSociety|société de gestion collective]] ne sont pas affichées sur open.cr. Voir [[Objects/fr#Images|Images]].
 * '''Vers le livre imprimé.''' Des maquettes avec une ou deux œuvres par page, et des fichiers (XML) que peut lire Adobe InDesign, un logiciel de mise en page de livres.
 
 <!--T:8-->

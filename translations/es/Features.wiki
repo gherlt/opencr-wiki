@@ -55,7 +55,7 @@ Las funciones siguientes son para quienes elaboran un catálogo. Por dónde empe
 * '''Varios idiomas.''' Biografías, descripciones, títulos y observaciones pueden redactarse en cada idioma; las observaciones públicas sin traducción se traducen automáticamente. Véase [[How openCR is structured/es#Idiomas|Idiomas]].
 * '''Lectores sin derechos de edición.''' A un comisario o a un heredero se le puede permitir ver el catálogo completo, con las obras aún no publicadas, sin que pueda cambiar nada. Véase [[Building a catalogue raisonné/es#Quién puede hacer qué|Quién puede hacer qué]].
 * '''Reconocimiento a los catalogadores.''' La página de cada obra puede nombrar a las personas que elaboraron el catálogo. Véase [[Artists/es#Catalogadores|Catalogadores]].
-* '''Imágenes y derechos.''' Cada imagen puede nombrar a su fotógrafo. Las imágenes de artistas cuyos derechos administra una [[Glossary/es#CollectingSociety|entidad de gestión]] no se muestran en open.cr. Véase [[Objects/es#Imágenes|Imágenes]].
+* '''Imágenes y derechos.''' Cada imagen puede nombrar a su fotógrafo, o decir solo que está protegida por derechos de autor. Las imágenes de artistas cuyos derechos administra una [[Glossary/es#CollectingSociety|entidad de gestión]] no se muestran en open.cr. Véase [[Objects/es#Imágenes|Imágenes]].
 * '''Camino del libro impreso.''' Borradores maquetados con una o dos obras por página, y ficheros (XML) que lee Adobe InDesign, un programa para maquetar libros.
 
 <!--T:8-->

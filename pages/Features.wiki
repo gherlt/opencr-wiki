@@ -55,7 +55,7 @@ The features below are for those who build a catalogue. Where to begin: [[Buildi
 * '''Several languages.''' Biographies, descriptions, titles and notes can be written in each language; public notes without a translation are translated automatically. See [[How openCR is structured#Languages|Languages]].
 * '''Readers without editing rights.''' A curator or an heir can be allowed to see the whole catalogue, with the works not published yet, without being able to change anything. See [[Building a catalogue raisonné#Who can do what|Who can do what]].
 * '''Credit for the cataloguers.''' The page of every work can name the people who compiled the catalogue. See [[Artists#Cataloguers|Cataloguers]].
-* '''Images and rights.''' Each image can credit its photographer. Images of artists whose rights are managed by a [[Glossary#CollectingSociety|collecting society]] are not shown on open.cr. See [[Objects#Images|Images]].
+* '''Images and rights.''' Each image can credit its photographer, or say only that it is protected by copyright. Images of artists whose rights are managed by a [[Glossary#CollectingSociety|collecting society]] are not shown on open.cr. See [[Objects#Images|Images]].
 * '''On the way to the printed book.''' Draft layouts with one or two works per page, and files (XML) that Adobe InDesign, a program for designing books, can read.
 
 <!--T:8-->

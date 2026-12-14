@@ -75,7 +75,7 @@ El directorio contiene información delicada: quién posee qué, quién compró 
 {| class="wikitable"
 ! Ajuste !! Efecto
 |-
-| '''Público (se muestra en open.cr)''' || Sin marcar: open.cr no muestra la página de la entrada, y las páginas públicas muestran ''Colección privada'', ''Transacciones privadas'' o ''Datos privados'' en lugar de su nombre. En la vista de los editores, la ven los editores de los catálogos a los que está vinculada.
+| '''Público (se muestra en open.cr)''' || Sin marcar: open.cr no muestra la página de la entrada, y las páginas públicas muestran ''Colección privada'', ''Transacciones privadas'' o ''Datos privados'' en lugar de su nombre; bajo una foto hecha por la entrada, ''© Imagen protegida por derechos de autor'' (véase [[Objects/es#El fotógrafo|El fotógrafo]]). En la vista de los editores, la ven los editores de los catálogos a los que está vinculada.
 |-
 | '''Colección: privada''' || La página pública de la entrada no muestra la lista ''Artistas en la colección'', y la entrada no se nombra como destinataria de una dedicatoria.
 |-

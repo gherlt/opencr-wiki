@@ -75,7 +75,7 @@ Das Adressbuch enthält heikle Informationen: wer was besitzt, wer was gekauft h
 {| class="wikitable"
 ! Einstellung !! Wirkung
 |-
-| '''Öffentlich (auf open.cr sichtbar)''' || Ohne Haken: open.cr zeigt die Seite des Eintrags nicht, und öffentliche Seiten zeigen statt seines Namens ''Privatsammlung'', ''Transaktionen sind privat'' oder ''Private Daten''. In der Ansicht der Bearbeiter sehen ihn die Bearbeiter der Werkverzeichnisse, mit denen er verknüpft ist.
+| '''Öffentlich (auf open.cr sichtbar)''' || Ohne Haken: open.cr zeigt die Seite des Eintrags nicht, und öffentliche Seiten zeigen statt seines Namens ''Privatsammlung'', ''Transaktionen sind privat'' oder ''Private Daten'', unter einem Foto, das von dem Eintrag stammt, ''© Abbildung urheberrechtlich geschützt'' (siehe [[Objects/de#Der Fotograf|Der Fotograf]]). In der Ansicht der Bearbeiter sehen ihn die Bearbeiter der Werkverzeichnisse, mit denen er verknüpft ist.
 |-
 | '''Sammlung: privat''' || Die öffentliche Seite des Eintrags zeigt die Liste ''Künstler in der Sammlung'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
 |-

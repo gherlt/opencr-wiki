@@ -75,7 +75,7 @@ La rubrica contiene informazioni delicate: chi possiede che cosa, chi ha comprat
 {| class="wikitable"
 ! Impostazione !! Effetto
 |-
-| '''Pubblica (visibile su open.cr)''' || Deselezionato: open.cr non mostra la pagina della voce, e le pagine pubbliche indicano ''Collezione privata'', ''Le transazioni sono private'' o ''dati privati'' al posto del suo nome. Nella vista dei curatori la vedono i curatori dei cataloghi a cui è collegata.
+| '''Pubblica (visibile su open.cr)''' || Deselezionato: open.cr non mostra la pagina della voce, e le pagine pubbliche indicano ''Collezione privata'', ''Le transazioni sono private'' o ''dati privati'' al posto del suo nome; sotto una foto scattata da questa voce, ''© Immagine protetta dal diritto d’autore'' (si veda [[Objects/it#Il fotografo|Il fotografo]]). Nella vista dei curatori la vedono i curatori dei cataloghi a cui è collegata.
 |-
 | '''Collezione: privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata come destinataria di una dedica.
 |-

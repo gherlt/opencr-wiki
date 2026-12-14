@@ -75,7 +75,7 @@ Le carnet d’adresses contient des informations sensibles : qui possède quoi, 
 {| class="wikitable"
 ! Réglage !! Effet
 |-
-| '''Publique (affichée sur open.cr)''' || Non coché : open.cr n’affiche pas la page de l’entrée, et les pages publiques montrent ''Collection privée'', ''Les transactions sont privées'' ou ''données privées'' au lieu de son nom. Dans la vue des rédacteurs, les rédacteurs des catalogues auxquels elle est associée la voient.
+| '''Publique (affichée sur open.cr)''' || Non coché : open.cr n’affiche pas la page de l’entrée, et les pages publiques montrent ''Collection privée'', ''Les transactions sont privées'' ou ''données privées'' au lieu de son nom ; sous une photo prise par cette entrée, ''© Image protégée par le droit d’auteur'' (voir [[Objects/fr#Le photographe|Le photographe]]). Dans la vue des rédacteurs, les rédacteurs des catalogues auxquels elle est associée la voient.
 |-
 | '''Collection : privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
 |-

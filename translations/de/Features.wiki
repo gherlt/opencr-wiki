@@ -55,7 +55,7 @@ Die folgenden Funktionen sind für alle, die ein Werkverzeichnis aufbauen. Womit
 * '''Mehrere Sprachen.''' Biographien, Beschreibungen, Titel und Anmerkungen lassen sich in jeder Sprache verfassen; öffentliche Anmerkungen ohne Übersetzung werden automatisch übersetzt. Siehe [[How openCR is structured/de#Sprachen|Sprachen]].
 * '''Leser ohne Bearbeitungsrechte.''' Kuratoren oder Erben können das ganze Werkverzeichnis mit den noch nicht veröffentlichten Werken sehen, ohne etwas ändern zu können. Siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]].
 * '''Die Katalogisierer werden genannt.''' Die Seite jedes Werks kann die Personen nennen, die das Werkverzeichnis erarbeitet haben. Siehe [[Artists/de#Katalogisierer|Katalogisierer]].
-* '''Bilder und Rechte.''' Jede Abbildung kann ihren Fotografen nennen. Abbildungen von Künstlern, deren Rechte eine [[Glossary/de#CollectingSociety|Verwertungsgesellschaft]] wahrnimmt, werden auf open.cr nicht gezeigt. Siehe [[Objects/de#Abbildungen|Abbildungen]].
+* '''Bilder und Rechte.''' Jede Abbildung kann ihren Fotografen nennen oder nur angeben, dass sie urheberrechtlich geschützt ist. Abbildungen von Künstlern, deren Rechte eine [[Glossary/de#CollectingSociety|Verwertungsgesellschaft]] wahrnimmt, werden auf open.cr nicht gezeigt. Siehe [[Objects/de#Abbildungen|Abbildungen]].
 * '''Auf dem Weg zum gedruckten Buch.''' Entwürfe mit einem oder zwei Werken je Seite und Dateien (XML), die Adobe InDesign lesen kann, ein Programm für die Buchgestaltung.
 
 <!--T:8-->

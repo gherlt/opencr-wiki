@@ -260,11 +260,40 @@ Entrambi gli elenchi si possono compilare anche dall’altro lato: dalla [[Publi
 Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''Modalità di modifica'', oppure, per molte opere nuove in una volta, con ''Caricamento in massa di nuove opere''. ''Gestione delle immagini'' elenca le immagini dell’opera; lì ''Modifica la scheda'' apre la finestra di un’immagine. Per ogni immagine:
 * '''Imposta come immagine principale per il web''' (solo per immagini pubbliche) la rende l’unica immagine principale dell’opera, la miniatura negli elenchi e nelle gallerie, e la mette al primo posto. Ogni opera dovrebbe averne '''esattamente una'''. L’elenco ''Opere con più immagini principali o nessuna'' in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'' trova le opere tra le cui immagini non c’è nessuna immagine principale, o ce n’è più di una.
 * '''Usa per il web''' e '''Usa per il CR''' segnano le immagini destinate al sito web e al catalogo ragionato a stampa. Le miniature nei risultati della ricerca provengono solo da immagini con ''Usa per il web'' selezionato; la pagina dell’opera mostra tutte le sue immagini pubbliche.
-* Scelga il fotografo in '''Fotografo (rubrica)''' e selezioni ''Indica il fotografo sotto l’immagine'' per mostrarne il nome. Descriva che cosa mostra l’immagine (recto, verso, dettaglio, firma) e usi la casella ''Pubblica'' propria dell’immagine.
+* '''Fotografo (rubrica)''' e ''Indica il fotografo sotto l’immagine'' registrano chi ha scattato la foto e se i visitatori ne leggono il nome (si veda [[#Il fotografo|Il fotografo]]).
+* Descriva che cosa mostra l’immagine (recto, verso, dettaglio, firma) e usi la casella ''Pubblica'' propria dell’immagine.
 * '''Relazione dell’immagine con l’opera''' indica quando un’immagine non è una normale riproduzione dell’opera: ''Veduta storica'' (uno stato precedente), ''Immagine comparativa'', ''Ricostruzione'', ''Immagine di restauro'' e altre. Compare nella didascalia. La lasci su ''immagine ordinaria'' per un’immagine dell’opera nel suo stato attuale.
 * Le immagini si caricano e si gestiscono per l’opera nel suo insieme; anche un singolo esemplare può avere immagini proprie. La pagina ''Singoli esemplari'' le mostra sotto ciascun esemplare; faccia clic su una di esse per ingrandirla.
 * Le frecce ▲ e ▼ in ''Gestione delle immagini'' cambiano l’ordine delle immagini.
 * Non rinomini mai a mano il file di un’immagine e rimuova le immagini solo con gli strumenti appositi. Altrimenti il catalogo e i file salvati non corrispondono più.
+
+<!--T:49-->
+=== Il fotografo ===
+Una foto può essere a sua volta protetta dal diritto d’autore, indipendentemente dall’opera che mostra. Indicare il fotografo è facoltativo: un catalogo che mostra soltanto opere non ne ha bisogno, mentre per un catalogo a stampa è utile sapere chi ha scattato ogni foto.
+
+<!--T:50-->
+Il fotografo è una voce della [[Directory/it|rubrica]]. Lo scelga quando carica l’immagine, in ''ID del fotografo'', oppure più tardi nella finestra dell’immagine, in ''Fotografo (rubrica)''. Una casella decide se il nome viene mostrato: ''Mostra il fotografo'' durante il caricamento, ''Indica il fotografo sotto l’immagine'' nella finestra. Nella pagina della scheda i visitatori leggono allora sotto l’immagine:
+
+<!--T:51-->
+{| class="wikitable"
+! Che cosa ha registrato !! Che cosa leggono i visitatori
+|-
+| Il fotografo, con la casella selezionata; la voce della rubrica è pubblica || ''© Fotografia:'' e il nome, che rimanda alla voce
+|-
+| Il fotografo, con la casella selezionata; la voce della rubrica non è pubblica || ''© Immagine protetta dal diritto d’autore''
+|-
+| Il fotografo, con la casella deselezionata || ''© Immagine protetta dal diritto d’autore''
+|-
+| Nessun fotografo || niente
+|}
+
+<!--T:52-->
+* '''Una persona privata''' non viene nominata per sbaglio: nel modulo per una nuova voce della rubrica, la casella ''Pubblica'' di una persona è all’inizio deselezionata. Se il fotografo è d’accordo a essere nominato, renda pubblica la voce; l’indirizzo e i recapiti hanno caselle proprie e possono restare privati (si veda [[Directory/it#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
+* '''I curatori''' che possono vedere una voce non pubblica leggono il nome sotto l’immagine in ''Modalità di modifica''. Con la casella deselezionata, il nome si trova solo nella finestra dell’immagine.
+* '''Fonti dell’immagine''': quando il nome non viene mostrato, i visitatori non vedono nemmeno le [[Sources and citations/it|fonti]] dell’immagine, perché una fonte come «Informazione del signor X» rivelerebbe il nome.
+
+<!--T:53-->
+Lo stesso vale per le immagini di artisti, voci della rubrica, eventi, pubblicazioni e fonti.
 
 <!--T:26-->
 == Trovare e unire i doppioni ==
