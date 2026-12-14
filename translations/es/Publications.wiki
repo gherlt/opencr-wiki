@@ -105,7 +105,7 @@ La sección '''Obras referenciadas''' enumera las obras que la publicación menc
 
 <!--T:14-->
 == Imágenes ==
-Las imágenes de la publicación, como su cubierta, se suben con la carga de imágenes y pertenecen a la publicación; la página las muestra en su columna derecha, en el ''Modo de edición'' bajo el encabezado ''Imágenes de la Publicación''. En el ''Modo de edición'', el lápiz de una imagen abre una ventana emergente para su casilla ''Pública'', su descripción en cada idioma y su fotógrafo. Las imágenes de una publicación compartida por varios artistas las modifica o elimina el administrador de la plataforma.
+Las imágenes de la publicación, como su cubierta, se suben con la carga de imágenes y pertenecen a la publicación; la página las muestra en su columna derecha, en el ''Modo de edición'' bajo el encabezado ''Imágenes de la Publicación''. En el ''Modo de edición'', el lápiz de una imagen abre una ventana emergente para su casilla ''Pública'', su descripción en cada idioma y su fotógrafo. Las imágenes de una publicación compartida por varios artistas las modifica o elimina el administrador de la plataforma. Cuando sube una imagen, openCR la compara con las imágenes de las demás publicaciones, eventos, entradas del directorio, artistas y fuentes que usted puede ver, y enlaza con el registro que ya la tiene. Elija ''Guardar de todos modos'' si la imagen corresponde de verdad a ambos, como las cubiertas parecidas de dos volúmenes, o ''No guardar esta foto''.
 
 <!--T:15-->
 == Antes de publicar ==

@@ -105,7 +105,7 @@ La section '''Œuvres référencées''' énumère les œuvres que la publication
 
 <!--T:14-->
 == Images ==
-Les images de la publication, comme sa couverture, se téléversent avec le téléversement d’images et appartiennent à la publication ; la page les montre dans sa colonne de droite, en ''Mode édition'' sous le titre ''Images de la publication''. En ''Mode édition'', le crayon d’une image ouvre une fenêtre contextuelle pour sa case ''Publique'', sa description dans chaque langue et son photographe. Les images d’une publication commune à plusieurs artistes sont modifiées ou supprimées par l’administrateur de la plateforme.
+Les images de la publication, comme sa couverture, se téléversent avec le téléversement d’images et appartiennent à la publication ; la page les montre dans sa colonne de droite, en ''Mode édition'' sous le titre ''Images de la publication''. En ''Mode édition'', le crayon d’une image ouvre une fenêtre contextuelle pour sa case ''Publique'', sa description dans chaque langue et son photographe. Les images d’une publication commune à plusieurs artistes sont modifiées ou supprimées par l’administrateur de la plateforme. Lorsque vous téléversez une image, openCR la compare avec les images des autres publications, événements, entrées du carnet d’adresses, artistes et sources que vous pouvez voir, et renvoie à une fiche qui l’a déjà. Choisissez ''Enregistrer quand même'' si l’image appartient à juste titre aux deux, comme les couvertures semblables de deux volumes, ou ''Ne pas enregistrer cette photo''.
 
 <!--T:15-->
 == Avant de publier ==

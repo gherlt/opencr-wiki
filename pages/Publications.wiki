@@ -105,7 +105,7 @@ The '''Referenced Objects''' section lists the artworks the publication mentions
 
 <!--T:14-->
 == Images ==
-Images of the publication, such as its cover, are uploaded with the image upload and belong to the publication; the page shows them in its right-hand column, in ''Edit Mode'' under the heading ''Publication Images''. In ''Edit Mode'', the pencil of an image opens a pop-up for its ''Public'' tick, its description in each language and its photographer. Images of a publication shared by several artists are changed or deleted by the platform administrator.
+Images of the publication, such as its cover, are uploaded with the image upload and belong to the publication; the page shows them in its right-hand column, in ''Edit Mode'' under the heading ''Publication Images''. In ''Edit Mode'', the pencil of an image opens a pop-up for its ''Public'' tick, its description in each language and its photographer. Images of a publication shared by several artists are changed or deleted by the platform administrator. When you upload an image, openCR compares it with the images of the other publications, events, directory entries, artists and sources that you can see, and links to a record that already has it. Choose ''Save anyway'' if the picture rightly belongs to both, as with the similar covers of two volumes, or ''Don't save this photo''.
 
 <!--T:15-->
 == Before publishing ==

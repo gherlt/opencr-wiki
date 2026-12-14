@@ -78,7 +78,7 @@ In una mostra itinerante, il ruolo di una persona o di un ente si può limitare 
 
 <!--T:13-->
 == Immagini ==
-Le immagini dell’evento, come vedute dell’allestimento, inviti o manifesti, appartengono all’evento. In ''Modalità di modifica'', l’icona (+) accanto a ''Immagini dell’evento'' apre il caricamento delle immagini in una nuova scheda del browser; la matita sotto un’immagine apre una finestra pop-up con la casella ''Pubblica'', la descrizione in ogni lingua, il fotografo e ''Imposta come immagine principale per il web'', che sceglie l’immagine mostrata quando si condivide l’evento. Le immagini di un evento comune a più artisti vengono modificate o eliminate dall’amministratore della piattaforma.
+Le immagini dell’evento, come vedute dell’allestimento, inviti o manifesti, appartengono all’evento. In ''Modalità di modifica'', l’icona (+) accanto a ''Immagini dell’evento'' apre il caricamento delle immagini in una nuova scheda del browser; la matita sotto un’immagine apre una finestra pop-up con la casella ''Pubblica'', la descrizione in ogni lingua, il fotografo e ''Imposta come immagine principale per il web'', che sceglie l’immagine mostrata quando si condivide l’evento. Le immagini di un evento comune a più artisti vengono modificate o eliminate dall’amministratore della piattaforma. Quando si carica un’immagine, openCR la confronta con le immagini degli altri eventi, delle pubblicazioni, delle voci della rubrica, degli artisti e delle fonti che Lei può vedere, e rimanda a una scheda che la ha già. Scelga ''Salva comunque'' se l’immagine appartiene a ragione a entrambe, come uno stesso manifesto per due tappe di una mostra itinerante, oppure ''Non salvare questa foto''.
 
 <!--T:19-->
 == Fonti e note ==

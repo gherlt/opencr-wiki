@@ -105,7 +105,7 @@ Der Abschnitt '''Referenzierte Werke''' listet die Werke auf, die die Publikatio
 
 <!--T:14-->
 == Abbildungen ==
-Abbildungen der Publikation, etwa ihr Umschlag, werden mit dem Bild-Upload hochgeladen und gehören zur Publikation; die Seite zeigt sie in ihrer rechten Spalte, im ''Bearbeitungsmodus'' unter der Überschrift ''Abbildungen Publikation''. Im ''Bearbeitungsmodus'' öffnet der Stift einer Abbildung ein Pop-up für ihren Haken ''Öffentlich'', ihre Beschreibung in jeder Sprache und ihren Fotografen. Abbildungen einer Publikation, die mehrere Künstler teilen, ändert oder löscht der Plattform-Administrator.
+Abbildungen der Publikation, etwa ihr Umschlag, werden mit dem Bild-Upload hochgeladen und gehören zur Publikation; die Seite zeigt sie in ihrer rechten Spalte, im ''Bearbeitungsmodus'' unter der Überschrift ''Abbildungen Publikation''. Im ''Bearbeitungsmodus'' öffnet der Stift einer Abbildung ein Pop-up für ihren Haken ''Öffentlich'', ihre Beschreibung in jeder Sprache und ihren Fotografen. Abbildungen einer Publikation, die mehrere Künstler teilen, ändert oder löscht der Plattform-Administrator. Wenn Sie eine Abbildung hochladen, vergleicht openCR sie mit den Abbildungen der anderen Publikationen, Ereignisse, Adressbucheinträge, Künstler und Quellen, die Sie sehen können, und verlinkt einen Datensatz, der sie schon hat. Wählen Sie ''Trotzdem speichern'', wenn das Bild zu Recht zu beiden gehört, wie bei den ähnlichen Umschlägen zweier Bände, oder ''Dieses Foto nicht speichern''.
 
 <!--T:15-->
 == Vor dem Veröffentlichen ==

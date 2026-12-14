@@ -78,7 +78,7 @@ Es la misma lista que la sección ''Exposiciones'' de una [[Objects/es|obra]], v
 
 <!--T:13-->
 == Imágenes ==
-Las imágenes del evento, como vistas de la instalación, invitaciones o carteles, pertenecen al evento. En el ''Modo de edición'', el icono de más junto a ''Imágenes del evento'' abre la carga de imágenes en una pestaña nueva; el lápiz bajo una imagen abre una ventana emergente para su casilla ''Pública'', su descripción en cada idioma, su fotógrafo y ''Fijar como imagen principal web'', que elige la imagen que se muestra cuando se comparte el evento. Las imágenes de un evento compartido por varios artistas las modifica o borra el administrador de la plataforma.
+Las imágenes del evento, como vistas de la instalación, invitaciones o carteles, pertenecen al evento. En el ''Modo de edición'', el icono de más junto a ''Imágenes del evento'' abre la carga de imágenes en una pestaña nueva; el lápiz bajo una imagen abre una ventana emergente para su casilla ''Pública'', su descripción en cada idioma, su fotógrafo y ''Fijar como imagen principal web'', que elige la imagen que se muestra cuando se comparte el evento. Las imágenes de un evento compartido por varios artistas las modifica o borra el administrador de la plataforma. Cuando sube una imagen, openCR la compara con las imágenes de los demás eventos, publicaciones, entradas del directorio, artistas y fuentes que usted puede ver, y enlaza con el registro que ya la tiene. Elija ''Guardar de todos modos'' si la imagen corresponde de verdad a ambos, como un mismo cartel para dos sedes de una exposición itinerante, o ''No guardar esta foto''.
 
 <!--T:19-->
 == Fuentes y notas ==
