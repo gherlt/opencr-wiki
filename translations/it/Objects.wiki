@@ -25,11 +25,42 @@ Ci sono diverse vie, che portano tutte allo stesso tipo di scheda:
 * '''Creazione semplice di un’opera''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'': il modo più rapido per aggiungere una singola opera con la sua immagine.
 * '''Creazione semplice di un’opera – passo per passo''' nel ''Menu PRO'': la stessa cosa, in un modulo che guida attraverso i dati dell’opera un passo alla volta.
 * '''Caricamento in massa di nuove opere''' in ''Caricamento in massa'': crea un’opera per ogni immagine caricata, per un’intera cartella in una volta. Una schermata di valori predefiniti si applica a tutto il lotto: tra gli altri il tipo di opera, l’anno di creazione, il titolo, la [[Glossary/it#Suite|suite]], un modello, i [[Artists/it#Tag|tag]], le misure, il fotografo e le impostazioni delle immagini, gli attributi, fino a due persone o enti e una fonte che viene citata in ogni immagine caricata; tutto il resto si aggiunge in seguito, opera per opera.
-* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Oppure si creano tutte le opere in una volta e si assegna il tipo più avanti (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]). Le foto che stanno insieme possono diventare una sola opera o un intero gruppo di opere (si veda [[#Foto che stanno insieme|Foto che stanno insieme]]). Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
+* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si possono ritagliare le foto rimaste e cercare ancora una volta le loro opere nel catalogo (si veda [[#Prima di inserire una foto|Prima di inserire una foto]]). Poi si inserisce ciascuna foto come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Oppure si creano tutte le opere in una volta e si assegna il tipo più avanti (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]). Le foto che stanno insieme possono diventare una sola opera o un intero gruppo di opere (si veda [[#Foto che stanno insieme|Foto che stanno insieme]]). Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
 * '''Duplica la scheda''', in alto nella pagina di un’opera in ''[[Glossary/it#EditMode|Modalità di modifica]]'', apre una pagina in una nuova scheda del browser. Lì si può dare un titolo alla copia e selezionare che cosa copiare: le parti, le [[Glossary/it#Edition|edizioni]] e gli stati; i dati dell’opera e di ciascuno di questi elementi, come materiali, dimensioni, attributi, [[Glossary/it#Agent|persone ed enti]] e date; e ciò che appartiene solo all’opera, come il suo posto in una suite, gli altri titoli, i tag, le opere correlate, i riferimenti e la provenienza. Sotto, ''Note e fonti'' elenca tutte le note e le fonti dell’originale, ciascuna con la propria casella. Quelle dell’opera intera e quelle di parti, edizioni e stati interi sono selezionate all’inizio, e per la maggior parte delle copie basta così. Quelle di singoli campi, sezioni e voci vengono copiate solo se le si seleziona; quelle di ciò che non viene copiato non si possono selezionare. Se non si indica un titolo, quello della copia inizia con «copy of»; il riferimento inizia sempre così. Le attribuzioni non vengono copiate.
 
 <!--T:4-->
 Una nuova opera nasce '''pubblica''': la casella ''Pubblica'' è già selezionata nella Creazione semplice di un’opera e nel modulo passo per passo, e così ''Opera pubblica'' tra i valori di entrambi i caricamenti in massa. La deselezioni per tenere l’opera come [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|bozza]] finché non decide di pubblicarla. ''Duplica la scheda'' fa eccezione: lì la casella ''Pubblica'' all’inizio non è selezionata, anche se l’originale è pubblico.
+
+<!--T:42-->
+=== Prima di inserire una foto ===
+Il controllo automatico del ''Caricamento in massa con controllo dei doppioni'' trova le copie della stessa foto, in qualsiasi dimensione o colore. Può sfuggirgli un’opera che è nel catalogo con un’altra foto, per esempio una con la cornice o una di un dettaglio. Per questo, nel passo 4, ''Nuove opere'', ogni foto ha dei pulsanti per guardare più a fondo. Non servono se sa che le sue foto mostrano opere nuove.
+
+<!--T:43-->
+'''L’opera è già nel catalogo?''' Quale pulsante serve dipende da ciò che sa:
+{| class="wikitable"
+! Che cosa sa !! Pulsante !! Che cosa succede
+|-
+| Una parola del titolo o il numero di catalogo || '''Cerca opere esistenti''' || Lei scrive la parola o il numero. La ricerca si apre in una nuova scheda del browser e mostra solo opere di questo artista, anche quelle non pubbliche. Nel caricamento non cambia nulla. Anche il passo 2, ''Controlli del caricamento'', ha questo pulsante.
+|-
+| Solo l’aspetto dell’opera || '''Ricerca approfondita dell’immagine''' || openCR cerca dettagli della foto in tutte le immagini del catalogo. Una nuova scheda del browser mostra le opere che potrebbero essere la stessa, perché Lei le confronti. ''È quest’opera'' sposta la foto al passo 3, ''Doppioni con il CR'' (CR sta per catalogo ragionato), dove Lei decide che cosa farne.
+|-
+| Esattamente di quale opera si tratta || '''Aggiungi a un’opera esistente''' || Lei sceglie l’opera, confronta la sua immagine con la foto e conferma. La foto diventa un’altra immagine di quell’opera, e non viene creata nessuna nuova opera.
+|}
+
+<!--T:44-->
+La '''Ricerca approfondita dell’immagine''' divide le opere in gruppi. In ''Trovati gli stessi dettagli'' si tratta molto probabilmente della stessa opera, di una sua parte o variante, oppure di un manifesto che la mostra. La maggior parte delle opere in ''Forse'' sono altre opere. ''Il titolo corrisponde al nome del file'' si basa sulle parole del nome del file, non sull’immagine. La prima ricerca in un catalogo può richiedere alcuni minuti, perché openCR prepara le immagini, una volta per tutte. Anche se non viene trovato nulla, l’opera può essere nel catalogo.
+
+<!--T:45-->
+'''Aggiungi a un’opera esistente''' trova l’opera tramite il titolo, il numero di catalogo o l’ID. Vengono aggiunte anche le foto unite a questa. L’opera mantiene la sua [[#Immagini|immagine principale]], a meno che non spunti ''Immagine principale dell’opera''. Non c’è un pulsante per annullare: se ha aggiunto una foto per errore, la tolga nella pagina dell’opera.
+
+<!--T:46-->
+'''Ritaglia''' serve per una foto con una cornice o una parete intorno all’opera, o scattata di sbieco. Trascini i quattro angoli fino agli angoli dell’opera: tutto ciò che resta fuori viene tagliato, e l’opera viene raddrizzata. openCR confronta poi la foto ancora una volta, perché una cornice può nascondere una corrispondenza; se ora ce n’è una, la foto torna al passo 3 o al passo 2, e un messaggio lo segnala. ''Annulla ritaglio'' ripristina la foto intera finché non ha salvato l’opera. Dopo, openCR conserva solo la foto ritagliata, quindi tenga da parte il file originale. Le foto di più di 21 megapixel non si possono ritagliare qui.
+
+<!--T:47-->
+'''Che cosa basta, che cosa è in più.''' Tutto questo è facoltativo.
+* '''Basta''' inserire le foto così come sono. Se risulta che un’opera è due volte nel catalogo, può unire le due schede più avanti (si veda [[#Trovare e unire i doppioni|Trovare e unire i doppioni]]).
+* '''Per un catalogo ordinato sono utili''' ''Cerca opere esistenti'', quando una foto le sembra nota, e ''Ritaglia'', quando l’immagine verrà mostrata o stampata.
+* '''Per avere la massima sicurezza possibile''', usi la ''Ricerca approfondita dell’immagine'' per ogni foto prima di creare una nuova opera.
 
 <!--T:38-->
 === Foto che stanno insieme ===
@@ -228,7 +259,7 @@ Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''
 
 <!--T:26-->
 == Trovare e unire i doppioni ==
-Quando si sceglie una foto nella Creazione semplice di un’opera o nel modulo passo per passo, openCR la confronta con le immagini del catalogo dell’artista e mostra i possibili doppioni prima che venga salvato qualcosa. Per controllare un intero catalogo, usi '''Controllo delle immagini doppie''' in ''Manutenzione dei dati'', sotto ''Immagini''. Trova lo stesso file, o immagini della stessa opera, in due schede. Per ogni coppia di opere:
+Quando si sceglie una foto nella Creazione semplice di un’opera o nel modulo passo per passo, openCR la confronta con le immagini del catalogo dell’artista e mostra i possibili doppioni prima che venga salvato qualcosa. Il ''Caricamento in massa con controllo dei doppioni'' fa lo stesso per molte foto, e lì si può anche cercare a mano l’opera di una singola foto (si veda [[#Prima di inserire una foto|Prima di inserire una foto]]). Per controllare un intero catalogo, usi '''Controllo delle immagini doppie''' in ''Manutenzione dei dati'', sotto ''Immagini''. Trova lo stesso file, o immagini della stessa opera, in due schede. Per ogni coppia di opere:
 * '''Non è un doppione''' se sono due opere diverse che si assomigliano, oppure '''Due opere, stessa immagine''' se lo stesso file appartiene a buon diritto a entrambe. La coppia non torna più tra i doppioni, e si possono collegare le due opere nello stesso momento.
 * '''Unisci schede''' se un’opera è stata inserita due volte. Una nuova pagina mostra le due schede, A e B, una accanto all’altra, con le differenze in giallo. Scelga quali dati principali conservare e, sezione per sezione, ''Usa A'', ''Usa B'' o ''Combina''; ''Procedi'' le unisce poi dopo un’ultima domanda. I collegamenti da altre schede passano all’opera che resta. Se entrambe le opere hanno un [[Glossary/it#ArtObjectID|Art Object ID]], si sceglie anche quale numero resta. L’altra scheda viene eliminata, e non si può tornare indietro. Una nota privata nell’opera che resta documenta l’unione, con il titolo, la data e il riferimento dell’altra opera, se erano diversi.
 

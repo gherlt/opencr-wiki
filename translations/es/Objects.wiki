@@ -25,11 +25,42 @@ Hay varias vías, y todas llevan al mismo tipo de registro:
 * '''Creación rápida de objeto''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'': la vía rápida para añadir una sola obra con su imagen.
 * '''Creación rápida de objeto – paso a paso''' en el ''Menú PRO'': lo mismo, en un formulario que recorre los datos de la obra paso a paso.
 * '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la [[Glossary/es#Suite|suite]], una plantilla, los [[Artists/es#Marcadores de contenido|marcadores de contenido]], las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos [[Glossary/es#Agent|partícipes]] y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
-* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. O bien crea todas las obras de una vez y les asigna el tipo más adelante (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]). Las fotos que van juntas pueden convertirse en una sola obra o en todo un grupo de obras (véase [[#Fotos que van juntas|Fotos que van juntas]]). Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
+* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, puede recortar las fotos restantes y buscar sus obras una vez más en el catálogo (véase [[#Antes de introducir una foto|Antes de introducir una foto]]). Después introduce cada foto como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. O bien crea todas las obras de una vez y les asigna el tipo más adelante (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]). Las fotos que van juntas pueden convertirse en una sola obra o en todo un grupo de obras (véase [[#Fotos que van juntas|Fotos que van juntas]]). Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
 * '''Duplicar registro''', en la parte superior de la página de una obra en el ''[[Glossary/es#EditMode|Modo de edición]]'', abre una página en una pestaña nueva. Allí puede dar un título a la copia y marcar qué se copia: las partes, las [[Glossary/es#Edition|ediciones]] y los estados; los datos de la obra y de cada uno de ellos, como materiales, dimensiones, atributos, partícipes y fechas; y lo que pertenece solo a la obra, como su lugar en una suite, otros títulos, marcadores, obras relacionadas, referencias y proveniencia. Debajo, ''Notas y fuentes'' enumera todas las notas y fuentes del original, cada una con su propia casilla. Las de la obra entera y las de partes, ediciones y estados enteros están marcadas al principio, y eso basta para la mayoría de las copias. Las de campos, secciones y entradas sueltas solo se copian si usted las marca; las de algo que no se copia no se pueden marcar. Si no da ningún título, el de la copia empieza por «copy of»; su referencia, siempre. Las atribuciones no se copian.
 
 <!--T:4-->
 Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un [[Building a catalogue raisonné/es#Del borrador a la publicación|borrador]] hasta que la publique. ''Duplicar registro'' es la excepción: allí ''Público'' está sin marcar al principio, aunque el original sea público.
+
+<!--T:42-->
+=== Antes de introducir una foto ===
+La comprobación automática de la ''Carga masiva con comprobación de duplicados'' encuentra copias de la misma foto, en cualquier tamaño o color. Puede pasar por alto una obra que está en el catálogo con otra foto, por ejemplo una con el marco o una de un detalle. Por eso, en el paso 4, ''Obras nuevas'', cada foto tiene botones para mirar con más detenimiento. No los necesita si sabe que sus fotos muestran obras nuevas.
+
+<!--T:43-->
+'''¿Está ya la obra en el catálogo?''' Qué botón ayuda depende de lo que usted sepa:
+{| class="wikitable"
+! Lo que usted sabe !! Botón !! Qué ocurre
+|-
+| Una palabra del título o el número de catálogo || '''Buscar obras existentes''' || Usted escribe la palabra o el número. La búsqueda se abre en una pestaña nueva y muestra solo obras de este artista, también las que no son públicas. En la carga no cambia nada. El paso 2, ''Control carga'', también tiene este botón.
+|-
+| Solo el aspecto de la obra || '''Búsqueda profunda de imagen''' || openCR busca detalles de la foto en todas las imágenes del catálogo. Una pestaña nueva muestra las obras que podrían ser la misma, para que usted las compare. ''Es esta obra'' pasa la foto al paso 3, ''Duplicados con CR'' (CR significa catálogo razonado), donde usted decide qué hacer con ella.
+|-
+| Exactamente qué obra es || '''Añadir a obra existente''' || Usted elige la obra, compara su imagen con la foto y confirma. La foto pasa a ser otra imagen de esa obra, y no se crea ninguna obra nueva.
+|}
+
+<!--T:44-->
+La '''Búsqueda profunda de imagen''' reparte las obras en grupos. En ''Se han encontrado los mismos detalles'' se trata muy probablemente de la misma obra, de una parte o una variante de ella, o de un cartel que la muestra. La mayoría de las obras en ''Quizás'' son otras obras. ''El título coincide con el nombre del archivo'' se basa en las palabras del nombre del archivo, no en la imagen. La primera búsqueda en un catálogo puede tardar unos minutos, porque openCR prepara las imágenes, lo que ocurre una sola vez. Aunque no se encuentre nada, la obra puede estar en el catálogo.
+
+<!--T:45-->
+'''Añadir a obra existente''' encuentra la obra por su título, su número de catálogo o su ID. Las fotos unidas a esta también se añaden. La obra conserva su [[#Imágenes|imagen principal]], salvo que marque ''Imagen principal de la obra''. No hay botón para deshacer: si ha añadido una foto por error, quítela en la página de la obra.
+
+<!--T:46-->
+'''Recortar''' sirve para una foto con un marco o una pared alrededor de la obra, o tomada en ángulo. Arrastre las cuatro esquinas hasta las esquinas de la obra: todo lo que queda fuera se corta, y la obra se endereza. Después openCR vuelve a comparar la foto, porque un marco puede ocultar una coincidencia; si ahora hay una, la foto vuelve al paso 3 o al paso 2, y un mensaje lo indica. ''Deshacer recorte'' recupera la foto entera mientras no haya guardado la obra. Después, openCR conserva solo la foto recortada, así que conserve usted el archivo original. Las fotos de más de 21 megapíxeles no se pueden recortar aquí.
+
+<!--T:47-->
+'''Qué basta y qué es adicional.''' Todo esto es opcional.
+* '''Basta''' con introducir las fotos tal como están. Si resulta que una obra está dos veces en el catálogo, puede fusionar los dos registros más adelante (véase [[#Encontrar y fusionar duplicados|Encontrar y fusionar duplicados]]).
+* '''Para un catálogo ordenado son útiles''' ''Buscar obras existentes'', cuando una foto le resulta conocida, y ''Recortar'', cuando la imagen se va a mostrar o imprimir.
+* '''Para tener la mayor seguridad posible''', use la ''Búsqueda profunda de imagen'' con cada foto antes de crear una obra nueva.
 
 <!--T:38-->
 === Fotos que van juntas ===
@@ -228,7 +259,7 @@ Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Mo
 
 <!--T:26-->
 == Encontrar y fusionar duplicados ==
-Cuando elige una foto en la Creación rápida de objeto o en el formulario paso a paso, openCR la compara con las imágenes del catálogo del artista y muestra los posibles duplicados antes de guardar nada. Para comprobar un catálogo entero, use '''Comprobar imágenes duplicadas''' en ''Mantenimiento de datos'', bajo ''Imágenes''. Encuentra el mismo archivo, o imágenes de la misma obra, en dos registros. Para cada par de obras:
+Cuando elige una foto en la Creación rápida de objeto o en el formulario paso a paso, openCR la compara con las imágenes del catálogo del artista y muestra los posibles duplicados antes de guardar nada. La ''Carga masiva con comprobación de duplicados'' hace lo mismo con muchas fotos, y allí también puede buscar a mano la obra de una sola foto (véase [[#Antes de introducir una foto|Antes de introducir una foto]]). Para comprobar un catálogo entero, use '''Comprobar imágenes duplicadas''' en ''Mantenimiento de datos'', bajo ''Imágenes''. Encuentra el mismo archivo, o imágenes de la misma obra, en dos registros. Para cada par de obras:
 * '''No es duplicado''' cuando son dos obras distintas que se parecen, o '''Dos obras, misma imagen''' cuando el mismo archivo corresponde con razón a ambas. El par no vuelve a aparecer entre los duplicados, y puede enlazar las dos obras al mismo tiempo.
 * '''Fusionar registros''' cuando una obra se ha introducido dos veces. Una página nueva muestra los dos registros, A y B, uno junto a otro, con las diferencias en amarillo. Elija qué datos principales se conservan y, sección por sección, ''Usar A'', ''Usar B'' o ''Combinar''; ''Proceder'' los fusiona entonces tras una última pregunta. Los enlaces de otros registros pasan a la obra que queda. Cuando las dos obras tienen un [[Glossary/es#ArtObjectID|Art Object ID]], usted elige también qué número se conserva. El otro registro se elimina, y esto no se puede deshacer. Una nota no pública en la obra que queda deja constancia de la fusión, con el título, la fecha y la referencia de la otra obra cuando eran distintos.
 

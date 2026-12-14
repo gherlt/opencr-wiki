@@ -25,11 +25,42 @@ There are several ways in, all leading to the same kind of record:
 * '''Easy object creation''' in the ''[[Glossary#PROMenu|PRO menu]]'': the quick way to add a single work with its image.
 * '''Easy object creation – step by step''' in the ''PRO menu'': the same, in a form that leads through the work's data one step at a time.
 * '''Mass New Objects Upload''' under ''Mass Upload'': creates one object per uploaded image, for a whole folder at once. A screen of default values applies to the whole batch, among them the object type, the year of creation, the title, the [[Glossary#Suite|suite]], a template, [[Artists#Tags|tags]], the measurements, the photographer and the image settings, attributes, up to two [[Glossary#Agent|agents]], and a source that is cited on every uploaded image; everything else is added afterwards, work by work.
-* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form. Or you create all the works at once and give them their type later (see [[#Works of unknown type|Works of unknown type]]). Photos that belong together can become one work, or a whole group of works (see [[#Photos that belong together|Photos that belong together]]). All editors of the artist see the open batches and can work on them together.
+* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you can crop the remaining photos and look for their works in the catalogue once more (see [[#Before you enter a photo|Before you enter a photo]]). Then you enter each photo as a work of its own, in Easy object creation or in the step-by-step form. Or you create all the works at once and give them their type later (see [[#Works of unknown type|Works of unknown type]]). Photos that belong together can become one work, or a whole group of works (see [[#Photos that belong together|Photos that belong together]]). All editors of the artist see the open batches and can work on them together.
 * '''Duplicate record''', at the top of an artwork's page in ''[[Glossary#EditMode|Edit Mode]]'', opens a page in a new tab. There you can give the copy a title and tick what to copy: the parts, [[Glossary#Edition|editions]] and states; the data of the work and of each of them, such as materials, dimensions, attributes, agents and dates; and what belongs to the work only, such as its place in a suite, other titles, tags, related objects, references and provenance. Below these boxes, ''Notes and sources'' lists every note and source of the original, each with its own tick. Those on the whole work and on whole parts, editions and states are ticked at first, and that is enough for most copies. Those on single fields, sections and entries are copied only if you tick them; those on something you do not copy cannot be ticked. If you give no title, the copy's title starts with "copy of"; its reference always does. Attributions are not copied.
 
 <!--T:4-->
 A new object starts '''public''': ''Public'' is ticked in Easy object creation and in the step-by-step form, and ''Object Public'' among the values of both mass uploads. Untick it to keep the work a [[Building a catalogue raisonné#From draft to publication|draft]] until you publish it. ''Duplicate record'' is the exception: there ''Public'' is unticked at first, even if the original is public.
+
+<!--T:42-->
+=== Before you enter a photo ===
+The automatic check of ''Mass upload with duplicate check'' finds copies of the same photo, in any size or colour. It can miss a work that is in the catalogue with a different photo, for example one with the frame, or one of a detail. That is why each photo in step 4, ''New works'', has buttons for a closer look. You don't need them if you know that your photos show new works.
+
+<!--T:43-->
+'''Is the work already in the catalogue?''' Which button helps depends on what you know:
+{| class="wikitable"
+! What you know !! Button !! What happens
+|-
+| A word of the title, or the catalogue number || '''Check for existing works''' || You type the word or the number. The search opens in a new tab and shows only works of this artist, also those that are not public. Nothing changes in your upload. Step 2, ''Upload checks'', has this button, too.
+|-
+| Only what the work looks like || '''Deep image search''' || openCR looks for details of the photo in all the pictures of the catalogue. A new tab shows the works that could be the same, for you to compare. ''This is the work'' moves the photo to step 3, ''Duplicates with CR'' (CR stands for catalogue raisonné), where you decide what to do with it.
+|-
+| Exactly which work it is || '''Add to existing work''' || You choose the work, compare its picture with your photo and confirm. The photo becomes another image of that work, and no new work is created.
+|}
+
+<!--T:44-->
+'''Deep image search''' sorts the works into groups. Under ''The same details found'', it is very probably the same work, a part or a variant of it, or a poster that shows it. Most of the works under ''Perhaps'' are other works. ''The title fits the file name'' goes by the words of the file name, not by the picture. The first search in a catalogue can take a few minutes, because openCR prepares the pictures once. If nothing is found, the work can still be in the catalogue.
+
+<!--T:45-->
+'''Add to existing work''' finds the work by its title, its catalogue number or its ID. Photos that are joined with this one are added, too. The work keeps its [[#Images|main image]] unless you tick ''Main image of the work''. There is no undo button: if you added a photo by mistake, remove it on the page of the work.
+
+<!--T:46-->
+'''Crop''' is for a photo with a frame or a wall around the work, or one taken at a slant. Drag the four corners to the corners of the work: everything outside is cut off, and the work is straightened. openCR then compares the photo once more, because a frame can hide a match; if there is one now, the photo moves back to step 3 or step 2, and a message says so. ''Undo crop'' brings the whole photo back until you save the work. After that, openCR keeps only the cropped photo, so keep the original file yourself. Photos of more than 21 megapixels cannot be cropped here.
+
+<!--T:47-->
+'''What is enough, what is extra.''' All of this is optional.
+* '''Enough''' is to enter the photos as they are. If a work turns out to be in the catalogue twice, you can merge the two records later (see [[#Finding and merging duplicates|Finding and merging duplicates]]).
+* '''Useful for a tidy catalogue''' are ''Check for existing works'' when a photo looks familiar, and ''Crop'' when the picture will be shown or printed.
+* '''To be as sure as possible''', use ''Deep image search'' for every photo before you create a new work.
 
 <!--T:38-->
 === Photos that belong together ===
@@ -228,7 +259,7 @@ Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', o
 
 <!--T:26-->
 == Finding and merging duplicates ==
-When you choose a photo in Easy object creation or in the step-by-step form, openCR compares it with the artist's catalogue images and shows possible duplicates before anything is saved. To check a whole catalogue, use '''Check for duplicate images''' in ''Data maintenance'', under ''Images''. It finds the same file, or pictures of the same work, under two records. For each pair of works:
+When you choose a photo in Easy object creation or in the step-by-step form, openCR compares it with the artist's catalogue images and shows possible duplicates before anything is saved. ''Mass upload with duplicate check'' does the same for many photos, and there you can also search by hand for a single photo (see [[#Before you enter a photo|Before you enter a photo]]). To check a whole catalogue, use '''Check for duplicate images''' in ''Data maintenance'', under ''Images''. It finds the same file, or pictures of the same work, under two records. For each pair of works:
 * '''Not a duplicate''' when they are two different works that look alike, or '''Two works, same image''' when the same file rightly belongs to both. The pair does not come back among the duplicates, and you can link the two works at the same time.
 * '''Merge records''' when one work was entered twice. A new page shows the two records, A and B, side by side, with the differences in yellow. Choose which main data to keep and, section by section, ''Use A'', ''Use B'' or ''Combine''; ''Proceed'' then merges them after a last question. Links from other records pass to the work that stays. When both works have an [[Glossary#ArtObjectID|Art Object ID]], you also choose which number stays. The other record is deleted, and this cannot be undone. A private note on the work that stays records the merge, with the title, the date and the reference of the other work where they were different.
 
