@@ -25,11 +25,41 @@ There are several ways in, all leading to the same kind of record:
 * '''Easy object creation''' in the ''[[Glossary#PROMenu|PRO menu]]'': the quick way to add a single work with its image.
 * '''Easy object creation – step by step''' in the ''PRO menu'': the same, in a form that leads through the work's data one step at a time.
 * '''Mass New Objects Upload''' under ''Mass Upload'': creates one object per uploaded image, for a whole folder at once. A screen of default values applies to the whole batch, among them the object type, the year of creation, the title, the [[Glossary#Suite|suite]], a template, [[Artists#Tags|tags]], the measurements, the photographer and the image settings, attributes, up to two [[Glossary#Agent|agents]], and a source that is cited on every uploaded image; everything else is added afterwards, work by work.
-* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form. Or you create all the works at once and give them their type later (see [[#Works of unknown type|Works of unknown type]]). All editors of the artist see the open batches and can work on them together.
+* '''Mass upload with duplicate check''', also under ''Mass Upload'', is for a batch of different works. It compares the photos with the artist's catalogue images and with each other. Once you have decided on the possible duplicates, you enter each remaining photo as a work of its own, in Easy object creation or in the step-by-step form. Or you create all the works at once and give them their type later (see [[#Works of unknown type|Works of unknown type]]). Photos that belong together can become one work, or a whole group of works (see [[#Photos that belong together|Photos that belong together]]). All editors of the artist see the open batches and can work on them together.
 * '''Duplicate record''', at the top of an artwork's page in ''[[Glossary#EditMode|Edit Mode]]'', opens a page in a new tab. There you can give the copy a title and tick what to copy: the parts, [[Glossary#Edition|editions]] and states; the data of the work and of each of them, such as materials, dimensions, attributes, agents and dates; and what belongs to the work only, such as its place in a suite, other titles, tags, related objects, references and provenance. Below these boxes, ''Notes and sources'' lists every note and source of the original, each with its own tick. Those on the whole work and on whole parts, editions and states are ticked at first, and that is enough for most copies. Those on single fields, sections and entries are copied only if you tick them; those on something you do not copy cannot be ticked. If you give no title, the copy's title starts with "copy of"; its reference always does. Attributions are not copied.
 
 <!--T:4-->
 A new object starts '''public''': ''Public'' is ticked in Easy object creation and in the step-by-step form, and ''Object Public'' among the values of both mass uploads. Untick it to keep the work a [[Building a catalogue raisonné#From draft to publication|draft]] until you publish it. ''Duplicate record'' is the exception: there ''Public'' is unticked at first, even if the original is public.
+
+<!--T:38-->
+=== Photos that belong together ===
+Step 4, ''New works'', of ''Mass upload with duplicate check'' lists the photos one by one. If each photo shows a different work, that is all you need, and you can skip this section. But several photos can also show the same work, or their works can form a group, such as a [[Glossary#Suite|suite]], a portfolio or a series. Then tick '''Select''' at each of these photos. A bar at the bottom of the screen shows what you can do with them:
+{| class="wikitable"
+! Button !! When to use it !! What happens
+|-
+| '''Join images in one new work''' || The photos show the same work, for example its front, its back and the signature. || You choose the [[#Images|main image]] and enter the work, ''Step by step'' or in the ''Detailed form''. It is saved with all the photos.
+|-
+| '''Create group''' || Each photo shows a different work, and together the works form a group that is not in the catalogue yet. || You enter the data once. openCR creates a record for the group and one work for each photo.
+|-
+| '''Add to group''' || The group is already in the catalogue, but these works are missing. One photo is enough here. || You choose the group and where the data come from. openCR creates one work for each photo in that group.
+|-
+| '''Keep together, decide later''' || You see that the photos belong together, but you don't know yet how. || They become one entry in the list. No work is created until you decide.
+|-
+| '''Clear selection''' || You ticked the wrong photos. || The ticks disappear; nothing else changes.
+|}
+You can change your mind until you save: '''Separate again''' turns an entry of several photos back into single photos, and joined photos can still become a group, with one work for each photo.
+
+<!--T:39-->
+'''Create group.''' The ''Detailed form'' opens; it is the same form as Easy object creation. Enter what all the works have in common, such as the type of work, the year, the technique or the edition. openCR saves these data in the group's record and in every work. At the end of the form, each work has a line with what is its own: its image, its number in the group, which you can change, and its title, which can stay empty. The group has a title of its own and a ''Kind of group'', such as suite or portfolio. Its record gets no image.
+
+<!--T:40-->
+'''Add to group.''' Choose the group first. The link ''Open the group in a new tab'' shows its page with all its works. Under ''Take the data from'', choose the group's own record or one of its works; openCR proposes the one with the most data. The form then shows these data part by part, for example the technique, the dimensions and the editions. Untick a part if you want to fill it in by hand. Number, title and image are each work's own here, too. Notes, sources and the ownership history are not copied. The group and the works it already has do not change.
+
+<!--T:41-->
+'''What is enough, what is extra.''' You don't have to create groups at all. You can enter each photo as a single work and put it into a group later, in its [[#The main data|main data]].
+* '''Enough for a group''' is the type of work (''Type unknown'' if you don't know it yet) and a title; for a group without a title, untick ''The group has a title''.
+* '''Useful for a printed catalogue''' are also the year, the technique, the dimensions, the ''Kind of group'' and the numbers.
+* '''For every detail''', add what differs from work to work on each work's page afterwards, such as a signature or a source. After saving, every work stands on its own: a correction in the group's record does not change the works.
 
 <!--T:32-->
 === Works of unknown type ===
@@ -38,7 +68,7 @@ You can enter a work without knowing what kind of object the picture shows. Choo
 <!--T:33-->
 '''Many pictures at once.''' If you have a whole collection of pictures, openCR can create all the works in one go:
 # Upload the pictures with ''Mass upload with duplicate check'' and decide on the possible duplicates.
-# In step 4, ''New works'', click ''Create … works of unknown type''. openCR creates one work for each picture, without a title; photos marked as the same work go into one work. The works are public if ''Object Public'' was ticked in step 1. Leave the page open until it has finished.
+# In step 4, ''New works'', click ''Create … works of unknown type''. openCR creates one work for each single photo, without a title. Entries of several photos, joined or kept together, are left out, and the page says how many there are. Enter those with a form, where you can also choose ''Type unknown'' (see [[#Photos that belong together|Photos that belong together]]). The works are public if ''Object Public'' was ticked in step 1. Leave the page open until it has finished.
 # When no picture is left in the upload, the list '''Objects with unknown type''' opens. Otherwise step 4 opens again with a message; the works created so far are already in the list. There, tick the pictures that show the same type of work, choose the type and click ''Set type''. These works then leave the list. ''Undo'' in the message that appears makes them unknown again.
 
 <!--T:34-->
@@ -124,7 +154,7 @@ A pale icon means that there is nothing yet: click it to add something. A dark b
 == Multi-part works, suites and editions ==
 Several structures describe works that consist of, or belong to, more than one piece. The page [[Relations]] explains them in detail; in short:
 * '''Parts of the object''': one work made of several pieces, such as a [[Glossary#MultiPartWork|triptych]]. Each part has a name, entered in English (a list offers standard names with their translations), and its own sections for materials and techniques, attributes, dimensions and agents. Create the parts '''first''', then add those entries under the part they belong to.
-* '''Suites''': separately catalogued works that form a series, such as a portfolio of prints. In the main data, ''Group (suite)'' makes the suite's own record the ''Head of a group'', with its ''Kind of group'' (suite, portfolio, installation, group of works, book or series), which the pages show; each member is a ''Member of a group'', with the ''Head of the group'' and its ''Position'' in the series.
+* '''Suites''': separately catalogued works that form a series, such as a portfolio of prints. In the main data, ''Group (suite)'' makes the suite's own record the ''Head of a group'', with its ''Kind of group'' (suite, portfolio, installation, group of works, book or series), which the pages show; each member is a ''Member of a group'', with the ''Head of the group'' and its ''Position'' in the series. If you have photos of the works, ''Mass upload with duplicate check'' can create the suite and all its works in one go (see [[#Photos that belong together|Photos that belong together]]).
 * '''Editions''' (prints): one entry per edition: the regular edition, [[Glossary#ArtistsProof|artist's proofs]], [[Glossary#TrialProof|trial proofs]], the ''[[Glossary#BonATirer|bon à tirer]]'' and so on, each with its kind, its number of [[Glossary#Impression|impressions]] and its numbering. Each edition has its own sections for materials and techniques, attributes, dimensions, agents, dates and notes.
 * '''Copies''': the [[Glossary#Cast|casts]] or copies of a sculpture or multiple, with the same sections as an edition.
 * '''Individual copies''': single physical copies, such as one cast or one impression, with their identification, inscription and holder. They are entered on a page of their own.

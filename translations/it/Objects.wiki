@@ -25,11 +25,41 @@ Ci sono diverse vie, che portano tutte allo stesso tipo di scheda:
 * '''Creazione semplice di un’opera''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'': il modo più rapido per aggiungere una singola opera con la sua immagine.
 * '''Creazione semplice di un’opera – passo per passo''' nel ''Menu PRO'': la stessa cosa, in un modulo che guida attraverso i dati dell’opera un passo alla volta.
 * '''Caricamento in massa di nuove opere''' in ''Caricamento in massa'': crea un’opera per ogni immagine caricata, per un’intera cartella in una volta. Una schermata di valori predefiniti si applica a tutto il lotto: tra gli altri il tipo di opera, l’anno di creazione, il titolo, la [[Glossary/it#Suite|suite]], un modello, i [[Artists/it#Tag|tag]], le misure, il fotografo e le impostazioni delle immagini, gli attributi, fino a due persone o enti e una fonte che viene citata in ogni immagine caricata; tutto il resto si aggiunge in seguito, opera per opera.
-* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Oppure si creano tutte le opere in una volta e si assegna il tipo più avanti (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]). Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
+* '''Caricamento in massa con controllo dei doppioni''', anch’esso in ''Caricamento in massa'', serve per un lotto di opere diverse. Confronta le foto con le immagini del catalogo dell’artista e tra loro. Dopo aver deciso sui possibili doppioni, si inserisce ciascuna delle foto rimaste come opera a sé, nella Creazione semplice di un’opera o nel modulo passo per passo. Oppure si creano tutte le opere in una volta e si assegna il tipo più avanti (si veda [[#Opere di tipo sconosciuto|Opere di tipo sconosciuto]]). Le foto che stanno insieme possono diventare una sola opera o un intero gruppo di opere (si veda [[#Foto che stanno insieme|Foto che stanno insieme]]). Tutti i curatori dell’artista vedono i lotti aperti e possono lavorarvi insieme.
 * '''Duplica la scheda''', in alto nella pagina di un’opera in ''[[Glossary/it#EditMode|Modalità di modifica]]'', apre una pagina in una nuova scheda del browser. Lì si può dare un titolo alla copia e selezionare che cosa copiare: le parti, le [[Glossary/it#Edition|edizioni]] e gli stati; i dati dell’opera e di ciascuno di questi elementi, come materiali, dimensioni, attributi, [[Glossary/it#Agent|persone ed enti]] e date; e ciò che appartiene solo all’opera, come il suo posto in una suite, gli altri titoli, i tag, le opere correlate, i riferimenti e la provenienza. Sotto, ''Note e fonti'' elenca tutte le note e le fonti dell’originale, ciascuna con la propria casella. Quelle dell’opera intera e quelle di parti, edizioni e stati interi sono selezionate all’inizio, e per la maggior parte delle copie basta così. Quelle di singoli campi, sezioni e voci vengono copiate solo se le si seleziona; quelle di ciò che non viene copiato non si possono selezionare. Se non si indica un titolo, quello della copia inizia con «copy of»; il riferimento inizia sempre così. Le attribuzioni non vengono copiate.
 
 <!--T:4-->
 Una nuova opera nasce '''pubblica''': la casella ''Pubblica'' è già selezionata nella Creazione semplice di un’opera e nel modulo passo per passo, e così ''Opera pubblica'' tra i valori di entrambi i caricamenti in massa. La deselezioni per tenere l’opera come [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|bozza]] finché non decide di pubblicarla. ''Duplica la scheda'' fa eccezione: lì la casella ''Pubblica'' all’inizio non è selezionata, anche se l’originale è pubblico.
+
+<!--T:38-->
+=== Foto che stanno insieme ===
+Il passo 4, ''Nuove opere'', del ''Caricamento in massa con controllo dei doppioni'' elenca le foto una per una. Se ogni foto mostra un’opera diversa, non serve altro e può saltare questa sezione. Ma più foto possono anche mostrare la stessa opera, oppure le loro opere possono formare un gruppo, come una [[Glossary/it#Suite|suite]], una cartella o una serie. Spunti allora '''Seleziona''' per ciascuna di queste foto. Una barra in fondo allo schermo mostra che cosa può farne:
+{| class="wikitable"
+! Pulsante !! Quando usarlo !! Che cosa succede
+|-
+| '''Unisci le immagini in una sola nuova opera''' || Le foto mostrano la stessa opera, per esempio il fronte, il retro e la firma. || Lei sceglie l’[[#Immagini|immagine principale]] e inserisce l’opera, ''Passo per passo'' o nel ''Modulo dettagliato''. L’opera viene salvata con tutte le foto.
+|-
+| '''Crea gruppo''' || Ogni foto mostra un’opera diversa, e insieme le opere formano un gruppo che non è ancora nel catalogo. || Lei inserisce i dati una sola volta. openCR crea una scheda per il gruppo e un’opera per ogni foto.
+|-
+| '''Aggiungi a gruppo''' || Il gruppo è già nel catalogo, ma mancano queste opere. Qui basta una sola foto. || Lei sceglie il gruppo e la scheda da cui prendere i dati. openCR crea in quel gruppo un’opera per ogni foto.
+|-
+| '''Tieni insieme, decidi più tardi''' || Vede che le foto stanno insieme, ma non sa ancora in che modo. || Diventano una sola voce dell’elenco. Non viene creata nessuna opera finché Lei non decide.
+|-
+| '''Annulla la selezione''' || Ha spuntato le foto sbagliate. || Le spunte scompaiono; non cambia nient’altro.
+|}
+Può cambiare idea fino al salvataggio: '''Separa di nuovo''' riporta una voce con più foto a foto singole, e le foto unite possono ancora diventare un gruppo, con un’opera per ogni foto.
+
+<!--T:39-->
+'''Crea gruppo.''' Si apre il ''Modulo dettagliato'', che è lo stesso modulo della Creazione semplice di un’opera. Inserisca ciò che tutte le opere hanno in comune, come il tipo di opera, l’anno, la tecnica o l’edizione. openCR salva questi dati nella scheda del gruppo e in ogni opera. Alla fine del modulo, ogni opera ha una riga con ciò che è solo suo: l’immagine, il numero nel gruppo, che può essere cambiato, e il titolo, che può restare vuoto. Il gruppo ha un titolo proprio e un ''Tipo di gruppo'', come suite o cartella. La sua scheda non riceve nessuna immagine.
+
+<!--T:40-->
+'''Aggiungi a gruppo.''' Scelga prima il gruppo. Il link ''Apri il gruppo in una nuova scheda del browser'' mostra la sua pagina con tutte le sue opere. In ''Prendi i dati da'', scelga la scheda del gruppo o una delle sue opere; openCR propone la scheda con più dati. Il modulo mostra poi questi dati parte per parte, per esempio la tecnica, le dimensioni e le edizioni. Tolga la spunta a una parte se vuole compilarla a mano. Anche qui il numero, il titolo e l’immagine sono propri di ogni opera. Le note, le fonti e la provenienza non vengono copiate. Il gruppo e le opere che contiene già non cambiano.
+
+<!--T:41-->
+'''Che cosa basta, che cosa è in più.''' Non è necessario creare gruppi. Può inserire ogni foto come opera singola e aggiungere l’opera a un gruppo più avanti, nei suoi [[#I dati principali|dati principali]].
+* '''Per un gruppo bastano''' il tipo di opera (''Tipo sconosciuto'' se non lo conosce ancora) e un titolo; per un gruppo senza titolo, tolga la spunta a ''Il gruppo ha un titolo''.
+* '''Per un catalogo stampato sono utili''' anche l’anno, la tecnica, le dimensioni, il ''Tipo di gruppo'' e i numeri.
+* '''Per registrare ogni dettaglio''', aggiunga in seguito, nella pagina di ogni opera, ciò che la distingue dalle altre, come una firma o una fonte. Dopo il salvataggio ogni opera è indipendente: una correzione nella scheda del gruppo non modifica le opere.
 
 <!--T:32-->
 === Opere di tipo sconosciuto ===
@@ -38,7 +68,7 @@ Può inserire un’opera senza sapere che genere di oggetto mostra l’immagine.
 <!--T:33-->
 '''Molte immagini in una volta.''' Se ha un’intera raccolta di immagini, openCR può creare tutte le opere in una volta:
 # Carichi le immagini con ''Caricamento in massa con controllo dei doppioni'' e decida sui possibili doppioni.
-# Nel passo 4, ''Nuove opere'', faccia clic su ''Crea … opere di tipo sconosciuto''. openCR crea un’opera per ogni immagine, senza titolo; le foto contrassegnate come la stessa opera vanno insieme in una sola. Le opere sono pubbliche se nel passo 1 era selezionato ''Opera pubblica''. Lasci aperta la pagina fino alla fine.
+# Nel passo 4, ''Nuove opere'', faccia clic su ''Crea … opere di tipo sconosciuto''. openCR crea un’opera per ogni foto singola, senza titolo. Le voci con più foto, unite o solo tenute insieme, vengono tralasciate, e la pagina indica quante sono. Le inserisca con un modulo, dove può scegliere anche ''Tipo sconosciuto'' (si veda [[#Foto che stanno insieme|Foto che stanno insieme]]). Le opere sono pubbliche se nel passo 1 era selezionato ''Opera pubblica''. Lasci aperta la pagina fino alla fine.
 # Quando non resta nessuna immagine del caricamento, si apre l’elenco '''Opere di tipo sconosciuto'''. Altrimenti si riapre il passo 4 con un messaggio; le opere già create si trovano nell’elenco. Lì spunti le immagini che mostrano lo stesso tipo di opera, scelga il tipo e faccia clic su ''Assegna tipo''. Queste opere escono allora dall’elenco. ''Annulla'', nel messaggio che compare, le riporta al tipo sconosciuto.
 
 <!--T:34-->
@@ -124,7 +154,7 @@ Un’icona pallida significa che non c’è ancora nulla: vi faccia clic per agg
 == Opere in più parti, suite ed edizioni ==
 Diverse strutture descrivono opere composte da più elementi o appartenenti a un insieme. La pagina [[Relations/it|Relazioni]] le spiega nei dettagli; in breve:
 * '''Parti dell’opera''': una sola opera composta da più elementi, come un [[Glossary/it#MultiPartWork|trittico]]. Ogni parte ha un nome, inserito in inglese (un elenco propone nomi standard con le loro traduzioni), e sezioni proprie per materiali e tecniche, attributi, dimensioni, persone ed enti. Crei '''prima''' le parti, poi aggiunga queste voci alla parte a cui appartengono.
-* '''Suite''': opere catalogate separatamente che formano una serie, come una cartella di stampe. Nei dati principali, ''Gruppo (suite)'' fa della scheda della suite la ''Testa di un gruppo'', con il suo ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie), che le pagine mostrano; ogni membro è ''Membro di un gruppo'', con la ''Testa del gruppo'' e la sua ''Posizione'' nella serie.
+* '''Suite''': opere catalogate separatamente che formano una serie, come una cartella di stampe. Nei dati principali, ''Gruppo (suite)'' fa della scheda della suite la ''Testa di un gruppo'', con il suo ''Tipo di gruppo'' (suite, cartella, installazione, gruppo di opere, libro o serie), che le pagine mostrano; ogni membro è ''Membro di un gruppo'', con la ''Testa del gruppo'' e la sua ''Posizione'' nella serie. Se ha foto delle opere, il ''Caricamento in massa con controllo dei doppioni'' può creare la suite e tutte le sue opere in una volta (si veda [[#Foto che stanno insieme|Foto che stanno insieme]]).
 * '''Edizioni''' (opere grafiche): una voce per ogni edizione: l’edizione regolare, le [[Glossary/it#ArtistsProof|prove d’artista]], le [[Glossary/it#TrialProof|prove di stato]], il ''[[Glossary/it#BonATirer|bon à tirer]]'' e così via, ciascuna con il tipo, il numero di [[Glossary/it#Impression|esemplari]] e la numerazione. Ogni edizione ha sezioni proprie per materiali e tecniche, attributi, dimensioni, persone ed enti, date e note.
 * '''Esemplari''': le [[Glossary/it#Cast|fusioni]] o gli esemplari di una scultura o di un multiplo, con le stesse sezioni di un’edizione.
 * '''Singoli esemplari''': singoli esemplari fisici, come una fusione o un foglio stampato, con identificazione, iscrizione e detentore. Si inseriscono in una pagina propria.

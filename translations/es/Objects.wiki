@@ -25,11 +25,41 @@ Hay varias vías, y todas llevan al mismo tipo de registro:
 * '''Creación rápida de objeto''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'': la vía rápida para añadir una sola obra con su imagen.
 * '''Creación rápida de objeto – paso a paso''' en el ''Menú PRO'': lo mismo, en un formulario que recorre los datos de la obra paso a paso.
 * '''Carga masiva de nuevos objetos''', en ''Carga masiva'': crea una obra por cada imagen subida, para una carpeta entera de una vez. Una pantalla de valores por defecto se aplica a todo el lote; entre ellos están el tipo de obra, el año de creación, el título, la [[Glossary/es#Suite|suite]], una plantilla, los [[Artists/es#Marcadores de contenido|marcadores de contenido]], las medidas, el fotógrafo y los ajustes de las imágenes, los atributos, hasta dos [[Glossary/es#Agent|partícipes]] y una fuente que se cita en cada imagen subida. Todo lo demás se añade después, obra por obra.
-* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. O bien crea todas las obras de una vez y les asigna el tipo más adelante (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]). Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
+* '''Carga masiva con comprobación de duplicados''', también en ''Carga masiva'', sirve para un lote de obras distintas. Compara las fotos con las imágenes del catálogo del artista y entre sí. Una vez que ha decidido sobre los posibles duplicados, introduce cada foto restante como una obra propia, en la Creación rápida de objeto o en el formulario paso a paso. O bien crea todas las obras de una vez y les asigna el tipo más adelante (véase [[#Obras de tipo desconocido|Obras de tipo desconocido]]). Las fotos que van juntas pueden convertirse en una sola obra o en todo un grupo de obras (véase [[#Fotos que van juntas|Fotos que van juntas]]). Todos los editores del artista ven los lotes abiertos y pueden trabajar en ellos juntos.
 * '''Duplicar registro''', en la parte superior de la página de una obra en el ''[[Glossary/es#EditMode|Modo de edición]]'', abre una página en una pestaña nueva. Allí puede dar un título a la copia y marcar qué se copia: las partes, las [[Glossary/es#Edition|ediciones]] y los estados; los datos de la obra y de cada uno de ellos, como materiales, dimensiones, atributos, partícipes y fechas; y lo que pertenece solo a la obra, como su lugar en una suite, otros títulos, marcadores, obras relacionadas, referencias y proveniencia. Debajo, ''Notas y fuentes'' enumera todas las notas y fuentes del original, cada una con su propia casilla. Las de la obra entera y las de partes, ediciones y estados enteros están marcadas al principio, y eso basta para la mayoría de las copias. Las de campos, secciones y entradas sueltas solo se copian si usted las marca; las de algo que no se copia no se pueden marcar. Si no da ningún título, el de la copia empieza por «copy of»; su referencia, siempre. Las atribuciones no se copian.
 
 <!--T:4-->
 Una obra nueva empieza siendo '''pública''': ''Público'' está marcado en la Creación rápida de objeto y en el formulario paso a paso, y ''Objeto Público'' entre los valores de las dos cargas masivas. Desmárquelo para que la obra siga siendo un [[Building a catalogue raisonné/es#Del borrador a la publicación|borrador]] hasta que la publique. ''Duplicar registro'' es la excepción: allí ''Público'' está sin marcar al principio, aunque el original sea público.
+
+<!--T:38-->
+=== Fotos que van juntas ===
+El paso 4, ''Obras nuevas'', de la ''Carga masiva con comprobación de duplicados'' muestra las fotos una por una. Si cada foto muestra una obra distinta, no necesita nada más y puede saltarse esta sección. Pero varias fotos también pueden mostrar la misma obra, o sus obras pueden formar un grupo, como una [[Glossary/es#Suite|suite]], una carpeta o una serie. Marque entonces '''Seleccionar''' en cada una de esas fotos. Una barra en la parte inferior de la pantalla muestra lo que puede hacer con ellas:
+{| class="wikitable"
+! Botón !! Cuándo usarlo !! Qué ocurre
+|-
+| '''Unir las imágenes en una obra nueva''' || Las fotos muestran la misma obra, por ejemplo el anverso, el reverso y la firma. || Usted elige la [[#Imágenes|imagen principal]] e introduce la obra, ''Paso a paso'' o en el ''Formulario detallado''. La obra se guarda con todas las fotos.
+|-
+| '''Crear grupo''' || Cada foto muestra una obra distinta, y juntas las obras forman un grupo que todavía no está en el catálogo. || Usted introduce los datos una sola vez. openCR crea un registro para el grupo y una obra por cada foto.
+|-
+| '''Añadir a grupo''' || El grupo ya está en el catálogo, pero faltan estas obras. Aquí basta una sola foto. || Usted elige el grupo y el registro del que se toman los datos. openCR crea en ese grupo una obra por cada foto.
+|-
+| '''Dejar juntas, decidir después''' || Usted ve que las fotos van juntas, pero aún no sabe de qué manera. || Pasan a ser una sola entrada de la lista. No se crea ninguna obra hasta que usted decida.
+|-
+| '''Quitar la selección''' || Ha marcado las fotos equivocadas. || Las marcas desaparecen; no cambia nada más.
+|}
+Puede cambiar de idea hasta que guarde: '''Separar de nuevo''' vuelve a convertir una entrada de varias fotos en fotos sueltas, y las fotos unidas aún pueden convertirse en un grupo, con una obra por cada foto.
+
+<!--T:39-->
+'''Crear grupo.''' Se abre el ''Formulario detallado'', que es el mismo formulario que la Creación rápida de objeto. Introduzca lo que todas las obras tienen en común, como el tipo de obra, el año, la técnica o la edición. openCR guarda estos datos en el registro del grupo y en cada obra. Al final del formulario, cada obra tiene una línea con lo que es solo suyo: su imagen, su número en el grupo, que se puede cambiar, y su título, que puede quedar vacío. El grupo tiene un título propio y un ''Tipo de grupo'', como suite o carpeta. Su registro no recibe ninguna imagen.
+
+<!--T:40-->
+'''Añadir a grupo.''' Elija primero el grupo. El enlace ''Abrir el grupo en una pestaña nueva'' muestra su página con todas sus obras. En ''Tomar los datos de'', elija el registro propio del grupo o una de sus obras; openCR propone el registro que tiene más datos. El formulario muestra entonces estos datos por partes, por ejemplo la técnica, las dimensiones y las ediciones. Desmarque una parte si quiere rellenarla a mano. También aquí el número, el título y la imagen son propios de cada obra. Las notas, las fuentes y la proveniencia no se copian. El grupo y las obras que ya tiene no cambian.
+
+<!--T:41-->
+'''Qué basta y qué es adicional.''' No hace falta crear grupos. Puede introducir cada foto como una obra suelta y añadir la obra a un grupo más adelante, en sus [[#Los datos principales|datos principales]].
+* '''Para un grupo bastan''' el tipo de obra (''Tipo desconocido'' si aún no lo sabe) y un título; si el grupo no tiene título, desmarque ''El grupo tiene título''.
+* '''Para un catálogo impreso son útiles''' también el año, la técnica, las dimensiones, el ''Tipo de grupo'' y los números.
+* '''Para recoger todos los detalles''', añada después, en la página de cada obra, lo que la distingue de las demás, como una firma o una fuente. Una vez guardada, cada obra es independiente: una corrección en el registro del grupo no cambia las obras.
 
 <!--T:32-->
 === Obras de tipo desconocido ===
@@ -38,7 +68,7 @@ Puede introducir una obra sin saber qué clase de objeto muestra la imagen. Elij
 <!--T:33-->
 '''Muchas imágenes a la vez.''' Si tiene toda una colección de imágenes, openCR puede crear todas las obras de una vez:
 # Suba las imágenes con ''Carga masiva con comprobación de duplicados'' y decida sobre los posibles duplicados.
-# En el paso 4, ''Obras nuevas'', haga clic en ''Crear … obras de tipo desconocido''. openCR crea una obra por cada imagen, sin título; las fotos marcadas como la misma obra van juntas en una sola. Las obras son públicas si ''Objeto Público'' estaba marcado en el paso 1. Deje la página abierta hasta que termine.
+# En el paso 4, ''Obras nuevas'', haga clic en ''Crear … obras de tipo desconocido''. openCR crea una obra por cada foto suelta, sin título. Las entradas de varias fotos, unidas o solo dejadas juntas, se omiten, y la página indica cuántas son. Introdúzcalas con un formulario, donde también puede elegir ''Tipo desconocido'' (véase [[#Fotos que van juntas|Fotos que van juntas]]). Las obras son públicas si ''Objeto Público'' estaba marcado en el paso 1. Deje la página abierta hasta que termine.
 # Cuando no queda ninguna imagen de la carga, se abre el listado '''Obras de tipo desconocido'''. Si queda alguna, se abre de nuevo el paso 4 con un mensaje; las obras creadas hasta entonces ya están en el listado. Marque allí las imágenes que muestran el mismo tipo de obra, elija el tipo y haga clic en ''Asignar tipo''. Esas obras desaparecen entonces del listado. ''Deshacer'', en el mensaje que aparece, las devuelve al tipo desconocido.
 
 <!--T:34-->
@@ -124,7 +154,7 @@ Un icono pálido significa que todavía no hay nada: haga clic en él para añad
 == Obras de varias partes, suites y ediciones ==
 Varias estructuras describen obras que constan de más de una pieza o que pertenecen a un conjunto. La página [[Relations/es|Relaciones]] las explica en detalle; en resumen:
 * '''Partes del objeto''': una obra hecha de varias piezas, como un [[Glossary/es#MultiPartWork|tríptico]]. Cada parte tiene un nombre, que se introduce en inglés (una lista ofrece nombres habituales con sus traducciones), y sus propias secciones de materiales y técnicas, atributos, dimensiones y partícipes. Cree las partes '''primero''' y añada después esas entradas bajo la parte a la que pertenecen.
-* '''Suites''': obras catalogadas por separado que forman una serie, como una carpeta de estampas. En los datos principales, ''Grupo (suite)'' convierte el registro propio de la suite en la ''Cabecera de un grupo'', con su ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie), que aparece en las páginas; cada obra que forma parte de ella es un ''Miembro de un grupo'', con la ''Cabecera del grupo'' y su ''Posición'' en la serie.
+* '''Suites''': obras catalogadas por separado que forman una serie, como una carpeta de estampas. En los datos principales, ''Grupo (suite)'' convierte el registro propio de la suite en la ''Cabecera de un grupo'', con su ''Tipo de grupo'' (suite, carpeta, instalación, grupo de obras, libro o serie), que aparece en las páginas; cada obra que forma parte de ella es un ''Miembro de un grupo'', con la ''Cabecera del grupo'' y su ''Posición'' en la serie. Si tiene fotos de las obras, la ''Carga masiva con comprobación de duplicados'' puede crear la suite y todas sus obras de una vez (véase [[#Fotos que van juntas|Fotos que van juntas]]).
 * '''Ediciones''' (obra gráfica): una entrada por edición: la tirada normal, las [[Glossary/es#ArtistsProof|pruebas de artista]], las [[Glossary/es#TrialProof|pruebas de estado]], el ''[[Glossary/es#BonATirer|bon à tirer]]'', etc., cada una con su tipo, su número de [[Glossary/es#Impression|ejemplares]] y su numeración. Cada edición tiene sus propias secciones de materiales y técnicas, atributos, dimensiones, partícipes, fechas y observaciones.
 * '''Ejemplares''': las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple, con las mismas secciones que una edición.
 * '''Ejemplares individuales''': ejemplares físicos concretos, como una fundición o una estampa, con su identificación, su inscripción y su poseedor. Se introducen en una página propia.
