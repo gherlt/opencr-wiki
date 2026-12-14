@@ -48,7 +48,7 @@ The automatic check of ''Mass upload with duplicate check'' finds copies of the 
 |}
 
 <!--T:44-->
-'''Deep image search''' sorts the works into groups. Under ''The same details found'', it is very probably the same work, a part or a variant of it, or a poster that shows it. Most of the works under ''Perhaps'' are other works. ''The title fits the file name'' goes by the words of the file name, not by the picture. The first search in a catalogue can take a few minutes, because openCR prepares the pictures once. If nothing is found, the work can still be in the catalogue.
+'''Deep image search''' sorts the works into groups. Under ''The same details found'', it is very probably the same work, a part or a variant of it, or a poster that shows it. Under ''Similar pictures'', you see pictures of the same kind. These are usually other works, and the list is always filled, even when nothing is really similar. ''The title fits the file name'' goes by the words of the file name, not by the picture. The first search in a catalogue can take a few minutes, because openCR prepares the pictures once. If nothing is found, the work can still be in the catalogue.
 
 <!--T:45-->
 '''Add to existing work''' finds the work by its title, its catalogue number or its ID. Photos that are joined with this one are added, too. The work keeps its [[#Images|main image]] unless you tick ''Main image of the work''. There is no undo button: if you added a photo by mistake, remove it on the page of the work.
@@ -78,7 +78,12 @@ Step 4, ''New works'', of ''Mass upload with duplicate check'' lists the photos 
 |-
 | '''Clear selection''' || You ticked the wrong photos. || The ticks disappear; nothing else changes.
 |}
-You can change your mind until you save: '''Separate again''' turns an entry of several photos back into single photos, and joined photos can still become a group, with one work for each photo.
+You can change your mind until you save. '''Take out of group''', at each photo, makes that photo an entry of its own again; the others stay together. '''Separate again''' does this with all of them at once. Joined photos can also still become a group, with one work for each photo.
+
+<!--T:48-->
+'''Each photo has its own buttons.''' In such an entry, every photo has ''Crop'', ''Deep image search'' and ''Take out of group''; here, “group” only means the photos that stand together in the list. There is no ''Delete'': take the photo out first. If you find one of the photos in the catalogue and click ''This is the work'', it moves to step 3. What happens to the others depends on the entry:
+* Photos that are only '''kept together''' stay in step 4, without that photo.
+* Photos '''joined in one new work''' wait until you have decided in step 3. If you add the photo to the work there, the others are added, too. If only this one photo shows that work, take it out of the group first.
 
 <!--T:39-->
 '''Create group.''' The ''Detailed form'' opens; it is the same form as Easy object creation. Enter what all the works have in common, such as the type of work, the year, the technique or the edition. openCR saves these data in the group's record and in every work. At the end of the form, each work has a line with what is its own: its image, its number in the group, which you can change, and its title, which can stay empty. The group has a title of its own and a ''Kind of group'', such as suite or portfolio. Its record gets no image.

@@ -48,7 +48,7 @@ Die automatische Prüfung im ''Massen-Upload mit Dublettenprüfung'' findet Kopi
 |}
 
 <!--T:44-->
-Die '''Gründliche Bildsuche''' ordnet die Werke in Gruppen. Unter ''Gleiche Details gefunden'' steht sehr wahrscheinlich dasselbe Werk, ein Teil oder eine Variante davon oder ein Plakat, das es zeigt. Unter ''Vielleicht'' stehen meist andere Werke. ''Der Titel passt zum Dateinamen'' richtet sich nach den Wörtern des Dateinamens, nicht nach dem Bild. Die erste Suche in einem Werkverzeichnis kann einige Minuten dauern, weil openCR die Bilder einmalig vorbereitet. Auch wenn nichts gefunden wird, kann das Werk im Werkverzeichnis stehen.
+Die '''Gründliche Bildsuche''' ordnet die Werke in Gruppen. Unter ''Gleiche Details gefunden'' steht sehr wahrscheinlich dasselbe Werk, ein Teil oder eine Variante davon oder ein Plakat, das es zeigt. Unter ''Ähnliche Bilder'' sehen Sie Bilder derselben Art. Meist sind es andere Werke, und die Liste ist immer gefüllt, auch wenn es nichts wirklich Ähnliches gibt. ''Der Titel passt zum Dateinamen'' richtet sich nach den Wörtern des Dateinamens, nicht nach dem Bild. Die erste Suche in einem Werkverzeichnis kann einige Minuten dauern, weil openCR die Bilder einmalig vorbereitet. Auch wenn nichts gefunden wird, kann das Werk im Werkverzeichnis stehen.
 
 <!--T:45-->
 '''Zu vorhandenem Werk hinzufügen''' findet das Werk über seinen Titel, seine Katalognummer oder seine ID. Fotos, die mit diesem zusammengefasst sind, werden mit hinzugefügt. Das Werk behält sein [[#Abbildungen|Hauptbild]], es sei denn, Sie haken ''Hauptbild des Werks'' an. Eine Schaltfläche zum Rückgängigmachen gibt es nicht: Wenn Sie ein Foto versehentlich hinzugefügt haben, entfernen Sie es auf der Seite des Werks.
@@ -78,7 +78,12 @@ Schritt 4, ''Neue Werke'', im ''Massen-Upload mit Dublettenprüfung'' führt die
 |-
 | '''Auswahl aufheben''' || Sie haben die falschen Fotos angehakt. || Die Häkchen verschwinden; sonst ändert sich nichts.
 |}
-Bis zum Speichern können Sie es sich anders überlegen: '''Wieder trennen''' macht aus einem Eintrag mit mehreren Fotos wieder einzelne Fotos, und zusammengefasste Fotos können noch eine Gruppe werden, mit einem Werk für jedes Foto.
+Bis zum Speichern können Sie es sich anders überlegen. '''Aus der Gruppe nehmen''', bei jedem Foto, macht aus diesem Foto wieder einen eigenen Eintrag; die übrigen bleiben zusammen. '''Wieder trennen''' macht das mit allen auf einmal. Zusammengefasste Fotos können auch noch eine Gruppe werden, mit einem Werk für jedes Foto.
+
+<!--T:48-->
+'''Jedes Foto hat eigene Schaltflächen.''' In einem solchen Eintrag hat jedes Foto ''Zuschneiden'', ''Gründliche Bildsuche'' und ''Aus der Gruppe nehmen''; mit „Gruppe“ sind hier nur die Fotos gemeint, die in der Liste zusammenstehen. ''Löschen'' gibt es hier nicht: Nehmen Sie das Foto zuerst heraus. Wenn Sie eines der Fotos im Werkverzeichnis finden und ''Das ist das Werk'' anklicken, kommt es in Schritt 3. Was mit den übrigen geschieht, hängt vom Eintrag ab:
+* Fotos, die nur '''zusammen gelassen''' wurden, bleiben ohne dieses Foto in Schritt 4.
+* Fotos, die '''in einem neuen Werk zusammengefasst''' sind, warten, bis Sie in Schritt 3 entschieden haben. Fügen Sie das Foto dort dem Werk hinzu, werden die übrigen mit hinzugefügt. Zeigt nur dieses eine Foto das Werk, nehmen Sie es vorher aus der Gruppe.
 
 <!--T:39-->
 '''Gruppe anlegen.''' Es öffnet sich ''Ausführliches Formular'', dasselbe Formular wie bei der ''Objekterstellung''. Geben Sie ein, was alle Werke gemeinsam haben, etwa den Objekttyp, das Jahr, die Technik oder die Auflage. openCR speichert diese Daten im Datensatz der Gruppe und in jedem Werk. Am Ende des Formulars hat jedes Werk eine eigene Zeile für sein Bild, seine Nummer in der Gruppe, die Sie ändern können, und seinen Titel, der leer bleiben darf. Die Gruppe hat einen eigenen Titel und eine ''Art der Gruppe'', etwa Suite oder Mappe. Ihr Datensatz bekommt kein Bild.

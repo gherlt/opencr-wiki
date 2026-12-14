@@ -48,7 +48,7 @@ Le contrôle automatique du ''Téléversement en masse avec contrôle des doublo
 |}
 
 <!--T:44-->
-La '''Recherche d’image approfondie''' répartit les œuvres en groupes. Sous ''Mêmes détails trouvés'', il s’agit très probablement de la même œuvre, d’une partie ou d’une variante de celle-ci, ou d’une affiche qui la montre. La plupart des œuvres sous ''Peut-être'' sont d’autres œuvres. ''Le titre correspond au nom du fichier'' se fonde sur les mots du nom du fichier, pas sur l’image. La première recherche dans un catalogue peut prendre quelques minutes, car openCR prépare les images, une fois pour toutes. Même si rien n’est trouvé, l’œuvre peut figurer dans le catalogue.
+La '''Recherche d’image approfondie''' répartit les œuvres en groupes. Sous ''Mêmes détails trouvés'', il s’agit très probablement de la même œuvre, d’une partie ou d’une variante de celle-ci, ou d’une affiche qui la montre. Sous ''Images similaires'', vous voyez des images du même genre. Ce sont le plus souvent d’autres œuvres, et la liste est toujours remplie, même s’il n’y a rien de vraiment ressemblant. ''Le titre correspond au nom du fichier'' se fonde sur les mots du nom du fichier, pas sur l’image. La première recherche dans un catalogue peut prendre quelques minutes, car openCR prépare les images, une fois pour toutes. Même si rien n’est trouvé, l’œuvre peut figurer dans le catalogue.
 
 <!--T:45-->
 '''Ajouter à une œuvre existante''' trouve l’œuvre par son titre, son numéro de catalogue ou son ID. Les photos réunies avec celle-ci sont ajoutées aussi. L’œuvre garde son [[#Images|image principale]], sauf si vous cochez ''Image principale de l’œuvre''. Il n’y a pas de bouton pour annuler : si vous avez ajouté une photo par erreur, retirez-la sur la page de l’œuvre.
@@ -78,7 +78,12 @@ L’étape 4, ''Nouvelles œuvres'', du ''Téléversement en masse avec contrôl
 |-
 | '''Effacer la sélection''' || Vous avez coché les mauvaises photos. || Les coches disparaissent ; rien d’autre ne change.
 |}
-Vous pouvez changer d’avis jusqu’à l’enregistrement : '''Séparer de nouveau''' refait d’une entrée de plusieurs photos des photos isolées, et des photos réunies peuvent encore devenir un groupe, avec une œuvre pour chaque photo.
+Vous pouvez changer d’avis jusqu’à l’enregistrement. '''Retirer du groupe''', sous chaque photo, refait de cette photo une entrée à part ; les autres restent ensemble. '''Séparer de nouveau''' le fait pour toutes à la fois. Des photos réunies peuvent aussi encore devenir un groupe, avec une œuvre pour chaque photo.
+
+<!--T:48-->
+'''Chaque photo a ses propres boutons.''' Dans une telle entrée, chaque photo a ''Recadrer'', ''Recherche d’image approfondie'' et ''Retirer du groupe'' ; « groupe » désigne ici seulement les photos qui se trouvent ensemble dans la liste. Il n’y a pas de bouton ''Supprimer'' : retirez d’abord la photo du groupe. Si vous trouvez l’une des photos dans le catalogue et cliquez sur ''C’est cette œuvre'', elle passe à l’étape 3. Ce qui arrive aux autres dépend de l’entrée :
+* Les photos seulement '''gardées ensemble''' restent à l’étape 4, sans cette photo.
+* Les photos '''réunies en une seule nouvelle œuvre''' attendent que vous ayez décidé à l’étape 3. Si vous y ajoutez la photo à l’œuvre, les autres sont ajoutées aussi. Si cette photo est la seule à montrer l’œuvre, retirez-la d’abord du groupe.
 
 <!--T:39-->
 '''Créer un groupe.''' Le ''Formulaire détaillé'' s’ouvre ; c’est le même formulaire que celui de la Création simple d’une œuvre. Saisissez ce que toutes les œuvres ont en commun, comme le type d’œuvre, l’année, la technique ou l’édition. openCR enregistre ces données dans la fiche du groupe et dans chaque œuvre. À la fin du formulaire, chaque œuvre a une ligne avec ce qui lui est propre : son image, son numéro dans le groupe, que vous pouvez modifier, et son titre, qui peut rester vide. Le groupe a son propre titre et un ''Type de groupe'', comme suite ou portfolio. Sa fiche ne reçoit pas d’image.

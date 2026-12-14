@@ -48,7 +48,7 @@ Il controllo automatico del ''Caricamento in massa con controllo dei doppioni'' 
 |}
 
 <!--T:44-->
-La '''Ricerca approfondita dell’immagine''' divide le opere in gruppi. In ''Trovati gli stessi dettagli'' si tratta molto probabilmente della stessa opera, di una sua parte o variante, oppure di un manifesto che la mostra. La maggior parte delle opere in ''Forse'' sono altre opere. ''Il titolo corrisponde al nome del file'' si basa sulle parole del nome del file, non sull’immagine. La prima ricerca in un catalogo può richiedere alcuni minuti, perché openCR prepara le immagini, una volta per tutte. Anche se non viene trovato nulla, l’opera può essere nel catalogo.
+La '''Ricerca approfondita dell’immagine''' divide le opere in gruppi. In ''Trovati gli stessi dettagli'' si tratta molto probabilmente della stessa opera, di una sua parte o variante, oppure di un manifesto che la mostra. In ''Immagini simili'' vede immagini dello stesso genere. Di solito sono altre opere, e l’elenco è sempre pieno, anche quando non c’è nulla di davvero simile. ''Il titolo corrisponde al nome del file'' si basa sulle parole del nome del file, non sull’immagine. La prima ricerca in un catalogo può richiedere alcuni minuti, perché openCR prepara le immagini, una volta per tutte. Anche se non viene trovato nulla, l’opera può essere nel catalogo.
 
 <!--T:45-->
 '''Aggiungi a un’opera esistente''' trova l’opera tramite il titolo, il numero di catalogo o l’ID. Vengono aggiunte anche le foto unite a questa. L’opera mantiene la sua [[#Immagini|immagine principale]], a meno che non spunti ''Immagine principale dell’opera''. Non c’è un pulsante per annullare: se ha aggiunto una foto per errore, la tolga nella pagina dell’opera.
@@ -78,7 +78,12 @@ Il passo 4, ''Nuove opere'', del ''Caricamento in massa con controllo dei doppio
 |-
 | '''Annulla la selezione''' || Ha spuntato le foto sbagliate. || Le spunte scompaiono; non cambia nient’altro.
 |}
-Può cambiare idea fino al salvataggio: '''Separa di nuovo''' riporta una voce con più foto a foto singole, e le foto unite possono ancora diventare un gruppo, con un’opera per ogni foto.
+Può cambiare idea fino al salvataggio. '''Togli dal gruppo''', sotto ogni foto, rende quella foto di nuovo una voce a sé; le altre restano insieme. '''Separa di nuovo''' lo fa con tutte in una volta. Le foto unite possono anche diventare ancora un gruppo, con un’opera per ogni foto.
+
+<!--T:48-->
+'''Ogni foto ha i propri pulsanti.''' In una voce di questo tipo, ogni foto ha ''Ritaglia'', ''Ricerca approfondita dell’immagine'' e ''Togli dal gruppo''; qui «gruppo» indica solo le foto che stanno insieme nell’elenco. Non c’è il pulsante ''Elimina'': tolga prima la foto dal gruppo. Se trova una delle foto nel catalogo e fa clic su ''È quest’opera'', la foto passa al passo 3. Che cosa succede alle altre dipende dalla voce:
+* Le foto solo '''tenute insieme''' restano al passo 4, senza quella foto.
+* Le foto '''unite in una sola nuova opera''' aspettano finché Lei non ha deciso al passo 3. Se lì aggiunge la foto all’opera, vengono aggiunte anche le altre. Se solo quella foto mostra l’opera, la tolga prima dal gruppo.
 
 <!--T:39-->
 '''Crea gruppo.''' Si apre il ''Modulo dettagliato'', che è lo stesso modulo della Creazione semplice di un’opera. Inserisca ciò che tutte le opere hanno in comune, come il tipo di opera, l’anno, la tecnica o l’edizione. openCR salva questi dati nella scheda del gruppo e in ogni opera. Alla fine del modulo, ogni opera ha una riga con ciò che è solo suo: l’immagine, il numero nel gruppo, che può essere cambiato, e il titolo, che può restare vuoto. Il gruppo ha un titolo proprio e un ''Tipo di gruppo'', come suite o cartella. La sua scheda non riceve nessuna immagine.

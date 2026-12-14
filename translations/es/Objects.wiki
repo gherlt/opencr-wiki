@@ -48,7 +48,7 @@ La comprobación automática de la ''Carga masiva con comprobación de duplicado
 |}
 
 <!--T:44-->
-La '''Búsqueda profunda de imagen''' reparte las obras en grupos. En ''Se han encontrado los mismos detalles'' se trata muy probablemente de la misma obra, de una parte o una variante de ella, o de un cartel que la muestra. La mayoría de las obras en ''Quizás'' son otras obras. ''El título coincide con el nombre del archivo'' se basa en las palabras del nombre del archivo, no en la imagen. La primera búsqueda en un catálogo puede tardar unos minutos, porque openCR prepara las imágenes, lo que ocurre una sola vez. Aunque no se encuentre nada, la obra puede estar en el catálogo.
+La '''Búsqueda profunda de imagen''' reparte las obras en grupos. En ''Se han encontrado los mismos detalles'' se trata muy probablemente de la misma obra, de una parte o una variante de ella, o de un cartel que la muestra. En ''Imágenes parecidas'' verá imágenes del mismo tipo. Suelen ser otras obras, y la lista siempre se llena, aunque no haya nada realmente parecido. ''El título coincide con el nombre del archivo'' se basa en las palabras del nombre del archivo, no en la imagen. La primera búsqueda en un catálogo puede tardar unos minutos, porque openCR prepara las imágenes, lo que ocurre una sola vez. Aunque no se encuentre nada, la obra puede estar en el catálogo.
 
 <!--T:45-->
 '''Añadir a obra existente''' encuentra la obra por su título, su número de catálogo o su ID. Las fotos unidas a esta también se añaden. La obra conserva su [[#Imágenes|imagen principal]], salvo que marque ''Imagen principal de la obra''. No hay botón para deshacer: si ha añadido una foto por error, quítela en la página de la obra.
@@ -78,7 +78,12 @@ El paso 4, ''Obras nuevas'', de la ''Carga masiva con comprobación de duplicado
 |-
 | '''Quitar la selección''' || Ha marcado las fotos equivocadas. || Las marcas desaparecen; no cambia nada más.
 |}
-Puede cambiar de idea hasta que guarde: '''Separar de nuevo''' vuelve a convertir una entrada de varias fotos en fotos sueltas, y las fotos unidas aún pueden convertirse en un grupo, con una obra por cada foto.
+Puede cambiar de idea hasta que guarde. '''Sacar del grupo''', en cada foto, vuelve a hacer de esa foto una entrada propia; las demás siguen juntas. '''Separar de nuevo''' lo hace con todas a la vez. Las fotos unidas también pueden convertirse aún en un grupo, con una obra por cada foto.
+
+<!--T:48-->
+'''Cada foto tiene sus propios botones.''' En una entrada así, cada foto tiene ''Recortar'', ''Búsqueda profunda de imagen'' y ''Sacar del grupo''; aquí, «grupo» significa solo las fotos que están juntas en la lista. No hay botón ''Borrar'': saque primero la foto. Si encuentra una de las fotos en el catálogo y pulsa ''Es esta obra'', la foto pasa al paso 3. Lo que ocurre con las demás depende de la entrada:
+* Las fotos que solo '''se dejan juntas''' se quedan en el paso 4, sin esa foto.
+* Las fotos '''unidas en una obra nueva''' esperan hasta que usted haya decidido en el paso 3. Si allí añade la foto a la obra, las demás se añaden también. Si solo esa foto muestra la obra, sáquela antes del grupo.
 
 <!--T:39-->
 '''Crear grupo.''' Se abre el ''Formulario detallado'', que es el mismo formulario que la Creación rápida de objeto. Introduzca lo que todas las obras tienen en común, como el tipo de obra, el año, la técnica o la edición. openCR guarda estos datos en el registro del grupo y en cada obra. Al final del formulario, cada obra tiene una línea con lo que es solo suyo: su imagen, su número en el grupo, que se puede cambiar, y su título, que puede quedar vacío. El grupo tiene un título propio y un ''Tipo de grupo'', como suite o carpeta. Su registro no recibe ninguna imagen.
