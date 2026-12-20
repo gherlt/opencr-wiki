@@ -26,7 +26,7 @@ Laissez une option telle quelle pour tout inclure. Cliquez ensuite sur '''Utilis
 '''Présentation''' détermine l’aspect de la liste :
 * '''Liste des titres (sans images)''' et '''Liste courte (sans images)''' : des listes de texte compactes, pratiques pour avoir une vue d’ensemble de nombreuses œuvres ;
 * '''Liste avec vignettes''', '''Liste compacte avec images''', '''Liste avec images moyennes''' et '''Liste avec grandes images''' : des listes avec les données principales de chaque œuvre et une image de taille croissante ;
-* '''Galerie d’images''' : les images seules, disposées en grille.
+* '''Galerie d’images''' : les images seules, disposées en grille, chacune avec la ligne qui nomme son photographe, s’il y en a une.
 
 <!--T:5-->
 '''Ordre''' trie la liste : '''par date''', '''par référence interne''' (le numéro de catalogue, en tri alphabétique ou numérique), '''par type d’œuvre, titre et date''', '''par titre''' ou '''par ID'''.

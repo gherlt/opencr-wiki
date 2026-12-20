@@ -272,7 +272,7 @@ Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''
 Una foto può essere a sua volta protetta dal diritto d’autore, indipendentemente dall’opera che mostra. Indicare il fotografo è facoltativo: un catalogo che mostra soltanto opere non ne ha bisogno, mentre per un catalogo a stampa è utile sapere chi ha scattato ogni foto.
 
 <!--T:50-->
-Il fotografo è una voce della [[Directory/it|rubrica]]. Lo scelga quando carica l’immagine, in ''ID del fotografo'', oppure più tardi nella finestra dell’immagine, in ''Fotografo (rubrica)''. Una casella decide se il nome viene mostrato: ''Mostra il fotografo'' durante il caricamento, ''Indica il fotografo sotto l’immagine'' nella finestra. Nella pagina della scheda i visitatori leggono allora sotto l’immagine:
+Il fotografo è una voce della [[Directory/it|rubrica]]. Lo scelga quando carica l’immagine, in ''ID del fotografo'', oppure più tardi nella finestra dell’immagine, in ''Fotografo (rubrica)''. Una casella decide se il nome viene mostrato: ''Mostra il fotografo'' durante il caricamento, ''Indica il fotografo sotto l’immagine'' nella finestra. I visitatori leggono allora sotto l’immagine:
 
 <!--T:51-->
 {| class="wikitable"
@@ -288,6 +288,7 @@ Il fotografo è una voce della [[Directory/it|rubrica]]. Lo scelga quando carica
 |}
 
 <!--T:52-->
+* '''Dove la leggono i visitatori''': sotto l’immagine nella pagina della scheda, nella ''[[Browsing a catalogue/it#Scegliere la presentazione|Galleria di immagini]]'', in ''Ultime 5 opere aggiunte'', ''Opere in vendita'' e nei risultati della ''[[Search by photo/it|Ricerca per foto]]'', sotto le opere di una [[Glossary/it#Suite|suite]] e sotto l’immagine ingrandita che si apre con un clic. Le immagini piccole che portano soltanto alla pagina dell’opera, come nei risultati della ricerca, nei preferiti e nel carrello, non hanno la riga; la pagina dell’opera ce l’ha.
 * '''Una persona privata''' non viene nominata per sbaglio: nel modulo per una nuova voce della rubrica, la casella ''Pubblica'' di una persona è all’inizio deselezionata. Se il fotografo è d’accordo a essere nominato, renda pubblica la voce; l’indirizzo e i recapiti hanno caselle proprie e possono restare privati (si veda [[Directory/it#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
 * '''I curatori''' che possono vedere una voce non pubblica leggono il nome sotto l’immagine in ''Modalità di modifica''. Con la casella deselezionata, il nome si trova solo nella finestra dell’immagine.
 * '''Fonti dell’immagine''': quando il nome non viene mostrato, i visitatori non vedono nemmeno le [[Sources and citations/it|fonti]] dell’immagine, perché una fonte come «Informazione del signor X» rivelerebbe il nome.

@@ -272,7 +272,7 @@ Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', o
 A photo can be protected by copyright itself, apart from the work it shows. Recording the photographer is optional: a catalogue that only shows works does not need it, while for a printed catalogue it helps to know who took each photo.
 
 <!--T:50-->
-The photographer is an entry of the [[Directory|directory]]. Choose it when you upload the image, under ''Photographer ID'', or later in the image's pop-up, under ''Photographer (directory)''. A tick says whether the name is shown: ''Show Photographer'' in the upload, ''Name the photographer under the image'' in the pop-up. On the record's page, visitors then read under the image:
+The photographer is an entry of the [[Directory|directory]]. Choose it when you upload the image, under ''Photographer ID'', or later in the image's pop-up, under ''Photographer (directory)''. A tick says whether the name is shown: ''Show Photographer'' in the upload, ''Name the photographer under the image'' in the pop-up. Visitors then read under the image:
 
 <!--T:51-->
 {| class="wikitable"
@@ -288,6 +288,7 @@ The photographer is an entry of the [[Directory|directory]]. Choose it when you 
 |}
 
 <!--T:52-->
+* '''Where visitors read it''': under the image on the record's page, in the ''[[Browsing a catalogue#Choosing the presentation|Image Gallery]]'', in ''Last 5 added objects'', ''Works for sale'' and the results of ''[[Search by photo]]'', under the works of a [[Glossary#Suite|suite]], and under the enlarged image that opens with a click. Small pictures that only lead to the work's page, as in search results, favourites and the cart, have no line; the work's page has it.
 * '''A private person''' is not named by accident: the form for a new directory entry leaves a person's ''Public'' unticked at first. If the photographer agrees to be named, make the entry public; the address and the contact details have ''Public'' ticks of their own and can stay private (see [[Directory#What the public sees|What the public sees]]).
 * '''Editors''' who may see an entry that is not public read the name under the image in ''Edit Mode''. Without the tick, the name is only in the image's pop-up.
 * '''Sources of the image''': when the name is not shown, visitors do not see the image's [[Sources and citations|sources]] either, because a source such as "Information from Mr X" would give the name away.

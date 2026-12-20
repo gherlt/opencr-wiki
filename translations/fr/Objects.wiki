@@ -272,7 +272,7 @@ Téléversez les images avec ''Téléverser une image'' sur la page de l’œuvr
 Une photo peut être elle-même protégée par le droit d’auteur, indépendamment de l’œuvre qu’elle montre. Indiquer le photographe est facultatif : un catalogue qui montre seulement des œuvres n’en a pas besoin, tandis que pour un catalogue imprimé il est utile de savoir qui a pris chaque photo.
 
 <!--T:50-->
-Le photographe est une entrée du [[Directory/fr|carnet d’adresses]]. Choisissez-le en téléversant l’image, sous ''ID du photographe'', ou plus tard dans la fenêtre contextuelle de l’image, sous ''Photographe (carnet d’adresses)''. Une case décide si le nom est affiché : ''Afficher le photographe'' lors du téléversement, ''Nommer le photographe sous l’image'' dans la fenêtre contextuelle. Sur la page de la fiche, les visiteurs lisent alors sous l’image :
+Le photographe est une entrée du [[Directory/fr|carnet d’adresses]]. Choisissez-le en téléversant l’image, sous ''ID du photographe'', ou plus tard dans la fenêtre contextuelle de l’image, sous ''Photographe (carnet d’adresses)''. Une case décide si le nom est affiché : ''Afficher le photographe'' lors du téléversement, ''Nommer le photographe sous l’image'' dans la fenêtre contextuelle. Les visiteurs lisent alors sous l’image :
 
 <!--T:51-->
 {| class="wikitable"
@@ -288,6 +288,7 @@ Le photographe est une entrée du [[Directory/fr|carnet d’adresses]]. Choisiss
 |}
 
 <!--T:52-->
+* '''Où les visiteurs la lisent''' : sous l’image sur la page de la fiche, dans la ''[[Browsing a catalogue/fr#Choisir la présentation|Galerie d’images]]'', dans ''Les 5 dernières œuvres ajoutées'', ''Œuvres en vente'' et les résultats de la ''[[Search by photo/fr|Recherche par photo]]'', sous les œuvres d’une [[Glossary/fr#Suite|suite]] et sous l’image agrandie qui s’ouvre d’un clic. Les petites images qui mènent seulement à la page de l’œuvre, comme dans les résultats de recherche, les favoris et le panier, n’ont pas cette ligne ; la page de l’œuvre l’a.
 * '''Une personne privée''' n’est pas nommée par mégarde : dans le formulaire d’une nouvelle entrée du carnet d’adresses, la case ''Publique'' d’une personne n’est pas cochée au départ. Si le photographe accepte d’être nommé, rendez l’entrée publique ; l’adresse et les coordonnées ont leurs propres cases et peuvent rester privées (voir [[Directory/fr#Ce que voit le public|Ce que voit le public]]).
 * '''Les rédacteurs''' qui peuvent voir une entrée non publique lisent le nom sous l’image en ''Mode édition''. Si la case n’est pas cochée, le nom ne figure que dans la fenêtre contextuelle de l’image.
 * '''Sources de l’image''' : lorsque le nom n’est pas affiché, les visiteurs ne voient pas non plus les [[Sources and citations/fr|sources]] de l’image, car une source comme « Information de M. X » révélerait le nom.

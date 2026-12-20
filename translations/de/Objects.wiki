@@ -272,7 +272,7 @@ Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Be
 Ein Foto kann selbst urheberrechtlich geschützt sein, unabhängig von dem Werk, das es zeigt. Den Fotografen zu erfassen ist freiwillig: Ein Werkverzeichnis, das nur Werke zeigt, braucht ihn nicht; für ein gedrucktes Werkverzeichnis hilft es zu wissen, wer jedes Foto gemacht hat.
 
 <!--T:50-->
-Der Fotograf ist ein Eintrag im [[Directory/de|Adressbuch]]. Wählen Sie ihn beim Hochladen der Abbildung unter ''ID Fotograf'' oder später im Pop-up der Abbildung unter ''Fotograf (Adressbuch)''. Ein Haken bestimmt, ob der Name gezeigt wird: ''Fotograf anzeigen'' beim Hochladen, ''Fotografen unter dem Bild nennen'' im Pop-up. Auf der Seite des Datensatzes lesen Besucher dann unter der Abbildung:
+Der Fotograf ist ein Eintrag im [[Directory/de|Adressbuch]]. Wählen Sie ihn beim Hochladen der Abbildung unter ''ID Fotograf'' oder später im Pop-up der Abbildung unter ''Fotograf (Adressbuch)''. Ein Haken bestimmt, ob der Name gezeigt wird: ''Fotograf anzeigen'' beim Hochladen, ''Fotografen unter dem Bild nennen'' im Pop-up. Besucher lesen dann unter der Abbildung:
 
 <!--T:51-->
 {| class="wikitable"
@@ -288,6 +288,7 @@ Der Fotograf ist ein Eintrag im [[Directory/de|Adressbuch]]. Wählen Sie ihn bei
 |}
 
 <!--T:52-->
+* '''Wo Besucher sie lesen''': unter der Abbildung auf der Seite des Datensatzes, in der ''[[Browsing a catalogue/de#Darstellung wählen|Foto-Galerie]]'', in ''Die letzten 5 hinzugefügten Objekte'', ''Werke zum Verkauf'' und den Ergebnissen der ''[[Search by photo/de|Suche per Foto]]'', unter den Werken einer [[Glossary/de#Suite|Suite]] und unter der vergrößerten Abbildung, die sich mit einem Klick öffnet. Kleine Bilder, die nur zur Seite des Werks führen, etwa in Suchergebnissen, bei den Favoriten und im Warenkorb, haben die Zeile nicht; die Seite des Werks hat sie.
 * '''Eine Privatperson''' wird nicht aus Versehen genannt: Im Formular für einen neuen Adressbucheintrag ist der Haken ''Öffentlich'' bei einer Person zunächst nicht gesetzt. Ist der Fotograf damit einverstanden, genannt zu werden, machen Sie den Eintrag öffentlich; die Adresse und die Kontaktdaten haben eigene Haken ''Öffentlich'' und können privat bleiben (siehe [[Directory/de#Was die Öffentlichkeit sieht|Was die Öffentlichkeit sieht]]).
 * '''Bearbeiter''', die einen nicht öffentlichen Eintrag sehen dürfen, lesen den Namen im ''Bearbeitungsmodus'' unter der Abbildung. Ohne Haken steht der Name nur im Pop-up der Abbildung.
 * '''Quellen der Abbildung''': Wird der Name nicht gezeigt, sehen Besucher auch die [[Sources and citations/de|Quellen]] der Abbildung nicht, denn eine Quelle wie „Auskunft von Herrn X“ würde den Namen verraten.

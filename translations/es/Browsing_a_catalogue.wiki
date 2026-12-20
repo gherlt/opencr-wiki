@@ -26,7 +26,7 @@ Deje una opción sin tocar para incluirlo todo. Después haga clic en '''Utilice
 '''Formato de presentación''' determina el aspecto de la lista:
 * '''Listado de títulos (sin imagen)''' y '''Listado corto (sin imagen)''': listas de texto compactas, adecuadas para obtener una visión general de muchas obras;
 * '''Listado con imágenes (miniaturas)''', '''Listado con imágenes (compacto)''', '''Listado con imágenes (medianas)''' y '''Listado con imágenes (grande)''': listas con los datos principales de cada obra y una imagen de tamaño creciente;
-* '''Galería de imágenes''': solo las imágenes, en cuadrícula.
+* '''Galería de imágenes''': solo las imágenes, en cuadrícula, cada una con la línea que nombra a su fotógrafo, si la tiene.
 
 <!--T:5-->
 '''Orden de registros''' ordena la lista: '''por fecha''', '''por referencia interna''' (el número de catálogo, en orden alfabético o numérico), '''por tipo de obra, título y fecha''', '''por título''' o '''por ID'''.

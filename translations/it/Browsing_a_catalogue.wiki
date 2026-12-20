@@ -26,7 +26,7 @@ Se non tocca un’opzione, viene incluso tutto. Poi faccia clic su '''Usi dei cr
 '''Presentazione''' determina l’aspetto dell’elenco:
 * '''Elenco dei titoli (senza immagini)''' ed '''Elenco breve (senza immagini)''': elenchi di testo compatti, adatti a una panoramica su molte opere;
 * '''Elenco con miniature''', '''Elenco compatto con immagini''', '''Elenco con immagini medie''' ed '''Elenco con immagini grandi''': elenchi con i dati principali di ogni opera e un’immagine di dimensioni crescenti;
-* '''Galleria di immagini''': solo le immagini, disposte a griglia.
+* '''Galleria di immagini''': solo le immagini, disposte a griglia, ciascuna con la riga che ne indica il fotografo, se c’è.
 
 <!--T:5-->
 '''Ordine''' ordina l’elenco: '''per data''', '''per riferimento interno''' (il numero di catalogo, in ordine alfabetico o numerico), '''per tipo di opera, titolo e data''', '''per titolo''' o '''per ID'''.

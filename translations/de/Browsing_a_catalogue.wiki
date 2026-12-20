@@ -26,7 +26,7 @@ Lassen Sie eine Option unverändert, um alles einzuschließen. Klicken Sie dann 
 '''Ausgabeformat''' bestimmt, wie die Liste aussieht:
 * '''Titelliste (ohne Abb.)''' und '''Kurze Ausgabeliste (ohne Abb.)''': kompakte Textlisten, gut für einen Überblick über viele Werke;
 * '''Ausgabeliste mit Abb. (Miniatur)''', '''Ausgabeliste mit Abb. (kompakt)''', '''Ausgabeliste mit Abb. (mittel)''' und '''Ausgabeliste mit Abb. (groß)''': Listen mit den wichtigsten Daten jedes Werks und einer Abbildung in zunehmender Größe;
-* '''Foto-Galerie''': nur die Abbildungen, als Raster.
+* '''Foto-Galerie''': nur die Abbildungen, als Raster, jede mit der Zeile, die ihren Fotografen nennt, wo es eine gibt.
 
 <!--T:5-->
 '''Reihenfolge''' sortiert die Liste: '''nach Datum''', '''nach Referenz''' (die Nummer im Werkverzeichnis, alphabetisch oder numerisch sortiert), '''nach Objekttyp, Titel und Datum''', '''nach Titel''' oder '''nach ID'''.

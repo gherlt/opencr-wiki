@@ -272,7 +272,7 @@ Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Mo
 Una foto puede estar protegida por derechos de autor propios, aparte de la obra que muestra. Registrar al fotógrafo es opcional: un catálogo que solo muestra obras no lo necesita, mientras que para un catálogo impreso ayuda saber quién hizo cada foto.
 
 <!--T:50-->
-El fotógrafo es una entrada del [[Directory/es|directorio]]. Elíjalo al subir la imagen, en ''ID Fotógrafo'', o más tarde en la ventana emergente de la imagen, en ''Fotógrafo (directorio)''. Una casilla decide si se muestra el nombre: ''Mostrar fotógrafo'' al subir la imagen, ''Nombrar al fotógrafo bajo la imagen'' en la ventana emergente. En la página del registro, los visitantes leen entonces bajo la imagen:
+El fotógrafo es una entrada del [[Directory/es|directorio]]. Elíjalo al subir la imagen, en ''ID Fotógrafo'', o más tarde en la ventana emergente de la imagen, en ''Fotógrafo (directorio)''. Una casilla decide si se muestra el nombre: ''Mostrar fotógrafo'' al subir la imagen, ''Nombrar al fotógrafo bajo la imagen'' en la ventana emergente. Los visitantes leen entonces bajo la imagen:
 
 <!--T:51-->
 {| class="wikitable"
@@ -288,6 +288,7 @@ El fotógrafo es una entrada del [[Directory/es|directorio]]. Elíjalo al subir 
 |}
 
 <!--T:52-->
+* '''Dónde lo leen los visitantes''': bajo la imagen en la página del registro, en la ''[[Browsing a catalogue/es#Elegir la presentación|Galería de imágenes]]'', en ''Últimos 5 objetos añadidos'', ''Obras en venta'' y los resultados de ''[[Search by photo/es|Buscar por foto]]'', bajo las obras de una [[Glossary/es#Suite|suite]] y bajo la imagen ampliada que se abre con un clic. Las imágenes pequeñas que solo llevan a la página de la obra, como en los resultados de búsqueda, los favoritos y el carrito, no tienen la línea; la página de la obra sí la tiene.
 * '''Una persona privada''' no se nombra por descuido: en el formulario para una entrada nueva del directorio, la casilla ''Público'' de una persona empieza sin marcar. Si el fotógrafo está de acuerdo en que se le nombre, haga pública la entrada; la dirección y los datos de contacto tienen sus propias casillas ''Público'' y pueden seguir siendo privados (véase [[Directory/es#Lo que ve el público|Lo que ve el público]]).
 * '''Los editores''' que pueden ver una entrada no pública leen el nombre bajo la imagen en el ''Modo de edición''. Con la casilla sin marcar, el nombre solo aparece en la ventana emergente de la imagen.
 * '''Fuentes de la imagen''': cuando no se muestra el nombre, los visitantes tampoco ven las [[Sources and citations/es|fuentes]] de la imagen, porque una fuente como «Información del Sr. X» revelaría el nombre.

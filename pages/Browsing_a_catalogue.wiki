@@ -26,7 +26,7 @@ Leave an option untouched to include everything. Then click '''Use criteria for 
 '''Presentation format''' decides how the list looks:
 * '''Title list w/o images''' and '''Short list w/o images''': compact text lists, good for an overview of many works;
 * '''List with thumb images''', '''List with compact images''', '''List with medium images''' and '''List with big images''': lists with the main data of each work and an image in increasing size;
-* '''Image Gallery''': the images only, as a grid.
+* '''Image Gallery''': the images only, as a grid, each with the line that names its photographer, where it has one.
 
 <!--T:5-->
 '''Order''' sorts the list: '''by date''', '''by internal reference''' (the catalogue number, sorted alphabetically or numerically), '''by type of work, title and date''', '''by title''' or '''by ID'''.
