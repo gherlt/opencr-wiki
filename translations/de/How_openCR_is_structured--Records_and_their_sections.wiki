@@ -97,7 +97,7 @@ Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text
 |-
 | In Beziehung stehende Publikationen || Verknüpfungen mit anderen Publikationen: Teil von, Version von, Kopie oder Faksimile von, basiert auf und Ähnliches
 |-
-| Referenzierte Werke || Die Werke, die diese Publikation zitieren
+| Werke in dieser Publikation || Die Werke, die diese Publikation zitieren
 |-
 | Abbildungen Publikation || Abbildungen der Publikation, etwa ihr Umschlag
 |}

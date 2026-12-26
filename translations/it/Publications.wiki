@@ -101,7 +101,7 @@ Se una pubblicazione tratta di più artisti in pagine diverse, le pagine per art
 
 <!--T:13-->
 == Opere citate ==
-La sezione '''Opere citate''' elenca le opere che la pubblicazione cita o riproduce, con il numero di riferimento, la pagina, il numero e la pagina dell’illustrazione. Ogni voce registra anche se l’illustrazione è a colori, dato che compare nella bibliografia dell’opera. È lo stesso elenco della bibliografia di un’[[Objects/it|opera]], visto dall’altro lato. Quando si esamina una pubblicazione, ''Inserisci riferimenti in serie'' permette di aggiungerne le opere una dopo l’altra in un’unica finestra pop-up.
+La sezione '''Opere in questa pubblicazione''' elenca le opere che la pubblicazione cita o riproduce, con il numero di riferimento, la pagina, il numero e la pagina dell’illustrazione. Ogni voce registra anche se l’illustrazione è a colori, dato che compare nella bibliografia dell’opera. È lo stesso elenco della bibliografia di un’[[Objects/it|opera]], visto dall’altro lato. Quando si esamina una pubblicazione, ''Inserisci riferimenti in serie'' permette di aggiungerne le opere una dopo l’altra in un’unica finestra pop-up.
 
 <!--T:14-->
 == Immagini ==

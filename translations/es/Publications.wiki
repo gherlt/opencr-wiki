@@ -101,7 +101,7 @@ Cuando una publicación trata de varios artistas en páginas distintas, las pág
 
 <!--T:13-->
 == Obras citadas ==
-La sección '''Obras referenciadas''' enumera las obras que la publicación menciona o reproduce, con su número de referencia, la página, el número de ilustración y la página de la ilustración. Cada entrada registra también si la ilustración es en color, lo que muestra la bibliografía de la obra. Es la misma lista que la bibliografía de una [[Objects/es|obra]], vista desde el otro lado. Cuando revise una publicación de principio a fin, ''Introducir referencias en serie'' añade sus obras una tras otra en una sola ventana emergente.
+La sección '''Obras en esta publicación''' enumera las obras que la publicación menciona o reproduce, con su número de referencia, la página, el número de ilustración y la página de la ilustración. Cada entrada registra también si la ilustración es en color, lo que muestra la bibliografía de la obra. Es la misma lista que la bibliografía de una [[Objects/es|obra]], vista desde el otro lado. Cuando revise una publicación de principio a fin, ''Introducir referencias en serie'' añade sus obras una tras otra en una sola ventana emergente.
 
 <!--T:14-->
 == Imágenes ==

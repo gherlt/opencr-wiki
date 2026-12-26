@@ -253,7 +253,7 @@ Les provenances et les ventes sont des informations sensibles. Pour un nouveau p
 * '''Expositions''' : les expositions où l’œuvre a été présentée. Chaque exposition est un [[Events/fr|événement]] ; on ne peut choisir que des événements dont le type comprend des œuvres. L’entrée peut aussi enregistrer la référence, comme le numéro dans le catalogue de l’exposition, le titre sous lequel l’œuvre a été présentée et le prêteur.
 
 <!--T:18-->
-Les deux listes peuvent aussi se remplir de l’autre côté : depuis la [[Publications/fr|publication]] (''Œuvres référencées'', aussi en série) ou depuis l’[[Events/fr|événement]] (''Œuvres liées'').
+Les deux listes peuvent aussi se remplir de l’autre côté : depuis la [[Publications/fr|publication]] (''Œuvres dans cette publication'', aussi en série) ou depuis l’[[Events/fr|événement]] (''Œuvres liées'').
 
 <!--T:19-->
 == Images ==

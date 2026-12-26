@@ -202,7 +202,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Events]] || ''Related events'' || The events the publication documents
 |-
-| [[Objects|Artworks]] || ''Referenced Objects'' || The artworks it mentions or illustrates (the same link as the artwork's ''References'')
+| [[Objects|Artworks]] || ''Objects in this publication'' || The artworks it mentions or illustrates (the same link as the artwork's ''References'')
 |}
 
 <!--T:20-->

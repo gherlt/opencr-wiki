@@ -97,7 +97,7 @@ Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per ling
 |-
 | Pubblicazioni correlate || Collegamenti ad altre pubblicazioni: parte di, versione di, copia o facsimile di, basato su e simili
 |-
-| Opere citate || Le opere che rimandano a questa pubblicazione
+| Opere in questa pubblicazione || Le opere che rimandano a questa pubblicazione
 |-
 | Immagini della pubblicazione || Immagini della pubblicazione, come la copertina
 |}

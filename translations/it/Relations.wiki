@@ -202,7 +202,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi che la pubblicazione documenta
 |-
-| [[Objects/it|Opere]] || ''Opere citate'' || Le opere che cita o riproduce (lo stesso collegamento di ''Riferimenti'' dell’opera)
+| [[Objects/it|Opere]] || ''Opere in questa pubblicazione'' || Le opere che cita o riproduce (lo stesso collegamento di ''Riferimenti'' dell’opera)
 |}
 
 <!--T:20-->

@@ -16,7 +16,7 @@ Die Texte über den Künstler stehen nicht hier: Die Hauptseite des Künstlers z
 Die '''Bibliographie''' listet die Publikationen über den Künstler auf: Bücher, Ausstellungskataloge, Werkverzeichnisse, Artikel in Zeitschriften und Zeitungen, Interviews und mehr, nach Datum geordnet.
 
 <!--T:5-->
-Die Seite einer Publikation (''Details Publikation'') zeigt ihre bibliographischen Daten und die Abschnitte '''Beteiligte''' (Autoren, Herausgeber, Verlag), '''Verwendete Sprachen''', '''Erwähnte Künstler''' und '''Referenzierte Werke''': die Werke des Werkverzeichnisses, die die Publikation erwähnt oder abbildet, mit Seiten- und Abbildungsnummer.
+Die Seite einer Publikation (''Details Publikation'') zeigt ihre bibliographischen Daten und die Abschnitte '''Beteiligte''' (Autoren, Herausgeber, Verlag), '''Verwendete Sprachen''', '''Erwähnte Künstler''' und '''Werke in dieser Publikation''': die Werke des Werkverzeichnisses, die die Publikation erwähnt oder abbildet, mit Seiten- und Abbildungsnummer.
 
 <!--T:6-->
 == Ausstellungen ==

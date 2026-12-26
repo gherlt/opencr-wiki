@@ -97,7 +97,7 @@ Les biographies ont leur propre page, ''À propos de l’artiste'', avec un text
 |-
 | Publications liées || Les liens vers d’autres publications : partie de, version de, copie ou fac-similé de, basé sur, etc.
 |-
-| Œuvres référencées || Les œuvres qui citent cette publication
+| Œuvres dans cette publication || Les œuvres qui citent cette publication
 |-
 | Images de la publication || Les images de la publication, comme sa couverture
 |}

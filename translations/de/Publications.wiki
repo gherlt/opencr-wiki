@@ -101,7 +101,7 @@ Behandelt eine Publikation mehrere Künstler auf verschiedenen Seiten, werden di
 
 <!--T:13-->
 == Zitierte Werke ==
-Der Abschnitt '''Referenzierte Werke''' listet die Werke auf, die die Publikation erwähnt oder abbildet, mit ihrer Referenznummer, Seite, Abbildungsnummer und Abbildungsseite. Jeder Eintrag hält außerdem fest, ob die Abbildung farbig ist; das zeigt die Bibliographie des Werks. Es ist dieselbe Liste wie die Bibliographie eines [[Objects/de|Werks]], von der anderen Seite gesehen. Wenn Sie eine Publikation durcharbeiten, fügt ''Referenzen in Serie erfassen'' ihre Werke nacheinander in einem einzigen Pop-up hinzu.
+Der Abschnitt '''Werke in dieser Publikation''' listet die Werke auf, die die Publikation erwähnt oder abbildet, mit ihrer Referenznummer, Seite, Abbildungsnummer und Abbildungsseite. Jeder Eintrag hält außerdem fest, ob die Abbildung farbig ist; das zeigt die Bibliographie des Werks. Es ist dieselbe Liste wie die Bibliographie eines [[Objects/de|Werks]], von der anderen Seite gesehen. Wenn Sie eine Publikation durcharbeiten, fügt ''Referenzen in Serie erfassen'' ihre Werke nacheinander in einem einzigen Pop-up hinzu.
 
 <!--T:14-->
 == Abbildungen ==

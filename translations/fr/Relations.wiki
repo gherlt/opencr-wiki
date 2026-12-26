@@ -202,7 +202,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | [[Events/fr|Événements]] || ''Événements liés'' || Les événements que documente la publication
 |-
-| [[Objects/fr|Œuvres]] || ''Œuvres référencées'' || Les œuvres qu’elle mentionne ou reproduit (le même lien que ''Références'' sur l’œuvre)
+| [[Objects/fr|Œuvres]] || ''Œuvres dans cette publication'' || Les œuvres qu’elle mentionne ou reproduit (le même lien que ''Références'' sur l’œuvre)
 |}
 
 <!--T:20-->

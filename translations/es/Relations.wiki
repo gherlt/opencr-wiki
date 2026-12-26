@@ -202,7 +202,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | [[Events/es|Eventos]] || ''Eventos relacionados'' || Los eventos que documenta la publicación
 |-
-| [[Objects/es|Obras]] || ''Obras referenciadas'' || Las obras que menciona o reproduce (el mismo enlace que las ''Referencias'' de la obra)
+| [[Objects/es|Obras]] || ''Obras en esta publicación'' || Las obras que menciona o reproduce (el mismo enlace que las ''Referencias'' de la obra)
 |}
 
 <!--T:20-->

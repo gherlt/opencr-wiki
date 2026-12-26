@@ -101,7 +101,7 @@ Si une publication traite de plusieurs artistes à des pages différentes, les p
 
 <!--T:13-->
 == Œuvres citées ==
-La section '''Œuvres référencées''' énumère les œuvres que la publication mentionne ou reproduit, avec leur numéro de référence, la page, le numéro de l’illustration et la page de l’illustration. Chaque entrée enregistre aussi si l’illustration est en couleur, ce que montre la bibliographie de l’œuvre. C’est la même liste que la bibliographie d’une [[Objects/fr|œuvre]], vue de l’autre côté. Lorsque vous dépouillez une publication, ''Saisir des références en série'' ajoute ses œuvres l’une après l’autre dans une seule fenêtre contextuelle.
+La section '''Œuvres dans cette publication''' énumère les œuvres que la publication mentionne ou reproduit, avec leur numéro de référence, la page, le numéro de l’illustration et la page de l’illustration. Chaque entrée enregistre aussi si l’illustration est en couleur, ce que montre la bibliographie de l’œuvre. C’est la même liste que la bibliographie d’une [[Objects/fr|œuvre]], vue de l’autre côté. Lorsque vous dépouillez une publication, ''Saisir des références en série'' ajoute ses œuvres l’une après l’autre dans une seule fenêtre contextuelle.
 
 <!--T:14-->
 == Images ==

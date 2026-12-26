@@ -97,7 +97,7 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 |-
 | Related Publications || Links to other publications: part of, version of, copy or facsimile of, based on and similar
 |-
-| Referenced Objects || The artworks that cite this publication
+| Objects in this publication || The artworks that cite this publication
 |-
 | Publication Images || Images of the publication, such as its cover
 |}

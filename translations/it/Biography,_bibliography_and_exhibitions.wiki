@@ -16,7 +16,7 @@ I testi scritti sull’artista non compaiono qui: la pagina principale dell’ar
 La '''Bibliografia''' elenca le pubblicazioni sull’artista: libri, cataloghi di mostre, cataloghi ragionati, articoli di riviste e giornali, interviste e altro, in ordine di data.
 
 <!--T:5-->
-La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati bibliografici, le '''Persone ed enti''' (autori, curatori, editore), le '''Lingue utilizzate''', gli '''Artisti correlati''' e le '''Opere citate''': le opere del catalogo che la pubblicazione cita o riproduce, con il numero di pagina e dell’illustrazione.
+La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati bibliografici, le '''Persone ed enti''' (autori, curatori, editore), le '''Lingue utilizzate''', gli '''Artisti correlati''' e le '''Opere in questa pubblicazione''': le opere del catalogo che la pubblicazione cita o riproduce, con il numero di pagina e dell’illustrazione.
 
 <!--T:6-->
 == Mostre ==

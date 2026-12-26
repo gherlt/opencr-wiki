@@ -101,7 +101,7 @@ When a publication discusses several artists on different pages, the pages per a
 
 <!--T:13-->
 == Artworks cited ==
-The '''Referenced Objects''' section lists the artworks the publication mentions or illustrates, with their reference number, page, illustration number and illustration page. Each entry also records whether the illustration is in colour, which the artwork's bibliography shows. It is the same list as an [[Objects|artwork's]] bibliography, seen from the other side. When you work through a publication, ''Enter references in bulk'' adds its artworks one after another in a single pop-up.
+The '''Objects in this publication''' section lists the artworks the publication mentions or illustrates, with their reference number, page, illustration number and illustration page. Each entry also records whether the illustration is in colour, which the artwork's bibliography shows. It is the same list as an [[Objects|artwork's]] bibliography, seen from the other side. When you work through a publication, ''Enter references in bulk'' adds its artworks one after another in a single pop-up.
 
 <!--T:14-->
 == Images ==

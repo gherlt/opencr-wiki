@@ -253,7 +253,7 @@ Ownership histories and sales are sensitive. A new owner starts with ''Show on p
 * '''Exhibitions''': the exhibitions where the work was shown. Each exhibition is an [[Events|event]]; only events whose kind shows works can be chosen. The entry can also record the reference, such as the number in the exhibition catalogue, the title the work was shown under, and the lender.
 
 <!--T:18-->
-Both lists can also be filled from the other side: from the [[Publications|publication]] (''Referenced Objects'', also in bulk) or from the [[Events|event]] (''Related objects'').
+Both lists can also be filled from the other side: from the [[Publications|publication]] (''Objects in this publication'', also in bulk) or from the [[Events|event]] (''Related objects'').
 
 <!--T:19-->
 == Images ==

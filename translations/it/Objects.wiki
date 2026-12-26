@@ -253,7 +253,7 @@ La storia della proprietà e le vendite sono dati delicati. Un nuovo proprietari
 * '''Mostre''': le mostre in cui l’opera è stata esposta. Ogni mostra è un [[Events/it|evento]]; si possono scegliere solo eventi di un tipo che prevede opere esposte. La voce può registrare anche il riferimento, come il numero nel catalogo della mostra, il titolo con cui l’opera è stata esposta e il prestatore.
 
 <!--T:18-->
-Entrambi gli elenchi si possono compilare anche dall’altro lato: dalla [[Publications/it|pubblicazione]] (''Opere citate'', anche in serie) o dall’[[Events/it|evento]] (''Opere correlate'').
+Entrambi gli elenchi si possono compilare anche dall’altro lato: dalla [[Publications/it|pubblicazione]] (''Opere in questa pubblicazione'', anche in serie) o dall’[[Events/it|evento]] (''Opere correlate'').
 
 <!--T:19-->
 == Immagini ==

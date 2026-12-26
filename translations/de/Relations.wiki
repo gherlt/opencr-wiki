@@ -202,7 +202,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | [[Events/de|Ereignisse]] || ''In Beziehung stehende Ereignisse'' || Die Ereignisse, die die Publikation dokumentiert
 |-
-| [[Objects/de|Werke]] || ''Referenzierte Werke'' || Die Werke, die sie erwähnt oder abbildet (dieselbe Verknüpfung wie die ''Referenzen'' des Werks)
+| [[Objects/de|Werke]] || ''Werke in dieser Publikation'' || Die Werke, die sie erwähnt oder abbildet (dieselbe Verknüpfung wie die ''Referenzen'' des Werks)
 |}
 
 <!--T:20-->
