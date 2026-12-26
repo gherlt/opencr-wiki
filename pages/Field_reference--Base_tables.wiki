@@ -2323,14 +2323,14 @@ Most locators have an abbreviation per language, which is put in front of the va
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
 * is part of
-* is copy of
+* is copy after
 * is related to
-* is a version of
+* is version of
 * is similar to
 * is based on
 * is preparatory for
-* derived from
-* facsimile of
+* is derived from
+* is facsimile of
 </div>
 
 == Publication types ==

@@ -131,7 +131,7 @@ Todos los campos de los formularios de [[Publications/es|Publicaciones]], bajo l
 |-
 | '''Otra publicación''' || La otra publicación. || enlace a una publicación<br />'''obligatorio''' || 
 |-
-| '''Tipo de relación''' || Cómo se relacionan las dos publicaciones, vistas desde esta publicación. Introduzca cada enlace una sola vez. || lista<br />'''obligatorio''' || es parte de, es copia de, está relacionado con, es versión de, es similar a, está basado en, es la preparación para, derivado de, facsímil de
+| '''Tipo de relación''' || Cómo se relacionan las dos publicaciones, vistas desde esta publicación. Introduzca cada enlace una sola vez. || lista<br />'''obligatorio''' || forma parte de, es copia de, está relacionado con, es una versión de, es similar a, está basado en, es la preparación para, deriva de, es facsímil de
 |}
 
 == Véase también ==

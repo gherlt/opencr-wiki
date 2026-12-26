@@ -2072,14 +2072,14 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 9 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * ist Teil von
-* ist Kopie von
-* steht in Beziehung mit
+* ist Kopie nach
+* hat Bezug zu
 * ist Version von
 * ist ähnlich wie
 * basiert auf
 * ist die Vorbereitung für
-* abgeleitet von
-* Faksimile von
+* ist abgeleitet von
+* ist Faksimile von
 </div>
 
 == Publikationsteile ==

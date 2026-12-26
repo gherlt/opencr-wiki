@@ -131,7 +131,7 @@ Every field of the [[Publications]] forms, under the headings of the page. Field
 |-
 | '''Other publication''' || The other publication. || link to a publication<br />'''required''' || 
 |-
-| '''Kind of relation''' || How the two publications are related, seen from this publication. Enter each link only once. || list<br />'''required''' || is part of, is copy of, is related to, is a version of, is similar to, is based on, is preparatory for, derived from, facsimile of
+| '''Kind of relation''' || How the two publications are related, seen from this publication. Enter each link only once. || list<br />'''required''' || is part of, is copy after, is related to, is version of, is similar to, is based on, is preparatory for, is derived from, is facsimile of
 |}
 
 == See also ==

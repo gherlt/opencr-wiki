@@ -139,7 +139,7 @@ Abbildungen (außer denen eines Einzelexemplars), Eigentum, Verkäufe und Litera
 
 <!--T:14-->
 == Verknüpfungen zwischen Publikationen ==
-''In Beziehung stehende Publikationen'' verknüpft eine Publikation mit einer anderen: ist Teil von, ist Version von, ist Kopie von, Faksimile von, basiert auf, ist die Vorbereitung für, abgeleitet von, ist ähnlich wie, steht in Beziehung mit. Es gelten dieselben Regeln: ein Eintrag je Verknüpfung, die umgekehrte Formulierung wird automatisch angezeigt, und dieselbe Verknüpfung wird ein zweites Mal abgelehnt. Siehe [[Publications/de#Ereignisse, Sprachen und verwandte Publikationen|Publikationen]].
+''In Beziehung stehende Publikationen'' verknüpft eine Publikation mit einer anderen: ist Teil von, ist Version von, ist Kopie nach, ist Faksimile von, basiert auf, ist die Vorbereitung für, ist abgeleitet von, ist ähnlich wie, hat Bezug zu. Es gelten dieselben Regeln: ein Eintrag je Verknüpfung, die umgekehrte Formulierung wird automatisch angezeigt, und dieselbe Verknüpfung wird ein zweites Mal abgelehnt. Siehe [[Publications/de#Ereignisse, Sprachen und verwandte Publikationen|Publikationen]].
 
 <!--T:15-->
 == Verknüpfungen zwischen Adressbucheinträgen ==

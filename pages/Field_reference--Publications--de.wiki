@@ -131,7 +131,7 @@ Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet 
 |-
 | '''Andere Publikation''' || Die andere Publikation. || Verknüpfung mit einer Publikation<br />'''Pflicht''' || 
 |-
-| '''Art der Beziehung''' || Wie die beiden Publikationen zusammenhängen, von dieser Publikation aus gesehen. Erfassen Sie jede Verknüpfung nur einmal. || Liste<br />'''Pflicht''' || ist Teil von, ist Kopie von, steht in Beziehung mit, ist Version von, ist ähnlich wie, basiert auf, ist die Vorbereitung für, abgeleitet von, Faksimile von
+| '''Art der Beziehung''' || Wie die beiden Publikationen zusammenhängen, von dieser Publikation aus gesehen. Erfassen Sie jede Verknüpfung nur einmal. || Liste<br />'''Pflicht''' || ist Teil von, ist Kopie nach, hat Bezug zu, ist Version von, ist ähnlich wie, basiert auf, ist die Vorbereitung für, ist abgeleitet von, ist Faksimile von
 |}
 
 == Siehe auch ==

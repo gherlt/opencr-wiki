@@ -139,7 +139,7 @@ Las imágenes (salvo las de un ejemplar individual), la propiedad, las ventas y 
 
 <!--T:14-->
 == Enlaces entre publicaciones ==
-''Publicaciones relacionadas'' enlaza una publicación con otra: es parte de, es versión de, es copia de, facsímil de, está basado en, es la preparación para, derivado de, es similar a, está relacionado con. Rigen las mismas reglas: una entrada por enlace, la formulación inversa se muestra automáticamente y el mismo enlace se rechaza una segunda vez. Véase [[Publications/es#Eventos, idiomas y publicaciones relacionadas|Publicaciones]].
+''Publicaciones relacionadas'' enlaza una publicación con otra: forma parte de, es una versión de, es copia de, es facsímil de, está basado en, es la preparación para, deriva de, es similar a, está relacionado con. Rigen las mismas reglas: una entrada por enlace, la formulación inversa se muestra automáticamente y el mismo enlace se rechaza una segunda vez. Véase [[Publications/es#Eventos, idiomas y publicaciones relacionadas|Publicaciones]].
 
 <!--T:15-->
 == Enlaces entre entradas del directorio ==

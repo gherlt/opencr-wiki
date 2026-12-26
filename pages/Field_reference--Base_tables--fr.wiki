@@ -2286,14 +2286,14 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 9 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * fait partie de
-* est copie de
+* est une copie d’après
 * est liée à
 * est une version de
 * est similaire à
 * est basée sur
 * est préparatoire à
-* dérivée de
-* fac-similé de
+* est dérivée de
+* est un fac-similé de
 </div>
 
 == Types de relations entre œuvres ==

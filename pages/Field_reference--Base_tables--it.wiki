@@ -2546,15 +2546,15 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 
 9 voci:
 <div style="column-width:15em; column-gap:2em;">
-* è parte di
-* è copia di
+* fa parte di
+* è copia da
 * è correlata a
 * è una versione di
 * è simile a
 * è basata su
 * è preparatoria per
-* derivata da
-* facsimile di
+* deriva da
+* è un facsimile di
 </div>
 
 == Tipi di schede ==

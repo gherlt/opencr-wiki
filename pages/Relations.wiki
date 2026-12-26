@@ -139,7 +139,7 @@ Images (apart from those of an individual copy), ownership, sales and literature
 
 <!--T:14-->
 == Links between publications ==
-''Related Publications'' links a publication to another one: is part of, is a version of, is copy of, facsimile of, is based on, is preparatory for, derived from, is similar to, is related to. The same rules apply: one entry per link, the reverse wording is shown automatically, and the same link is refused a second time. See [[Publications#Events, languages and related publications|Publications]].
+''Related Publications'' links a publication to another one: is part of, is version of, is copy after, is facsimile of, is based on, is preparatory for, is derived from, is similar to, is related to. The same rules apply: one entry per link, the reverse wording is shown automatically, and the same link is refused a second time. See [[Publications#Events, languages and related publications|Publications]].
 
 <!--T:15-->
 == Links between directory entries ==

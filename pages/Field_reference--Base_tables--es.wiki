@@ -2569,15 +2569,15 @@ Cada enlace tiene una formulación inversa, que es la que muestra la otra obra. 
 
 9 entradas:
 <div style="column-width:15em; column-gap:2em;">
-* es parte de
+* forma parte de
 * es copia de
 * está relacionado con
-* es versión de
+* es una versión de
 * es similar a
 * está basado en
 * es la preparación para
-* derivado de
-* facsímil de
+* deriva de
+* es facsímil de
 </div>
 
 == Tipos de transacción ==

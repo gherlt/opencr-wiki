@@ -131,7 +131,7 @@ Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les
 |-
 | '''Autre publication''' || L’autre publication. || lien vers une publication<br />'''obligatoire''' || 
 |-
-| '''Type de relation''' || Le lien entre les deux publications, vu depuis cette publication. Saisissez chaque lien une seule fois. || liste<br />'''obligatoire''' || fait partie de, est copie de, est liée à, est une version de, est similaire à, est basée sur, est préparatoire à, dérivée de, fac-similé de
+| '''Type de relation''' || Le lien entre les deux publications, vu depuis cette publication. Saisissez chaque lien une seule fois. || liste<br />'''obligatoire''' || fait partie de, est une copie d’après, est liée à, est une version de, est similaire à, est basée sur, est préparatoire à, est dérivée de, est un fac-similé de
 |}
 
 == Voir aussi ==

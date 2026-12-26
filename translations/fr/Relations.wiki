@@ -139,7 +139,7 @@ Les images (sauf celles d’un exemplaire individuel), les propriétaires, les v
 
 <!--T:14-->
 == Liens entre les publications ==
-''Publications liées'' relie une publication à une autre : fait partie de, est une version de, est copie de, fac-similé de, est basée sur, est préparatoire à, dérivée de, est similaire à, est liée à. Les mêmes règles s’appliquent : une seule entrée par lien, la formulation inverse s’affiche automatiquement, et le même lien est refusé une deuxième fois. Voir [[Publications/fr#Événements, langues et publications liées|Publications]].
+''Publications liées'' relie une publication à une autre : fait partie de, est une version de, est une copie d’après, est un fac-similé de, est basée sur, est préparatoire à, est dérivée de, est similaire à, est liée à. Les mêmes règles s’appliquent : une seule entrée par lien, la formulation inverse s’affiche automatiquement, et le même lien est refusé une deuxième fois. Voir [[Publications/fr#Événements, langues et publications liées|Publications]].
 
 <!--T:15-->
 == Liens entre les entrées du carnet d’adresses ==

@@ -139,7 +139,7 @@ Le immagini (a parte quelle di un singolo esemplare), la proprietà, le vendite 
 
 <!--T:14-->
 == Collegamenti tra pubblicazioni ==
-''Pubblicazioni correlate'' collega una pubblicazione a un’altra: è parte di, è una versione di, è copia di, facsimile di, è basata su, è preparatoria per, derivata da, è simile a, è correlata a. Valgono le stesse regole: una sola voce per collegamento, la formula inversa compare automaticamente, e lo stesso collegamento viene rifiutato una seconda volta. Si veda [[Publications/it#Eventi, lingue e pubblicazioni correlate|Pubblicazioni]].
+''Pubblicazioni correlate'' collega una pubblicazione a un’altra: fa parte di, è una versione di, è copia da, è un facsimile di, è basata su, è preparatoria per, deriva da, è simile a, è correlata a. Valgono le stesse regole: una sola voce per collegamento, la formula inversa compare automaticamente, e lo stesso collegamento viene rifiutato una seconda volta. Si veda [[Publications/it#Eventi, lingue e pubblicazioni correlate|Pubblicazioni]].
 
 <!--T:15-->
 == Collegamenti tra voci della rubrica ==
