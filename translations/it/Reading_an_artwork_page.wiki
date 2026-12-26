@@ -2,13 +2,14 @@
 Leggere la pagina di un’opera
 
 <!--T:1-->
-La pagina di un’opera (''Dettagli dell’opera'') riunisce tutto ciò che il catalogo sa di quell’opera. Non tutte le opere hanno tutte le sezioni: una sezione compare solo se il catalogo contiene informazioni in merito.
+La pagina di un’opera riunisce tutto ciò che il catalogo sa di quell’opera. Non tutte le opere hanno tutte le sezioni: una sezione compare solo se il catalogo contiene informazioni in merito.
 
 <!--T:2-->
 == In alto ==
+* L’intestazione è il '''titolo''' dell’opera, con la sua lingua, se è registrata. Un’opera senza titolo è indicata come ''Senza titolo''.
 * Le '''immagini''' dell’opera. Faccia clic su un’immagine per ingrandirla. La riga sotto un’immagine, e sotto l’immagine ingrandita, ne indica il fotografo; ''© Immagine protetta dal diritto d’autore'' significa che il fotografo è noto, ma non viene nominato. Nel caso di una [[Glossary/it#Suite|suite]], la pagina mostra le immagini delle opere che ne fanno parte.
 * L’'''artista''' e il '''Riferimento''' dell’opera: il suo numero nel [[Glossary/it#CatalogueRaisonne|catalogo ragionato]].
-* Il '''titolo''', il '''tipo di opera''' (quadro, opera grafica, scultura e così via), la '''data''' e il '''luogo''' di creazione. Le date possono essere approssimative; parole come ''approssimativo'', ''prima'' o ''dopo'' indicano il loro grado di certezza.
+* Il '''tipo di opera''' (quadro, opera grafica, scultura e così via), la '''data''' e il '''luogo''' di creazione. Le date possono essere approssimative; parole come ''approssimativo'', ''prima'' o ''dopo'' indicano il loro grado di certezza.
 * Per le opere di una '''suite''' o di un altro gruppo (una cartella, una serie, un libro): il gruppo a cui appartengono e la loro posizione al suo interno. Nella scheda del gruppo stesso: le opere che comprende.
 * I '''materiali e le tecniche''', per esempio olio su tela o incisione su carta, con i '''colori''', se sono registrati.
 

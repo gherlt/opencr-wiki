@@ -2,13 +2,14 @@
 Lire la page d’une œuvre
 
 <!--T:1-->
-La page d’une œuvre (''Détails de l’œuvre'') réunit tout ce que le catalogue sait de cette œuvre. Toutes les œuvres n’ont pas toutes les sections : une section n’apparaît que si le catalogue contient des informations à son sujet.
+La page d’une œuvre réunit tout ce que le catalogue sait de cette œuvre. Toutes les œuvres n’ont pas toutes les sections : une section n’apparaît que si le catalogue contient des informations à son sujet.
 
 <!--T:2-->
 == En haut de la page ==
+* L’en-tête est le '''titre''' de l’œuvre, avec sa langue lorsqu’elle est enregistrée. Une œuvre sans titre porte la mention ''Sans titre''.
 * Les '''images''' de l’œuvre. Cliquez sur une image pour l’agrandir. La ligne sous une image, et sous l’image agrandie, nomme son photographe ; ''© Image protégée par le droit d’auteur'' signifie que le photographe est connu, mais n’est pas nommé. Pour une [[Glossary/fr#Suite|suite]], la page montre les images des œuvres qui la composent.
 * L’'''artiste''' et la '''Référence''' de l’œuvre : son numéro dans le [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]].
-* Le '''titre''', le '''type d’œuvre''' (tableau, estampe, sculpture, etc.), la '''date''' et le '''lieu''' de création. Les dates peuvent être approximatives ; des mots comme ''approximatif'', ''avant'' ou ''après'' indiquent leur degré de certitude.
+* Le '''type d’œuvre''' (tableau, estampe, sculpture, etc.), la '''date''' et le '''lieu''' de création. Les dates peuvent être approximatives ; des mots comme ''approximatif'', ''avant'' ou ''après'' indiquent leur degré de certitude.
 * Pour les œuvres qui font partie d’une '''suite''' ou d’un autre groupe (un portfolio, une série, un livre) : le groupe auquel elles appartiennent et leur position dans celui-ci. Sur la fiche du groupe lui-même : les œuvres qu’il comprend.
 * Les '''matériaux et techniques''', par exemple huile sur toile ou gravure sur papier, avec les '''couleurs''' lorsqu’elles sont enregistrées.
 
