@@ -62,7 +62,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 | '''Unità''' || Unità della durata, come «min.» o «h.». || elenco || unità, kg, g, cm, pollice, m, piede, cm², m², pollice quadrato, piede quadrato, sec., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
 |}
 
-== Artisti correlati ==
+== Artisti ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
@@ -71,7 +71,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 | '''Relazione''' || Il ruolo dell’artista, per esempio artista espositore, artista invitato, autore o destinatario di un premio. || elenco || Relazione, Artista espositore, Ispirato, Ospite, Organizzatore, Sponsor, Promotore, Esecutore, Autore, Coautore, Aiutante, Riceve il premio, Partecipante, Artista invitato, Curatore, Moderatore, È onorato, Prestatore
 |}
 
-== Persone ed enti correlati ==
+== Persone e istituzioni ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
@@ -82,7 +82,7 @@ Tutti i campi dei moduli «[[Events/it|Eventi]]», sotto i titoli della pagina. 
 | '''Luogo''' || Per una mostra itinerante: l’unica sede per cui vale il ruolo. Lasciare vuoto per l’intero evento. || collegamento a un luogo dell’evento || 
 |}
 
-== Opere correlate ==
+== Opere esposte ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-

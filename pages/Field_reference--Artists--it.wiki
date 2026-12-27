@@ -198,7 +198,7 @@ Tutti i campi dei moduli «[[Artists/it|Artisti]]», sotto i titoli della pagina
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''[[Glossary/it#Component|Componente]]''' || Un materiale, un supporto o una tecnica che il [[Artists/it#Modelli|modello]] aggiunge alle nuove opere. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
+| '''[[Glossary/it#Component|Componente]]''' || Un materiale, un supporto o una tecnica che il [[Artists/it#Modelli|modello]] aggiunge alle nuove opere. || elenco<br />'''obbligatorio''' || 344 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
 |-
 | '''Ordine''' || Ordine dei componenti. || numero || 
 |-

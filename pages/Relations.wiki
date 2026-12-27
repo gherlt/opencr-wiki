@@ -139,7 +139,7 @@ Images (apart from those of an individual copy), ownership, sales and literature
 
 <!--T:14-->
 == Links between publications ==
-''Related Publications'' links a publication to another one: is part of, is version of, is copy after, is facsimile of, is based on, is preparatory for, is derived from, is similar to, is related to. The same rules apply: one entry per link, the reverse wording is shown automatically, and the same link is refused a second time. See [[Publications#Events, languages and related publications|Publications]].
+''Related publications'' links a publication to another one: is part of, is version of, is copy after, is facsimile of, is based on, is preparatory for, is derived from, is similar to, is related to. The same rules apply: one entry per link, the reverse wording is shown automatically, and the same link is refused a second time. See [[Publications#Events, languages and related publications|Publications]].
 
 <!--T:15-->
 == Links between directory entries ==
@@ -210,13 +210,13 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 {| class="wikitable"
 ! To !! Section !! Meaning
 |-
-| [[Artists]] || ''Related artists'' || The participating artists and their relation to the event
+| [[Artists]] || ''Artists'' || The participating artists and their relation to the event
 |-
-| [[Directory]] || ''Related agents'' || Organisers, curators, galleries, sponsors and others
+| [[Directory]] || ''Persons and institutions'' || Organisers, curators, galleries, sponsors and others
 |-
-| [[Objects|Artworks]] || ''Related objects'' || The works shown (the same link as the artwork's ''Exhibitions'')
+| [[Objects|Artworks]] || ''Objects shown'' || The works shown (the same link as the artwork's ''Exhibitions'')
 |-
-| [[Publications]] || ''Related publications'' || Publications about the event (the same link as the publication's ''Related events'')
+| [[Publications]] || ''Publications'' || Publications about the event (the same link as the publication's ''Related events'')
 |}
 
 <!--T:21-->
@@ -226,7 +226,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | [[Directory]] || ''Artist - Relations with the directory'' || Gallerist, publisher, collector, mentor, family, heir and others
 |-
-| Directory || ''Works in collections'' (the same link as the directory entry's ''Artists in the collection'') || Institutions holding works by the artist
+| Directory || ''Objects in collections'' (the same link as the directory entry's ''Artists in the collection'') || Institutions holding works by the artist
 |-
 | Directory || ''[[Glossary#CollectingSociety|Collecting society]]'' (main data) || The society managing the artist's rights
 |-
@@ -242,7 +242,7 @@ The tables list, for each kind of record, the links it holds to other kinds and 
 |-
 | Directory || ''Related persons and organizations'' || Other people and institutions (see [[#Links between directory entries|above]])
 |-
-| [[Events]] || ''Related events'' || The events in which the entry took part, with its role (the same link as the event's ''Related agents'')
+| [[Events]] || ''Related events'' || The events in which the entry took part, with its role (the same link as the event's ''Persons and institutions'')
 |-
 | [[Artists]] || (catalogue link) || Lets the editors of those artists edit the entry, and see and use it even while it is not public; set with ''[[Directory#The main record|Easy directory creation]]'' or on the page ''Address Book''. Not a relationship.
 |}

@@ -21,8 +21,8 @@ Le due domande sono indipendenti: può registrare ogni mostra collettiva solo co
 
 <!--T:3-->
 == Prima di creare un evento ==
-* '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti correlati''; non crei una seconda [[Glossary/it#Record|scheda]].
-* '''Persone e istituzioni''': organizzatori, curatori, gallerie, musei, sponsor e prestatori sono voci della [[Directory/it|rubrica]]. Nella finestra pop-up di ''Persone ed enti correlati'', il link ''Nuova voce della rubrica'' apre ''[[Directory/it#La scheda principale|Creazione semplice di una voce della rubrica]]'' in una nuova scheda del browser, per una voce che manca; in seguito la cerchi nella finestra. I prestatori devono esistere nella rubrica prima di poter essere scelti. La sede di un luogo, invece, si scrive come testo.
+* '''Prima cerchi.''' Una mostra collettiva potrebbe esistere già, inserita per un altro artista partecipante. Sul sito dei curatori vede solo gli eventi dei suoi artisti; la cerchi quindi su open.cr o chieda all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. Se esiste, l’amministratore può aggiungere il suo artista in ''Artisti''; non crei una seconda [[Glossary/it#Record|scheda]].
+* '''Persone e istituzioni''': organizzatori, curatori, gallerie, musei, sponsor e prestatori sono voci della [[Directory/it|rubrica]]. Nella finestra pop-up di ''Persone e istituzioni'', il link ''Nuova voce della rubrica'' apre ''[[Directory/it#La scheda principale|Creazione semplice di una voce della rubrica]]'' in una nuova scheda del browser, per una voce che manca; in seguito la cerchi nella finestra. I prestatori devono esistere nella rubrica prima di poter essere scelti. La sede di un luogo, invece, si scrive come testo.
 * '''Scelga il nome breve.''' L’''[[Glossary/it#Alias|Alias]]'' identifica l’evento ovunque lo si possa scegliere, per esempio quando si inseriscono le mostre di un’opera; la maggior parte degli elenchi lo mostra con il tipo di evento e l’anno. Usi uno schema coerente, come luogo e anno.
 
 <!--T:17-->
@@ -56,8 +56,8 @@ Una mostra itinerante è '''un solo''' evento con più luoghi, uno per ogni sede
 <!--T:8-->
 == Chi ha partecipato ==
 Due sezioni registrano i partecipanti, ciascuno con il suo ruolo:
-* '''Artisti correlati''': gli artisti coinvolti e la loro relazione con l’evento, per esempio artista espositore, artista invitato, partecipante, ospite, autore o coautore, oppure destinatario di un premio. La finestra pop-up propone gli artisti di cui può modificare il catalogo. Un artista può avere più relazioni con lo stesso evento, ciascuna una sola volta.
-* '''Persone ed enti correlati''': le persone e le istituzioni coinvolte, per esempio come organizzatore, curatore, galleria espositrice, sponsor, promotore o moderatore. Ciascuna è una voce della [[Directory/it|rubrica]]: la finestra cerca nella rubrica una parte qualsiasi del nome, e il suo link ''Nuova voce della rubrica'' apre ''Creazione semplice di una voce della rubrica'' in una nuova scheda del browser. Una persona può avere più ruoli nello stesso evento, ogni ruolo una volta per l’intero evento e una volta per ogni luogo. La vista pubblica elenca solo le voci pubbliche della rubrica.
+* '''Artisti''': gli artisti coinvolti e la loro relazione con l’evento, per esempio artista espositore, artista invitato, partecipante, ospite, autore o coautore, oppure destinatario di un premio. La finestra pop-up propone gli artisti di cui può modificare il catalogo. Un artista può avere più relazioni con lo stesso evento, ciascuna una sola volta.
+* '''Persone e istituzioni''': le persone e le istituzioni coinvolte, per esempio come organizzatore, curatore, galleria espositrice, sponsor, promotore o moderatore. Ciascuna è una voce della [[Directory/it|rubrica]]: la finestra cerca nella rubrica una parte qualsiasi del nome, e il suo link ''Nuova voce della rubrica'' apre ''Creazione semplice di una voce della rubrica'' in una nuova scheda del browser. Una persona può avere più ruoli nello stesso evento, ogni ruolo una volta per l’intero evento e una volta per ogni luogo. La vista pubblica elenca solo le voci pubbliche della rubrica.
 
 <!--T:9-->
 In una mostra itinerante, il ruolo di una persona o di un ente si può limitare a un solo luogo, per esempio quello di un curatore che ha lavorato a una sola tappa: scelga quel luogo in ''Luogo''. Lasci ''Intero evento'' per i ruoli che valgono per tutto l’evento. Se si elimina un luogo, i ruoli limitati a quel luogo tornano a valere per l’intero evento. Gli artisti sono sempre correlati all’intero evento.
@@ -70,11 +70,11 @@ In una mostra itinerante, il ruolo di una persona o di un ente si può limitare 
 * il '''Prestatore''': la voce della [[Directory/it|rubrica]] che ha prestato l’opera.
 
 <!--T:11-->
-È lo stesso elenco della sezione ''Mostre'' di un’[[Objects/it|opera]], visto dall’altro lato. Per registrare un’intera mostra, la via più rapida è aggiungere qui le sue opere: la finestra pop-up cerca le opere dell’artista per numero di catalogo, titolo o ID e, se si sceglie una [[Glossary/it#Suite|suite]], una casella aggiunge anche le opere della suite non ancora elencate, con lo stesso prestatore; il loro riferimento e il loro titolo restano vuoti. Un’opera può essere elencata una sola volta per evento. Si possono aggiungere opere solo di artisti elencati in ''Artisti correlati'' di cui può modificare il catalogo. La scelta di una mostra come tipo di evento non aggiunge di per sé nessuna opera.
+È lo stesso elenco della sezione ''Mostre'' di un’[[Objects/it|opera]], visto dall’altro lato. Per registrare un’intera mostra, la via più rapida è aggiungere qui le sue opere: la finestra pop-up cerca le opere dell’artista per numero di catalogo, titolo o ID e, se si sceglie una [[Glossary/it#Suite|suite]], una casella aggiunge anche le opere della suite non ancora elencate, con lo stesso prestatore; il loro riferimento e il loro titolo restano vuoti. Un’opera può essere elencata una sola volta per evento. Si possono aggiungere opere solo di artisti elencati in ''Artisti'' di cui può modificare il catalogo. La scelta di una mostra come tipo di evento non aggiunge di per sé nessuna opera.
 
 <!--T:12-->
 == Pubblicazioni ==
-'''Pubblicazioni correlate''' elenca le pubblicazioni che documentano l’evento, soprattutto il catalogo della mostra, ma anche recensioni e articoli, con pagina, illustrazione e riferimento quando sono utili. La finestra pop-up cerca le pubblicazioni per titolo, alias, abbreviazione, anno o ID, a partire da quelle degli artisti dell’evento. Propone solo pubblicazioni già collegate ai suoi artisti; se il catalogo manca, lo colleghi prima al suo artista. È lo stesso collegamento di ''Eventi correlati'' nella [[Publications/it|pubblicazione]]; il commento di una voce compare solo nella pagina della pubblicazione.
+'''Pubblicazioni''' elenca le pubblicazioni che documentano l’evento, soprattutto il catalogo della mostra, ma anche recensioni e articoli, con pagina, illustrazione e riferimento quando sono utili. La finestra pop-up cerca le pubblicazioni per titolo, alias, abbreviazione, anno o ID, a partire da quelle degli artisti dell’evento. Propone solo pubblicazioni già collegate ai suoi artisti; se il catalogo manca, lo colleghi prima al suo artista. È lo stesso collegamento di ''Eventi correlati'' nella [[Publications/it|pubblicazione]]; il commento di una voce compare solo nella pagina della pubblicazione.
 
 <!--T:13-->
 == Immagini ==
@@ -97,7 +97,7 @@ Poi selezioni ''Pubblico (visibile su open.cr)'' nei dati principali.
 == Errori frequenti ==
 * '''Una scheda per ogni sede.''' Una mostra itinerante è un solo evento con più luoghi.
 * '''Mostre collettive doppie.''' Prima di crearne una, controlli su open.cr o presso l’amministratore della piattaforma se la mostra esiste già per un altro artista.
-* '''Manca l’artista.''' Le opere di un artista si possono aggiungere solo dopo che l’artista è stato inserito in ''Artisti correlati''.
+* '''Manca l’artista.''' Le opere di un artista si possono aggiungere solo dopo che l’artista è stato inserito in ''Artisti''.
 * '''Mostra senza opere.''' Le opere esposte vanno aggiunte; non viene aggiunto nulla automaticamente.
 
 <!--T:16-->

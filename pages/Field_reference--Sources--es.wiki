@@ -36,7 +36,7 @@ El formulario para una fuente. Los campos que muestra dependen del ''Tipo''; vé
 |-
 | '''Fecha (hasta): Año''' || Año del final del periodo. || número || 
 |-
-| '''Idioma''' || El idioma en que está escrita o hablada la fuente; puede elegirse cualquier idioma. Para cartas, correos electrónicos, manuscritos, informes periciales, entrevistas, películas y vídeos, sitios web y otros documentos. || lista || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+| '''Idioma''' || El idioma en que está escrita o hablada la fuente; puede elegirse cualquier idioma. Para cartas, correos electrónicos, manuscritos, informes periciales, entrevistas, películas y vídeos, sitios web y otros documentos. || lista || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
 |-
 | '''Ciudad''' || Dónde se escribió, se expidió o se conserva la fuente; se muestra tal como se introdujo. Para cartas, certificados, expedientes de archivo, entrevistas, inspecciones físicas, fotografías y otros documentos. || texto || 
 |-
@@ -85,7 +85,7 @@ Las citas se añaden en la ventana emergente de citas, en las páginas de obras,
 |-
 | '''Cita textual''' || El pasaje que respalda el valor, palabra por palabra, en el idioma de la fuente. Las citas textuales nunca se traducen. || texto largo || 
 |-
-| '''Idioma de la cita''' || El idioma de la cita textual; puede elegirse cualquier idioma. || lista || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+| '''Idioma de la cita''' || El idioma de la cita textual; puede elegirse cualquier idioma. || lista || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
 |-
 | '''Público''' || Marque para mostrar esta cita en la vista pública. Los visitantes solo la ven cuando su fuente también es pública. Cuando el propio registro no es público, la ventana emergente lo indica. || casilla || 
 |}

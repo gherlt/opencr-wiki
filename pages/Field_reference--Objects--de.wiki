@@ -17,6 +17,8 @@ Jedes Feld der Formulare im Bereich [[Objects/de|Werke]], geordnet nach den Übe
 |-
 | '''Das Werk hat einen Titel''' || Anhaken, wenn das Werk einen Titel hat. Bei einem Werk ohne Titel den Haken entfernen: Das Werkverzeichnis zeigt dann „Ohne Titel“. || Ankreuzfeld || 
 |-
+| '''Sprache des Titels''' || Die Sprache, in der der Haupttitel geschrieben ist. Leer lassen, wenn Sie nicht sicher sind oder der Titel keine Sprache hat, etwa eine Nummer. || Liste || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+|-
 | '''Objekttyp''' || Um welche Art von Werk es sich handelt. Entscheidet, welche der Felder für Grafiken, Skulpturen oder Unikate gelten. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung, Objekttyp unbekannt
 |-
 | '''Öffentlich (auf open.cr sichtbar)''' || Anhaken, um das Werk zu veröffentlichen. Solange der Haken fehlt, sehen es nur die Bearbeiter und Leser des Künstlers. || Ankreuzfeld || 
@@ -86,9 +88,9 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 |-
 | '''Titel''' || Der weitere Titel. || Text<br />'''Pflicht''' || 
 |-
-| '''Sprache''' || Sprache dieses Titels. || Liste || Deutsch, Englisch, Spanisch, Französisch, Italienisch
+| '''Sprache''' || Sprache dieses Titels. || Liste || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
 |-
-| '''Art des Titels''' || In welchem Verhältnis dieser Titel zum Haupttitel steht, zum Beispiel „bevorzugt“, „anderer“ oder „übersetzt“. || Liste || bevorzugt, anderer, übersetzt, vom Eigentümer, vom Künstler, Inschrift auf dem Werk, historisch, beschreibend, veraltet, fehlerhaft
+| '''Art des Titels''' || In welchem Verhältnis dieser Titel zum Haupttitel steht, zum Beispiel „bevorzugt“, „anderer“ oder „übersetzt“. || Liste || 32 Einträge, siehe [[Field reference/Base tables/de#Arten von Titeln|Arten von Titeln]]
 |-
 | '''Publikation''' || Die Publikation, in der dieser Titel verwendet wird, falls es eine gibt. || Verknüpfung mit einer Publikation || 
 |-
@@ -105,7 +107,7 @@ Das Pop-up ''Korrekturen und Ergänzungen'' legt einen Datensatz an, der zum Wer
 |-
 | '''Reihenfolge''' || Reihenfolge der Einträge in der Liste. || Zahl || 
 |-
-| '''[[Glossary/de#Component|Komponente]]''' || Das Material, der Bildträger oder die Technik, zum Beispiel Öl, Leinwand oder Radierung. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
+| '''[[Glossary/de#Component|Komponente]]''' || Das Material, der Bildträger oder die Technik, zum Beispiel Öl, Leinwand oder Radierung. || Liste<br />'''Pflicht''' || 344 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
 |-
 | '''[[Glossary/de#Qualifier|Zusatz]] zur Menge''' || Wie sicher die Menge ist. || Liste || ungefähr, Lichtmaß, Maximum, größter, kleinster, durchschnittlich, variabel, montiert, vor Restaurierung, an den Ecken, gerundet, gerahmt, mit Sockel, exakt, Schätzung, Minimum, unbekannt, einige, viele, unregelmäßig, wenige, sichtbar, nicht verifiziert, unbegrenzt, zum Teil
 |-
@@ -299,7 +301,7 @@ Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multipl
 | '''Auf öffentlichen Seiten zeigen''' || Anhaken, um Besuchern die Meinung mit ihren Quellen und Notizen zu zeigen. || Ankreuzfeld || 
 |}
 
-== Daten ==
+== Daten/Dauer ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -466,7 +468,7 @@ Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multipl
 | '''Anderes Werk''' || Das andere Werk. || Verknüpfung mit einem Werk<br />'''Pflicht''' || 
 |}
 
-== Bilder ==
+== Abbildungen ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -495,7 +497,7 @@ Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multipl
 | '''Datum des Bildes: Jahr''' || Jahr, in dem das Foto aufgenommen wurde (nicht das Datum des Werks). || Zahl || 
 |}
 
-== Notizen ==
+== Anmerkungen ==
 Notizen lassen sich zu Werken, Künstlern, Adressbucheinträgen, Ereignissen, Publikationen und Quellen sowie zu einzelnen Feldern und Einträgen hinzufügen. Sie haben immer diese Felder.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte

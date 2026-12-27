@@ -118,11 +118,11 @@ Tous les champs des formulaires « [[Publications/fr|Publications]] », sous les
 | '''Commentaire''' || Autres détails. || texte || 
 |}
 
-== Langues utilisées ==
+== Langues ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Langue''' || Une langue dans laquelle la publication est écrite. || liste<br />'''obligatoire''' || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+| '''Langue''' || Une langue dans laquelle la publication est écrite. || liste<br />'''obligatoire''' || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
 |}
 
 == Publications liées ==

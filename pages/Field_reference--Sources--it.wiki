@@ -36,7 +36,7 @@ Il modulo per una singola fonte. I campi che mostra dipendono dal ''Tipo''; si v
 |-
 | '''Data (fine): Anno''' || Anno della fine del periodo. || numero || 
 |-
-| '''Lingua''' || La lingua in cui la fonte è scritta o parlata; si può scegliere qualsiasi lingua. Per lettere, e-mail, manoscritti, perizie, interviste, film e video, siti web e altri documenti. || elenco || 109 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+| '''Lingua''' || La lingua in cui la fonte è scritta o parlata; si può scegliere qualsiasi lingua. Per lettere, e-mail, manoscritti, perizie, interviste, film e video, siti web e altri documenti. || elenco || 141 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
 |-
 | '''Città''' || Dove la fonte è stata scritta o rilasciata, o dove è conservata; il luogo compare così come è stato inserito. Per lettere, certificati, fascicoli d’archivio, interviste, esami diretti dell’opera, fotografie e altri documenti. || testo || 
 |-
@@ -85,7 +85,7 @@ Le citazioni si aggiungono nella finestra delle citazioni, nelle pagine di opere
 |-
 | '''Citazione testuale''' || Il passo che documenta il valore, parola per parola, nella lingua della fonte. Le citazioni testuali non vengono mai tradotte. || testo lungo || 
 |-
-| '''Lingua della citazione testuale''' || La lingua della citazione testuale; si può scegliere qualsiasi lingua. || elenco || 109 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+| '''Lingua della citazione testuale''' || La lingua della citazione testuale; si può scegliere qualsiasi lingua. || elenco || 141 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
 |-
 | '''Pubblica''' || Selezionare per mostrare questa citazione nella vista pubblica. I visitatori la vedono solo se anche la sua fonte è pubblica. Se la scheda stessa non è pubblica, la finestra pop-up lo segnala. || casella di spunta || 
 |}

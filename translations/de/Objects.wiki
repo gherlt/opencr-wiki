@@ -253,7 +253,7 @@ Provenienzen und Verkäufe sind heikel. Bei einem neuen Eigentümer ist ''Auf ö
 * '''Ausstellungen''': die Ausstellungen, in denen das Werk gezeigt wurde. Jede Ausstellung ist ein [[Events/de|Ereignis]]; wählbar sind nur Ereignisse, deren Art Werke zeigt. Der Eintrag kann auch die Referenz festhalten, etwa die Nummer im Ausstellungskatalog, den Titel, unter dem das Werk gezeigt wurde, und den Leihgeber.
 
 <!--T:18-->
-Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publications/de|Publikation]] aus (''Werke in dieser Publikation'', auch für viele Werke auf einmal) oder vom [[Events/de|Ereignis]] aus (''Verknüpfte Werke'').
+Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publications/de|Publikation]] aus (''Werke in dieser Publikation'', auch für viele Werke auf einmal) oder vom [[Events/de|Ereignis]] aus (''Ausgestellte Werke'').
 
 <!--T:19-->
 == Abbildungen ==

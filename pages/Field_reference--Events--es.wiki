@@ -62,7 +62,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 | '''Unidad''' || Unidad de la duración, como min. o h. || lista || unidad, kg, g, cm, pulgadas, m, pies, cm², m², pulgadas cuadradas, pies cuadrados, seg., min., h., m:s, h:m:s, litro, cm³, mm³, m³, mm
 |}
 
-== Artistas relacionados ==
+== Artistas ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
@@ -71,7 +71,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 | '''Relación''' || La función del artista, por ejemplo artista que expone, artista invitado, autor o receptor de un premio. || lista || Relación, Artista que expone, Inspirado, Invitado, Organizador, Patrocinador, Promotor, Hacedor, Autor, Coautor, Ayudante, Recibe premio, Partícipe, Artista invitado, Comisario, Moderador, Recibe homenaje, Prestador
 |}
 
-== Partícipes relacionados ==
+== Personas e instituciones ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
@@ -82,7 +82,7 @@ Todos los campos de los formularios de [[Events/es|Eventos]], bajo los encabezad
 | '''Lugar''' || En una exposición itinerante: el único lugar al que se aplica la función. Déjelo vacío para todo el evento. || enlace a un lugar del evento || 
 |}
 
-== Obras relacionadas ==
+== Obras expuestas ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-

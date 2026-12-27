@@ -36,7 +36,7 @@ Le formulaire d’une source. Les champs affichés dépendent du ''Type'' ; voir
 |-
 | '''Date (fin): Année''' || Année de la fin de la période. || nombre || 
 |-
-| '''Langue''' || La langue dans laquelle la source est écrite ou parlée ; n’importe quelle langue peut être choisie. Pour les lettres, les courriels, les manuscrits, les rapports d’expertise, les entretiens, les films et vidéos, les sites web et les autres documents. || liste || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+| '''Langue''' || La langue dans laquelle la source est écrite ou parlée ; n’importe quelle langue peut être choisie. Pour les lettres, les courriels, les manuscrits, les rapports d’expertise, les entretiens, les films et vidéos, les sites web et les autres documents. || liste || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
 |-
 | '''Ville''' || L’endroit où la source a été écrite, établie ou conservée, affiché tel qu’il a été saisi. Pour les lettres, les certificats, les dossiers d’archives, les entretiens, les examens physiques, les photographies et les autres documents. || texte || 
 |-
@@ -85,7 +85,7 @@ Les citations s’ajoutent dans la fenêtre de citation, sur les pages des œuvr
 |-
 | '''Citation textuelle''' || Le passage qui justifie la valeur, mot pour mot, dans la langue de la source. Les citations textuelles ne sont jamais traduites. || texte long || 
 |-
-| '''Langue de la citation textuelle''' || La langue de la citation textuelle ; n’importe quelle langue peut être choisie. || liste || 109 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+| '''Langue de la citation textuelle''' || La langue de la citation textuelle ; n’importe quelle langue peut être choisie. || liste || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
 |-
 | '''Publique''' || Cochez pour afficher cette citation dans la vue publique. Les visiteurs ne la voient que si sa source est publique elle aussi. Si la fiche elle-même n’est pas publique, la fenêtre contextuelle l’indique. || case à cocher || 
 |}

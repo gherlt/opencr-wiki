@@ -210,13 +210,13 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 {| class="wikitable"
 ! Hacia !! Sección !! Significado
 |-
-| [[Artists/es|Artistas]] || ''Artistas relacionados'' || Los artistas participantes y su relación con el evento
+| [[Artists/es|Artistas]] || ''Artistas'' || Los artistas participantes y su relación con el evento
 |-
-| [[Directory/es|Directorio]] || ''Partícipes relacionados'' || Organizadores, comisarios, galerías, patrocinadores y otros
+| [[Directory/es|Directorio]] || ''Personas e instituciones'' || Organizadores, comisarios, galerías, patrocinadores y otros
 |-
-| [[Objects/es|Obras]] || ''Obras relacionadas'' || Las obras mostradas (el mismo enlace que las ''Exposiciones'' de la obra)
+| [[Objects/es|Obras]] || ''Obras expuestas'' || Las obras mostradas (el mismo enlace que las ''Exposiciones'' de la obra)
 |-
-| [[Publications/es|Publicaciones]] || ''Publicaciones relacionadas'' || Publicaciones sobre el evento (el mismo enlace que los ''Eventos relacionados'' de la publicación)
+| [[Publications/es|Publicaciones]] || ''Publicaciones'' || Publicaciones sobre el evento (el mismo enlace que los ''Eventos relacionados'' de la publicación)
 |}
 
 <!--T:21-->
@@ -242,7 +242,7 @@ Las tablas enumeran, para cada tipo de registro, los enlaces que tiene con otros
 |-
 | Directorio || ''Personas y organizaciones relacionadas'' || Otras personas e instituciones (véase [[#Enlaces entre entradas del directorio|más arriba]])
 |-
-| [[Events/es|Eventos]] || ''Eventos relacionados'' || Los eventos en los que participó la entrada, con su función (el mismo enlace que los ''Partícipes relacionados'' del evento)
+| [[Events/es|Eventos]] || ''Eventos relacionados'' || Los eventos en los que participó la entrada, con su función (el mismo enlace que las ''Personas e instituciones'' del evento)
 |-
 | [[Artists/es|Artistas]] || (vínculo con el catálogo) || Permite a los editores de esos artistas editar la entrada, y verla y usarla incluso mientras no es pública; se fija con ''[[Directory/es#El registro principal|Creación rápida de directorio]]'' o en la página ''Libreta de direcciones''. No es una relación.
 |}

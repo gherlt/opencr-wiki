@@ -16,7 +16,7 @@ Los textos sobre el artista no se muestran aquí: la página principal del artis
 La '''Bibliografía''' enumera las publicaciones sobre el artista: libros, catálogos de exposición, catálogos razonados, artículos en revistas y periódicos, entrevistas y más, ordenadas por fecha.
 
 <!--T:5-->
-La página de una publicación (''Detalles publicación'') muestra sus datos bibliográficos, los '''Partícipes''' (autores, editores, editorial), los '''Idiomas empleados''', los '''Artistas relacionados''' y las '''Obras en esta publicación''': las obras del catálogo que la publicación menciona o reproduce, con página y número de ilustración.
+La página de una publicación (''Detalles publicación'') muestra sus datos bibliográficos, los '''Partícipes''' (autores, editores, editorial), los '''Idiomas''', los '''Artistas relacionados''' y las '''Obras en esta publicación''': las obras del catálogo que la publicación menciona o reproduce, con página y número de ilustración.
 
 <!--T:6-->
 == Exposiciones ==
@@ -28,7 +28,7 @@ La página de una publicación (''Detalles publicación'') muestra sus datos bib
 
 <!--T:8-->
 == Páginas de exposiciones y otros eventos ==
-La página de un evento (''Detalle evento'') muestra su nombre y su tipo, los '''Artistas relacionados''' con su función (por ejemplo ''Artista que expone''), los '''Lugares y fechas''' y las '''Obras relacionadas''': en una exposición, las obras expuestas.
+La página de un evento (''Detalle evento'') muestra su nombre y su tipo, los '''Artistas''' con su función (por ejemplo ''Artista que expone''), las '''Personas e instituciones''' que intervienen, los '''Lugares y fechas''' y las obras: en una exposición, bajo '''Obras expuestas'''; en otro tipo de evento, bajo '''Obras'''.
 
 <!--T:9-->
 == Páginas de personas e instituciones ==

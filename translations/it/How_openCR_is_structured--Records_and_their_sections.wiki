@@ -87,7 +87,7 @@ Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per ling
 |-
 | Persone ed enti || Autori, curatori, editori e altri collaboratori
 |-
-| Lingue utilizzate || Le lingue in cui è scritta la pubblicazione
+| Lingue || Le lingue in cui è scritta la pubblicazione
 |-
 | Artisti correlati || Gli artisti di cui tratta la pubblicazione; la inseriscono nella loro bibliografia e determinano chi può modificarla
 |-
@@ -107,17 +107,17 @@ Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per ling
 {| class="wikitable"
 ! Sezione !! Che cosa vi si inserisce
 |-
-| Artisti correlati || Gli artisti che hanno partecipato e la loro relazione con l’evento
+| Artisti || Gli artisti che hanno partecipato e la loro relazione con l’evento
 |-
-| Persone ed enti correlati || Le persone e le istituzioni coinvolte: organizzatore, curatore, galleria, sponsor
+| Persone e istituzioni || Le persone e le istituzioni coinvolte: organizzatore, curatore, galleria, sponsor
 |-
 | Luoghi e date || Dove e quando si è svolto l’evento; una mostra itinerante ne ha più di uno
 |-
-| Pubblicazioni correlate || Le pubblicazioni che documentano l’evento
+| Pubblicazioni || Le pubblicazioni che documentano l’evento
 |-
 | Descrizione || Un testo sull’evento, uno per lingua
 |-
-| Opere correlate || Le opere esposte, con il riferimento, il prestatore e il titolo usato nella mostra
+| Opere esposte || Le opere esposte, con il riferimento, il prestatore e il titolo usato nella mostra
 |-
 | Immagini dell’evento || Immagini dell’evento, come vedute dell’allestimento o manifesti
 |}

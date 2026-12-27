@@ -87,7 +87,7 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 |-
 | Partícipes || Autores, editores, editoriales y otros colaboradores
 |-
-| Idiomas empleados || Los idiomas en los que está escrita la publicación
+| Idiomas || Los idiomas en los que está escrita la publicación
 |-
 | Artistas relacionados || Los artistas de los que trata la publicación; la incluyen en su bibliografía y deciden quién puede editarla
 |-
@@ -107,17 +107,17 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 {| class="wikitable"
 ! Sección !! Qué se registra
 |-
-| Artistas relacionados || Los artistas que participaron, y su relación con el evento
+| Artistas || Los artistas que participaron, y su relación con el evento
 |-
-| Partícipes relacionados || Las personas e instituciones implicadas: organizador, comisario, galería, patrocinador
+| Personas e instituciones || Las personas e instituciones implicadas: organizador, comisario, galería, patrocinador
 |-
 | Lugares y fechas || Dónde y cuándo tuvo lugar el evento; una exposición itinerante tiene varios
 |-
-| Publicaciones relacionadas || Publicaciones que documentan el evento
+| Publicaciones || Publicaciones que documentan el evento
 |-
 | Descripción || Un texto sobre el evento, uno por idioma
 |-
-| Obras relacionadas || Las obras mostradas, con la referencia, el prestador y el título usado en la exposición
+| Obras expuestas || Las obras mostradas, con la referencia, el prestador y el título usado en la exposición
 |-
 | Imágenes del evento || Imágenes del evento, como vistas de la instalación o carteles
 |}

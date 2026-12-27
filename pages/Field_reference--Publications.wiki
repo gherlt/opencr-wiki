@@ -118,14 +118,14 @@ Every field of the [[Publications]] forms, under the headings of the page. Field
 | '''Comment''' || Further detail. || text || 
 |}
 
-== Used Languages ==
+== Languages ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Language''' || A language the publication is written in. || list<br />'''required''' || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
+| '''Language''' || A language the publication is written in. || list<br />'''required''' || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
 |}
 
-== Related Publications ==
+== Related publications ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-

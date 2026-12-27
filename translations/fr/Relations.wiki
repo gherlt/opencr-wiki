@@ -210,13 +210,13 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 {| class="wikitable"
 ! Vers !! Section !! Signification
 |-
-| [[Artists/fr|Artistes]] || ''Artistes liés'' || Les artistes participants et leur relation avec l’événement
+| [[Artists/fr|Artistes]] || ''Artistes'' || Les artistes participants et leur relation avec l’événement
 |-
-| [[Directory/fr|Carnet d’adresses]] || ''Intervenants liés'' || Les organisateurs, les commissaires d’exposition, les galeries, les sponsors, etc.
+| [[Directory/fr|Carnet d’adresses]] || ''Personnes et institutions'' || Les organisateurs, les commissaires d’exposition, les galeries, les sponsors, etc.
 |-
-| [[Objects/fr|Œuvres]] || ''Œuvres liées'' || Les œuvres présentées (le même lien que ''Expositions'' sur l’œuvre)
+| [[Objects/fr|Œuvres]] || ''Œuvres exposées'' || Les œuvres présentées (le même lien que ''Expositions'' sur l’œuvre)
 |-
-| [[Publications/fr|Publications]] || ''Publications liées'' || Les publications sur l’événement (le même lien que ''Événements liés'' sur la publication)
+| [[Publications/fr|Publications]] || ''Publications'' || Les publications sur l’événement (le même lien que ''Événements liés'' sur la publication)
 |}
 
 <!--T:21-->
@@ -242,7 +242,7 @@ Pour chaque type de fiche, les tableaux indiquent les liens vers d’autres type
 |-
 | Carnet d’adresses || ''Personnes et organisations liées'' || D’autres personnes et institutions (voir [[#Liens entre les entrées du carnet d’adresses|plus haut]])
 |-
-| [[Events/fr|Événements]] || ''Événements liés'' || Les événements auxquels l’entrée a participé, avec son rôle (le même lien que ''Intervenants liés'' sur l’événement)
+| [[Events/fr|Événements]] || ''Événements liés'' || Les événements auxquels l’entrée a participé, avec son rôle (le même lien que ''Personnes et institutions'' sur l’événement)
 |-
 | [[Artists/fr|Artistes]] || (lien avec le catalogue) || Permet aux rédacteurs de ces artistes de modifier l’entrée, et de la voir et de l’utiliser même tant qu’elle n’est pas publique ; s’établit avec ''[[Directory/fr#La fiche principale|Création simple d’une entrée du carnet d’adresses]]'' ou sur la page ''Carnet d’adresses''. Ce n’est pas une relation.
 |}

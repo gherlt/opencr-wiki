@@ -20,17 +20,17 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Atribución: relaciones con el artista|Atribución: relaciones con el artista]] (13)
 * [[#Atributos (marcas e inscripciones)|Atributos (marcas e inscripciones)]] (47)
 * [[#Calificadores|Calificadores]] (31)
-* [[#Calificadores de título|Calificadores de título]] (10)
+* [[#Calificadores de título|Calificadores de título]] (32)
 * [[#Categorías de obra|Categorías de obra]] (20)
 * [[#Clases de registro|Clases de registro]] (57)
 * [[#Colores|Colores]] (524)
-* [[#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]] (335)
+* [[#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]] (344)
 * [[#Estado editorial|Estado editorial]] (5)
 * [[#Estados de conservación|Estados de conservación]] (8)
 * [[#Formas de adquisición|Formas de adquisición]] (13)
 * [[#Funciones en el evento|Funciones en el evento]] (19)
 * [[#Géneros|Géneros]] (9)
-* [[#Idiomas|Idiomas]] (109)
+* [[#Idiomas|Idiomas]] (141)
 * [[#Localizadores (lugar en la fuente)|Localizadores (lugar en la fuente)]] (9)
 * [[#Marcas de agua|Marcas de agua]] (46)
 * [[#Monedas|Monedas]] (7)
@@ -54,7 +54,7 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Tipos de nota|Tipos de nota]] (5)
 * [[#Tipos de obra|Tipos de obra]] (26)
 * [[#Tipos de publicación|Tipos de publicación]] (23)
-* [[#Tipos de registro|Tipos de registro]] (3)
+* [[#Tipos de registro|Tipos de registro]] (4)
 * [[#Tipos de relación artista–directorio|Tipos de relación artista–directorio]] (22)
 * [[#Tipos de relación del directorio|Tipos de relación del directorio]] (20)
 * [[#Tipos de relación entre obras|Tipos de relación entre obras]] (43)
@@ -359,18 +359,40 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 == Calificadores de título ==
 '''Se usa en:''' Obras ([[Field reference/Objects/es#Otros títulos|Otros títulos]]).
 
-10 entradas:
+32 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * preferido
 * alternativo
 * traducido
-* del propietario
+* usado por el museo
 * del artista
 * inscripción en la obra
-* histórico
+* título anterior
 * descriptivo
-* obsoleto
 * erróneo
+* original
+* atribuido por el catalogador
+* publicado
+* usado en exposiciones
+* popular
+* título provisional
+* genérico
+* título corto
+* título completo
+* abreviado
+* subtítulo
+* título de la serie
+* título de la carpeta
+* título de la colección
+* título del fondo de archivo
+* título del subfondo
+* título colectivo
+* título propiamente dicho
+* título paralelo
+* título uniforme
+* título alternativo «X o Y»
+* mención de título
+* título del volumen
 </div>
 
 == Categorías de obra ==
@@ -481,7 +503,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 * naranja
 * rosa
 * aniline
-* bister
+* bistre
 * cadmium green
 * greige
 * brick red
@@ -878,7 +900,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 * kermes
 * oro
 * oyster white
-* sienna
+* siena
 * jade
 * red lead
 * cornflower
@@ -937,7 +959,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 * Paris green
 * French blue
 * rose
-* ocher
+* ocre
 * Vandyke brown
 * peridot
 * French ultramarine
@@ -998,7 +1020,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 == Componentes (materiales y técnicas) ==
 '''Se usa en:''' Obras ([[Field reference/Objects/es#Materiales & Técnicas|Materiales & Técnicas]]); Artistas ([[Field reference/Artists/es#Líneas de una plantilla|Líneas de una plantilla]]).
 
-335 entradas:
+344 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * óleo
 * acrílico
@@ -1335,6 +1357,15 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 * punta seca de colores
 * iluminación a pochoir
 * Escayola
+* papel de transferencia (papel de reporte)
+* lápiz litográfico
+* tela de vichy
+* naipe
+* esparto
+* tarlatana
+* papiro
+* poliestireno
+* entintado con rodillo
 </div>
 
 == Estado editorial ==
@@ -1387,9 +1418,9 @@ Estado editorial para equipos que llevan un control de las fases de revisión. N
 </div>
 
 == Funciones en el evento ==
-'''Se usa en:''' Eventos ([[Field reference/Events/es#Artistas relacionados|Artistas relacionados]], [[Field reference/Events/es#Partícipes relacionados|Partícipes relacionados]]).
+'''Se usa en:''' Eventos ([[Field reference/Events/es#Artistas|Artistas]], [[Field reference/Events/es#Personas e instituciones|Personas e instituciones]]).
 
-Los artistas relacionados y los partícipes relacionados de un evento ofrecen cada uno solo las funciones que les corresponden; algunas funciones están en las dos listas.
+Las listas «Artistas» y «Personas e instituciones» de un evento ofrecen cada una solo las funciones que les corresponden; algunas funciones están en las dos.
 
 19 entradas:
 <div style="column-width:15em; column-gap:2em;">
@@ -1431,27 +1462,36 @@ Los artistas relacionados y los partícipes relacionados de un evento ofrecen ca
 </div>
 
 == Idiomas ==
-'''Se usa en:''' Obras ([[Field reference/Objects/es#Otros títulos|Otros títulos]], [[Field reference/Objects/es#Textos de una nota|Textos de una nota]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Sobre el artista|Sobre el artista]], [[Field reference/Artists/es#Artista - idiomas seleccionados|Artista - idiomas seleccionados]], [[Field reference/Artists/es#Traducciones|Traducciones]]); Publicaciones ([[Field reference/Publications/es#Idiomas empleados|Idiomas empleados]]); Eventos ([[Field reference/Events/es#Descripción|Descripción]]); Marchantes y ofertas ([[Field reference/Dealers and offers/es#Otros idiomas|Otros idiomas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]], [[Field reference/Sources/es#Descripción|Descripción]], [[Field reference/Sources/es#Citas|Citas]], [[Field reference/Sources/es#Comentarios de una cita|Comentarios de una cita]]).
+'''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]], [[Field reference/Objects/es#Otros títulos|Otros títulos]], [[Field reference/Objects/es#Textos de una nota|Textos de una nota]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Sobre el artista|Sobre el artista]], [[Field reference/Artists/es#Artista - idiomas seleccionados|Artista - idiomas seleccionados]], [[Field reference/Artists/es#Traducciones|Traducciones]]); Publicaciones ([[Field reference/Publications/es#Idiomas|Idiomas]]); Eventos ([[Field reference/Events/es#Descripción|Descripción]]); Marchantes y ofertas ([[Field reference/Dealers and offers/es#Otros idiomas|Otros idiomas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]], [[Field reference/Sources/es#Descripción|Descripción]], [[Field reference/Sources/es#Citas|Citas]], [[Field reference/Sources/es#Comentarios de una cita|Comentarios de una cita]]).
 
 La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofrecen solo los cinco idiomas del sistema (alemán, español, francés, inglés e italiano); los idiomas en los que está escrita una publicación, el idioma de una fuente y el idioma de una cita textual pueden ser cualquiera.
 
-109 entradas:
+141 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * Akan
+* Albanés
 * Amárico
+* Griego antiguo
+* Árabe
+* Armenio
 * Asamés
 * Awadhi
 * Azerí
 * Baluchi
+* Euskera
 * Bielorruso
 * Bengalí
 * Bhojpurí
+* Bosnio
+* Bretón
+* Búlgaro
 * Birmano
 * Catalán
 * Cebuano
 * Jemer
 * Chhattisgarhi
 * Chittagonian
+* Croata
 * Checo
 * Danés
 * Deccan
@@ -1460,10 +1500,14 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Neerlandés
 * Inglés
 * Español
+* Esperanto
+* Estonio
 * Finés
 * Francés
 * Fula
+* Gallego
 * Chino Gan
+* Georgiano
 * Gujarati
 * Haitiano
 * Chino Hakka
@@ -1477,8 +1521,11 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Hmong Njua
 * Hmong Shua
 * Húngaro
+* Islandés
 * Igbo
 * Ilocano
+* Indonesio
+* Irlandés
 * Italiano
 * Japonés
 * Javanés
@@ -1490,11 +1537,18 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Coreano
 * Kurdo
 * Lasi
+* Latín
+* Letón
+* Lituano
+* Luxemburgués
+* Macedonio
 * Madurés
 * Magahi
 * Maithili
 * Malgache
+* Malayo
 * Malayalam
+* Maltés
 * Chino mandarín
 * Maratí
 * Marwari
@@ -1502,9 +1556,12 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Chino Min Dong
 * Chino Min Nan
 * Griego moderno
+* Mongol
 * Mossi
 * Nepalí
+* Noruego
 * Chichewa o Chinyanja
+* Occitano
 * Oriya
 * Oromo
 * Panyabí
@@ -1516,13 +1573,16 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Rumano
 * Kirundi
 * Ruso
+* Sánscrito
 * Seraiki
+* Serbio
 * Serbocroata
 * Shona
 * Sindhi
 * Sindhi Bhil
 * Cingalés
 * Eslovaco
+* Esloveno
 * Somalí
 * Sundanés
 * Suajili
@@ -1533,15 +1593,18 @@ La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofr
 * Tamil
 * Telugú
 * Tailandés
+* Tibetano
 * Turco
 * Uigur
 * Ucraniano
 * Urdú
 * Uzbeco
 * Vietnamita
+* Galés
 * Chino Wu
 * Xhosa
 * Chino Xiang
+* Yidis
 * Yoruba
 * Chino cantonés
 * Zhuang
@@ -2371,7 +2434,7 @@ Cada tipo tiene sus propios papeles y decide qué campos muestra el formulario d
 </div>
 
 == Tipos de nota ==
-'''Se usa en:''' Obras ([[Field reference/Objects/es#Notas|Notas]]).
+'''Se usa en:''' Obras ([[Field reference/Objects/es#Observaciones|Observaciones]]).
 
 5 entradas:
 <div style="column-width:15em; column-gap:2em;">
@@ -2450,11 +2513,12 @@ Cada tipo tiene sus propios papeles y decide qué campos muestra el formulario d
 
 Solo los datos principales aparecen como obras; los datos de corrección y los datos suplementarios están vinculados a un registro principal.
 
-3 entradas:
+4 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * datos principales
 * datos de corrección
 * datos suplementarios
+* registro fusionado
 </div>
 
 == Tipos de relación artista–directorio ==

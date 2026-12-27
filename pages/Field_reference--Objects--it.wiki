@@ -17,6 +17,8 @@ Tutti i campi dei moduli «[[Objects/it|Opere]]», sotto i titoli della pagina. 
 |-
 | '''L’opera ha un titolo''' || Selezionare se l’opera ha un titolo. Deselezionare per le opere senza titolo: il catalogo mostra allora «Senza titolo». || casella di spunta || 
 |-
+| '''Lingua del titolo''' || La lingua in cui è scritto il titolo principale. Lasciare vuoto in caso di dubbio o se il titolo non ha una lingua, come un numero. || elenco || 141 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+|-
 | '''Tipo di opera''' || Di che tipo di opera si tratta. Determina quali campi sono disponibili tra quelli per le opere grafiche, le sculture o le opere uniche. || elenco<br />'''obbligatorio''' || Quadro, Opera grafica, Scultura, Disegno, Multimedia, Fotografia, Audio, Acquerello, Altro, Happening, Libro, Testo, Installazione, Opera su carta, Litografia, Incisione, Serigrafia, Linoincisione, Incisione su legno, Multiplo, Stampa digitale, Manifesto, Bozzetto, Monotipo, Disegno a colori, Tipo sconosciuto
 |-
 | '''Pubblica (visibile su open.cr)''' || Selezionare per pubblicare l’opera. Finché non è selezionato, la vedono solo i curatori e i lettori dell’artista. || casella di spunta || 
@@ -86,9 +88,9 @@ La finestra pop-up ''Correzioni e integrazioni'' crea una scheda che appartiene 
 |-
 | '''Titolo''' || L’ulteriore titolo. || testo<br />'''obbligatorio''' || 
 |-
-| '''Lingua''' || Lingua di questo titolo. || elenco || Tedesco, Inglese, Spagnolo, Francese, Italiano
+| '''Lingua''' || Lingua di questo titolo. || elenco || 141 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
 |-
-| '''Tipo di titolo''' || In che rapporto sta questo titolo con il titolo principale, per esempio «preferito», «alternativo» o «tradotto». || elenco || preferito, alternativo, tradotto, del proprietario, dell’artista, iscrizione sull’opera, storico, descrittivo, obsoleto, errato
+| '''Tipo di titolo''' || In che rapporto sta questo titolo con il titolo principale, per esempio «preferito», «alternativo» o «tradotto». || elenco || 32 voci, si veda [[Field reference/Base tables/it#Tipi di titoli|Tipi di titoli]]
 |-
 | '''Pubblicazione''' || La pubblicazione in cui è usato questo titolo, se c’è. || collegamento a una pubblicazione || 
 |-
@@ -105,7 +107,7 @@ La finestra pop-up ''Correzioni e integrazioni'' crea una scheda che appartiene 
 |-
 | '''Posizione''' || Ordine delle voci nell’elenco. || numero || 
 |-
-| '''[[Glossary/it#Component|Componente]]''' || Il materiale, il supporto o la tecnica, per esempio olio, tela o incisione. || elenco<br />'''obbligatorio''' || 335 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
+| '''[[Glossary/it#Component|Componente]]''' || Il materiale, il supporto o la tecnica, per esempio olio, tela o incisione. || elenco<br />'''obbligatorio''' || 344 voci, si veda [[Field reference/Base tables/it#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]]
 |-
 | '''[[Glossary/it#Qualifier|Precisazione]] della quantità''' || Quanto è certa la quantità. || elenco || approssimativo, a vista, massimo, il più grande, il più piccolo, medio, variabile, assemblato, prima del restauro, agli angoli, arrotondato, incorniciato, con base, esatto, stima, minimo, sconosciuto, alcuni, molti, irregolare, pochi, visibile, non verificato, illimitato, in parte
 |-

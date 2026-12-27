@@ -87,7 +87,7 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 |-
 | Agents || Authors, editors, publishers and other contributors
 |-
-| Used Languages || The languages the publication is written in
+| Languages || The languages the publication is written in
 |-
 | Related artists || The artists the publication is about; they put it into their bibliography and decide who may edit it
 |-
@@ -95,7 +95,7 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 |-
 | Related events || Events the publication documents, for example the exhibition an exhibition catalogue accompanies
 |-
-| Related Publications || Links to other publications: part of, version of, copy or facsimile of, based on and similar
+| Related publications || Links to other publications: part of, version of, copy or facsimile of, based on and similar
 |-
 | Objects in this publication || The artworks that cite this publication
 |-
@@ -107,17 +107,17 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 {| class="wikitable"
 ! Section !! What goes there
 |-
-| Related artists || The artists who took part, and their relation to the event
+| Artists || The artists who took part, and their relation to the event
 |-
-| Related agents || The people and institutions involved: organiser, curator, gallery, sponsor
+| Persons and institutions || The people and institutions involved: organiser, curator, gallery, sponsor
 |-
 | Places and dates || Where and when the event took place; a touring exhibition has several
 |-
-| Related publications || Publications documenting the event
+| Publications || Publications documenting the event
 |-
 | Description || A text about the event, one per language
 |-
-| Related objects || The artworks shown, with the reference, the lender and the title used in the exhibition
+| Objects shown || The artworks shown, with the reference, the lender and the title used in the exhibition
 |-
 | Event Images || Images of the event, such as installation views or posters
 |}

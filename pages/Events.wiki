@@ -21,8 +21,8 @@ The two questions are independent: you can list every group exhibition with only
 
 <!--T:3-->
 == Before creating an event ==
-* '''Search first.''' A group exhibition may already exist, entered for another participating artist. On the editing site you see only the events of your own artists, so look for it on open.cr or ask the [[Glossary#PlatformAdministrator|platform administrator]]. If it exists, the administrator can add your artist under ''Related artists''; do not create a second [[Glossary#Record|record]].
-* '''People and institutions''': organisers, curators, galleries, museums, sponsors and lenders are [[Directory|directory]] entries. In the pop-up of ''Related agents'', the link ''New address-book entry'' opens ''[[Directory#The main record|Easy directory creation]]'' in a new tab for an entry that is missing; afterwards, search for it in the pop-up. Lenders must exist in the directory before they can be chosen. The venue of a place, on the other hand, is typed in as text.
+* '''Search first.''' A group exhibition may already exist, entered for another participating artist. On the editing site you see only the events of your own artists, so look for it on open.cr or ask the [[Glossary#PlatformAdministrator|platform administrator]]. If it exists, the administrator can add your artist under ''Artists''; do not create a second [[Glossary#Record|record]].
+* '''People and institutions''': organisers, curators, galleries, museums, sponsors and lenders are [[Directory|directory]] entries. In the pop-up of ''Persons and institutions'', the link ''New address-book entry'' opens ''[[Directory#The main record|Easy directory creation]]'' in a new tab for an entry that is missing; afterwards, search for it in the pop-up. Lenders must exist in the directory before they can be chosen. The venue of a place, on the other hand, is typed in as text.
 * '''Choose the short name.''' The ''[[Glossary#Alias|Alias]]'' identifies the event wherever it can be picked, for example when an artwork's exhibitions are entered; most lists show it with the kind of event and the year. Use a consistent pattern, such as place and year.
 
 <!--T:17-->
@@ -56,8 +56,8 @@ A touring exhibition is '''one''' event with several places, one per venue and w
 <!--T:8-->
 == Who took part ==
 Two sections record the participants, each with its role:
-* '''Related artists''': the artists involved and their relation to the event, for example exhibiting artist, invited artist, participant, guest, author or co-author, or recipient of an award. The pop-up offers the artists whose catalogues you may edit. An artist can have several relations to the same event, each of them once.
-* '''Related agents''': the people and institutions involved, for example as organiser, curator, exhibiting gallery, sponsor, promoter or moderator. Each one is a [[Directory|directory]] entry: the pop-up searches the directory by any part of the name, and its link ''New address-book entry'' opens ''Easy directory creation'' in a new tab. A person can have several roles on the same event, each role once for the whole event and once per place. The public view lists only public directory entries.
+* '''Artists''': the artists involved and their relation to the event, for example exhibiting artist, invited artist, participant, guest, author or co-author, or recipient of an award. The pop-up offers the artists whose catalogues you may edit. An artist can have several relations to the same event, each of them once.
+* '''Persons and institutions''': the people and institutions involved, for example as organiser, curator, exhibiting gallery, sponsor, promoter or moderator. Each one is a [[Directory|directory]] entry: the pop-up searches the directory by any part of the name, and its link ''New address-book entry'' opens ''Easy directory creation'' in a new tab. A person can have several roles on the same event, each role once for the whole event and once per place. The public view lists only public directory entries.
 
 <!--T:9-->
 For a touring exhibition, an agent can be limited to one place, for example a curator who worked on one stop only: choose that place under ''Venue''. Leave it at ''Whole event'' for roles that apply to the whole event. When a place is deleted, the roles limited to it apply to the whole event again. Artists are always related to the whole event.
@@ -70,11 +70,11 @@ For a touring exhibition, an agent can be limited to one place, for example a cu
 * the '''Lender''': the [[Directory|directory]] entry that lent the work.
 
 <!--T:11-->
-This is the same list as the ''Exhibitions'' section of an [[Objects|artwork]], seen from the other side. To record a whole exhibition, it is quickest to add its works here: the pop-up searches the artist's works by catalogue number, title or ID, and when you choose a [[Glossary#Suite|suite]] itself, a tick box also adds the suite's works that are not listed yet, with the same lender; their reference and title stay empty. A work can be listed only once per event. Works can be added only for artists listed under ''Related artists'' whose catalogues you may edit. Choosing an exhibition as the kind of event does not add any works by itself.
+This is the same list as the ''Exhibitions'' section of an [[Objects|artwork]], seen from the other side. To record a whole exhibition, it is quickest to add its works here: the pop-up searches the artist's works by catalogue number, title or ID, and when you choose a [[Glossary#Suite|suite]] itself, a tick box also adds the suite's works that are not listed yet, with the same lender; their reference and title stay empty. A work can be listed only once per event. Works can be added only for artists listed under ''Artists'' whose catalogues you may edit. Choosing an exhibition as the kind of event does not add any works by itself.
 
 <!--T:12-->
 == Publications ==
-'''Related publications''' lists the publications that document the event, above all its exhibition catalogue, and also reviews and articles, with page, illustration and reference where useful. The pop-up searches the publications by title, alias, abbreviation, year or ID, those of the event's artists first. It offers only publications already linked to your artists; if the catalogue is missing, link it to your artist first. It is the same link as ''Related events'' on the [[Publications|publication]]; the comment of an entry is shown on the publication's page only.
+'''Publications''' lists the publications that document the event, above all its exhibition catalogue, and also reviews and articles, with page, illustration and reference where useful. The pop-up searches the publications by title, alias, abbreviation, year or ID, those of the event's artists first. It offers only publications already linked to your artists; if the catalogue is missing, link it to your artist first. It is the same link as ''Related events'' on the [[Publications|publication]]; the comment of an entry is shown on the publication's page only.
 
 <!--T:13-->
 == Images ==
@@ -97,7 +97,7 @@ Then tick ''Public (shown on open.cr)'' in the main data.
 == Common pitfalls ==
 * '''One record per venue.''' A tour is one event with several places.
 * '''Duplicate group exhibitions.''' Before creating, check on open.cr or with the platform administrator whether the exhibition already exists for another artist.
-* '''Artist missing.''' Works of an artist can be added only after the artist has been listed under ''Related artists''.
+* '''Artist missing.''' Works of an artist can be added only after the artist has been listed under ''Artists''.
 * '''Exhibition without works.''' The works shown have to be added; nothing is added automatically.
 
 <!--T:16-->

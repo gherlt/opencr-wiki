@@ -191,14 +191,14 @@ Jedes Feld der Formulare im Bereich [[Artists/de|Künstler]], geordnet nach den 
 |-
 | '''Vorlagenname''' || Name der [[Artists/de#Vorlagen|Vorlage]], zum Beispiel „Radierung auf Arches 300 g“. || Text<br />'''Pflicht''' || 
 |-
-| '''Objekttypen''' || Der Objekttyp, für den die Vorlage bestimmt ist. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
+| '''Objekttyp''' || Der Objekttyp, für den die Vorlage bestimmt ist. || Liste<br />'''Pflicht''' || Gemälde, Grafik, Skulptur, Zeichnung, Multimedia, Fotografie, Audio, Aquarell, Andere, Happening, Buch, Text, Installation, Papierarbeit, Lithographie, Radierung, Serigraphie, Linolschnitt, Holzschnitt, Multiple, Digitaldruck, Plakat, Entwurf, Monotypie, Farbzeichnung
 |}
 
 == Zeilen einer Vorlage ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''[[Glossary/de#Component|Komponente]]''' || Ein Material, ein Bildträger oder eine Technik, die die [[Artists/de#Vorlagen|Vorlage]] neuen Werken hinzufügt. || Liste<br />'''Pflicht''' || 335 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
+| '''[[Glossary/de#Component|Komponente]]''' || Ein Material, ein Bildträger oder eine Technik, die die [[Artists/de#Vorlagen|Vorlage]] neuen Werken hinzufügt. || Liste<br />'''Pflicht''' || 344 Einträge, siehe [[Field reference/Base tables/de#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]]
 |-
 | '''Reihenfolge''' || Reihenfolge der Komponenten. || Zahl || 
 |-

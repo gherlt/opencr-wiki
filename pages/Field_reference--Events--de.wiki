@@ -62,7 +62,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 | '''Einheit''' || Einheit der Dauer, etwa min. oder h. || Liste || Einheit, kg, g, cm, Zoll, m, Fuß, cm², m², Quadratzoll, Quadratfuß, Sek., min., h., m:s, h:m:s, Liter, cm³, mm³, m³, mm
 |}
 
-== In Beziehung stehende Künstler ==
+== Künstler ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -71,7 +71,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 | '''Beziehung''' || Die Rolle des Künstlers, zum Beispiel ausstellender Künstler, eingeladener Künstler, Autor oder Empfänger eines Preises. || Liste || Beziehung, Ausstellender Künstler, Inspiriert, Gast, Veranstalter, Sponsor, Förderer, Handelnder, Autor, Co-Autor, Helfer, Erhält Preis, Teilnehmer, Eingeladener Künstler, Kurator, Moderator, Wird geehrt, Leihgeber
 |}
 
-== In Beziehung stehende Beteiligte ==
+== Personen und Institutionen ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -82,7 +82,7 @@ Jedes Feld der Formulare im Bereich [[Events/de|Ereignisse]], geordnet nach den 
 | '''Ort''' || Bei einer Wanderausstellung: der eine Ort, für den die Rolle gilt. Für das ganze Ereignis leer lassen. || Verknüpfung mit einem Ort des Ereignisses || 
 |}
 
-== Verknüpfte Werke ==
+== Ausgestellte Werke ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-

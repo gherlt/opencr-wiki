@@ -210,13 +210,13 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 {| class="wikitable"
 ! A !! Sezione !! Significato
 |-
-| [[Artists/it|Artisti]] || ''Artisti correlati'' || Gli artisti partecipanti e la loro relazione con l’evento
+| [[Artists/it|Artisti]] || ''Artisti'' || Gli artisti partecipanti e la loro relazione con l’evento
 |-
-| [[Directory/it|Rubrica]] || ''Persone ed enti correlati'' || Organizzatori, curatori, gallerie, sponsor e altri
+| [[Directory/it|Rubrica]] || ''Persone e istituzioni'' || Organizzatori, curatori, gallerie, sponsor e altri
 |-
-| [[Objects/it|Opere]] || ''Opere correlate'' || Le opere esposte (lo stesso collegamento di ''Mostre'' dell’opera)
+| [[Objects/it|Opere]] || ''Opere esposte'' || Le opere esposte (lo stesso collegamento di ''Mostre'' dell’opera)
 |-
-| [[Publications/it|Pubblicazioni]] || ''Pubblicazioni correlate'' || Le pubblicazioni sull’evento (lo stesso collegamento di ''Eventi correlati'' della pubblicazione)
+| [[Publications/it|Pubblicazioni]] || ''Pubblicazioni'' || Le pubblicazioni sull’evento (lo stesso collegamento di ''Eventi correlati'' della pubblicazione)
 |}
 
 <!--T:21-->
@@ -242,7 +242,7 @@ Le tabelle elencano, per ogni tipo di scheda, i collegamenti verso altri tipi e 
 |-
 | Rubrica || ''Persone e organizzazioni correlate'' || Altre persone e istituzioni (si veda [[#Collegamenti tra voci della rubrica|sopra]])
 |-
-| [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi a cui la voce ha partecipato, con il suo ruolo (lo stesso collegamento di ''Persone ed enti correlati'' dell’evento)
+| [[Events/it|Eventi]] || ''Eventi correlati'' || Gli eventi a cui la voce ha partecipato, con il suo ruolo (lo stesso collegamento di ''Persone e istituzioni'' dell’evento)
 |-
 | [[Artists/it|Artisti]] || (collegamento al catalogo) || Permette ai curatori di questi artisti di modificare la voce e di vederla e usarla anche finché non è pubblica; si imposta con ''[[Directory/it#La scheda principale|Creazione semplice di una voce della rubrica]]'' o nella pagina ''Rubrica''. Non esprime un rapporto.
 |}

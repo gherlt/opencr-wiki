@@ -62,7 +62,7 @@ Every field of the [[Events]] forms, under the headings of the page. Fields are 
 | '''Unit''' || Unit of the duration, such as min. or h. || list || unit, kg, g, cm, inch, m, feet, cm², m², square inch, square feet, sec., min., h., m:s, h:m:s, liter, cm³, mm³, m³, mm
 |}
 
-== Related artists ==
+== Artists ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -71,7 +71,7 @@ Every field of the [[Events]] forms, under the headings of the page. Fields are 
 | '''Relation''' || The artist's role, for example exhibiting artist, invited artist, author or recipient of an award. || list || Relation, Exhibiting artist, Inspired, Guest, Organizer, Sponsor, Promoter, Doer, Author, Co-Author, Helper, Receives award, Participant, Invited artist, Curator, Moderator, Is honored, Lender
 |}
 
-== Related agents ==
+== Persons and institutions ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
@@ -82,11 +82,11 @@ Every field of the [[Events]] forms, under the headings of the page. Fields are 
 | '''Venue''' || For a touring exhibition: the one venue the role applies to. Leave empty for the whole event. || link to a location of the event || 
 |}
 
-== Related objects ==
+== Objects shown ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Work''' || The artwork shown. || link to an artwork<br />'''required''' || 
+| '''Object''' || The artwork shown. || link to an artwork<br />'''required''' || 
 |-
 | '''Reference''' || Catalogue or [[Glossary#LotNumber|lot number]], or the label used at the exhibition. || text || 
 |-

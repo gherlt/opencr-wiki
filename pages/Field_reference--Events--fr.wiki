@@ -62,7 +62,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 | '''Unité''' || Unité de la durée, comme min ou h. || liste || unité, kg, g, cm, pouce, m, pied, cm², m², pouce carré, pied carré, sec., min., h., m:s, h:m:s, litre, cm³, mm³, m³, mm
 |}
 
-== Artistes liés ==
+== Artistes ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
@@ -71,7 +71,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 | '''Relation''' || Le rôle de l’artiste, par exemple artiste exposant, artiste invité, auteur ou lauréat d’un prix. || liste || Relation, Artiste exposant, Inspiré, Invité, Organisateur, Sponsor, Promoteur, Auteur de l’action, Auteur, Coauteur, Auxiliaire, Reçoit un prix, Participant, Artiste invité, Commissaire d’exposition, Modérateur, Est honoré, Prêteur
 |}
 
-== Intervenants liés ==
+== Personnes et institutions ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
@@ -82,7 +82,7 @@ Tous les champs des formulaires « [[Events/fr|Événements]] », sous les intit
 | '''Lieu''' || Pour une exposition itinérante : le seul lieu pour lequel vaut le rôle. À laisser vide pour l’événement entier. || lien vers un lieu de l’événement || 
 |}
 
-== Œuvres liées ==
+== Œuvres exposées ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-

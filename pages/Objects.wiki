@@ -13,7 +13,7 @@ There are two separate questions: what you enter about each work, and which work
 {| class="wikitable"
 ! !! What each work holds !! Which works you enter
 |-
-| '''Minimum''' || a photo, the ''Type of work'' (''Type unknown'' if you don't know it yet) and a title (for an untitled work, untick ''The work has a title'' instead); the year and the dimensions if you know them || the works of which you have a photo, or a selection of them
+| '''Minimum''' || a photo, the ''Object type'' (''Type unknown'' if you don't know it yet) and a title (for an untitled work, untick ''The object has a title'' instead); the year and the dimensions if you know them || the works of which you have a photo, or a selection of them
 |-
 | '''Maximum''' || also the catalogue number in ''Reference'', ''Materials & Techniques'', the signature and every other mark in ''Attributes'', the literature in ''References'', ''Exhibitions'', all owners in ''[[#Provenance|Provenance]]'', ''Transactions'', ''[[#Attribution|Attribution]]'', ''Dates'', the proofs of each [[Glossary#Edition|edition]], and a [[Sources and citations|source]] for each single fact || every known work: also studies and sketches, each print of a [[Glossary#Suite|suite]], lost and destroyed works, and works whose authorship is disputed
 |}
@@ -37,25 +37,25 @@ openCR compares each new photo with the artist's catalogue images by itself:
 * '''Easy object creation''' and the step-by-step form do it as soon as you choose a photo. If there is a possible duplicate, you decide: ''Save anyway'' or ''Don't save this photo''.
 * '''Mass New Objects Upload''' does it on the page with the uploaded photos. ''Perhaps already in the catalogue'', in a red box, links to the work it may be. This is only a hint: you can still create the new work. After each work you create, the other photos are compared with it, too, so a photo you uploaded twice shows up.
 * '''Mass upload with duplicate check''' does it for the whole batch, and also compares the photos with each other.
-This check finds copies of the same photo, in any size or colour. It can miss a work that is in the catalogue with a different photo, for example one with the frame, or one of a detail. For that, all three have the button ''Deep image search'' at each photo. In step 4, ''New works'', of ''Mass upload with duplicate check'', there are more buttons for a closer look. You don't need them if you know that your photos show new works.
+This check finds copies of the same photo, in any size or colour. It can miss a work that is in the catalogue with a different photo, for example one with the frame, or one of a detail. For that, all three have the button ''Deep image search'' at each photo. In step 4, ''New objects'', of ''Mass upload with duplicate check'', there are more buttons for a closer look. You don't need them if you know that your photos show new works.
 
 <!--T:43-->
 '''Is the work already in the catalogue?''' Which button helps depends on what you know:
 {| class="wikitable"
 ! What you know !! Button !! What happens
 |-
-| A word of the title, or the catalogue number || '''Check for existing works''' || You type the word or the number. The search opens in a new tab and shows only works of this artist, also those that are not public. Nothing changes in your upload. Step 2, ''Upload checks'', has this button, too.
+| A word of the title, or the catalogue number || '''Check for existing objects''' || You type the word or the number. The search opens in a new tab and shows only works of this artist, also those that are not public. Nothing changes in your upload. Step 2, ''Upload checks'', has this button, too.
 |-
-| Only what the work looks like || '''Deep image search''' || openCR looks for details of the photo in all the pictures of the catalogue. A new tab shows the works that could be the same, for you to compare. ''This is the work'' moves the photo to step 3, ''Duplicates with CR'' (CR stands for catalogue raisonné), where you decide what to do with it. The other uploads only show you the works: if yours is among them, open it and add the photo there instead of creating a new work.
+| Only what the work looks like || '''Deep image search''' || openCR looks for details of the photo in all the pictures of the catalogue. A new tab shows the works that could be the same, for you to compare. ''This is the object'' moves the photo to step 3, ''Duplicates with CR'' (CR stands for catalogue raisonné), where you decide what to do with it. The other uploads only show you the works: if yours is among them, open it and add the photo there instead of creating a new work.
 |-
-| Exactly which work it is || '''Add to existing work''' || You choose the work, compare its picture with your photo and confirm. The photo becomes another image of that work, and no new work is created.
+| Exactly which work it is || '''Add to existing object''' || You choose the work, compare its picture with your photo and confirm. The photo becomes another image of that work, and no new work is created.
 |}
 
 <!--T:44-->
 '''Deep image search''' sorts the works into groups. Under ''The same details found'', it is very probably the same work, a part or a variant of it, or a poster that shows it. Under ''Similar pictures'', you see pictures of the same kind. These are usually other works, and the list is always filled, even when nothing is really similar. ''The title fits the file name'' goes by the words of the file name, not by the picture. The first search in a catalogue can take a few minutes, because openCR prepares the pictures once. If nothing is found, the work can still be in the catalogue.
 
 <!--T:45-->
-'''Add to existing work''' finds the work by its title, its catalogue number or its ID. Photos that are joined with this one are added, too. The work keeps its [[#Images|main image]] unless you tick ''Main image of the work''. There is no undo button: if you added a photo by mistake, remove it on the page of the work.
+'''Add to existing object''' finds the work by its title, its catalogue number or its ID. Photos that are joined with this one are added, too. The work keeps its [[#Images|main image]] unless you tick ''Main image of the object''. There is no undo button: if you added a photo by mistake, remove it on the page of the work.
 
 <!--T:46-->
 '''Crop / rotate''' is for a photo with a frame or a wall around the work, one taken at a slant, or one that lies on its side. Drag the four corners to the corners of the work: everything outside is cut off, and the work is straightened. ''Rotate left'' and ''Rotate right'' turn the photo by a quarter; you can also use them without cropping. ''Apply'' makes the change. openCR then compares the photo once more, because a frame can hide a match; if there is one now, the photo moves back to step 3 or step 2, and a message says so. ''Undo changes'' brings back the photo as you uploaded it, until you save the work. After that, openCR keeps only the changed photo, so keep the original file yourself. Photos of more than 21 megapixels cannot be cropped or rotated here.
@@ -63,16 +63,16 @@ This check finds copies of the same photo, in any size or colour. It can miss a 
 <!--T:47-->
 '''What is enough, what is extra.''' All of this is optional.
 * '''Enough''' is to enter the photos as they are. If a work turns out to be in the catalogue twice, you can merge the two records later (see [[#Finding and merging duplicates|Finding and merging duplicates]]).
-* '''Useful for a tidy catalogue''' are ''Check for existing works'' when a photo looks familiar, and ''Crop / rotate'' when the picture will be shown or printed.
+* '''Useful for a tidy catalogue''' are ''Check for existing objects'' when a photo looks familiar, and ''Crop / rotate'' when the picture will be shown or printed.
 * '''To be as sure as possible''', use ''Deep image search'' for every photo before you create a new work.
 
 <!--T:38-->
 === Photos that belong together ===
-Step 4, ''New works'', of ''Mass upload with duplicate check'' lists the photos one by one. If each photo shows a different work, that is all you need, and you can skip this section. But several photos can also show the same work, or their works can form a group, such as a [[Glossary#Suite|suite]], a portfolio or a series. Then tick '''Select''' at each of these photos. A bar at the bottom of the screen shows what you can do with them:
+Step 4, ''New objects'', of ''Mass upload with duplicate check'' lists the photos one by one. If each photo shows a different work, that is all you need, and you can skip this section. But several photos can also show the same work, or their works can form a group, such as a [[Glossary#Suite|suite]], a portfolio or a series. Then tick '''Select''' at each of these photos. A bar at the bottom of the screen shows what you can do with them:
 {| class="wikitable"
 ! Button !! When to use it !! What happens
 |-
-| '''Join images in one new work''' || The photos show the same work, for example its front, its back and the signature. || You choose the [[#Images|main image]] and enter the work, ''Step by step'' or in the ''Detailed form''. It is saved with all the photos.
+| '''Join images in one new object''' || The photos show the same work, for example its front, its back and the signature. || You choose the [[#Images|main image]] and enter the work, ''Step by step'' or in the ''Detailed form''. It is saved with all the photos.
 |-
 | '''Create group''' || Each photo shows a different work, and together the works form a group that is not in the catalogue yet. || You enter the data once. openCR creates a record for the group and one work for each photo.
 |-
@@ -85,7 +85,7 @@ Step 4, ''New works'', of ''Mass upload with duplicate check'' lists the photos 
 You can change your mind until you save. '''Take out of group''', at each photo, makes that photo an entry of its own again; the others stay together. '''Separate again''' does this with all of them at once. Joined photos can also still become a group, with one work for each photo.
 
 <!--T:48-->
-'''Each photo has its own buttons.''' In such an entry, every photo has ''Crop / rotate'', ''Deep image search'' and ''Take out of group''; here, “group” only means the photos that stand together in the list. There is no ''Delete'': take the photo out first. If you find one of the photos in the catalogue and click ''This is the work'', it moves to step 3. What happens to the others depends on the entry:
+'''Each photo has its own buttons.''' In such an entry, every photo has ''Crop / rotate'', ''Deep image search'' and ''Take out of group''; here, “group” only means the photos that stand together in the list. There is no ''Delete'': take the photo out first. If you find one of the photos in the catalogue and click ''This is the object'', it moves to step 3. What happens to the others depends on the entry:
 * Photos that are only '''kept together''' stay in step 4, without that photo.
 * Photos '''joined in one new work''' wait until you have decided in step 3. If you add the photo to the work there, the others are added, too. If only this one photo shows that work, take it out of the group first.
 
@@ -108,26 +108,26 @@ You can enter a work without knowing what kind of object the picture shows. Choo
 <!--T:33-->
 '''Many pictures at once.''' If you have a whole collection of pictures, openCR can create all the works in one go:
 # Upload the pictures with ''Mass upload with duplicate check'' and decide on the possible duplicates.
-# In step 4, ''New works'', click ''Create … works of unknown type''. openCR creates one work for each single photo, without a title. Entries of several photos, joined or kept together, are left out, and the page says how many there are. Enter those with a form, where you can also choose ''Type unknown'' (see [[#Photos that belong together|Photos that belong together]]). The works are public if ''Object Public'' was ticked in step 1. Leave the page open until it has finished.
+# In step 4, ''New objects'', click ''Create … objects of unknown type''. openCR creates one work for each single photo, without a title. Entries of several photos, joined or kept together, are left out, and the page says how many there are. Enter those with a form, where you can also choose ''Type unknown'' (see [[#Photos that belong together|Photos that belong together]]). The works are public if ''Object Public'' was ticked in step 1. Leave the page open until it has finished.
 # When no picture is left in the upload, the list '''Objects with unknown type''' opens. Otherwise step 4 opens again with a message; the works created so far are already in the list. There, tick the pictures that show the same type of work, choose the type and click ''Set type''. These works then leave the list. ''Undo'' in the message that appears makes them unknown again.
 
 <!--T:34-->
-You don't have to finish the list in one go, and works can stay in it. You find it in ''[[#Before publishing|Data maintenance]]'' under ''Objects'', with the number of works it contains. For a single work, you can also change the ''Type of work'' in the [[#The main data|main data]]. Nothing you have entered is deleted when you choose the type. Data that the new type does not have, for example the paper if the work turns out to be a painting, no longer appears on the work's page, but stays in the main data. Everything else, such as title, year and dimensions, is optional and can follow at any time.
+You don't have to finish the list in one go, and works can stay in it. You find it in ''[[#Before publishing|Data maintenance]]'' under ''Objects'', with the number of works it contains. For a single work, you can also change the ''Object type'' in the [[#The main data|main data]]. Nothing you have entered is deleted when you choose the type. Data that the new type does not have, for example the paper if the work turns out to be a painting, no longer appears on the work's page, but stays in the main data. Everything else, such as title, year and dimensions, is optional and can follow at any time.
 
 <!--T:5-->
 == The main data ==
-The [[Glossary#MainData|main data]] of the work are edited in a pop-up: in ''Edit Mode'', the pencil before the work's ID opens ''Main data of the work''. The fields come in groups; the groups for print data, the print run, sculptures and the present location appear for the types of work they apply to, and for any work that already has values in them.
+The [[Glossary#MainData|main data]] of the work are edited in a pop-up: in ''Edit Mode'', the pencil before the work's ID opens ''Main data of the object''. The fields come in groups; the groups for print data, the print run, sculptures and the present location appear for the types of work they apply to, and for any work that already has values in them.
 
 <!--T:6-->
 === Identity and title ===
-* '''Title''' is the work's main title. For an untitled work, untick '''The work has a title''': the title field disappears, and the catalogue shows "Untitled".
+* '''Title''' is the work's main title. For an untitled work, untick '''The object has a title''': the title field disappears, and the catalogue shows "Untitled".
 * '''Reference''' is typically the catalogue raisonné number. It is searchable and shown prominently, so use one consistent scheme throughout (see [[Building a catalogue raisonné#Before you start: decisions|Before you start]]). When another work of the artist with the same object type has the same reference, the pop-up lists it and asks before saving.
 * '''Public (shown on open.cr)''' publishes the work.
 * Further titles, such as translated titles or titles used in particular publications, go into the '''Other Titles''' section, not into the main title.
 
 <!--T:7-->
 === Classification ===
-* '''Type of work''' says what kind of work it is: painting, print, sculpture, drawing, photography, installation and so on. It is required, and it decides which type-specific fields and sections apply (see below). If you don't know it yet, choose ''Type unknown'' (see [[#Works of unknown type|Works of unknown type]]).
+* '''Object type''' says what kind of work it is: painting, print, sculpture, drawing, photography, installation and so on. It is required, and it decides which type-specific fields and sections apply (see below). If you don't know it yet, choose ''Type unknown'' (see [[#Works of unknown type|Works of unknown type]]).
 * '''Correction and supplementary records''' correct or supplement an existing artwork. They are shown below the work they belong to, each with its own pencil for its main data, and never appear as artworks of their own. In ''Edit Mode'', the plus icon next to ''Corrections and supplements'' creates one: choose the kind, the source that justifies it and, if you like, a comment, and tick the sections to copy from the work. Then change what the source says differently.
 * '''Status web''' and '''Status print''' under ''Editorial status'' record how far the work has got for the website and for the printed catalogue. They are notes for the team: they publish or hide nothing. The two selection lists at the top of the page change them as well.
 * Where the information comes from is recorded with '''sources''', for the artwork as a whole, for single fields and for each measurement. See [[Sources and citations]].
@@ -253,7 +253,7 @@ Ownership histories and sales are sensitive. A new owner starts with ''Show on p
 * '''Exhibitions''': the exhibitions where the work was shown. Each exhibition is an [[Events|event]]; only events whose kind shows works can be chosen. The entry can also record the reference, such as the number in the exhibition catalogue, the title the work was shown under, and the lender.
 
 <!--T:18-->
-Both lists can also be filled from the other side: from the [[Publications|publication]] (''Objects in this publication'', also in bulk) or from the [[Events|event]] (''Related objects'').
+Both lists can also be filled from the other side: from the [[Publications|publication]] (''Objects in this publication'', also in bulk) or from the [[Events|event]] (''Objects shown'').
 
 <!--T:19-->
 == Images ==
@@ -262,7 +262,7 @@ Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', o
 * '''Use for web''' and '''Use for CR''' mark the images meant for the website and for the printed catalogue raisonné. Thumbnails in search results come only from images with ''Use for web'' ticked; the artwork's own page shows all its public images.
 * '''Photographer (directory)''' and ''Name the photographer under the image'' record who took the photo and whether visitors read the name (see [[#The photographer|The photographer]]).
 * Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
-* '''Relationship of the image to the work''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it at ''ordinary picture'' for a picture of the work as it is now.
+* '''Relationship of the image to the object''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it at ''ordinary picture'' for a picture of the work as it is now.
 * Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own. The page ''Individual copies'' shows them under each copy; click one to enlarge it.
 * The arrows ▲ and ▼ in ''Images management'' change the order of the images.
 * Never rename an image file by hand, and remove images only through the image tools. Otherwise the catalogue and the stored files drift apart.
@@ -288,7 +288,7 @@ The photographer is an entry of the [[Directory|directory]]. Choose it when you 
 |}
 
 <!--T:52-->
-* '''Where visitors read it''': under the image on the record's page, in the ''[[Browsing a catalogue#Choosing the presentation|Image Gallery]]'', in ''Last 5 added objects'', ''Works for sale'' and the results of ''[[Search by photo]]'', under the works of a [[Glossary#Suite|suite]], and under the enlarged image that opens with a click. Small pictures that only lead to the work's page, as in search results, favourites and the cart, have no line; the work's page has it.
+* '''Where visitors read it''': under the image on the record's page, in the ''[[Browsing a catalogue#Choosing the presentation|Image Gallery]]'', in ''Last 5 added objects'', ''Objects for sale'' and the results of ''[[Search by photo]]'', under the works of a [[Glossary#Suite|suite]], and under the enlarged image that opens with a click. Small pictures that only lead to the work's page, as in search results, favourites and the cart, have no line; the work's page has it.
 * '''A private person''' is not named by accident: the form for a new directory entry leaves a person's ''Public'' unticked at first. If the photographer agrees to be named, make the entry public; the address and the contact details have ''Public'' ticks of their own and can stay private (see [[Directory#What the public sees|What the public sees]]).
 * '''Editors''' who may see an entry that is not public read the name under the image in ''Edit Mode''. Without the tick, the name is only in the image's pop-up.
 * '''Sources of the image''': when the name is not shown, visitors do not see the image's [[Sources and citations|sources]] either, because a source such as "Information from Mr X" would give the name away.
@@ -299,7 +299,7 @@ The same holds for the images of artists, directory entries, events, publication
 <!--T:26-->
 == Finding and merging duplicates ==
 Whichever way you upload the photo of a work, openCR compares it with the artist's catalogue images and shows possible duplicates (see [[#Before you enter a photo|Before you enter a photo]]). Images of publications, events, directory entries, artists and sources are compared with each other when you upload them, and the platform administrator has a list of all possible duplicates among them. To check a whole catalogue, use '''Check for duplicate images''' in ''Data maintenance'', under ''Images''. It finds the same file, or pictures of the same work, under two records. For each pair of works:
-* '''Not a duplicate''' when they are two different works that look alike, or '''Two works, same image''' when the same file rightly belongs to both. The pair does not come back among the duplicates, and you can link the two works at the same time.
+* '''Not a duplicate''' when they are two different works that look alike, or '''Two objects, same image''' when the same file rightly belongs to both. The pair does not come back among the duplicates, and you can link the two works at the same time.
 * '''Merge records''' when one work was entered twice. A new page shows the two records, A and B, side by side, with the differences in yellow. Choose which main data to keep and, section by section, ''Use A'', ''Use B'' or ''Combine''; ''Proceed'' then merges them after a last question. Links from other records pass to the work that stays. When both works have an [[Glossary#ArtObjectID|Art Object ID]], you also choose which number stays. The other record is deleted, and this cannot be undone. A private note on the work that stays records the merge, with the title, the date and the reference of the other work where they were different.
 
 <!--T:30-->
@@ -317,8 +317,8 @@ The bin at the main data of a work opens the page '''Delete the whole record'''.
 <!--T:21-->
 == Before publishing ==
 Check that the work has:
-* a title, or ''The work has a title'' unticked for an untitled work;
-* a ''Type of work'';
+* a title, or ''The object has a title'' unticked for an untitled work;
+* a ''Object type'';
 * exactly one main image;
 * materials, dimensions and a year of creation, as far as they are known;
 * only those ownership and sales entries public that may be public.

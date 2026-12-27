@@ -87,7 +87,7 @@ Les biographies ont leur propre page, ''À propos de l’artiste'', avec un text
 |-
 | Intervenants || Les auteurs, les éditeurs scientifiques, les maisons d’édition et les autres contributeurs
 |-
-| Langues utilisées || Les langues dans lesquelles la publication est écrite
+| Langues || Les langues dans lesquelles la publication est écrite
 |-
 | Artistes liés || Les artistes dont traite la publication ; c’est par eux qu’elle figure dans leur bibliographie et que se décide qui peut la modifier
 |-
@@ -107,17 +107,17 @@ Les biographies ont leur propre page, ''À propos de l’artiste'', avec un text
 {| class="wikitable"
 ! Section !! Ce qu’on y trouve
 |-
-| Artistes liés || Les artistes qui ont participé, et leur relation avec l’événement
+| Artistes || Les artistes qui ont participé, et leur relation avec l’événement
 |-
-| Intervenants liés || Les personnes et les institutions concernées : organisateur, commissaire d’exposition, galerie, sponsor
+| Personnes et institutions || Les personnes et les institutions concernées : organisateur, commissaire d’exposition, galerie, sponsor
 |-
 | Lieux et dates || Où et quand l’événement a eu lieu ; une exposition itinérante en a plusieurs
 |-
-| Publications liées || Les publications qui documentent l’événement
+| Publications || Les publications qui documentent l’événement
 |-
 | Description || Un texte sur l’événement, un par langue
 |-
-| Œuvres liées || Les œuvres présentées, avec la référence, le prêteur et le titre utilisé dans l’exposition
+| Œuvres exposées || Les œuvres présentées, avec la référence, le prêteur et le titre utilisé dans l’exposition
 |-
 | Images de l’événement || Les images de l’événement, comme des vues d’installation ou des affiches
 |}

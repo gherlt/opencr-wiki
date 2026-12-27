@@ -198,7 +198,7 @@ Todos los campos de los formularios de [[Artists/es|Artistas]], bajo los encabez
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''[[Glossary/es#Component|Componente]]''' || Un material, soporte o técnica que la [[Artists/es#Plantillas|plantilla]] añade a las obras nuevas. || lista<br />'''obligatorio''' || 335 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
+| '''[[Glossary/es#Component|Componente]]''' || Un material, soporte o técnica que la [[Artists/es#Plantillas|plantilla]] añade a las obras nuevas. || lista<br />'''obligatorio''' || 344 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
 |-
 | '''Orden''' || Orden de los componentes. || número || 
 |-

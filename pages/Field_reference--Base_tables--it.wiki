@@ -20,9 +20,9 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Carte da stampa|Carte da stampa]] (115)
 * [[#Categorie di opere|Categorie di opere]] (20)
 * [[#Colori|Colori]] (524)
-* [[#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]] (335)
+* [[#Componenti (materiali e tecniche)|Componenti (materiali e tecniche)]] (344)
 * [[#Filigrane|Filigrane]] (46)
-* [[#Lingue|Lingue]] (109)
+* [[#Lingue|Lingue]] (141)
 * [[#Livelli del controllo dei doppioni|Livelli del controllo dei doppioni]] (2)
 * [[#Modi di acquisizione|Modi di acquisizione]] (13)
 * [[#Paesi|Paesi]] (264)
@@ -55,9 +55,9 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Tipi di relazioni della rubrica|Tipi di relazioni della rubrica]] (20)
 * [[#Tipi di relazioni tra opere|Tipi di relazioni tra opere]] (43)
 * [[#Tipi di relazioni tra pubblicazioni|Tipi di relazioni tra pubblicazioni]] (9)
-* [[#Tipi di schede|Tipi di schede]] (3)
+* [[#Tipi di schede|Tipi di schede]] (4)
 * [[#Tipi di tag|Tipi di tag]] (5)
-* [[#Tipi di titoli|Tipi di titoli]] (10)
+* [[#Tipi di titoli|Tipi di titoli]] (32)
 * [[#Tipi di transazioni|Tipi di transazioni]] (7)
 * [[#Tipi di voci della rubrica|Tipi di voci della rubrica]] (4)
 * [[#Unità di misura|Unità di misura]] (21)
@@ -415,9 +415,9 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * ciano
 * marrone
 * arancione
-* pink
+* rosa
 * aniline
-* bister
+* bistro
 * cadmium green
 * greige
 * brick red
@@ -426,7 +426,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * alizarine
 * alabaster
 * beige
-* purple
+* porpora
 * yellow green
 * olive
 * burnt sienna
@@ -603,7 +603,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * granite
 * carmine
 * asphaltum
-* dark gray
+* grigio scuro
 * bluish gray
 * deep yellow
 * deep red
@@ -696,7 +696,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * dark greenish yellow
 * pale yellow green
 * olive gray
-* light brown
+* marrone chiaro
 * reddish orange
 * moderate pink
 * dark blue
@@ -749,7 +749,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * grayish blue
 * orange yellow
 * reddish gray
-* greenish gray
+* grigio verdastro
 * pale purple
 * nigrosin
 * garnet
@@ -761,7 +761,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * Bremen blue
 * yellow green colors
 * variable yellow green colors
-* reddish brown
+* marrone rossastro
 * variable orange colors
 * pinkish white
 * greenish blue
@@ -814,7 +814,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * kermes
 * oro
 * oyster white
-* sienna
+* terra di Siena
 * jade
 * red lead
 * cornflower
@@ -873,7 +873,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * Paris green
 * French blue
 * rose
-* ocher
+* ocra
 * Vandyke brown
 * peridot
 * French ultramarine
@@ -934,7 +934,7 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 == Componenti (materiali e tecniche) ==
 '''Usato in:''' Opere ([[Field reference/Objects/it#Materiali e tecniche|Materiali e tecniche]]); Artisti ([[Field reference/Artists/it#Righe di un modello|Righe di un modello]]).
 
-335 voci:
+344 voci:
 <div style="column-width:15em; column-gap:2em;">
 * olio
 * acrilico
@@ -1271,6 +1271,15 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 * puntasecca a colori
 * coloritura a pochoir
 * gesso
+* carta da trasporto
+* matita litografica
+* tessuto vichy
+* carta da gioco
+* sparto
+* tarlatana
+* papiro
+* polistirene
+* inchiostrazione a rullo
 </div>
 
 == Filigrane ==
@@ -1327,27 +1336,36 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 </div>
 
 == Lingue ==
-'''Usato in:''' Opere ([[Field reference/Objects/it#Altri titoli|Altri titoli]], [[Field reference/Objects/it#Testi di una nota|Testi di una nota]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Sull’artista|Sull’artista]], [[Field reference/Artists/it#Artista - lingue scelte|Artista - lingue scelte]], [[Field reference/Artists/it#Traduzioni|Traduzioni]]); Pubblicazioni ([[Field reference/Publications/it#Lingue utilizzate|Lingue utilizzate]]); Eventi ([[Field reference/Events/it#Descrizione|Descrizione]]); Mercanti d’arte e offerte ([[Field reference/Dealers and offers/it#Altre lingue|Altre lingue]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]], [[Field reference/Sources/it#Descrizione|Descrizione]], [[Field reference/Sources/it#Citazioni|Citazioni]], [[Field reference/Sources/it#Commenti di una citazione|Commenti di una citazione]]).
+'''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]], [[Field reference/Objects/it#Altri titoli|Altri titoli]], [[Field reference/Objects/it#Testi di una nota|Testi di una nota]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Sull’artista|Sull’artista]], [[Field reference/Artists/it#Artista - lingue scelte|Artista - lingue scelte]], [[Field reference/Artists/it#Traduzioni|Traduzioni]]); Pubblicazioni ([[Field reference/Publications/it#Lingue|Lingue]]); Eventi ([[Field reference/Events/it#Descrizione|Descrizione]]); Mercanti d’arte e offerte ([[Field reference/Dealers and offers/it#Altre lingue|Altre lingue]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]], [[Field reference/Sources/it#Descrizione|Descrizione]], [[Field reference/Sources/it#Citazioni|Citazioni]], [[Field reference/Sources/it#Commenti di una citazione|Commenti di una citazione]]).
 
 L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua propone solo le cinque lingue del sistema (tedesco, inglese, francese, italiano, spagnolo); le lingue in cui è scritta una pubblicazione, la lingua di una fonte e la lingua di una citazione testuale possono essere qualsiasi lingua.
 
-109 voci:
+141 voci:
 <div style="column-width:15em; column-gap:2em;">
 * Akan
+* Albanese
 * Amarico
+* Greco antico
+* Arabo
+* Armeno
 * Assamese
 * Awadhi
 * Azero
 * Baluchi
+* Basco
 * Bielorusso
 * Bengali
 * Bhojpuri
+* Bosniaco
+* Bretone
+* Bulgaro
 * Birmano
 * Catalano
 * Cebuano
 * Khmer
 * Chhattisgarhi
 * Chittagonian
+* Croato
 * Ceco
 * Danese
 * Deccan
@@ -1356,10 +1374,14 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Olandese
 * Inglese
 * Spagnolo
+* Esperanto
+* Estone
 * Finlandese
 * Francese
 * Fula
+* Galiziano
 * Cinese gan
+* Georgiano
 * Gujarati
 * Haitiano
 * Cinese hakka
@@ -1373,8 +1395,11 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Hmong Njua
 * Hmong Shua
 * Ungherese
+* Islandese
 * Igbo
 * Ilocano
+* Indonesiano
+* Irlandese
 * Italiano
 * Giapponese
 * Giavanese
@@ -1386,11 +1411,18 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Coreano
 * Curdo
 * Lasi
+* Latino
+* Lettone
+* Lituano
+* Lussemburghese
+* Macedone
 * Madurese
 * Magahi
 * Maithili
 * Malgascio
+* Malese
 * Malayalam
+* Maltese
 * Cinese mandarino
 * Marathi
 * Marwari
@@ -1398,9 +1430,12 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Cinese min dong
 * Cinese min nan
 * Greco moderno
+* Mongolo
 * Mossi
 * Nepalese
+* Norvegese
 * Chichewa o Chinyanja
+* Occitano
 * Oriya
 * Oromo
 * Punjabi
@@ -1412,13 +1447,16 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Rumeno
 * Rundi
 * Russo
+* Sanscrito
 * Seraiki
+* Serbo
 * Serbo-croato
 * Shona
 * Sindhi
 * Sindhi Bhil
 * Singalese
 * Slovacco
+* Sloveno
 * Somalo
 * Sundanese
 * Swahili
@@ -1429,15 +1467,18 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 * Tamil
 * Telugu
 * Thai
+* Tibetano
 * Turco
 * Uiguro
 * Ucraino
 * Urdu
 * Usbeco
 * Vietnamita
+* Gallese
 * Cinese wu
 * Xhosa
 * Cinese xiang
+* Yiddish
 * Yoruba
 * Cantonese
 * Zhuang
@@ -2406,9 +2447,9 @@ La maggior parte dei tipi ha un’abbreviazione per lingua, che precede il valor
 </div>
 
 == Tipi di relazione con un evento ==
-'''Usato in:''' Eventi ([[Field reference/Events/it#Artisti correlati|Artisti correlati]], [[Field reference/Events/it#Persone ed enti correlati|Persone ed enti correlati]]).
+'''Usato in:''' Eventi ([[Field reference/Events/it#Artisti|Artisti]], [[Field reference/Events/it#Persone e istituzioni|Persone e istituzioni]]).
 
-Gli artisti correlati e le persone e gli enti correlati di un evento propongono ciascuno solo i ruoli adatti; alcuni ruoli si trovano in entrambi gli elenchi.
+Gli elenchi «Artisti» e «Persone e istituzioni» di un evento propongono ciascuno solo i ruoli adatti; alcuni ruoli si trovano in entrambi.
 
 19 voci:
 <div style="column-width:15em; column-gap:2em;">
@@ -2562,11 +2603,12 @@ Ogni collegamento ha una formula inversa, mostrata nell’altra opera. L’elenc
 
 Solo i dati principali compaiono come opere; i dati di correzione e quelli supplementari sono collegati a una scheda principale.
 
-3 voci:
+4 voci:
 <div style="column-width:15em; column-gap:2em;">
 * dati principali
 * dati di correzione
 * dati supplementari
+* scheda unita
 </div>
 
 == Tipi di tag ==
@@ -2584,18 +2626,40 @@ Solo i dati principali compaiono come opere; i dati di correzione e quelli suppl
 == Tipi di titoli ==
 '''Usato in:''' Opere ([[Field reference/Objects/it#Altri titoli|Altri titoli]]).
 
-10 voci:
+32 voci:
 <div style="column-width:15em; column-gap:2em;">
 * preferito
 * alternativo
 * tradotto
-* del proprietario
+* usato dal museo
 * dell’artista
 * iscrizione sull’opera
-* storico
+* titolo precedente
 * descrittivo
-* obsoleto
 * errato
+* originale
+* attribuito dal catalogatore
+* pubblicato
+* usato in mostre
+* popolare
+* titolo provvisorio
+* generico
+* titolo breve
+* titolo completo
+* abbreviato
+* sottotitolo
+* titolo della serie
+* titolo della cartella
+* titolo della collezione
+* titolo del fondo d’archivio
+* titolo del subfondo
+* titolo collettivo
+* titolo proprio (libro)
+* titolo parallelo
+* titolo uniforme
+* titolo alternativo «X o Y»
+* indicazione del titolo
+* titolo del volume
 </div>
 
 == Tipi di transazioni ==

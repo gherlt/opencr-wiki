@@ -16,7 +16,7 @@ Les textes rédigés sur l’artiste ne figurent pas ici : la page principale de
 La '''Bibliographie''' énumère les publications sur l’artiste : livres, catalogues d’exposition, catalogues raisonnés, articles de magazines et de journaux, entretiens, etc., classés par date.
 
 <!--T:5-->
-La page d’une publication (''Détails de la publication'') montre ses données bibliographiques, les '''Intervenants''' (auteurs, éditeurs scientifiques, maison d’édition), les '''Langues utilisées''', les '''Artistes liés''' et les '''Œuvres dans cette publication''' : les œuvres du catalogue que la publication mentionne ou reproduit, avec la page et le numéro de l’illustration.
+La page d’une publication (''Détails de la publication'') montre ses données bibliographiques, les '''Intervenants''' (auteurs, éditeurs scientifiques, maison d’édition), les '''Langues''', les '''Artistes liés''' et les '''Œuvres dans cette publication''' : les œuvres du catalogue que la publication mentionne ou reproduit, avec la page et le numéro de l’illustration.
 
 <!--T:6-->
 == Expositions ==
@@ -28,7 +28,7 @@ La page d’une publication (''Détails de la publication'') montre ses données
 
 <!--T:8-->
 == Pages des expositions et des autres événements ==
-La page d’un événement (''Détails de l’événement'') montre son nom et son type, les '''Artistes liés''' avec leur rôle (par exemple ''Artiste exposant''), les '''lieux et dates''' et les '''Œuvres liées''' : pour une exposition, les œuvres présentées.
+La page d’un événement (''Détails de l’événement'') montre son nom et son type, les '''Artistes''' avec leur rôle (par exemple ''Artiste exposant''), les '''Personnes et institutions''' concernées, les '''lieux et dates''' et les œuvres : sous '''Œuvres exposées''' pour une exposition, sous '''Œuvres''' pour un autre type d’événement.
 
 <!--T:9-->
 == Pages des personnes et des institutions ==

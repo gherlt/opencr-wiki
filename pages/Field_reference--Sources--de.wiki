@@ -36,7 +36,7 @@ Das Formular für eine einzelne Quelle. Welche Felder es zeigt, hängt von der '
 |-
 | '''Datum (bis): Jahr''' || Jahr, in dem der Zeitraum endet. || Zahl || 
 |-
-| '''Sprache''' || Die Sprache, in der die Quelle geschrieben oder gesprochen ist; jede Sprache kann gewählt werden. Für Briefe, E-Mails, Manuskripte, Gutachten, Interviews, Filme und Videos, Websites und sonstige Dokumente. || Liste || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+| '''Sprache''' || Die Sprache, in der die Quelle geschrieben oder gesprochen ist; jede Sprache kann gewählt werden. Für Briefe, E-Mails, Manuskripte, Gutachten, Interviews, Filme und Videos, Websites und sonstige Dokumente. || Liste || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
 |-
 | '''Stadt''' || Wo die Quelle geschrieben, ausgestellt oder aufbewahrt wurde, angezeigt wie eingegeben. Für Briefe, Zertifikate, Archivakten, Interviews, physische Untersuchungen, Fotografien und sonstige Dokumente. || Text || 
 |-
@@ -85,7 +85,7 @@ Quellenangaben werden im Quellenangaben-Fenster hinzugefügt, auf den Seiten von
 |-
 | '''Zitat''' || Die Passage, die den Wert belegt, wörtlich und in der Sprache der Quelle. Zitate werden nie übersetzt. || langer Text || 
 |-
-| '''Sprache des Zitats''' || Die Sprache des Zitats; jede Sprache kann gewählt werden. || Liste || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+| '''Sprache des Zitats''' || Die Sprache des Zitats; jede Sprache kann gewählt werden. || Liste || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
 |-
 | '''Öffentlich''' || Anhaken, um diese Quellenangabe in der öffentlichen Ansicht zu zeigen. Besucher sehen sie nur, wenn auch ihre Quelle öffentlich ist. Ist der Datensatz selbst nicht öffentlich, weist das Fenster darauf hin. || Ankreuzfeld || 
 |}

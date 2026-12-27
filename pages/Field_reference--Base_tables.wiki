@@ -24,7 +24,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Biography types|Biography types]] (2)
 * [[#Colours|Colours]] (524)
 * [[#Communication types|Communication types]] (10)
-* [[#Components (materials and techniques)|Components (materials and techniques)]] (335)
+* [[#Components (materials and techniques)|Components (materials and techniques)]] (344)
 * [[#Countries|Countries]] (264)
 * [[#Currencies|Currencies]] (7)
 * [[#Directory relation types|Directory relation types]] (20)
@@ -37,7 +37,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Groupings|Groupings]] (6)
 * [[#Kinds of alternative names|Kinds of alternative names]] (4)
 * [[#Kinds of provenance entry|Kinds of provenance entry]] (3)
-* [[#Languages|Languages]] (109)
+* [[#Languages|Languages]] (141)
 * [[#Levels of the duplicate check|Levels of the duplicate check]] (2)
 * [[#Locators (where in the source)|Locators (where in the source)]] (9)
 * [[#Measurement extents|Measurement extents]] (45)
@@ -53,11 +53,11 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Publication types|Publication types]] (23)
 * [[#Qualifiers|Qualifiers]] (31)
 * [[#Record kinds|Record kinds]] (57)
-* [[#Record types|Record types]] (3)
+* [[#Record types|Record types]] (4)
 * [[#Relationship of an image to the work|Relationship of an image to the work]] (7)
 * [[#Source types|Source types]] (16)
 * [[#Tag types|Tag types]] (5)
-* [[#Title qualifiers|Title qualifiers]] (10)
+* [[#Title qualifiers|Title qualifiers]] (32)
 * [[#Transaction types|Transaction types]] (7)
 * [[#Units|Units]] (21)
 * [[#Watermarks|Watermarks]] (46)
@@ -941,7 +941,7 @@ The terms follow the categories of the Getty for describing works of art. Withou
 == Components (materials and techniques) ==
 '''Used in:''' Objects ([[Field reference/Objects#Materials & Techniques|Materials & Techniques]]); Artists ([[Field reference/Artists#Lines of a template|Lines of a template]]).
 
-335 entries:
+344 entries:
 <div style="column-width:15em; column-gap:2em;">
 * oil
 * acrylic
@@ -1278,6 +1278,15 @@ The terms follow the categories of the Getty for describing works of art. Withou
 * drypoint in colors
 * pochoir colouring
 * Plaster
+* transfer paper
+* lithographic pencil
+* gingham
+* playing card
+* esparto
+* tarlatan
+* papyrus
+* polystyrene
+* rolling up (roller inking)
 </div>
 
 == Countries ==
@@ -1678,9 +1687,9 @@ Editorial status for teams that track review steps. It does not show or hide any
 </div>
 
 == Event roles ==
-'''Used in:''' Events ([[Field reference/Events#Related artists|Related artists]], [[Field reference/Events#Related agents|Related agents]]).
+'''Used in:''' Events ([[Field reference/Events#Artists|Artists]], [[Field reference/Events#Persons and institutions|Persons and institutions]]).
 
-The related artists and the related agents of an event each offer only the roles that fit them; some roles are in both lists.
+The lists "Artists" and "Persons and institutions" of an event each offer only the roles that fit them; some roles are in both.
 
 19 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -1828,27 +1837,36 @@ The related artists and the related agents of an event each offer only the roles
 </div>
 
 == Languages ==
-'''Used in:''' Objects ([[Field reference/Objects#Other Titles|Other Titles]], [[Field reference/Objects#Texts of a note|Texts of a note]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#About the artist|About the artist]], [[Field reference/Artists#Artist - selected languages|Artist - selected languages]], [[Field reference/Artists#Translations|Translations]]); Publications ([[Field reference/Publications#Used Languages|Used Languages]]); Events ([[Field reference/Events#Description|Description]]); Dealers and offers ([[Field reference/Dealers and offers#Other languages|Other languages]]); Sources ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Description|Description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Comments of a citation|Comments of a citation]]).
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Other Titles|Other Titles]], [[Field reference/Objects#Texts of a note|Texts of a note]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#About the artist|About the artist]], [[Field reference/Artists#Artist - selected languages|Artist - selected languages]], [[Field reference/Artists#Translations|Translations]]); Publications ([[Field reference/Publications#Languages|Languages]]); Events ([[Field reference/Events#Description|Description]]); Dealers and offers ([[Field reference/Dealers and offers#Other languages|Other languages]]); Sources ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Description|Description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Comments of a citation|Comments of a citation]]).
 
 The list holds the languages of the world. Most language fields offer only the five system languages (German, English, French, Italian, Spanish); the languages a publication is written in, the language of a source and the language of a quote can be any language.
 
-109 entries:
+141 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Akan
+* Albanian
 * Amharic
+* Ancient Greek
+* Arabic
+* Armenian
 * Assamese
 * Awadhi
 * Azerbaijani
 * Baluchi
+* Basque
 * Belarusian
 * Bengali
 * Bhojpuri
+* Bosnian
+* Breton
+* Bulgarian
 * Burmese
 * Catalan
 * Cebuano
 * Central Khmer
 * Chhattisgarhi
 * Chittagonian
+* Croatian
 * Czech
 * Danish
 * Deccan
@@ -1857,10 +1875,14 @@ The list holds the languages of the world. Most language fields offer only the f
 * Dutch
 * English
 * Spanish
+* Esperanto
+* Estonian
 * Finnish
 * French
 * Fulah
+* Galician
 * Gan Chinese
+* Georgian
 * Gujarati
 * Haitian
 * Hakka Chinese
@@ -1874,8 +1896,11 @@ The list holds the languages of the world. Most language fields offer only the f
 * Hmong Njua
 * Hmong Shua
 * Hungarian
+* Icelandic
 * Igbo
 * Iloko
+* Indonesian
+* Irish
 * Italian
 * Japanese
 * Javanese
@@ -1887,11 +1912,18 @@ The list holds the languages of the world. Most language fields offer only the f
 * Korean
 * Kurdish
 * Lasi
+* Latin
+* Latvian
+* Lithuanian
+* Luxembourgish
+* Macedonian
 * Madurese
 * Magahi
 * Maithili
 * Malagasy
+* Malay
 * Malayalam
+* Maltese
 * Mandarin Chinese
 * Marathi
 * Marwari
@@ -1899,9 +1931,12 @@ The list holds the languages of the world. Most language fields offer only the f
 * Min Dong Chinese
 * Min Nan Chinese
 * Modern Greek
+* Mongolian
 * Mossi
 * Nepali
+* Norwegian
 * Chichewa or Nyanja
+* Occitan
 * Oriya
 * Oromo
 * Panjabi
@@ -1913,13 +1948,16 @@ The list holds the languages of the world. Most language fields offer only the f
 * Romanian
 * Rundi
 * Russian
+* Sanskrit
 * Seraiki
+* Serbian
 * Serbo-Croatian
 * Shona
 * Sindhi
 * Sindhi Bhil
 * Sinhala
 * Slovak
+* Slovenian
 * Somali
 * Sundanese
 * Swahili
@@ -1930,15 +1968,18 @@ The list holds the languages of the world. Most language fields offer only the f
 * Tamil
 * Telugu
 * Thai
+* Tibetan
 * Turkish
 * Uighur
 * Ukrainian
 * Urdu
 * Uzbek
 * Vietnamese
+* Welsh
 * Wu Chinese
 * Xhosa
 * Xiang Chinese
+* Yiddish
 * Yoruba
 * Yue Chinese
 * Zhuang
@@ -2319,7 +2360,7 @@ Most locators have an abbreviation per language, which is put in front of the va
 </div>
 
 == Publication relation types ==
-'''Used in:''' Publications ([[Field reference/Publications#Related Publications|Related Publications]]).
+'''Used in:''' Publications ([[Field reference/Publications#Related publications|Related publications]]).
 
 9 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -2473,11 +2514,12 @@ Date fields offer the qualifiers that suit a date, such as before, after and at 
 
 Only main data appear as artworks; correction and supplementary data are attached to a main record.
 
-3 entries:
+4 entries:
 <div style="column-width:15em; column-gap:2em;">
 * main data
 * correction data
 * supplementary data
+* merged record
 </div>
 
 == Relationship of an image to the work ==
@@ -2536,18 +2578,40 @@ Each type has its own roles and decides which fields the source form shows; see 
 == Title qualifiers ==
 '''Used in:''' Objects ([[Field reference/Objects#Other Titles|Other Titles]]).
 
-10 entries:
+32 entries:
 <div style="column-width:15em; column-gap:2em;">
 * preferred
 * alternate
 * translated
-* from owner
+* used by the museum
 * by artist
 * inscription on work
-* historical
+* former
 * descriptive
-* obsolete
 * erroneous
+* original
+* constructed by cataloguer
+* published
+* used in exhibitions
+* popular
+* working title
+* generic
+* brief title
+* full title
+* abbreviated
+* subtitle
+* series title
+* portfolio title
+* collection title
+* archival group title
+* archival sub-group title
+* collective title
+* title proper (book)
+* parallel title
+* uniform title
+* alternative title “X or Y”
+* title statement
+* volume title
 </div>
 
 == Transaction types ==

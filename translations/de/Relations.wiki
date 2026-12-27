@@ -210,13 +210,13 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 {| class="wikitable"
 ! Zu !! Abschnitt !! Bedeutung
 |-
-| [[Artists/de|Künstler]] || ''In Beziehung stehende Künstler'' || Die teilnehmenden Künstler und ihre Beziehung zum Ereignis
+| [[Artists/de|Künstler]] || ''Künstler'' || Die teilnehmenden Künstler und ihre Beziehung zum Ereignis
 |-
-| [[Directory/de|Adressbuch]] || ''In Beziehung stehende Beteiligte'' || Veranstalter, Kuratoren, Galerien, Sponsoren und andere
+| [[Directory/de|Adressbuch]] || ''Personen und Institutionen'' || Veranstalter, Kuratoren, Galerien, Sponsoren und andere
 |-
-| [[Objects/de|Werke]] || ''Verknüpfte Werke'' || Die gezeigten Werke (dieselbe Verknüpfung wie die ''Ausstellungen'' des Werks)
+| [[Objects/de|Werke]] || ''Ausgestellte Werke'' || Die gezeigten Werke (dieselbe Verknüpfung wie die ''Ausstellungen'' des Werks)
 |-
-| [[Publications/de|Publikationen]] || ''In Beziehung stehende Publikationen'' || Publikationen über das Ereignis (dieselbe Verknüpfung wie ''In Beziehung stehende Ereignisse'' bei der Publikation)
+| [[Publications/de|Publikationen]] || ''Publikationen'' || Publikationen über das Ereignis (dieselbe Verknüpfung wie ''In Beziehung stehende Ereignisse'' bei der Publikation)
 |}
 
 <!--T:21-->
@@ -242,7 +242,7 @@ Die Tabellen listen für jede Art von Datensatz die Verknüpfungen zu anderen Ar
 |-
 | Adressbuch || ''Verknüpfte Personen und Organisationen'' || Andere Personen und Institutionen (siehe [[#Verknüpfungen zwischen Adressbucheinträgen|oben]])
 |-
-| [[Events/de|Ereignisse]] || ''In Beziehung stehende Ereignisse'' || Die Ereignisse, an denen der Eintrag teilgenommen hat, mit seiner Rolle (dieselbe Verknüpfung wie ''In Beziehung stehende Beteiligte'' beim Ereignis)
+| [[Events/de|Ereignisse]] || ''In Beziehung stehende Ereignisse'' || Die Ereignisse, an denen der Eintrag teilgenommen hat, mit seiner Rolle (dieselbe Verknüpfung wie ''Personen und Institutionen'' beim Ereignis)
 |-
 | [[Artists/de|Künstler]] || (Verknüpfung mit dem Werkverzeichnis) || Die Bearbeiter dieser Künstler können den Eintrag bearbeiten und ihn auch dann sehen und verwenden, wenn er nicht öffentlich ist; festgelegt mit ''[[Directory/de#Der Hauptdatensatz|Adressbuch-Erstellung]]'' oder auf der Seite ''Adressbuch''. Keine Beziehung.
 |}

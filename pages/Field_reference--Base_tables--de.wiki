@@ -23,11 +23,11 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Arten von Gruppen|Arten von Gruppen]] (6)
 * [[#Arten von Handlungen|Arten von Handlungen]] (27)
 * [[#Arten von Provenienzeinträgen|Arten von Provenienzeinträgen]] (3)
-* [[#Arten von Titeln|Arten von Titeln]] (10)
+* [[#Arten von Titeln|Arten von Titeln]] (32)
 * [[#Attribute (Zeichen und Inschriften)|Attribute (Zeichen und Inschriften)]] (47)
 * [[#Beziehung des Bildes zum Werk|Beziehung des Bildes zum Werk]] (7)
 * [[#Biographietypen|Biographietypen]] (2)
-* [[#Datensatztypen|Datensatztypen]] (3)
+* [[#Datensatztypen|Datensatztypen]] (4)
 * [[#Druckpapiere|Druckpapiere]] (115)
 * [[#Erwerbsarten|Erwerbsarten]] (13)
 * [[#Farben|Farben]] (524)
@@ -35,7 +35,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Gemessene Teile|Gemessene Teile]] (45)
 * [[#Geschlechter|Geschlechter]] (9)
 * [[#Kommunikationstypen|Kommunikationstypen]] (10)
-* [[#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]] (335)
+* [[#Komponenten (Materialien und Techniken)|Komponenten (Materialien und Techniken)]] (344)
 * [[#Länder|Länder]] (264)
 * [[#Maßeinheiten|Maßeinheiten]] (21)
 * [[#Messtypen|Messtypen]] (20)
@@ -48,7 +48,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Quellentypen|Quellentypen]] (16)
 * [[#Redaktioneller Status|Redaktioneller Status]] (5)
 * [[#Rollen bei Ereignissen|Rollen bei Ereignissen]] (19)
-* [[#Sprachen|Sprachen]] (109)
+* [[#Sprachen|Sprachen]] (141)
 * [[#Stufen der Dublettenprüfung|Stufen der Dublettenprüfung]] (2)
 * [[#Tag-Typen|Tag-Typen]] (5)
 * [[#Transaktionstypen|Transaktionstypen]] (7)
@@ -382,7 +382,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 </div>
 
 == Arten von Handlungen ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Daten|Daten]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Daten/Dauer|Daten/Dauer]]).
 
 27 Einträge:
 <div style="column-width:15em; column-gap:2em;">
@@ -430,18 +430,40 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 == Arten von Titeln ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Weitere Titel|Weitere Titel]]).
 
-10 Einträge:
+32 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * bevorzugt
 * anderer
 * übersetzt
-* vom Eigentümer
+* vom Museum verwendet
 * vom Künstler
 * Inschrift auf dem Werk
-* historisch
+* früherer Titel
 * beschreibend
-* veraltet
 * fehlerhaft
+* Originaltitel
+* vom Bearbeiter gebildet
+* veröffentlicht
+* in Ausstellungen verwendet
+* volkstümlich
+* Arbeitstitel
+* allgemein (nur die Werkart)
+* Kurztitel
+* vollständiger Titel
+* abgekürzt
+* Untertitel
+* Titel der Serie
+* Titel der Mappe
+* Titel der Sammlung
+* Titel des Archivbestands
+* Titel des Teilbestands
+* Sammeltitel
+* Haupttitel (Buch)
+* Paralleltitel
+* Einheitstitel
+* Alternativtitel „X oder Y“
+* Titelangabe
+* Titel des Bandes
 </div>
 
 == Attribute (Zeichen und Inschriften) ==
@@ -499,7 +521,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 </div>
 
 == Beziehung des Bildes zum Werk ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Bilder|Bilder]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Abbildungen|Abbildungen]]).
 
 Eine Abbildung ohne Eintrag ist eine gewöhnliche Aufnahme des Werks, wie es heute ist.
 
@@ -528,11 +550,12 @@ Eine Abbildung ohne Eintrag ist eine gewöhnliche Aufnahme des Werks, wie es heu
 
 Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem Hauptdatensatz zugeordnet.
 
-3 Einträge:
+4 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Hauptdaten
 * Korrekturdaten
 * Ergänzungsdaten
+* Zusammengeführter Datensatz
 </div>
 
 == Druckpapiere ==
@@ -692,9 +715,9 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * Cyan
 * Braun
 * Orange
-* pink
+* Rosa
 * aniline
-* bister
+* Bister
 * cadmium green
 * greige
 * brick red
@@ -702,8 +725,8 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * amethyst
 * alizarine
 * alabaster
-* beige
-* purple
+* Beige
+* Purpur
 * yellow green
 * olive
 * burnt sienna
@@ -880,7 +903,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * granite
 * carmine
 * asphaltum
-* dark gray
+* Dunkelgrau
 * bluish gray
 * deep yellow
 * deep red
@@ -973,7 +996,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * dark greenish yellow
 * pale yellow green
 * olive gray
-* light brown
+* Hellbraun
 * reddish orange
 * moderate pink
 * dark blue
@@ -1026,7 +1049,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * grayish blue
 * orange yellow
 * reddish gray
-* greenish gray
+* Grünlichgrau
 * pale purple
 * nigrosin
 * garnet
@@ -1038,7 +1061,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * Bremen blue
 * yellow green colors
 * variable yellow green colors
-* reddish brown
+* Rötlichbraun
 * variable orange colors
 * pinkish white
 * greenish blue
@@ -1091,7 +1114,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * kermes
 * Gold
 * oyster white
-* sienna
+* Siena
 * jade
 * red lead
 * cornflower
@@ -1150,7 +1173,7 @@ Nur Hauptdaten erscheinen als Werke; Korrektur- und Ergänzungsdaten sind einem 
 * Paris green
 * French blue
 * rose
-* ocher
+* Ocker
 * Vandyke brown
 * peridot
 * French ultramarine
@@ -1314,7 +1337,7 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 == Komponenten (Materialien und Techniken) ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]]); Künstler ([[Field reference/Artists/de#Zeilen einer Vorlage|Zeilen einer Vorlage]]).
 
-335 Einträge:
+344 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Öl
 * Acryl
@@ -1651,10 +1674,19 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 * Farbkaltnadelradierung
 * Pochoir-Kolorierung
 * Gips
+* Übertragungspapier (Umdruckpapier)
+* Lithographiestift
+* Vichy-Stoff
+* Spielkarte
+* Esparto
+* Tarlatan
+* Papyrus
+* Polystyrol
+* Einfärbung mit der Walze
 </div>
 
 == Länder ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Einzelexemplare|Einzelexemplare]], [[Field reference/Objects/de#Daten|Daten]], [[Field reference/Objects/de#Provenienz|Provenienz]], [[Field reference/Objects/de#Transaktionen|Transaktionen]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]); Publikationen ([[Field reference/Publications/de#Hauptdaten|Hauptdaten]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Preise|Preise]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Einzelexemplare|Einzelexemplare]], [[Field reference/Objects/de#Daten/Dauer|Daten/Dauer]], [[Field reference/Objects/de#Provenienz|Provenienz]], [[Field reference/Objects/de#Transaktionen|Transaktionen]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]]); Publikationen ([[Field reference/Publications/de#Hauptdaten|Hauptdaten]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Preise|Preise]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
 
 264 Einträge:
 <div style="column-width:15em; column-gap:2em;">
@@ -1980,7 +2012,7 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 </div>
 
 == Notiztypen ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Notizen|Notizen]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Anmerkungen|Anmerkungen]]).
 
 5 Einträge:
 <div style="column-width:15em; column-gap:2em;">
@@ -2168,9 +2200,9 @@ Redaktioneller Status für Teams, die ihre Prüfschritte festhalten. Er zeigt un
 </div>
 
 == Rollen bei Ereignissen ==
-'''Verwendet in:''' Ereignisse ([[Field reference/Events/de#In Beziehung stehende Künstler|In Beziehung stehende Künstler]], [[Field reference/Events/de#In Beziehung stehende Beteiligte|In Beziehung stehende Beteiligte]]).
+'''Verwendet in:''' Ereignisse ([[Field reference/Events/de#Künstler|Künstler]], [[Field reference/Events/de#Personen und Institutionen|Personen und Institutionen]]).
 
-„In Beziehung stehende Künstler“ und „In Beziehung stehende Beteiligte“ eines Ereignisses bieten jeweils nur die Rollen an, die zu ihnen passen; manche Rollen stehen in beiden Listen.
+Die Listen „Künstler“ und „Personen und Institutionen“ eines Ereignisses bieten jeweils nur die Rollen an, die zu ihnen passen; manche Rollen stehen in beiden.
 
 19 Einträge:
 <div style="column-width:15em; column-gap:2em;">
@@ -2196,27 +2228,36 @@ Redaktioneller Status für Teams, die ihre Prüfschritte festhalten. Er zeigt un
 </div>
 
 == Sprachen ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Weitere Titel|Weitere Titel]], [[Field reference/Objects/de#Texte einer Notiz|Texte einer Notiz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Über den Künstler|Über den Künstler]], [[Field reference/Artists/de#Künstler - ausgewählte Sprachen|Künstler - ausgewählte Sprachen]], [[Field reference/Artists/de#Übersetzungen|Übersetzungen]]); Publikationen ([[Field reference/Publications/de#Verwendete Sprachen|Verwendete Sprachen]]); Ereignisse ([[Field reference/Events/de#Beschreibung|Beschreibung]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Andere Sprachen|Andere Sprachen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]], [[Field reference/Sources/de#Beschreibung|Beschreibung]], [[Field reference/Sources/de#Quellenangaben|Quellenangaben]], [[Field reference/Sources/de#Kommentare zu einer Quellenangabe|Kommentare zu einer Quellenangabe]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Weitere Titel|Weitere Titel]], [[Field reference/Objects/de#Texte einer Notiz|Texte einer Notiz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Über den Künstler|Über den Künstler]], [[Field reference/Artists/de#Künstler - ausgewählte Sprachen|Künstler - ausgewählte Sprachen]], [[Field reference/Artists/de#Übersetzungen|Übersetzungen]]); Publikationen ([[Field reference/Publications/de#Sprachen|Sprachen]]); Ereignisse ([[Field reference/Events/de#Beschreibung|Beschreibung]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Andere Sprachen|Andere Sprachen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]], [[Field reference/Sources/de#Beschreibung|Beschreibung]], [[Field reference/Sources/de#Quellenangaben|Quellenangaben]], [[Field reference/Sources/de#Kommentare zu einer Quellenangabe|Kommentare zu einer Quellenangabe]]).
 
 Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur die fünf Systemsprachen an (Deutsch, Englisch, Französisch, Italienisch, Spanisch); bei den Sprachen, in denen eine Publikation geschrieben ist, bei der Sprache einer Quelle und bei der Sprache eines Zitats ist jede Sprache möglich.
 
-109 Einträge:
+141 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Akan
+* Albanisch
 * Amharisch
+* Altgriechisch
+* Arabisch
+* Armenisch
 * Assamesisch
 * Awadhi
 * Aserbaidschanisch
 * Belutschi
+* Baskisch
 * Belarussisch
 * Bengalisch
 * Bhojpuri
+* Bosnisch
+* Bretonisch
+* Bulgarisch
 * Birmanisch
 * Katalanisch
 * Cebuano
 * Khmer
 * Chhattisgarhi
 * Chittagonian
+* Kroatisch
 * Tschechisch
 * Dänisch
 * Deccan
@@ -2225,10 +2266,14 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Niederländisch
 * Englisch
 * Spanisch
+* Esperanto
+* Estnisch
 * Finnisch
 * Französisch
 * Fulah
+* Galicisch
 * Gan-Chinesisch
+* Georgisch
 * Gujarati
 * Haitianisch
 * Hakka-Chinesisch
@@ -2242,8 +2287,11 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Hmong Njua
 * Hmong Shua
 * Ungarisch
+* Isländisch
 * Igbo
 * Ilokano
+* Indonesisch
+* Irisch
 * Italienisch
 * Japanisch
 * Javanisch
@@ -2255,11 +2303,18 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Koreanisch
 * Kurdisch
 * Lasi
+* Latein
+* Lettisch
+* Litauisch
+* Luxemburgisch
+* Mazedonisch
 * Maduresisch
 * Magahi
 * Maithili
 * Malagasy
+* Malaiisch
 * Malayalam
+* Maltesisch
 * Mandarin-Chinesisch
 * Marathi
 * Marwari
@@ -2267,9 +2322,12 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Min-Dong-Chinesisch
 * Min-Nan-Chinesisch
 * Neugriechisch
+* Mongolisch
 * Mossi
 * Nepali
+* Norwegisch
 * Chichewa oder Chinyanja
+* Okzitanisch
 * Oriya
 * Oromo
 * Panjabi
@@ -2281,13 +2339,16 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Rumänisch
 * Rundi
 * Russisch
+* Sanskrit
 * Seraiki
+* Serbisch
 * Serbokroatisch
 * Shona
 * Sindhi
 * Sindhi Bhil
 * Singhalesisch
 * Slowakisch
+* Slowenisch
 * Somali
 * Sundanesisch
 * Suaheli
@@ -2298,15 +2359,18 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 * Tamil
 * Telugu
 * Thai
+* Tibetisch
 * Türkisch
 * Uigurisch
 * Ukrainisch
 * Urdu
 * Usbekisch
 * Vietnamesisch
+* Walisisch
 * Wu-Chinesisch
 * Xhosa
 * Xiang-Chinesisch
+* Jiddisch
 * Yoruba
 * Yue (Kantonesisch)
 * Zhuang
@@ -2626,7 +2690,7 @@ Die Begriffe folgen den Kategorien von Getty für die Beschreibung von Kunstwerk
 </div>
 
 == Zusätze ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]], [[Field reference/Objects/de#Daten|Daten]], [[Field reference/Objects/de#Provenienz|Provenienz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]], [[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]], [[Field reference/Objects/de#Daten/Dauer|Daten/Dauer]], [[Field reference/Objects/de#Provenienz|Provenienz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]], [[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
 
 Datumsfelder bieten die Zusätze an, die zu einem Datum passen, etwa vor, nach und spätestens; Felder für Mengen, Maße und Auflagenhöhen die, die zu einer Zahl passen, etwa Maximum oder gerahmt. Einige, etwa ungefähr, gibt es in beiden. ''wahrscheinlich'' und ''möglicherweise'' gibt es nur für die Sicherheit eines Eigentümers in der Provenienz.
 

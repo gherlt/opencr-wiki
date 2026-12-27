@@ -16,7 +16,7 @@ The written texts about the artist are not shown here: the artist's main page sh
 The '''Bibliography''' lists the publications about the artist: books, exhibition catalogues, catalogues raisonnés, articles in magazines and newspapers, interviews and more, ordered by date.
 
 <!--T:5-->
-The page of a publication (''Publication details'') shows its bibliographic data, the '''Agents''' (authors, editors, publisher), the '''Used Languages''', the '''Related artists''' and the '''Objects in this publication''': the works of the catalogue that the publication mentions or illustrates, with page and illustration number.
+The page of a publication (''Publication details'') shows its bibliographic data, the '''Agents''' (authors, editors, publisher), the '''Languages''', the '''Related artists''' and the '''Objects in this publication''': the works of the catalogue that the publication mentions or illustrates, with page and illustration number.
 
 <!--T:6-->
 == Exhibitions ==
@@ -28,7 +28,7 @@ The page of a publication (''Publication details'') shows its bibliographic data
 
 <!--T:8-->
 == Pages of exhibitions and other events ==
-The page of an event (''Event details'') shows its name and kind, the '''Related artists''' with their role (for example ''Exhibiting artist''), the '''places and dates''', and the '''Related objects''': the works shown, for an exhibition.
+The page of an event (''Event details'') shows its name and kind, the '''Artists''' with their role (for example ''Exhibiting artist''), the '''Persons and institutions''' involved, the '''places and dates''', and the works: under '''Objects shown''' for an exhibition, under '''Objects''' for another kind of event.
 
 <!--T:9-->
 == Pages of people and institutions ==

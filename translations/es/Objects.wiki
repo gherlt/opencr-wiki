@@ -253,7 +253,7 @@ Los historiales de propiedad y las ventas son delicados. Un propietario nuevo em
 * '''Exposiciones''': las exposiciones en las que se mostró la obra. Cada exposición es un [[Events/es|evento]]; solo pueden elegirse eventos de un tipo que muestra obras. La entrada también puede registrar la referencia, como el número en el catálogo de la exposición, el título con el que se mostró la obra y el prestador.
 
 <!--T:18-->
-Ambas listas pueden rellenarse también desde el otro lado: desde la [[Publications/es|publicación]] (''Obras en esta publicación'', también en bloque) o desde el [[Events/es|evento]] (''Obras relacionadas'').
+Ambas listas pueden rellenarse también desde el otro lado: desde la [[Publications/es|publicación]] (''Obras en esta publicación'', también en bloque) o desde el [[Events/es|evento]] (''Obras expuestas'').
 
 <!--T:19-->
 == Imágenes ==

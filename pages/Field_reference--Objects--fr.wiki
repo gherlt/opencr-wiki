@@ -17,6 +17,8 @@ Tous les champs des formulaires « [[Objects/fr|Œuvres]] », sous les intitulé
 |-
 | '''L’œuvre a un titre''' || Cochez si l’œuvre a un titre. Décochez pour les œuvres sans titre : le catalogue affiche alors « Sans titre ». || case à cocher || 
 |-
+| '''Langue du titre''' || La langue dans laquelle le titre principal est écrit. Laissez vide en cas de doute ou si le titre n’a pas de langue, comme un numéro. || liste || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+|-
 | '''Type d’œuvre''' || De quel genre d’œuvre il s’agit. Détermine lesquels des champs pour les estampes, les sculptures ou les œuvres uniques s’appliquent. || liste<br />'''obligatoire''' || Tableau, Estampe, Sculpture, Dessin, Multimédia, Photographie, Audio, Aquarelle, Autre, Happening, Livre, Texte, Installation, Œuvre sur papier, Lithographie, Gravure, Sérigraphie, Linogravure, Gravure sur bois, Multiple, Impression numérique, Affiche, Ébauche, Monotype, Dessin en couleur, Type inconnu
 |-
 | '''Publique (affichée sur open.cr)''' || Cochez pour publier l’œuvre. Tant que la case n’est pas cochée, seuls les rédacteurs et les lecteurs de l’artiste la voient. || case à cocher || 
@@ -86,9 +88,9 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |-
 | '''Titre''' || L’autre titre. || texte<br />'''obligatoire''' || 
 |-
-| '''Langue''' || Langue de ce titre. || liste || Allemand, Anglais, Espagnol, Français, Italien
+| '''Langue''' || Langue de ce titre. || liste || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
 |-
-| '''Type de titre''' || Rapport de ce titre avec le titre principal, par exemple préféré, alternatif ou traduit. || liste || préféré, alternatif, traduit, du propriétaire, de l’artiste, inscription sur l’œuvre, historique, descriptif, obsolète, erroné
+| '''Type de titre''' || Rapport de ce titre avec le titre principal, par exemple préféré, alternatif ou traduit. || liste || 32 entrées, voir [[Field reference/Base tables/fr#Types de titres|Types de titres]]
 |-
 | '''Publication''' || La publication dans laquelle ce titre est utilisé, s’il y en a une. || lien vers une publication || 
 |-
@@ -105,7 +107,7 @@ La fenêtre contextuelle ''Corrections et compléments'' crée une fiche qui app
 |-
 | '''Position''' || Ordre des entrées dans la liste. || nombre || 
 |-
-| '''[[Glossary/fr#Component|Composant]]''' || Le matériau, le support ou la technique, par exemple huile, toile ou gravure. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
+| '''[[Glossary/fr#Component|Composant]]''' || Le matériau, le support ou la technique, par exemple huile, toile ou gravure. || liste<br />'''obligatoire''' || 344 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
 |-
 | '''[[Glossary/fr#Qualifier|Précision]] de la quantité''' || Degré de certitude de la quantité. || liste || approximatif, à vue, maximum, le plus grand, le plus petit, moyen, variable, assemblé, avant restauration, aux coins, arrondi, encadré, avec socle, exact, estimation, minimum, inconnu, quelques, beaucoup, irrégulier, peu, visible, non vérifié, illimité, en partie
 |-

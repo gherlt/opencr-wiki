@@ -19,12 +19,12 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Attributs (marques et inscriptions)|Attributs (marques et inscriptions)]] (47)
 * [[#Catégories de fiches|Catégories de fiches]] (57)
 * [[#Catégories d’œuvres|Catégories d’œuvres]] (20)
-* [[#Composants (matériaux et techniques)|Composants (matériaux et techniques)]] (335)
+* [[#Composants (matériaux et techniques)|Composants (matériaux et techniques)]] (344)
 * [[#Couleurs|Couleurs]] (524)
 * [[#Devises|Devises]] (7)
 * [[#Emplacements sur l’œuvre|Emplacements sur l’œuvre]] (35)
 * [[#Filigranes|Filigranes]] (46)
-* [[#Langues|Langues]] (109)
+* [[#Langues|Langues]] (141)
 * [[#Modes d’acquisition|Modes d’acquisition]] (13)
 * [[#Niveaux du contrôle des doublons|Niveaux du contrôle des doublons]] (2)
 * [[#Papiers d’impression|Papiers d’impression]] (115)
@@ -40,7 +40,7 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Types de contact|Types de contact]] (10)
 * [[#Types de dates|Types de dates]] (27)
 * [[#Types de dimensions|Types de dimensions]] (20)
-* [[#Types de fiches|Types de fiches]] (3)
+* [[#Types de fiches|Types de fiches]] (4)
 * [[#Types de groupes|Types de groupes]] (6)
 * [[#Types de mots-clés|Types de mots-clés]] (5)
 * [[#Types de notes|Types de notes]] (5)
@@ -51,7 +51,7 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Types de relations entre publications|Types de relations entre publications]] (9)
 * [[#Types de relations entre œuvres|Types de relations entre œuvres]] (43)
 * [[#Types de sources|Types de sources]] (16)
-* [[#Types de titres|Types de titres]] (10)
+* [[#Types de titres|Types de titres]] (32)
 * [[#Types de transactions|Types de transactions]] (7)
 * [[#Types d’adresses|Types d’adresses]] (8)
 * [[#Types d’autres noms|Types d’autres noms]] (4)
@@ -345,7 +345,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 == Composants (matériaux et techniques) ==
 '''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Matériaux et techniques|Matériaux et techniques]]); Artistes ([[Field reference/Artists/fr#Lignes d’un modèle|Lignes d’un modèle]]).
 
-335 entrées :
+344 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * huile
 * acrylique
@@ -682,6 +682,15 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * pointe sèche en couleurs
 * coloriage au pochoir
 * plâtre
+* papier à report
+* crayon lithographique
+* vichy
+* carte à jouer
+* sparte
+* tarlatane
+* papyrus
+* polystyrène
+* encrage au rouleau
 </div>
 
 == Couleurs ==
@@ -699,9 +708,9 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * cyan
 * brun
 * orange
-* pink
+* rose
 * aniline
-* bister
+* bistre
 * cadmium green
 * greige
 * brick red
@@ -710,7 +719,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * alizarine
 * alabaster
 * beige
-* purple
+* pourpre
 * yellow green
 * olive
 * burnt sienna
@@ -887,7 +896,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * granite
 * carmine
 * asphaltum
-* dark gray
+* gris foncé
 * bluish gray
 * deep yellow
 * deep red
@@ -980,7 +989,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * dark greenish yellow
 * pale yellow green
 * olive gray
-* light brown
+* brun clair
 * reddish orange
 * moderate pink
 * dark blue
@@ -1033,7 +1042,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * grayish blue
 * orange yellow
 * reddish gray
-* greenish gray
+* gris verdâtre
 * pale purple
 * nigrosin
 * garnet
@@ -1045,7 +1054,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * Bremen blue
 * yellow green colors
 * variable yellow green colors
-* reddish brown
+* brun rougeâtre
 * variable orange colors
 * pinkish white
 * greenish blue
@@ -1098,7 +1107,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * kermes
 * or
 * oyster white
-* sienna
+* terre de Sienne
 * jade
 * red lead
 * cornflower
@@ -1157,7 +1166,7 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 * Paris green
 * French blue
 * rose
-* ocher
+* ocre
 * Vandyke brown
 * peridot
 * French ultramarine
@@ -1325,27 +1334,36 @@ Les termes suivent les catégories du Getty pour la description des œuvres d’
 </div>
 
 == Langues ==
-'''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Autres titres|Autres titres]], [[Field reference/Objects/fr#Textes d’une note|Textes d’une note]]); Artistes ([[Field reference/Artists/fr#Données principales|Données principales]], [[Field reference/Artists/fr#À propos de l’artiste|À propos de l’artiste]], [[Field reference/Artists/fr#Artiste - langues choisies|Artiste - langues choisies]], [[Field reference/Artists/fr#Traductions|Traductions]]); Publications ([[Field reference/Publications/fr#Langues utilisées|Langues utilisées]]); Événements ([[Field reference/Events/fr#Description|Description]]); Marchands et offres ([[Field reference/Dealers and offers/fr#Autres langues|Autres langues]]); Sources ([[Field reference/Sources/fr#Source|Source]], [[Field reference/Sources/fr#Description|Description]], [[Field reference/Sources/fr#Citations|Citations]], [[Field reference/Sources/fr#Commentaires d’une citation|Commentaires d’une citation]]).
+'''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Données principales|Données principales]], [[Field reference/Objects/fr#Autres titres|Autres titres]], [[Field reference/Objects/fr#Textes d’une note|Textes d’une note]]); Artistes ([[Field reference/Artists/fr#Données principales|Données principales]], [[Field reference/Artists/fr#À propos de l’artiste|À propos de l’artiste]], [[Field reference/Artists/fr#Artiste - langues choisies|Artiste - langues choisies]], [[Field reference/Artists/fr#Traductions|Traductions]]); Publications ([[Field reference/Publications/fr#Langues|Langues]]); Événements ([[Field reference/Events/fr#Description|Description]]); Marchands et offres ([[Field reference/Dealers and offers/fr#Autres langues|Autres langues]]); Sources ([[Field reference/Sources/fr#Source|Source]], [[Field reference/Sources/fr#Description|Description]], [[Field reference/Sources/fr#Citations|Citations]], [[Field reference/Sources/fr#Commentaires d’une citation|Commentaires d’une citation]]).
 
 La liste contient les langues du monde. La plupart des champs de langue ne proposent que les cinq langues du système (allemand, anglais, français, italien et espagnol) ; les langues dans lesquelles une publication est écrite, la langue d’une source et la langue d’une citation textuelle peuvent être n’importe quelle langue.
 
-109 entrées :
+141 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * Akan
+* Albanais
 * Amharique
+* Grec ancien
+* Arabe
+* Arménien
 * Assamais
 * Awadhi
 * Azéri
 * Baloutche
+* Basque
 * Biélorusse
 * Bengali
 * Bhojpuri
+* Bosniaque
+* Breton
+* Bulgare
 * Birman
 * Catalan
 * Cébouano
 * Khmer central
 * Chhattisgarhi
 * Chittagonian
+* Croate
 * Tchèque
 * Danois
 * Deccan
@@ -1354,10 +1372,14 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Néerlandais
 * Anglais
 * Espagnol
+* Espéranto
+* Estonien
 * Finnois
 * Français
 * Peul
+* Galicien
 * Chinois Gan
+* Géorgien
 * Goudjrati
 * Haïtien
 * Chinois Hakka
@@ -1371,8 +1393,11 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Hmong Njua
 * Hmong Shua
 * Hongrois
+* Islandais
 * Igbo
 * Ilocano
+* Indonésien
+* Irlandais
 * Italien
 * Japonais
 * Javanais
@@ -1384,11 +1409,18 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Coréen
 * Kurde
 * Lasi
+* Latin
+* Letton
+* Lituanien
+* Luxembourgeois
+* Macédonien
 * Madurais
 * Magahi
 * Maïthili
 * Malgache
+* Malais
 * Malayalam
+* Maltais
 * Chinois Mandarin
 * Marathe
 * Marvari
@@ -1396,9 +1428,12 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Chinois Min Dong
 * Chinois Min Nan
 * Grec moderne
+* Mongol
 * Moré
 * Népalais
+* Norvégien
 * Chichewa
+* Occitan
 * Oriya
 * Oromo
 * Pendjabi
@@ -1410,13 +1445,16 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Roumain
 * Roundi
 * Russe
+* Sanskrit
 * Seraiki
+* Serbe
 * Serbo-croate
 * Shona
 * Sindhi
 * Sindhi Bhil
 * Singhalais
 * Slovaque
+* Slovène
 * Somali
 * Soundanais
 * Souahéli
@@ -1427,15 +1465,18 @@ La liste contient les langues du monde. La plupart des champs de langue ne propo
 * Tamoul
 * Télougou
 * Thaï
+* Tibétain
 * Turc
 * Ouïgour
 * Ukrainien
 * Ourdou
 * Ouzbek
 * Vietnamien
+* Gallois
 * Chinois Wu
 * Xhosa
 * Chinois Xiang
+* Yiddish
 * Yorouba
 * Cantonais
 * Zhuang
@@ -1989,9 +2030,9 @@ Une image sans entrée est une image ordinaire de l’œuvre telle qu’elle est
 </div>
 
 == Rôles dans un événement ==
-'''Utilisée dans :''' Événements ([[Field reference/Events/fr#Artistes liés|Artistes liés]], [[Field reference/Events/fr#Intervenants liés|Intervenants liés]]).
+'''Utilisée dans :''' Événements ([[Field reference/Events/fr#Artistes|Artistes]], [[Field reference/Events/fr#Personnes et institutions|Personnes et institutions]]).
 
-Les artistes liés et les intervenants liés d’un événement ne proposent chacun que les rôles qui leur conviennent ; certains rôles figurent dans les deux listes.
+Les listes « Artistes » et « Personnes et institutions » d’un événement ne proposent chacune que les rôles qui leur conviennent ; certains rôles figurent dans les deux.
 
 19 entrées :
 <div style="column-width:15em; column-gap:2em;">
@@ -2138,11 +2179,12 @@ Statut rédactionnel pour les équipes qui suivent les étapes de relecture. Il 
 
 Seules les données principales apparaissent comme des œuvres ; les données de correction et les données supplémentaires sont rattachées à une fiche principale.
 
-3 entrées :
+4 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * données principales
 * données de correction
 * données supplémentaires
+* fiche fusionnée
 </div>
 
 == Types de groupes ==
@@ -2376,18 +2418,40 @@ Chaque type a ses propres rôles et détermine quels champs le formulaire de sou
 == Types de titres ==
 '''Utilisée dans :''' Œuvres ([[Field reference/Objects/fr#Autres titres|Autres titres]]).
 
-10 entrées :
+32 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * préféré
 * alternatif
 * traduit
-* du propriétaire
+* utilisé par le musée
 * de l’artiste
 * inscription sur l’œuvre
-* historique
+* ancien titre
 * descriptif
-* obsolète
 * erroné
+* original
+* forgé par le catalogueur
+* publié
+* utilisé lors d’expositions
+* populaire
+* titre de travail
+* générique
+* titre court
+* titre complet
+* abrégé
+* sous-titre
+* titre de la série
+* titre du portfolio
+* titre de la collection
+* titre du fonds d’archives
+* titre du sous-fonds
+* titre collectif
+* titre propre (livre)
+* titre parallèle
+* titre uniforme
+* titre alternatif « X ou Y »
+* mention de titre
+* titre du volume
 </div>
 
 == Types de transactions ==

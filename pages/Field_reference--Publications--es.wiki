@@ -118,11 +118,11 @@ Todos los campos de los formularios de [[Publications/es|Publicaciones]], bajo l
 | '''Comentario''' || Más detalles. || texto || 
 |}
 
-== Idiomas empleados ==
+== Idiomas ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Idioma''' || Un idioma en el que está escrita la publicación. || lista<br />'''obligatorio''' || 109 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+| '''Idioma''' || Un idioma en el que está escrita la publicación. || lista<br />'''obligatorio''' || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
 |}
 
 == Publicaciones relacionadas ==

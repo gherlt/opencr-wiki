@@ -191,14 +191,14 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''Template name''' || Name of the [[Artists#Templates|template]], for example "Etching on Arches 300 g". || text<br />'''required''' || 
 |-
-| '''Type of work''' || The object type the template is for. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
+| '''Object type''' || The object type the template is for. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing
 |}
 
 == Lines of a template ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''[[Glossary#Component|Component]]''' || A material, support or technique the [[Artists#Templates|template]] adds to new artworks. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''[[Glossary#Component|Component]]''' || A material, support or technique the [[Artists#Templates|template]] adds to new artworks. || list<br />'''required''' || 344 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
 |-
 | '''Sort order''' || Order of the components. || number || 
 |-
@@ -211,7 +211,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 | '''Comment''' || Further detail. || text || 
 |}
 
-== Works in collections ==
+== Objects in collections ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-

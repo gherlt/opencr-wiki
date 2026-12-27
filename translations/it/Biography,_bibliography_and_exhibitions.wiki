@@ -16,7 +16,7 @@ I testi scritti sull’artista non compaiono qui: la pagina principale dell’ar
 La '''Bibliografia''' elenca le pubblicazioni sull’artista: libri, cataloghi di mostre, cataloghi ragionati, articoli di riviste e giornali, interviste e altro, in ordine di data.
 
 <!--T:5-->
-La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati bibliografici, le '''Persone ed enti''' (autori, curatori, editore), le '''Lingue utilizzate''', gli '''Artisti correlati''' e le '''Opere in questa pubblicazione''': le opere del catalogo che la pubblicazione cita o riproduce, con il numero di pagina e dell’illustrazione.
+La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati bibliografici, le '''Persone ed enti''' (autori, curatori, editore), le '''Lingue''', gli '''Artisti correlati''' e le '''Opere in questa pubblicazione''': le opere del catalogo che la pubblicazione cita o riproduce, con il numero di pagina e dell’illustrazione.
 
 <!--T:6-->
 == Mostre ==
@@ -28,7 +28,7 @@ La pagina di una pubblicazione (''Dettagli della pubblicazione'') mostra i dati 
 
 <!--T:8-->
 == Pagine di mostre e altri eventi ==
-La pagina di un evento (''Dettagli dell’evento'') ne mostra il nome e il tipo, gli '''Artisti correlati''' con il loro ruolo (per esempio ''Artista espositore''), '''luoghi e date''' e le '''Opere correlate''': nel caso di una mostra, le opere esposte.
+La pagina di un evento (''Dettagli dell’evento'') ne mostra il nome e il tipo, gli '''Artisti''' con il loro ruolo (per esempio ''Artista espositore''), le '''Persone e istituzioni''' coinvolte, '''luoghi e date''' e le opere: per una mostra sotto '''Opere esposte''', per un altro tipo di evento sotto '''Opere'''.
 
 <!--T:9-->
 == Pagine di persone e istituzioni ==

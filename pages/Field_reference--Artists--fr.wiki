@@ -198,7 +198,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''[[Glossary/fr#Component|Composant]]''' || Un matériau, un support ou une technique que le [[Artists/fr#Modèles|modèle]] ajoute aux nouvelles œuvres. || liste<br />'''obligatoire''' || 335 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
+| '''[[Glossary/fr#Component|Composant]]''' || Un matériau, un support ou une technique que le [[Artists/fr#Modèles|modèle]] ajoute aux nouvelles œuvres. || liste<br />'''obligatoire''' || 344 entrées, voir [[Field reference/Base tables/fr#Composants (matériaux et techniques)|Composants (matériaux et techniques)]]
 |-
 | '''Ordre''' || Ordre des composants. || nombre || 
 |-

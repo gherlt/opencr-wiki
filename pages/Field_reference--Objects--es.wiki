@@ -17,6 +17,8 @@ Todos los campos de los formularios de [[Objects/es|Obras]], bajo los encabezado
 |-
 | '''La obra tiene título''' || Marque si la obra tiene título. Desmarque en las obras sin título: el catálogo muestra entonces «Sin título». || casilla || 
 |-
+| '''Idioma del título''' || El idioma en que está escrito el título principal. Déjelo vacío si no está seguro o si el título no tiene idioma, como un número. || lista || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+|-
 | '''Tipo de obra''' || Qué clase de obra es. Decide qué campos se aplican: los de obra gráfica, los de esculturas o los de obras únicas. || lista<br />'''obligatorio''' || Cuadro, Obra gráfica, Escultura, Dibujo, Multimedia, Fotografía, Audio, Acuarela, Otro, Happening, Libro, Texto, Instalación, Obra sobre papel, Litografía, Grabado, Serigrafía, Linograbado, Grabado en madera, Múltiple, Impresión digital, Cartel, Boceto, Monotipo, Dibujo en color, Tipo desconocido
 |-
 | '''Público (se muestra en open.cr)''' || Marque para publicar la obra. Mientras esté sin marcar, solo la ven los editores y los lectores del artista. || casilla || 
@@ -86,9 +88,9 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 |-
 | '''Título''' || El título adicional. || texto<br />'''obligatorio''' || 
 |-
-| '''Idioma''' || Idioma de este título. || lista || Alemán, Inglés, Español, Francés, Italiano
+| '''Idioma''' || Idioma de este título. || lista || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
 |-
-| '''Tipo de título''' || Cómo se relaciona este título con el título principal, por ejemplo preferido, alternativo o traducido. || lista || preferido, alternativo, traducido, del propietario, del artista, inscripción en la obra, histórico, descriptivo, obsoleto, erróneo
+| '''Tipo de título''' || Cómo se relaciona este título con el título principal, por ejemplo preferido, alternativo o traducido. || lista || 32 entradas, véase [[Field reference/Base tables/es#Calificadores de título|Calificadores de título]]
 |-
 | '''Publicación''' || La publicación en la que se usa este título, si la hay. || enlace a una publicación || 
 |-
@@ -105,7 +107,7 @@ La ventana emergente ''Correcciones y suplementos'' crea un registro que pertene
 |-
 | '''Orden''' || Orden de las entradas en la lista. || número || 
 |-
-| '''[[Glossary/es#Component|Componente]]''' || El material, soporte o técnica, por ejemplo óleo, lienzo o aguafuerte. || lista<br />'''obligatorio''' || 335 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
+| '''[[Glossary/es#Component|Componente]]''' || El material, soporte o técnica, por ejemplo óleo, lienzo o aguafuerte. || lista<br />'''obligatorio''' || 344 entradas, véase [[Field reference/Base tables/es#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]]
 |-
 | '''[[Glossary/es#Qualifier|Calificador]] de la cantidad''' || Grado de certeza de la cantidad. || lista || aproximado, a la vista, máximo, más grande, más pequeño, promedio, variable, ensamblado, antes de la restauración, en las esquinas, redondeado, enmarcado, con base, exacto, estimación, mínimo, desconocido, algunos, muchos, irregular, pocos, visible, no verificado, ilimitado, en parte
 |-
@@ -495,7 +497,7 @@ Las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple
 | '''Fecha de la imagen: Año''' || Año en que se hizo la fotografía (no la fecha de la obra). || número || 
 |}
 
-== Notas ==
+== Observaciones ==
 Se pueden añadir notas a obras, artistas, entradas del directorio, eventos, publicaciones y fuentes, y también a campos y entradas concretos. Siempre tienen estos campos.
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores

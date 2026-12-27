@@ -75,7 +75,7 @@ Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet 
 | '''Teil der Publikation''' || Der Teil, den der Mitwirkende geschrieben hat, etwa ein Essay, die Einleitung oder das Vorwort. Leer lassen, wenn die Rolle für die ganze Publikation gilt. || Liste || Essay, Einleitung, Prolog, Motto, Text, Epilog, Nachwort, Schlusswort, Vorwort
 |}
 
-== In Beziehung stehende Künstler ==
+== Erwähnte Künstler ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
@@ -118,11 +118,11 @@ Jedes Feld der Formulare im Bereich [[Publications/de|Publikationen]], geordnet 
 | '''Kommentar''' || Weitere Einzelheiten. || Text || 
 |}
 
-== Verwendete Sprachen ==
+== Sprachen ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Sprache''' || Eine Sprache, in der die Publikation geschrieben ist. || Liste<br />'''Pflicht''' || 109 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+| '''Sprache''' || Eine Sprache, in der die Publikation geschrieben ist. || Liste<br />'''Pflicht''' || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
 |}
 
 == In Beziehung stehende Publikationen ==

@@ -36,7 +36,7 @@ The form for one source. Which fields it shows depends on the ''Type''; see [[So
 |-
 | '''Date (to): Year''' || Year of the end of the period. || number || 
 |-
-| '''Language''' || The language the source is written or spoken in; any language can be chosen. For letters, e-mails, manuscripts, expert reports, interviews, films and videos, websites and other documents. || list || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
+| '''Language''' || The language the source is written or spoken in; any language can be chosen. For letters, e-mails, manuscripts, expert reports, interviews, films and videos, websites and other documents. || list || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
 |-
 | '''City''' || Where the source was written, issued or kept, shown as entered. For letters, certificates, archive files, interviews, physical inspections, photographs and other documents. || text || 
 |-
@@ -85,7 +85,7 @@ Citations are added in the citation pop-up, on the pages of artworks, artists, d
 |-
 | '''Quote''' || The passage that supports the value, word for word, in the language of the source. Quotes are never translated. || long text || 
 |-
-| '''Language of the quote''' || The language of the quote; any language can be chosen. || list || 109 entries, see [[Field reference/Base tables#Languages|Languages]]
+| '''Language of the quote''' || The language of the quote; any language can be chosen. || list || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
 |-
 | '''Public''' || Tick to show this citation in the public view. Visitors see it only when its source is public too. When the record itself is not public, the pop-up says so. || tick box || 
 |}

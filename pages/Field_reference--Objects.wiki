@@ -15,9 +15,11 @@ Every field of the [[Objects]] forms, under the headings of the page. Fields are
 |-
 | '''Title''' || The main title of the work, in the catalogue's main language. Further titles go into Other Titles. || text || 
 |-
-| '''The work has a title''' || Tick if the work has a title. Untick for untitled works: the catalogue then shows "Untitled". || tick box || 
+| '''The object has a title''' || Tick if the work has a title. Untick for untitled works: the catalogue then shows "Untitled". || tick box || 
 |-
-| '''Type of work''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing, Type unknown
+| '''Language of the title''' || The language the main title is written in. Leave it empty if you are not sure or if the title has no language, such as a number. || list || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
+|-
+| '''Object type''' || What kind of work it is. Decides which of the fields for prints, sculptures or unique works apply. || list<br />'''required''' || Painting, Print, Sculpture, Drawing, Multimedia, Photography, Audio, Watercolour, Other, Happening, Book, Text, Installation, Work on paper, Lithography, Etching, Serigraphy, Linocut, Woodcut, Multiple, Digital print, Poster, Draft, Monotype, Colour drawing, Type unknown
 |-
 | '''Public (shown on open.cr)''' || Tick to publish the artwork. As long as it is unticked, only the artist's editors and readers see it. || tick box || 
 |-
@@ -86,9 +88,9 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |-
 | '''Title''' || The further title. || text<br />'''required''' || 
 |-
-| '''Language''' || Language of this title. || list || German, English, Spanish, French, Italian
+| '''Language''' || Language of this title. || list || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
 |-
-| '''Kind of title''' || How this title relates to the main title, for example preferred, alternate or translated. || list || preferred, alternate, translated, from owner, by artist, inscription on work, historical, descriptive, obsolete, erroneous
+| '''Kind of title''' || How this title relates to the main title, for example preferred, alternate or translated. || list || 32 entries, see [[Field reference/Base tables#Title qualifiers|Title qualifiers]]
 |-
 | '''Publication''' || The publication in which this title is used, if any. || link to a publication || 
 |-
@@ -105,7 +107,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |-
 | '''Position''' || Order of the entries in the list. || number || 
 |-
-| '''[[Glossary#Component|Component]]''' || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 335 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
+| '''[[Glossary#Component|Component]]''' || The material, support or technique, for example oil, canvas or etching. || list<br />'''required''' || 344 entries, see [[Field reference/Base tables#Components (materials and techniques)|Components (materials and techniques)]]
 |-
 | '''[[Glossary#Qualifier|Qualifier]] of the quantity''' || How certain the quantity is. || list || approximate, sight, maximum, largest, smallest, average, variable, assembled, before restoration, at corners, rounded, framed, with base, exact, estimate, minimum, unknown, some, many, irregular, few, visible, unverified, unlimited, in part
 |-
@@ -141,7 +143,7 @@ The pop-up ''Corrections and supplements'' creates a record that belongs to the 
 |-
 | '''Attribute''' || The kind of mark: signed, dated, numbered, stamped, [[Glossary#Monogram|monogrammed]], [[Glossary#Watermark|watermark]] and many more. || list<br />'''required''' || 47 entries, see [[Field reference/Base tables#Attributes (marks and inscriptions)|Attributes (marks and inscriptions)]]
 |-
-| '''Text on the work''' || The transcription of the mark, or a description of it. || text || 
+| '''Text on the object''' || The transcription of the mark, or a description of it. || text || 
 |-
 | '''Location''' || Where on the work the mark is: front or back, in a grid of positions, corners and borders. || list || 35 entries, see [[Field reference/Base tables#Positions on the work|Positions on the work]]
 |-
@@ -463,7 +465,7 @@ The [[Glossary#Cast|casts]] or copies of a sculpture or multiple, with the same 
 |-
 | '''Kind of relation''' || How the two works are related, seen from this work: is preparatory study for, has version and so on. See the Relations page. || list<br />'''required''' || 43 entries, see [[Field reference/Base tables#Artwork relation types|Artwork relation types]]
 |-
-| '''Other work''' || The other artwork. || link to an artwork<br />'''required''' || 
+| '''Other object''' || The other artwork. || link to an artwork<br />'''required''' || 
 |}
 
 == Images ==
@@ -478,7 +480,7 @@ The [[Glossary#Cast|casts]] or copies of a sculpture or multiple, with the same 
 |-
 | '''Set as [[Objects#Images|main image]] for web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
 |-
-| '''Relationship of the image to the work''' || For an image that does not show the work as it is now, for example a historical view or a comparative image. The caption names it before the description. Leave it at "ordinary picture" otherwise. || list || Historical view, Comparative image, Reconstruction, Conservation image, Documentary image, Contextual image, Installation image
+| '''Relationship of the image to the object''' || For an image that does not show the work as it is now, for example a historical view or a comparative image. The caption names it before the description. Leave it at "ordinary picture" otherwise. || list || Historical view, Comparative image, Reconstruction, Conservation image, Documentary image, Contextual image, Installation image
 |-
 | '''Description''' || What the image shows: front, back, detail, signature and so on. || text || 
 |-
