@@ -127,16 +127,18 @@ Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text
 {| class="wikitable"
 ! Abschnitt !! Was hier erfasst wird
 |-
-| Adresse || Die Hauptadresse; im ''Bearbeitungsmodus'' ein Link zur Seite ''Adressen'' mit allen Adressen, jede mit ihrer Art und ihrem Gültigkeitszeitraum
+| Bilder || Bilder der Person oder Institution
+|-
+| Adresse || Die Adressen, die Hauptadresse zuerst, jede mit ihrer Art und ihrem Gültigkeitszeitraum; im ''Bearbeitungsmodus'' ein Link zur Seite ''Adressen'', auf der sie erfasst und geändert werden
 |-
 | Kontaktinformation || Telefonnummern, E-Mail-Adressen, Websites
 |-
 | Aktivitäten || Was die Person oder Institution tut: Galerie, Verlag, Fotograf, Kurator usw.
 |-
-| Verknüpfte Personen und Organisationen || Verknüpfungen zwischen Adressbucheinträgen, zum Beispiel zwischen einer Person und einer Institution
+| Verknüpfte Personen und Organisationen || Verknüpfungen zwischen Adressbucheinträgen, zum Beispiel zwischen einer Person und einer Institution oder zwischen einem Familienmitglied und der Familie
 |-
 | In Beziehung stehende Ereignisse || Die Ereignisse, an denen der Eintrag teilgenommen hat, mit seiner Rolle
 |-
 | Beschreibung || Ein Text über den Eintrag
 |}
-Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich auch hier ausfüllen): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'' und je eine Liste für jede andere Rolle, etwa ''Publikationen (als Herausgeber)'', ''Künstler in der Sammlung'', ''Werke in Besitz'' (aus Provenienzen), ''Beteiligter'' und ''Auf Werken genannt''.
+Die Seite listet auch auf, wo der Eintrag in anderen Datensätzen vorkommt. Diese Listen werden aus jenen Datensätzen gefüllt (''Künstler in der Sammlung'' lässt sich auch hier ausfüllen): ''Beziehungen zum Künstler'', ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'' und je eine Liste für jede andere Rolle, etwa ''Publikationen (als Herausgeber)'', ''Künstler in der Sammlung'', ''Werke in Besitz oder Verwahrung'' (aus Provenienzen), je eine Liste für jede Rolle bei der Entstehung von Werken, etwa ''Werke (als Verleger)'', und ''Auf Werken genannt''.

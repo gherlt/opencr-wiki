@@ -32,7 +32,7 @@ La página de un evento (''Detalle evento'') muestra su nombre y su tipo, los ''
 
 <!--T:9-->
 == Páginas de personas e instituciones ==
-Las galerías, coleccionistas, museos, imprentas, editoriales y otras personas e instituciones tienen una página propia (''Detalle directorio''). Muestra su tipo, su dirección en la medida en que esté publicada y su relación con las obras de los catálogos: por ejemplo, las obras que poseyeron ('''Obras en propiedad''') o las que imprimieron o editaron. Como estas páginas abarcan todos los catálogos de openCR, la página de una imprenta puede mostrar obras de varios artistas.
+Las galerías, coleccionistas, museos, imprentas, editoriales y otras personas e instituciones tienen una página propia, con su nombre como título. Muestra su tipo, sus direcciones en la medida en que estén publicadas y su relación con las obras de los catálogos: por ejemplo, las obras que poseyeron ('''Obras en propiedad o en depósito''') o las que imprimieron o editaron. Como estas páginas abarcan todos los catálogos de openCR, la página de una imprenta puede mostrar obras de varios artistas.
 
 <!--T:10-->
 La información sobre los propietarios solo se publica con su consentimiento; los coleccionistas privados aparecen a menudo sin nombre, o no aparecen.

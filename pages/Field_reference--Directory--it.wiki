@@ -11,11 +11,11 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo''' || Persona, organizzazione privata o organizzazione pubblica. || elenco<br />'''obbligatorio''' || Persona, Organizzazione privata, Organizzazione pubblica
+| '''Tipo''' || Persona, organizzazione privata, organizzazione pubblica o gruppo di persone. || elenco<br />'''obbligatorio''' || Persona, Organizzazione privata, Organizzazione pubblica, Gruppo di persone
 |-
-| '''Nome 1''' || Per una persona: il nome. Per un’organizzazione: il nome completo. || testo<br />'''obbligatorio''' || 
+| '''Nome della persona o dell’organizzazione''' || Per una persona: il nome. Per un’organizzazione o un gruppo di persone: il nome completo. || testo<br />'''obbligatorio''' || 
 |-
-| '''Nome 2''' || Per una persona: il cognome. Vuoto per un’organizzazione. || testo || 
+| '''Cognome, dipartimento o ente di appartenenza''' || Per una persona: il cognome. Per un’organizzazione: un dipartimento o l’ente di appartenenza, se c’è. || testo || 
 |-
 | '''[[Glossary/it#Alias|Alias]]''' || Nome breve, mostrato in ogni elenco in cui si può scegliere la voce, e dalla rubrica si sceglie ovunque. Deve essere unico e riconoscibile. || testo<br />'''obbligatorio''' || 
 |-
@@ -88,7 +88,7 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
 |-
-| '''Tipo di recapito''' || Il tipo di recapito: telefono, e-mail, sito web, social media e così via. || elenco || Telefono, Fax, Email, Web, Cellulare, Skype, IM, Twitter, Altro, Facebook
+| '''Tipo di recapito''' || Il tipo di recapito: telefono, e-mail, sito web, social media e così via. || elenco<br />'''obbligatorio''' || Telefono, Fax, Email, Web, Cellulare, Skype, IM, Twitter, Altro, Facebook
 |-
 | '''Valore''' || Il numero di telefono, l’indirizzo e-mail, l’indirizzo web o il nome dell’account. || testo<br />'''obbligatorio''' || 
 |-

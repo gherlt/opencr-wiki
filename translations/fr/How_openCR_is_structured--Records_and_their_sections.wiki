@@ -127,16 +127,18 @@ Les biographies ont leur propre page, ''À propos de l’artiste'', avec un text
 {| class="wikitable"
 ! Section !! Ce qu’on y trouve
 |-
-| Adresse || L’adresse principale ; en ''Mode édition'', un lien vers la page ''Adresses'' avec toutes les adresses, chacune avec son type et sa période de validité
+| Images || Des images de la personne ou de l’institution
+|-
+| Adresse || Les adresses, la principale en premier, chacune avec son type et sa période de validité ; en ''Mode édition'', un lien vers la page ''Adresses'', où elles se saisissent et se modifient
 |-
 | Coordonnées || Les numéros de téléphone, les adresses e-mail, les sites web
 |-
 | Activités || Ce que fait la personne ou l’institution : galerie, éditeur, photographe, commissaire d’exposition, etc.
 |-
-| Personnes et organisations liées || Les liens entre des entrées du carnet d’adresses, par exemple entre une personne et une institution
+| Personnes et organisations liées || Les liens entre des entrées du carnet d’adresses, par exemple entre une personne et une institution, ou entre un membre d’une famille et la famille
 |-
 | Événements liés || Les événements auxquels l’entrée a participé, avec son rôle
 |-
 | Description || Un texte sur l’entrée
 |}
-La page énumère aussi les endroits où l’entrée apparaît dans d’autres fiches. Ces listes sont remplies à partir de ces fiches (''Artistes de la collection'' peut aussi se remplir ici) : ''Relations avec l’artiste'', ''Publications (comme éditeur)'', ''Publications (comme auteur)'' et une liste pour chaque autre rôle, comme ''Publications (comme coauteur)'', ''Artistes de la collection'', ''Œuvres possédées'' (d’après les provenances), ''Intervenant'' et ''Mentions sur des œuvres''.
+La page énumère aussi les endroits où l’entrée apparaît dans d’autres fiches. Ces listes sont remplies à partir de ces fiches (''Artistes de la collection'' peut aussi se remplir ici) : ''Relations avec l’artiste'', ''Publications (comme éditeur)'', ''Publications (comme auteur)'' et une liste pour chaque autre rôle, comme ''Publications (comme coauteur)'', ''Artistes de la collection'', ''Œuvres possédées ou en dépôt'' (d’après les provenances), une liste pour chaque rôle dans la création des œuvres, comme ''Œuvres (comme éditeur)'', et ''Mentions sur des œuvres''.

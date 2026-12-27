@@ -56,7 +56,7 @@ Pour supprimer l’entrée, choisissez une autre entrée dans chacune de ces fic
 * [[#Types d’adresses|Types d’adresses]] (8)
 * [[#Types d’autres noms|Types d’autres noms]] (4)
 * [[#Types d’emplacements (endroit dans la source)|Types d’emplacements (endroit dans la source)]] (9)
-* [[#Types d’entrées du carnet d’adresses|Types d’entrées du carnet d’adresses]] (3)
+* [[#Types d’entrées du carnet d’adresses|Types d’entrées du carnet d’adresses]] (4)
 * [[#Types d’épreuves|Types d’épreuves]] (53)
 * [[#Types d’événements|Types d’événements]] (63)
 * [[#Types d’œuvres|Types d’œuvres]] (26)
@@ -2451,11 +2451,12 @@ La plupart des emplacements ont une abréviation par langue, placée devant la v
 == Types d’entrées du carnet d’adresses ==
 '''Utilisée dans :''' Carnet d’adresses ([[Field reference/Directory/fr#Données principales|Données principales]]).
 
-3 entrées :
+4 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * Personne
 * Organisation privée
 * Organisation publique
+* Groupe de personnes
 </div>
 
 == Types d’épreuves ==

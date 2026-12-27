@@ -52,7 +52,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Stufen der Dublettenprüfung|Stufen der Dublettenprüfung]] (2)
 * [[#Tag-Typen|Tag-Typen]] (5)
 * [[#Transaktionstypen|Transaktionstypen]] (7)
-* [[#Typen von Adressbucheinträgen|Typen von Adressbucheinträgen]] (3)
+* [[#Typen von Adressbucheinträgen|Typen von Adressbucheinträgen]] (4)
 * [[#Veranstaltungstypen|Veranstaltungstypen]] (63)
 * [[#Wasserzeichen|Wasserzeichen]] (46)
 * [[#Werkbeziehungstypen|Werkbeziehungstypen]] (43)
@@ -2351,11 +2351,12 @@ Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur di
 == Typen von Adressbucheinträgen ==
 '''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Hauptdaten|Hauptdaten]]).
 
-3 Einträge:
+4 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Privatperson
 * Private Organisation
 * Öffentliche Organisation
+* Personengruppe
 </div>
 
 == Veranstaltungstypen ==

@@ -28,7 +28,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Countries|Countries]] (264)
 * [[#Currencies|Currencies]] (7)
 * [[#Directory relation types|Directory relation types]] (20)
-* [[#Directory types|Directory types]] (3)
+* [[#Directory types|Directory types]] (4)
 * [[#Edition types|Edition types]] (53)
 * [[#Editorial status|Editorial status]] (5)
 * [[#Event roles|Event roles]] (19)
@@ -1595,11 +1595,12 @@ The terms follow the categories of the Getty for describing works of art. Withou
 == Directory types ==
 '''Used in:''' Directory ([[Field reference/Directory#Main data|Main data]]).
 
-3 entries:
+4 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Person
 * Private organization
 * Public organization
+* Group of persons
 </div>
 
 == Edition types ==

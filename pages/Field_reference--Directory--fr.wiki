@@ -11,11 +11,11 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type''' || Personne, organisation privée ou organisation publique. || liste<br />'''obligatoire''' || Personne, Organisation privée, Organisation publique
+| '''Type''' || Personne, organisation privée, organisation publique ou groupe de personnes. || liste<br />'''obligatoire''' || Personne, Organisation privée, Organisation publique, Groupe de personnes
 |-
-| '''Nom 1''' || Pour une personne : le prénom. Pour une organisation : le nom complet. || texte<br />'''obligatoire''' || 
+| '''Prénom ou nom de l’organisation''' || Pour une personne : le prénom. Pour une organisation ou un groupe de personnes : le nom complet. || texte<br />'''obligatoire''' || 
 |-
-| '''Nom 2''' || Pour une personne : le nom de famille. Vide pour une organisation. || texte || 
+| '''Nom de famille, département ou organisme de rattachement''' || Pour une personne : le nom de famille. Pour une organisation : un département ou l’organisme de rattachement, le cas échéant. || texte || 
 |-
 | '''[[Glossary/fr#Alias|Alias]]''' || Nom court, affiché dans toutes les listes où l’on peut choisir l’entrée, et on choisit des entrées du carnet d’adresses partout. Donnez-lui une forme unique et reconnaissable. || texte<br />'''obligatoire''' || 
 |-
@@ -88,7 +88,7 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
 |-
-| '''Type de contact''' || Le type de contact : téléphone, e-mail, site web, réseaux sociaux, etc. || liste || Téléphone, Fax, Email, Web, Portable, Skype, IM, Twitter, Autre, Facebook
+| '''Type de contact''' || Le type de contact : téléphone, e-mail, site web, réseaux sociaux, etc. || liste<br />'''obligatoire''' || Téléphone, Fax, Email, Web, Portable, Skype, IM, Twitter, Autre, Facebook
 |-
 | '''Valeur''' || Le numéro de téléphone, l’adresse e-mail, l’adresse web ou le nom du compte. || texte<br />'''obligatoire''' || 
 |-

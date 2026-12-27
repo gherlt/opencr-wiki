@@ -59,7 +59,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Tipi di tag|Tipi di tag]] (5)
 * [[#Tipi di titoli|Tipi di titoli]] (10)
 * [[#Tipi di transazioni|Tipi di transazioni]] (7)
-* [[#Tipi di voci della rubrica|Tipi di voci della rubrica]] (3)
+* [[#Tipi di voci della rubrica|Tipi di voci della rubrica]] (4)
 * [[#Unità di misura|Unità di misura]] (21)
 * [[#Valute|Valute]] (7)
 
@@ -2615,11 +2615,12 @@ Solo i dati principali compaiono come opere; i dati di correzione e quelli suppl
 == Tipi di voci della rubrica ==
 '''Usato in:''' Rubrica ([[Field reference/Directory/it#Dati principali|Dati principali]]).
 
-3 voci:
+4 voci:
 <div style="column-width:15em; column-gap:2em;">
 * Persona
 * Organizzazione privata
 * Organizzazione pubblica
+* Gruppo di persone
 </div>
 
 == Unità di misura ==

@@ -11,11 +11,11 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Tipo''' || Particular, organización privada u organización pública. || lista<br />'''obligatorio''' || Particular, Organización privada, Organización pública
+| '''Tipo''' || Particular, organización privada, organización pública o grupo de personas. || lista<br />'''obligatorio''' || Particular, Organización privada, Organización pública, Grupo de personas
 |-
-| '''Nombre 1''' || En una persona: el nombre. En una organización: el nombre completo. || texto<br />'''obligatorio''' || 
+| '''Nombre de la persona o de la organización''' || En una persona: el nombre. En una organización o un grupo de personas: el nombre completo. || texto<br />'''obligatorio''' || 
 |-
-| '''Nombre 2''' || En una persona: los apellidos. Vacío en una organización. || texto || 
+| '''Apellidos, departamento o entidad a la que pertenece''' || En una persona: los apellidos. En una organización: un departamento o la entidad a la que pertenece, si la hay. || texto || 
 |-
 | '''[[Glossary/es#Alias|Alias]]''' || Nombre corto que se muestra en todas las listas en las que puede elegirse la entrada, y el directorio se elige en todas partes. Hágalo único y reconocible. || texto<br />'''obligatorio''' || 
 |-
@@ -88,7 +88,7 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
 |-
-| '''Tipo de contacto''' || La clase de contacto: teléfono, correo electrónico, sitio web, redes sociales, etc. || lista || Teléfono, Fax, Correo electrónico, Página web, Móvil, Skype, IM, Twitter, Otros, Facebook
+| '''Tipo de contacto''' || La clase de contacto: teléfono, correo electrónico, sitio web, redes sociales, etc. || lista<br />'''obligatorio''' || Teléfono, Fax, Correo electrónico, Página web, Móvil, Skype, IM, Twitter, Otros, Facebook
 |-
 | '''Valor''' || El número de teléfono, la dirección de correo electrónico, la dirección web o el nombre de la cuenta. || texto<br />'''obligatorio''' || 
 |-

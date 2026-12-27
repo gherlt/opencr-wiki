@@ -11,11 +11,11 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Type''' || Person, private organization or public organization. || list<br />'''required''' || Person, Private organization, Public organization
+| '''Type''' || Person, private organization, public organization or group of persons. || list<br />'''required''' || Person, Private organization, Public organization, Group of persons
 |-
-| '''Name 1''' || For a person: the first name. For an organisation: the full name. || text<br />'''required''' || 
+| '''First name or organization's name''' || For a person: the first name. For an organisation or a group of persons: the full name. || text<br />'''required''' || 
 |-
-| '''Name 2''' || For a person: the surname. Empty for an organisation. || text || 
+| '''Surname, department or parent body''' || For a person: the surname. For an organisation: a department or the body it belongs to, if there is one. || text || 
 |-
 | '''[[Glossary#Alias|Alias]]''' || Short name shown in every list where the entry can be picked, and the directory is picked everywhere. Make it unique and recognisable. || text<br />'''required''' || 
 |-
@@ -88,7 +88,7 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
 |-
-| '''Kind of contact''' || The kind of contact: phone, email, website, social media and so on. || list || Phone, Fax, Email, Web, Mobile, Skype, IM, Twitter, Other, Facebook
+| '''Kind of contact''' || The kind of contact: phone, email, website, social media and so on. || list<br />'''required''' || Phone, Fax, Email, Web, Mobile, Skype, IM, Twitter, Other, Facebook
 |-
 | '''Value''' || The phone number, email address, web address or account name. || text<br />'''required''' || 
 |-

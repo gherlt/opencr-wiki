@@ -127,16 +127,18 @@ Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per ling
 {| class="wikitable"
 ! Sezione !! Che cosa vi si inserisce
 |-
-| Indirizzo || L’indirizzo principale; in ''Modalità di modifica'', un link alla pagina ''Indirizzi'' con tutti gli indirizzi, ciascuno con il suo tipo e il periodo di validità
+| Immagini || Immagini della persona o dell’istituzione
+|-
+| Indirizzo || Gli indirizzi, il principale per primo, ciascuno con il suo tipo e il periodo di validità; in ''Modalità di modifica'', un link alla pagina ''Indirizzi'', dove si inseriscono e si modificano
 |-
 | Recapiti || Numeri di telefono, indirizzi e-mail, siti web
 |-
 | Attività || Che cosa fa la persona o l’istituzione: galleria, casa editrice, fotografo, curatore e così via
 |-
-| Persone e organizzazioni correlate || Collegamenti tra voci della rubrica, per esempio tra una persona e un’istituzione
+| Persone e organizzazioni correlate || Collegamenti tra voci della rubrica, per esempio tra una persona e un’istituzione, o tra un membro di una famiglia e la famiglia
 |-
 | Eventi correlati || Gli eventi a cui la voce ha partecipato, con il suo ruolo
 |-
 | Descrizione || Un testo sulla voce
 |}
-La pagina elenca anche dove la voce compare in altre schede. Questi elenchi si riempiono a partire da quelle schede (''Artisti nella collezione'' si può compilare anche qui): ''Relazioni con l’artista'', ''Pubblicazioni (come editore)'', ''Pubblicazioni (come autore)'' e un elenco per ogni altro ruolo, come ''Pubblicazioni (come curatore)'', ''Artisti nella collezione'', ''Opere possedute'' (dalla storia della proprietà delle opere), ''Persona o ente'' e ''Menzioni su opere''.
+La pagina elenca anche dove la voce compare in altre schede. Questi elenchi si riempiono a partire da quelle schede (''Artisti nella collezione'' si può compilare anche qui): ''Relazioni con l’artista'', ''Pubblicazioni (come editore)'', ''Pubblicazioni (come autore)'' e un elenco per ogni altro ruolo, come ''Pubblicazioni (come curatore)'', ''Artisti nella collezione'', ''Opere possedute o in deposito'' (dalla storia della proprietà delle opere), un elenco per ogni ruolo nella realizzazione delle opere, come ''Opere (come casa editrice)'', e ''Menzioni su opere''.

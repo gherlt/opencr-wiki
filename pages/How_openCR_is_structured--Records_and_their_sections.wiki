@@ -76,7 +76,7 @@ The artist's home page shows the main data. The sections are on the details page
 |-
 | Artist-specific tags || The artist's own keywords for grouping artworks
 |-
-| Works in collections || The museums, institutions and collectors that hold works by the artist
+| Objects in collections || The museums, institutions and collectors that hold works by the artist
 |}
 The biographies have a page of their own, ''About the artist'', with one text per language and kind (''Life'' or ''Art'').
 
@@ -127,19 +127,21 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 {| class="wikitable"
 ! Section !! What goes there
 |-
-| Address || The primary address; in ''Edit Mode'', a link to the page ''Addresses'' with all addresses, each with its type and period of validity
+| Pictures || Pictures of the person or institution
+|-
+| Address || The addresses, the primary one first, each with its type and period of validity; in ''Edit Mode'', a link to the page ''Addresses'', where they are entered and changed
 |-
 | Contact details || Phone numbers, email addresses, websites
 |-
 | Activities || What the person or institution does: gallery, publisher, photographer, curator and so on
 |-
-| Related persons and organizations || Links between directory entries, for example between a person and an institution
+| Related persons and organizations || Links between directory entries, for example between a person and an institution, or between a member of a family and the family
 |-
 | Related events || The events in which the entry took part, with its role
 |-
 | Description || A text about the entry
 |}
-The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' can also be filled here): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'' and one list for every other role, such as ''Publications (as editor)'', ''Artists in the collection'', ''Objects in property'' (from ownership histories), ''Agent'' and ''Named on works''.
+The page also lists where the entry appears in other records. These lists are filled from those records (''Artists in the collection'' can also be filled here): ''Relations with Artist'', ''Publications (as publisher)'', ''Publications (as author)'' and one list for every other role, such as ''Publications (as editor)'', ''Artists in the collection'', ''Objects owned or held'' (from ownership histories), one list for every role in the making of works, such as ''Objects (as publisher)'', and ''Named on objects''.
 </translate>
 
 {{Editor guide}}

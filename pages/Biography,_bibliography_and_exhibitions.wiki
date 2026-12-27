@@ -32,7 +32,7 @@ The page of an event (''Event details'') shows its name and kind, the '''Related
 
 <!--T:9-->
 == Pages of people and institutions ==
-Galleries, collectors, museums, printers, publishers and other people and institutions have a page of their own (''Directory details''). It shows their kind, their address as far as it is published, and their connection to the works in the catalogues: for example the works they owned ('''Objects in property''') or the works they printed or published. Because these pages cover all catalogues on openCR, a printer's page can list works by several artists.
+Galleries, collectors, museums, printers, publishers and other people and institutions have a page of their own, with their name as its heading. It shows their kind, their addresses as far as they are published, and their connection to the works in the catalogues: for example the works they owned ('''Objects owned or held''') or the works they printed or published. Because these pages cover all catalogues on openCR, a printer's page can list works by several artists.
 
 <!--T:10-->
 Information on owners is published only with their consent; private collectors often appear without a name, or not at all.

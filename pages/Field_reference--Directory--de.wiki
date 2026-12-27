@@ -11,11 +11,11 @@ Jedes Feld der Formulare im Bereich [[Directory/de|Adressbuch]], geordnet nach d
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Typ''' || „Privatperson“, „Private Organisation“ oder „Öffentliche Organisation“. || Liste<br />'''Pflicht''' || Privatperson, Private Organisation, Öffentliche Organisation
+| '''Typ''' || „Privatperson“, „Private Organisation“, „Öffentliche Organisation“ oder „Personengruppe“. || Liste<br />'''Pflicht''' || Privatperson, Private Organisation, Öffentliche Organisation, Personengruppe
 |-
-| '''Name 1''' || Bei einer Person: der Vorname. Bei einer Organisation: der vollständige Name. || Text<br />'''Pflicht''' || 
+| '''Vorname oder Name der Organisation''' || Bei einer Person: der Vorname. Bei einer Organisation oder Personengruppe: der vollständige Name. || Text<br />'''Pflicht''' || 
 |-
-| '''Name 2''' || Bei einer Person: der Nachname. Bei einer Organisation leer. || Text || 
+| '''Nachname, Abteilung oder übergeordnete Einrichtung''' || Bei einer Person: der Nachname. Bei einer Organisation: eine Abteilung oder die übergeordnete Einrichtung, falls vorhanden. || Text || 
 |-
 | '''[[Glossary/de#Alias|Alias]]''' || Kurzname, der in jeder Liste erscheint, in der der Eintrag gewählt werden kann, und das Adressbuch wird überall gewählt. Machen Sie ihn eindeutig und wiedererkennbar. || Text<br />'''Pflicht''' || 
 |-
@@ -88,7 +88,7 @@ Jedes Feld der Formulare im Bereich [[Directory/de|Adressbuch]], geordnet nach d
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
 |-
-| '''Art des Kontakts''' || Die Art des Kontakts: Telefon, E-Mail, Website, soziale Medien usw. || Liste || Telefon, Fax, E-Mail, Webseite, Handy, Skype, IM, Twitter, Andere, Facebook
+| '''Art des Kontakts''' || Die Art des Kontakts: Telefon, E-Mail, Website, soziale Medien usw. || Liste<br />'''Pflicht''' || Telefon, Fax, E-Mail, Webseite, Handy, Skype, IM, Twitter, Andere, Facebook
 |-
 | '''Wert''' || Die Telefonnummer, die E-Mail-Adresse, die Webadresse oder der Kontoname. || Text<br />'''Pflicht''' || 
 |-

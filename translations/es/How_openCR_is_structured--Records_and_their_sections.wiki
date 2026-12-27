@@ -127,16 +127,18 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 {| class="wikitable"
 ! Sección !! Qué se registra
 |-
-| Dirección || La dirección principal; en el ''Modo de edición'', un enlace a la página ''Direcciones'' con todas las direcciones, cada una con su tipo y su periodo de validez
+| Imágenes || Imágenes de la persona o la institución
+|-
+| Dirección || Las direcciones, la principal primero, cada una con su tipo y su periodo de validez; en el ''Modo de edición'', un enlace a la página ''Direcciones'', donde se introducen y se modifican
 |-
 | Información de contacto || Teléfonos, direcciones de correo electrónico, sitios web
 |-
 | Actividades || A qué se dedica la persona o institución: galería, editorial, fotógrafo, comisario, etc.
 |-
-| Personas y organizaciones relacionadas || Enlaces entre entradas del directorio, por ejemplo entre una persona y una institución
+| Personas y organizaciones relacionadas || Enlaces entre entradas del directorio, por ejemplo entre una persona y una institución, o entre un miembro de una familia y la familia
 |-
 | Eventos relacionados || Los eventos en los que participó la entrada, con su función
 |-
 | Descripción || Un texto sobre la entrada
 |}
-La página también enumera dónde aparece la entrada en otros registros. Estas listas se rellenan desde esos registros (''Artistas en la colección'' también puede rellenarse aquí): ''Relaciones con artistas'', ''Publicaciones (como editorial)'', ''Publicaciones (como autor)'' y una lista por cada otra función, como ''Publicaciones (como editor)'', ''Artistas en la colección'', ''Obras en propiedad'' (a partir de los historiales de propiedad), ''Partícipe'' y ''Mencionado en obras''.
+La página también enumera dónde aparece la entrada en otros registros. Estas listas se rellenan desde esos registros (''Artistas en la colección'' también puede rellenarse aquí): ''Relaciones con artistas'', ''Publicaciones (como editorial)'', ''Publicaciones (como autor)'' y una lista por cada otra función, como ''Publicaciones (como editor)'', ''Artistas en la colección'', ''Obras en propiedad o en depósito'' (a partir de los historiales de propiedad), una lista por cada función en la creación de obras, como ''Obras (como editorial)'', y ''Mencionado en obras''.

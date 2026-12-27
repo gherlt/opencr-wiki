@@ -32,7 +32,7 @@ La pagina di un evento (''Dettagli dell’evento'') ne mostra il nome e il tipo,
 
 <!--T:9-->
 == Pagine di persone e istituzioni ==
-Gallerie, collezionisti, musei, stampatori, editori e altre persone e istituzioni hanno una pagina propria (''Dettagli della voce della rubrica''). La pagina ne mostra il tipo, l’indirizzo, se è pubblicato, e il legame con le opere dei cataloghi: per esempio le opere possedute ('''Opere possedute''') o le opere stampate o pubblicate. Poiché queste pagine riguardano tutti i cataloghi di openCR, la pagina di uno stampatore può elencare opere di più artisti.
+Gallerie, collezionisti, musei, stampatori, editori e altre persone e istituzioni hanno una pagina propria, che ha per titolo il loro nome. La pagina ne mostra il tipo, gli indirizzi, se sono pubblicati, e il legame con le opere dei cataloghi: per esempio le opere possedute ('''Opere possedute o in deposito''') o le opere stampate o pubblicate. Poiché queste pagine riguardano tutti i cataloghi di openCR, la pagina di uno stampatore può elencare opere di più artisti.
 
 <!--T:10-->
 Le informazioni sui proprietari vengono pubblicate solo con il loro consenso; i collezionisti privati spesso compaiono senza nome, oppure non compaiono affatto.

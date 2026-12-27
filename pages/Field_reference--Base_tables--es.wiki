@@ -43,7 +43,7 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Tipos de biografía|Tipos de biografía]] (2)
 * [[#Tipos de comunicación|Tipos de comunicación]] (10)
 * [[#Tipos de dirección|Tipos de dirección]] (8)
-* [[#Tipos de directorio|Tipos de directorio]] (3)
+* [[#Tipos de directorio|Tipos de directorio]] (4)
 * [[#Tipos de edición|Tipos de edición]] (53)
 * [[#Tipos de entrada de la proveniencia|Tipos de entrada de la proveniencia]] (3)
 * [[#Tipos de etiqueta|Tipos de etiqueta]] (5)
@@ -2145,11 +2145,12 @@ Una imagen sin entrada es una foto normal de la obra tal como es ahora.
 == Tipos de directorio ==
 '''Se usa en:''' Directorio ([[Field reference/Directory/es#Datos principales|Datos principales]]).
 
-3 entradas:
+4 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * Particular
 * Organización privada
 * Organización pública
+* Grupo de personas
 </div>
 
 == Tipos de edición ==
