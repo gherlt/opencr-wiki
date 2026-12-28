@@ -102,7 +102,7 @@ Le caselle di privacy valgono per tutte le opere contemporaneamente. Per nascond
 
 <!--T:13-->
 == Comune a più cataloghi ==
-Poiché la rubrica è comune, una voce può essere usata nei cataloghi di più artisti: qualsiasi catalogo può usare una voce pubblica. Una voce si può anche collegare ai cataloghi di determinati artisti. I curatori di un catalogo collegato possono modificare la voce, e vederla e usarla anche finché non è pubblica; per ogni altra voce, si rivolga all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. ''Creazione semplice di una voce della rubrica'' collega una nuova voce all’artista per cui viene creata. Nella pagina ''Rubrica'' del ''Menu PRO'', una voce pubblica di un’organizzazione privata o pubblica, il cui indirizzo principale ha un paese, si può collegare al catalogo dell’artista con ''Collega'' o scollegare con ''Scollega''; le persone, i gruppi di persone e le voci non pubbliche non vi sono elencati.
+Poiché la rubrica è comune, una voce può essere usata nei cataloghi di più artisti: qualsiasi catalogo può usare una voce pubblica. Una voce si può anche collegare ai cataloghi di determinati artisti. I curatori di un catalogo collegato possono modificare la voce, e vederla e usarla anche finché non è pubblica; per ogni altra voce, si rivolga all’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]]. ''Creazione semplice di una voce della rubrica'' collega una nuova voce all’artista per cui viene creata. Nella pagina ''Rubrica'' del ''Menu PRO'' si collegano le voci al catalogo dell’artista con ''Collega'' e si scollegano con ''Scollega''. La pagina elenca tutte le organizzazioni che lei può vedere, e le persone e i gruppi di persone che sono pubblici. I filtri trovano una voce per nome, tipo, attività, ruolo nel catalogo, paese e città; ''Collegata a questo artista'' mostra solo le voci collegate, o solo le altre.
 * Questo collegamento non esprime un rapporto. Per registrare che una galleria rappresenta un artista, aggiunga invece una relazione nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]].
 
 <!--T:14-->
@@ -110,9 +110,23 @@ Le modifiche a una voce comune compaiono in tutti i cataloghi che la usano. Le v
 
 <!--T:19-->
 == Elenchi di persone e istituzioni ==
-Quattro elenchi già pronti mostrano chi è nominato nel catalogo di un artista. Nel [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr, apra il ''[[Glossary/it#PROMenu|Menu PRO]]'' dell’artista e faccia clic su ''Rubrica''. La pagina si chiama ''Elenchi della rubrica''; possono aprirla solo i curatori del catalogo.
+Dodici elenchi già pronti mostrano chi è nominato nel catalogo di un artista. Nel [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr, apra il ''[[Glossary/it#PROMenu|Menu PRO]]'' dell’artista e faccia clic su ''Rubrica''. La pagina si chiama ''Elenchi della rubrica''; possono aprirla solo i curatori del catalogo.
 {| class="wikitable"
 ! Elenco !! Chi vi figura !! Da dove vengono i dati
+|-
+| ''Indice dei nomi'' || tutti quelli che il catalogo nomina, per lettera, con ogni ruolo || tutti i punti indicati nelle righe seguenti
+|-
+| ''Relazioni'' || che cosa sono le voci per l’artista, e le relazioni tra le voci || le relazioni nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]] e nelle pagine delle voci
+|-
+| ''Stampatori, editori e altri ruoli, con le loro opere'' || chi ha un ruolo nelle opere, con il numero di opere e gli anni || ''Persone ed enti'' delle [[Objects/it#Persone e storia|opere]]
+|-
+| ''Organizzatori e altri partecipanti agli eventi'' || organizzatori, curatori e altri partecipanti, senza i prestatori || le [[Events/it#Chi ha partecipato|persone e istituzioni]] degli eventi
+|-
+| ''Fotografi, con le loro immagini'' || i fotografi, con il numero di immagini e di immagini che non mostrano il nome || il [[Objects/it#Il fotografo|fotografo]] di ogni immagine
+|-
+| ''Editori e altri partecipanti alla bibliografia'' || case editrici, curatori e altri collaboratori, senza gli autori || i [[Publications/it#Collaboratori|collaboratori]] delle pubblicazioni nella bibliografia dell’artista
+|-
+| ''Autori che hanno scritto sull’artista'' || gli autori, ciascuno con le sue pubblicazioni sull’artista || i [[Publications/it#Collaboratori|collaboratori]] delle pubblicazioni nella bibliografia dell’artista
 |-
 | ''Gallerie dell’artista'' || le voci che hanno con l’artista la relazione ''Gallerista'' o ''Gallerista (coop.)'' || ''Artista - Relazioni con la rubrica'' nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]]
 |-
@@ -120,15 +134,22 @@ Quattro elenchi già pronti mostrano chi è nominato nel catalogo di un artista.
 |-
 | ''Proprietari con le loro opere'' || i proprietari attuali, ciascuno con le sue opere || la [[Objects/it#Provenienza|storia della proprietà]] delle opere
 |-
-| ''Autori che hanno scritto sull’artista'' || gli autori, ciascuno con le sue pubblicazioni sull’artista || i [[Publications/it#Collaboratori|collaboratori]] delle pubblicazioni nella bibliografia dell’artista
+| ''Case d’asta, mercanti, venditori e acquirenti, con le loro vendite'' || case d’asta, mercanti, venditori e acquirenti, ciascuno con le vendite || ''Transazioni'' delle [[Objects/it#Persone e storia|opere]]
+|-
+| ''Prestatori, con le esposizioni e le opere'' || i prestatori, ciascuno con le esposizioni e le opere prestate || le [[Events/it#Opere esposte|opere esposte]] e le persone e istituzioni delle esposizioni
 |}
 Gli elenchi nascono dai suoi dati. Se manca qualcuno, lo inserisca nel punto indicato nella terza colonna.
 
 <!--T:20-->
-I '''filtri''' stanno sopra ogni elenco: ''Ordine'', ''Tipo di voce'', ''Paese'', ''Attività'' e ''Schede mostrate'' e, per proprietari e autori, anche ''Contenuto'', dove ''Solo nomi e quantità'' tralascia le opere o le pubblicazioni. Ogni filtro offre solo ciò che compare nell’elenco; ''(senza paese)'' e ''(senza attività)'' trovano le voci a cui manca questo dato. ''Mostra'' applica i filtri, ''Reimposta'' li toglie. Un elenco filtrato ha un proprio indirizzo web, quindi può salvarlo tra i preferiti.
+I '''filtri''' stanno sopra ogni elenco: ''Ordine'', ''Tipo di voce'', ''Paese'', ''Attività'' e ''Schede mostrate''. Dove sotto i nomi stanno opere, eventi o pubblicazioni c’è anche ''Contenuto'': ''Solo nomi e quantità'' li tralascia. Alcuni elenchi hanno filtri propri, come ''Ruolo'', ''Anno'' o ''Tipo di evento''. Ogni filtro offre solo ciò che compare nell’elenco; ''(senza paese)'' e ''(senza attività)'' trovano le voci a cui manca questo dato. ''Mostra'' applica i filtri, ''Reimposta'' li toglie. Un elenco filtrato ha un proprio indirizzo web, quindi può salvarlo tra i preferiti.
 
 <!--T:21-->
 ''Stampa'', ''File CSV (Excel)'' e ''File XML'' danno l’elenco così come lo ha filtrato: una pagina senza menu da stampare, una tabella per un foglio di calcolo e un file per altri programmi. '''Prima di consegnare un elenco ad altri,''' scelga ''Solo pubbliche'' in ''Schede mostrate''; altrimenti nomina anche voci che non sono pubbliche.
+
+<!--T:23-->
+'''Altri due elenchi controllano le voci.''' Sono un aiuto per il suo lavoro; non è obbligatorio correggere ciò che mostrano.
+* ''Dati mancanti'' nomina le voci del catalogo senza attività, città, paese, indirizzo web o data di nascita o di fondazione.
+* ''Questioni in sospeso'' trova le voci che il catalogo nomina ma che non sono collegate all’artista, le voci collegate che non nomina, quelle che nessun catalogo usa, e le voci con lo stesso nome o quasi, che possono essere [[#Prima di creare una voce|doppioni]].
 
 <!--T:15-->
 == Prima della pubblicazione ==

@@ -102,7 +102,7 @@ Die Datenschutz-Haken wirken für alle Werke zugleich. Um nur einen Eintrag in d
 
 <!--T:13-->
 == Gemeinsam für mehrere Werkverzeichnisse ==
-Da das Adressbuch gemeinsam ist, kann ein Eintrag in den Werkverzeichnissen mehrerer Künstler verwendet werden: Jedes Werkverzeichnis kann einen öffentlichen Eintrag verwenden. Ein Eintrag kann außerdem mit Werkverzeichnissen von Künstlern verknüpft werden. Die Bearbeiter eines verknüpften Werkverzeichnisses dürfen den Eintrag bearbeiten und ihn sehen und verwenden, auch solange er nicht öffentlich ist; für jeden anderen Eintrag wenden Sie sich an den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]]. ''Adressbuch-Erstellung'' verknüpft einen neuen Eintrag mit dem Künstler, für den er angelegt wird. Auf der Seite ''Adressbuch'' im ''PRO-Menü'' lässt sich ein öffentlicher Eintrag einer privaten oder öffentlichen Organisation, deren Hauptadresse ein Land angibt, mit ''Verknüpfen'' mit dem Werkverzeichnis des Künstlers verknüpfen oder mit ''Verknüpfung lösen'' wieder davon lösen; Personen, Personengruppen und nicht öffentliche Einträge sind dort nicht aufgeführt.
+Da das Adressbuch gemeinsam ist, kann ein Eintrag in den Werkverzeichnissen mehrerer Künstler verwendet werden: Jedes Werkverzeichnis kann einen öffentlichen Eintrag verwenden. Ein Eintrag kann außerdem mit Werkverzeichnissen von Künstlern verknüpft werden. Die Bearbeiter eines verknüpften Werkverzeichnisses dürfen den Eintrag bearbeiten und ihn sehen und verwenden, auch solange er nicht öffentlich ist; für jeden anderen Eintrag wenden Sie sich an den [[Glossary/de#PlatformAdministrator|Plattform-Administrator]]. ''Adressbuch-Erstellung'' verknüpft einen neuen Eintrag mit dem Künstler, für den er angelegt wird. Auf der Seite ''Adressbuch'' im ''PRO-Menü'' verknüpfen Sie Einträge mit ''Verknüpfen'' mit dem Werkverzeichnis des Künstlers und lösen sie mit ''Verknüpfung lösen'' wieder davon. Die Seite führt alle Organisationen auf, die Sie sehen dürfen, und die Personen und Personengruppen, die öffentlich sind. Filter finden einen Eintrag nach Name, Art, Aktivität, Rolle im Werkverzeichnis, Land und Ort; ''Mit diesem Künstler verknüpft'' zeigt nur die verknüpften Einträge oder nur die übrigen.
 * Diese Verknüpfung ist keine Beziehung. Um festzuhalten, dass eine Galerie einen Künstler vertritt, fügen Sie stattdessen auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]] eine Beziehung hinzu.
 
 <!--T:14-->
@@ -110,9 +110,23 @@ Da das Adressbuch gemeinsam ist, kann ein Eintrag in den Werkverzeichnissen mehr
 
 <!--T:19-->
 == Listen der Personen und Institutionen ==
-Vier fertige Listen zeigen, wer im Werkverzeichnis eines Künstlers genannt ist. Öffnen Sie auf der [[Glossary/de#EditorsSite|Website der Bearbeiter]], artist.open.cr, das ''[[Glossary/de#PROMenu|PRO-Menü]]'' des Künstlers und klicken Sie auf ''Adressen''. Die Seite heißt ''Adressbuch-Listen''; nur die Bearbeiter des Werkverzeichnisses können sie öffnen.
+Zwölf fertige Listen zeigen, wer im Werkverzeichnis eines Künstlers genannt ist. Öffnen Sie auf der [[Glossary/de#EditorsSite|Website der Bearbeiter]], artist.open.cr, das ''[[Glossary/de#PROMenu|PRO-Menü]]'' des Künstlers und klicken Sie auf ''Adressen''. Die Seite heißt ''Adressbuch-Listen''; nur die Bearbeiter des Werkverzeichnisses können sie öffnen.
 {| class="wikitable"
 ! Liste !! Wer darin steht !! Woher die Liste es nimmt
+|-
+| ''Namensverzeichnis'' || alle, die das Werkverzeichnis nennt, nach Buchstaben, mit jeder Rolle || alle Stellen, die in den Zeilen darunter stehen
+|-
+| ''Beziehungen'' || was die Einträge für den Künstler sind, und die Beziehungen zwischen den Einträgen || die Beziehungen auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]] und auf den Seiten der Einträge
+|-
+| ''Drucker, Verleger und weitere Rollen, mit ihren Werken'' || wer eine Rolle bei den Werken hat, mit der Anzahl der Werke und den Jahren || ''Beteiligte'' der [[Objects/de#Personen und Geschichte|Werke]]
+|-
+| ''Veranstalter und weitere Beteiligte der Ereignisse'' || Veranstalter, Kuratoren und andere Teilnehmer, ohne die Leihgeber || die [[Events/de#Wer teilgenommen hat|Personen und Institutionen]] der Ereignisse
+|-
+| ''Fotografen mit ihren Bildern'' || die Fotografen, mit der Anzahl der Bilder und der Bilder, die den Namen nicht zeigen || der [[Objects/de#Der Fotograf|Fotograf]] jedes Bildes
+|-
+| ''Verlage und weitere Beteiligte der Literatur'' || Verlage, Herausgeber und andere Mitwirkende, ohne die Autoren || die [[Publications/de#Mitwirkende|Mitwirkenden]] der Publikationen in der Bibliographie des Künstlers
+|-
+| ''Autoren, die über den Künstler geschrieben haben'' || die Autoren, jeweils mit ihren Publikationen über den Künstler || die [[Publications/de#Mitwirkende|Mitwirkenden]] der Publikationen in der Bibliographie des Künstlers
 |-
 | ''Galerien des Künstlers'' || die Einträge mit der Beziehung ''Galerist'' oder ''Galerist (koop.)'' zum Künstler || ''Künstler - Beziehungen Adressbuch'' auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]]
 |-
@@ -120,15 +134,22 @@ Vier fertige Listen zeigen, wer im Werkverzeichnis eines Künstlers genannt ist.
 |-
 | ''Besitzer mit ihren Werken'' || die heutigen Besitzer, jeweils mit ihren Werken || die [[Objects/de#Provenienz|Provenienz]] der Werke
 |-
-| ''Autoren, die über den Künstler geschrieben haben'' || die Autoren, jeweils mit ihren Publikationen über den Künstler || die [[Publications/de#Mitwirkende|Mitwirkenden]] der Publikationen in der Bibliographie des Künstlers
+| ''Auktionshäuser, Händler, Verkäufer und Käufer mit ihren Verkäufen'' || Auktionshäuser, Händler, Verkäufer und Käufer, jeweils mit den Verkäufen || ''Transaktionen'' der [[Objects/de#Personen und Geschichte|Werke]]
+|-
+| ''Leihgeber mit den Ausstellungen und Werken'' || die Leihgeber, jeweils mit den Ausstellungen und den geliehenen Werken || die [[Events/de#Gezeigte Werke|gezeigten Werke]] und die Personen und Institutionen der Ausstellungen
 |}
 Die Listen entstehen aus Ihren Daten. Fehlt jemand, tragen Sie die Person oder Institution an der Stelle ein, die in der dritten Spalte steht.
 
 <!--T:20-->
-'''Filter''' stehen über jeder Liste: ''Reihenfolge'', ''Art des Eintrags'', ''Land'', ''Aktivität'' und ''Angezeigte Datensätze'', bei Besitzern und Autoren auch ''Inhalt'', wo ''Nur Namen und Anzahl'' die Werke oder Publikationen weglässt. Jeder Filter bietet nur an, was in der Liste vorkommt; ''(ohne Land)'' und ''(ohne Aktivität)'' finden die Einträge, denen diese Angabe fehlt. ''Anzeigen'' wendet die Filter an, ''Zurücksetzen'' entfernt sie. Eine gefilterte Liste hat eine eigene Webadresse, Sie können sie also als Lesezeichen speichern.
+'''Filter''' stehen über jeder Liste: ''Reihenfolge'', ''Art des Eintrags'', ''Land'', ''Aktivität'' und ''Angezeigte Datensätze''. Wo Werke, Ereignisse oder Publikationen unter den Namen stehen, gibt es auch ''Inhalt'': ''Nur Namen und Anzahl'' lässt sie weg. Manche Listen haben eigene Filter, etwa ''Rolle'', ''Jahr'' oder ''Art des Ereignisses''. Jeder Filter bietet nur an, was in der Liste vorkommt; ''(ohne Land)'' und ''(ohne Aktivität)'' finden die Einträge, denen diese Angabe fehlt. ''Anzeigen'' wendet die Filter an, ''Zurücksetzen'' entfernt sie. Eine gefilterte Liste hat eine eigene Webadresse, Sie können sie also als Lesezeichen speichern.
 
 <!--T:21-->
 ''Drucken'', ''CSV-Datei (Excel)'' und ''XML-Datei'' geben die Liste so aus, wie Sie sie gefiltert haben: eine Seite ohne Menüs zum Drucken, eine Tabelle für ein Tabellenprogramm und eine Datei für andere Programme. '''Bevor Sie eine Liste weitergeben,''' stellen Sie ''Angezeigte Datensätze'' auf ''Nur öffentliche''; sonst nennt sie auch Einträge, die nicht öffentlich sind.
+
+<!--T:23-->
+'''Zwei weitere Listen prüfen die Einträge.''' Sie helfen Ihnen bei der eigenen Arbeit; Sie müssen nicht alles berichtigen, was sie zeigen.
+* ''Fehlende Angaben'' nennt die Einträge des Werkverzeichnisses ohne Aktivität, Ort, Land, Webadresse oder Geburts- oder Gründungsdatum.
+* ''Lose Enden'' findet die Einträge, die das Werkverzeichnis nennt, die aber nicht mit dem Künstler verknüpft sind, die verknüpften Einträge, die es nicht nennt, die Einträge, die kein Werkverzeichnis verwendet, und Einträge mit gleichem oder fast gleichem Namen, die [[#Bevor Sie einen Eintrag anlegen|doppelt]] sein können.
 
 <!--T:15-->
 == Vor dem Veröffentlichen ==

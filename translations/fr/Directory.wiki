@@ -102,7 +102,7 @@ Les cases de confidentialité agissent sur toutes les œuvres à la fois. Pour n
 
 <!--T:13-->
 == Partage entre les catalogues ==
-Comme le carnet d’adresses est commun, une entrée peut servir dans les catalogues de plusieurs artistes : tout catalogue peut utiliser une entrée publique. Une entrée peut aussi être associée à des catalogues d’artistes. Les rédacteurs d’un catalogue associé peuvent modifier l’entrée, et la voir et l’utiliser même tant qu’elle n’est pas publique ; pour toute autre entrée, adressez-vous à l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]]. ''Création simple d’une entrée du carnet d’adresses'' associe la nouvelle entrée à l’artiste pour lequel elle est créée. Sur la page ''Carnet d’adresses'' du ''Menu PRO'', une entrée publique d’une organisation privée ou publique dont l’adresse principale indique un pays peut être associée au catalogue de l’artiste avec ''Associer'', ou en être séparée avec ''Dissocier'' ; les personnes, les groupes de personnes et les entrées qui ne sont pas publiques n’y figurent pas.
+Comme le carnet d’adresses est commun, une entrée peut servir dans les catalogues de plusieurs artistes : tout catalogue peut utiliser une entrée publique. Une entrée peut aussi être associée à des catalogues d’artistes. Les rédacteurs d’un catalogue associé peuvent modifier l’entrée, et la voir et l’utiliser même tant qu’elle n’est pas publique ; pour toute autre entrée, adressez-vous à l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]]. ''Création simple d’une entrée du carnet d’adresses'' associe la nouvelle entrée à l’artiste pour lequel elle est créée. Sur la page ''Carnet d’adresses'' du ''Menu PRO'', vous associez des entrées au catalogue de l’artiste avec ''Associer'' et les en séparez avec ''Dissocier''. La page énumère toutes les organisations que vous pouvez voir, ainsi que les personnes et les groupes de personnes qui sont publics. Des filtres trouvent une entrée par son nom, son type, son activité, son rôle dans le catalogue, son pays et sa ville ; ''Associée à cet artiste'' ne montre que les entrées associées, ou que les autres.
 * Ce lien n’est pas une relation. Pour enregistrer qu’une galerie représente un artiste, ajoutez plutôt une relation sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]].
 
 <!--T:14-->
@@ -110,9 +110,23 @@ Les modifications d’une entrée commune se répercutent dans tous les catalogu
 
 <!--T:19-->
 == Listes des personnes et des institutions ==
-Quatre listes toutes prêtes montrent qui est nommé dans le catalogue d’un artiste. Sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr, ouvrez le ''[[Glossary/fr#PROMenu|Menu PRO]]'' de l’artiste et cliquez sur ''Carnet d’adresses''. La page s’appelle ''Listes du carnet d’adresses'' ; seuls les rédacteurs du catalogue peuvent l’ouvrir.
+Douze listes toutes prêtes montrent qui est nommé dans le catalogue d’un artiste. Sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr, ouvrez le ''[[Glossary/fr#PROMenu|Menu PRO]]'' de l’artiste et cliquez sur ''Carnet d’adresses''. La page s’appelle ''Listes du carnet d’adresses'' ; seuls les rédacteurs du catalogue peuvent l’ouvrir.
 {| class="wikitable"
 ! Liste !! Qui y figure !! D’où viennent les données
+|-
+| ''Index des noms'' || tous ceux que le catalogue nomme, par lettre, avec chaque rôle || tous les endroits indiqués dans les lignes suivantes
+|-
+| ''Relations'' || ce que les entrées sont pour l’artiste, et les relations entre les entrées || les relations sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]] et sur les pages des entrées
+|-
+| ''Imprimeurs, éditeurs et autres rôles, avec leurs œuvres'' || ceux qui ont un rôle dans les œuvres, avec le nombre d’œuvres et les années || ''Intervenants'' des [[Objects/fr#Personnes et histoire|œuvres]]
+|-
+| ''Organisateurs et autres participants aux événements'' || organisateurs, commissaires et autres participants, sans les prêteurs || les [[Events/fr#Qui a participé|personnes et institutions]] des événements
+|-
+| ''Photographes, avec leurs images'' || les photographes, avec le nombre d’images et d’images qui n’affichent pas le nom || le [[Objects/fr#Le photographe|photographe]] de chaque image
+|-
+| ''Éditeurs et autres participants à la bibliographie'' || maisons d’édition, directeurs d’ouvrage et autres contributeurs, sans les auteurs || les [[Publications/fr#Contributeurs|contributeurs]] des publications de la bibliographie de l’artiste
+|-
+| ''Auteurs qui ont écrit sur l’artiste'' || les auteurs, chacun avec ses publications sur l’artiste || les [[Publications/fr#Contributeurs|contributeurs]] des publications de la bibliographie de l’artiste
 |-
 | ''Galeries de l’artiste'' || les entrées qui ont avec l’artiste la relation ''Galeriste'' ou ''Galeriste (coop.)'' || ''Artiste - Relations avec le carnet d’adresses'' sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]]
 |-
@@ -120,15 +134,22 @@ Quatre listes toutes prêtes montrent qui est nommé dans le catalogue d’un ar
 |-
 | ''Propriétaires avec leurs œuvres'' || les propriétaires actuels, chacun avec ses œuvres || la [[Objects/fr#Provenance|provenance]] des œuvres
 |-
-| ''Auteurs qui ont écrit sur l’artiste'' || les auteurs, chacun avec ses publications sur l’artiste || les [[Publications/fr#Contributeurs|contributeurs]] des publications de la bibliographie de l’artiste
+| ''Maisons de vente, marchands, vendeurs et acheteurs, avec leurs ventes'' || maisons de vente, marchands, vendeurs et acheteurs, chacun avec les ventes || ''Transactions'' des [[Objects/fr#Personnes et histoire|œuvres]]
+|-
+| ''Prêteurs, avec les expositions et les œuvres'' || les prêteurs, chacun avec les expositions et les œuvres prêtées || les [[Events/fr#Œuvres présentées|œuvres présentées]] et les personnes et institutions des expositions
 |}
 Les listes sont faites à partir de vos données. S’il manque quelqu’un, saisissez-le à l’endroit indiqué dans la troisième colonne.
 
 <!--T:20-->
-Les '''filtres''' se trouvent au-dessus de chaque liste : ''Ordre'', ''Type d’entrée'', ''Pays'', ''Activité'' et ''Fiches affichées'' et, pour les propriétaires et les auteurs, aussi ''Contenu'', où ''Noms et nombres seulement'' laisse de côté les œuvres ou les publications. Chaque filtre ne propose que ce qui figure dans la liste ; ''(sans pays)'' et ''(sans activité)'' trouvent les entrées auxquelles cette donnée manque. ''Afficher'' applique les filtres, ''Réinitialiser'' les retire. Une liste filtrée a sa propre adresse web : vous pouvez l’enregistrer dans vos favoris.
+Les '''filtres''' se trouvent au-dessus de chaque liste : ''Ordre'', ''Type d’entrée'', ''Pays'', ''Activité'' et ''Fiches affichées''. Là où des œuvres, des événements ou des publications figurent sous les noms, il y a aussi ''Contenu'' : ''Noms et nombres seulement'' les laisse de côté. Certaines listes ont leurs propres filtres, comme ''Rôle'', ''Année'' ou ''Type d’événement''. Chaque filtre ne propose que ce qui figure dans la liste ; ''(sans pays)'' et ''(sans activité)'' trouvent les entrées auxquelles cette donnée manque. ''Afficher'' applique les filtres, ''Réinitialiser'' les retire. Une liste filtrée a sa propre adresse web : vous pouvez l’enregistrer dans vos favoris.
 
 <!--T:21-->
 ''Imprimer'', ''Fichier CSV (Excel)'' et ''Fichier XML'' donnent la liste telle que vous l’avez filtrée : une page sans menus à imprimer, un tableau pour un tableur et un fichier pour d’autres programmes. '''Avant de transmettre une liste,''' choisissez ''Publiques seulement'' sous ''Fiches affichées'' ; sinon, elle nomme aussi des entrées qui ne sont pas publiques.
+
+<!--T:23-->
+'''Deux autres listes vérifient les entrées.''' Elles vous aident dans votre propre travail ; vous n’êtes pas obligé de corriger ce qu’elles montrent.
+* ''Données manquantes'' nomme les entrées du catalogue sans activité, ville, pays, adresse web ou date de naissance ou de fondation.
+* ''Points en suspens'' trouve les entrées que le catalogue nomme mais qui ne sont pas associées à l’artiste, les entrées associées qu’il ne nomme pas, celles qu’aucun catalogue n’utilise, et les entrées portant le même nom ou presque, qui peuvent être des [[#Avant de créer une entrée|doublons]].
 
 <!--T:15-->
 == Avant de publier ==

@@ -102,7 +102,7 @@ Las casillas de privacidad actúan sobre todas las obras a la vez. Para ocultar 
 
 <!--T:13-->
 == Compartido entre catálogos ==
-Como el directorio es compartido, una entrada puede usarse en los catálogos de varios artistas: cualquier catálogo puede usar una entrada pública. Una entrada también puede vincularse a catálogos de artistas. Los editores de un catálogo vinculado pueden editar la entrada, y verla y usarla aunque no sea pública; para cualquier otra entrada, pregunte al [[Glossary/es#PlatformAdministrator|administrador de la plataforma]]. ''Creación rápida de directorio'' vincula una entrada nueva al artista para el que se crea. En la página ''Libreta de direcciones'' del ''Menú PRO'', una entrada pública de una organización privada o pública cuya dirección principal tiene un país puede vincularse al catálogo del artista con ''Vincular'', o desvincularse con ''Desvincular''; las personas, los grupos de personas y las entradas que no son públicas no aparecen allí.
+Como el directorio es compartido, una entrada puede usarse en los catálogos de varios artistas: cualquier catálogo puede usar una entrada pública. Una entrada también puede vincularse a catálogos de artistas. Los editores de un catálogo vinculado pueden editar la entrada, y verla y usarla aunque no sea pública; para cualquier otra entrada, pregunte al [[Glossary/es#PlatformAdministrator|administrador de la plataforma]]. ''Creación rápida de directorio'' vincula una entrada nueva al artista para el que se crea. En la página ''Libreta de direcciones'' del ''Menú PRO'' se vinculan entradas al catálogo del artista con ''Vincular'' y se desvinculan con ''Desvincular''. La página enumera todas las organizaciones que usted puede ver, y las personas y los grupos de personas que son públicos. Los filtros encuentran una entrada por nombre, tipo, actividad, función en el catálogo, país y ciudad; ''Vinculada a este artista'' muestra solo las entradas vinculadas, o solo las demás.
 * Este vínculo no es una relación. Para registrar que una galería representa a un artista, añada en su lugar una relación en la [[Artists/es#Contactos, relaciones y colecciones|página del artista]].
 
 <!--T:14-->
@@ -110,9 +110,23 @@ Los cambios en una entrada compartida aparecen en todos los catálogos que la us
 
 <!--T:19-->
 == Listados de personas e instituciones ==
-Cuatro listados ya preparados muestran quién aparece en el catálogo de un artista. En el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr, abra el ''[[Glossary/es#PROMenu|Menú PRO]]'' del artista y haga clic en ''Directorio''. La página se llama ''Listados del directorio''; solo pueden abrirla los editores del catálogo.
+Doce listados ya preparados muestran quién aparece en el catálogo de un artista. En el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr, abra el ''[[Glossary/es#PROMenu|Menú PRO]]'' del artista y haga clic en ''Directorio''. La página se llama ''Listados del directorio''; solo pueden abrirla los editores del catálogo.
 {| class="wikitable"
 ! Listado !! Quién figura en él !! De dónde lo toma
+|-
+| ''Índice de nombres'' || todos los que nombra el catálogo, por letra, con cada función || todos los lugares que indican las filas siguientes
+|-
+| ''Relaciones'' || lo que las entradas son para el artista, y las relaciones entre las entradas || las relaciones de la [[Artists/es#Contactos, relaciones y colecciones|página del artista]] y de las páginas de las entradas
+|-
+| ''Impresores, editores y otras funciones, con sus obras'' || quienes tienen una función en las obras, con el número de obras y los años || ''Partícipes'' de las [[Objects/es#Personas e historia|obras]]
+|-
+| ''Organizadores y otros participantes en eventos'' || organizadores, comisarios y otros participantes, sin los prestadores || las [[Events/es#Quién participó|personas e instituciones]] de los eventos
+|-
+| ''Fotógrafos, con sus imágenes'' || los fotógrafos, con el número de imágenes y de imágenes que no muestran el nombre || el [[Objects/es#El fotógrafo|fotógrafo]] de cada imagen
+|-
+| ''Editoriales y otros participantes en la bibliografía'' || editoriales, editores y otros colaboradores, sin los autores || los [[Publications/es#Colaboradores|colaboradores]] de las publicaciones de la bibliografía del artista
+|-
+| ''Autores que han escrito sobre el artista'' || los autores, cada uno con sus publicaciones sobre el artista || los [[Publications/es#Colaboradores|colaboradores]] de las publicaciones de la bibliografía del artista
 |-
 | ''Galerías del artista'' || las entradas con la relación ''Galerista'' o ''Galerista (coop.)'' con el artista || ''Artista - Relaciones con el directorio'' en la [[Artists/es#Contactos, relaciones y colecciones|página del artista]]
 |-
@@ -120,15 +134,22 @@ Cuatro listados ya preparados muestran quién aparece en el catálogo de un arti
 |-
 | ''Propietarios con sus obras'' || los propietarios actuales, cada uno con sus obras || el [[Objects/es#Proveniencia|historial de propiedad]] de las obras
 |-
-| ''Autores que han escrito sobre el artista'' || los autores, cada uno con sus publicaciones sobre el artista || los [[Publications/es#Colaboradores|colaboradores]] de las publicaciones de la bibliografía del artista
+| ''Casas de subastas, marchantes, vendedores y compradores, con sus ventas'' || casas de subastas, marchantes, vendedores y compradores, cada uno con las ventas || ''Transacciones'' de las [[Objects/es#Personas e historia|obras]]
+|-
+| ''Prestadores, con las exposiciones y las obras'' || los prestadores, cada uno con las exposiciones y las obras prestadas || las [[Events/es#Obras mostradas|obras mostradas]] y las personas e instituciones de las exposiciones
 |}
 Los listados se forman con sus datos. Si falta alguien, introdúzcalo en el lugar que indica la tercera columna.
 
 <!--T:20-->
-Los '''filtros''' están encima de cada listado: ''Orden'', ''Tipo de entrada'', ''País'', ''Actividad'' y ''Registros mostrados'' y, para propietarios y autores, también ''Contenido'', donde ''Solo nombres y cantidades'' omite las obras o las publicaciones. Cada filtro ofrece solo lo que aparece en el listado; ''(sin país)'' y ''(sin actividad)'' encuentran las entradas a las que les falta ese dato. ''Mostrar'' aplica los filtros y ''Restablecer'' los quita. Un listado filtrado tiene su propia dirección web, así que puede guardarlo como marcador.
+Los '''filtros''' están encima de cada listado: ''Orden'', ''Tipo de entrada'', ''País'', ''Actividad'' y ''Registros mostrados''. Donde hay obras, eventos o publicaciones bajo los nombres, está también ''Contenido'': ''Solo nombres y cantidades'' los omite. Algunos listados tienen filtros propios, como ''Función'', ''Año'' o ''Tipo de evento''. Cada filtro ofrece solo lo que aparece en el listado; ''(sin país)'' y ''(sin actividad)'' encuentran las entradas a las que les falta ese dato. ''Mostrar'' aplica los filtros y ''Restablecer'' los quita. Un listado filtrado tiene su propia dirección web, así que puede guardarlo como marcador.
 
 <!--T:21-->
 ''Imprimir'', ''Archivo CSV (Excel)'' y ''Archivo XML'' dan el listado tal como lo ha filtrado: una página sin menús para imprimir, una tabla para un programa de hojas de cálculo y un archivo para otros programas. '''Antes de entregar un listado a otras personas,''' elija ''Solo públicos'' en ''Registros mostrados''; de lo contrario, nombra también entradas que no son públicas.
+
+<!--T:23-->
+'''Otros dos listados comprueban las entradas.''' Son una ayuda para su propio trabajo; no es obligatorio corregir lo que muestran.
+* ''Datos que faltan'' nombra las entradas del catálogo sin actividad, ciudad, país, dirección web o fecha de nacimiento o fundación.
+* ''Cabos sueltos'' encuentra las entradas que el catálogo nombra pero que no están vinculadas al artista, las entradas vinculadas que no nombra, las que ningún catálogo usa, y las entradas con el mismo nombre o casi el mismo, que pueden estar [[#Antes de crear una entrada|duplicadas]].
 
 <!--T:15-->
 == Antes de publicar ==

@@ -102,7 +102,7 @@ The privacy ticks work across all artworks at once. To hide just one entry of on
 
 <!--T:13-->
 == Shared between catalogues ==
-Because the directory is shared, an entry can be used in several artists' catalogues: any catalogue can use a public entry. An entry can also be linked to artists' catalogues. The editors of a linked catalogue may edit the entry, and see and use it even while it is not public; for any other entry, ask the [[Glossary#PlatformAdministrator|platform administrator]]. ''Easy directory creation'' links a new entry to the artist it is created for. On the page ''Address Book'' in the ''PRO menu'', a public entry of a private or public organisation whose primary address has a country can be linked to the artist's catalogue with ''Link'', or unlinked with ''Unlink''; persons, groups of persons and entries that are not public are not listed there.
+Because the directory is shared, an entry can be used in several artists' catalogues: any catalogue can use a public entry. An entry can also be linked to artists' catalogues. The editors of a linked catalogue may edit the entry, and see and use it even while it is not public; for any other entry, ask the [[Glossary#PlatformAdministrator|platform administrator]]. ''Easy directory creation'' links a new entry to the artist it is created for. On the page ''Address Book'' in the ''PRO menu'' you link entries to the artist's catalogue with ''Link'' and take the link away with ''Unlink''. The page lists every organisation that you may see and the persons and groups of persons that are public. Filters find an entry by its name, kind, activity, role in the catalogue, country and city; ''Linked to this artist'' shows only the linked entries, or only the others.
 * This link is not a relationship. To record that a gallery represents an artist, add a relation on the [[Artists#Contacts, relations and collections|artist's page]] instead.
 
 <!--T:14-->
@@ -110,9 +110,23 @@ Changes to a shared entry show up in every catalogue that uses it. Entries used 
 
 <!--T:19-->
 == Lists of people and institutions ==
-Four ready-made lists show who is named in an artist's catalogue. On the [[Glossary#EditorsSite|editors' site]], artist.open.cr, open the artist's ''[[Glossary#PROMenu|PRO menu]]'' and click ''Directory''. The page is called ''Directory reports''; only the editors of the catalogue can open it.
+Twelve ready-made lists show who is named in an artist's catalogue. On the [[Glossary#EditorsSite|editors' site]], artist.open.cr, open the artist's ''[[Glossary#PROMenu|PRO menu]]'' and click ''Directory''. The page is called ''Directory reports''; only the editors of the catalogue can open it.
 {| class="wikitable"
 ! List !! Who is on it !! Where the list reads it
+|-
+| ''Index of names'' || everybody the catalogue names, by letter, with every role || all the places named in the rows below
+|-
+| ''Relations'' || what the entries are to the artist, and the relations between the entries || the relations on the [[Artists#Contacts, relations and collections|artist's page]] and on the entries' own pages
+|-
+| ''Printers, publishers and other roles, with their objects'' || whoever has a role on the works, with the number of works and the years || ''Agents'' of the [[Objects#People and history|works]]
+|-
+| ''Organisers and other participants of events'' || organisers, curators and other participants, without the lenders || the [[Events#Who took part|people and institutions]] of the events
+|-
+| ''Photographers, with their pictures'' || the photographers, with the number of pictures and of pictures that do not show the name || the [[Objects#The photographer|photographer]] of each picture
+|-
+| ''Publishers and other participants of the literature'' || publishers, editors and other contributors, without the authors || the [[Publications#Contributors|contributors]] of the publications in the artist's bibliography
+|-
+| ''Authors who wrote about the artist'' || the authors, each with their publications about the artist || the [[Publications#Contributors|contributors]] of the publications in the artist's bibliography
 |-
 | ''Galleries of the artist'' || the entries with the relation ''Gallerist'' or ''Gallerist (coop.)'' to the artist || ''Artist - Relations with the directory'' on the [[Artists#Contacts, relations and collections|artist's page]]
 |-
@@ -120,15 +134,22 @@ Four ready-made lists show who is named in an artist's catalogue. On the [[Gloss
 |-
 | ''Owners with their objects'' || the owners of today, each with their works || the [[Objects#Provenance|ownership history]] of the works
 |-
-| ''Authors who wrote about the artist'' || the authors, each with their publications about the artist || the [[Publications#Contributors|contributors]] of the publications in the artist's bibliography
+| ''Auction houses, dealers, sellers and buyers, with their sales'' || auction houses, dealers, sellers and buyers, each with the sales || ''Transactions'' of the [[Objects#People and history|works]]
+|-
+| ''Lenders, with the exhibitions and objects'' || the lenders, each with the exhibitions and the works they lent || the [[Events#Artworks shown|works shown]] and the people and institutions of the exhibitions
 |}
 The lists are made from your data. If somebody is missing, enter them in the place named in the third column.
 
 <!--T:20-->
-'''Filters''' stand above each list: ''Order'', ''Kind of entry'', ''Country'', ''Activity'' and ''Records shown'', and for owners and authors also ''Contents'', where ''Names and numbers only'' leaves out the works or publications. Each filter offers only what occurs in the list; ''(no country)'' and ''(no activity)'' find the entries that lack this detail. ''Show'' applies the filters, ''Reset'' removes them. A filtered list has its own web address, so you can bookmark it.
+'''Filters''' stand above each list: ''Order'', ''Kind of entry'', ''Country'', ''Activity'' and ''Records shown''. Where works, events or publications stand under the names, there is also ''Contents'': ''Names and numbers only'' leaves them out. Some lists have filters of their own, such as ''Role'', ''Year'' or ''Kind of event''. Each filter offers only what occurs in the list; ''(no country)'' and ''(no activity)'' find the entries that lack this detail. ''Show'' applies the filters, ''Reset'' removes them. A filtered list has its own web address, so you can bookmark it.
 
 <!--T:21-->
 ''Print'', ''CSV file (Excel)'' and ''XML file'' give the list as you have filtered it: a page without menus to print, a table for a spreadsheet program, and a file for other programs. '''Before you pass a list on,''' set ''Records shown'' to ''Public only''; otherwise it also names entries that are not public.
+
+<!--T:23-->
+'''Two more lists check the entries.''' They help you with your own work; you do not have to correct everything they show.
+* ''Missing details'' names the entries of the catalogue without an activity, a city, a country, a web address or a date of birth or establishment.
+* ''Loose ends'' finds the entries that the catalogue names but that are not linked to the artist, the linked entries that it does not name, the entries that no catalogue uses, and entries with the same or nearly the same name, which may be [[#Before creating an entry|duplicates]].
 
 <!--T:15-->
 == Before publishing ==
