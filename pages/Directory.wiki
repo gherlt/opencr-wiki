@@ -56,7 +56,7 @@ The page also shows where the entry appears in other records. These lists are ch
 * ''Publications (as publisher)'', ''Publications (as author)'' and one list for every other role, such as ''Publications (as editor)'' or ''Publications (as sponsor)'': the publications to which the entry contributed, entered in the publication's ''Agents'';
 * ''Artists in the collection'': the artists whose works the entry holds as a collection (the same links as the artists' ''Objects in collections''; in ''Edit Mode'' you can add the artists you edit);
 * ''Objects owned or held'': the works the entry owns, owned or had for a time, for example on loan, from their ownership histories;
-* ''Objects (as publisher)'', ''Objects (as printer)'' and one list for every other role: the works in which the entry was involved, from their ''Agents'';
+* ''Objects (as publisher)'', ''Objects (as printer)'' and one list for every other role: the works in which the entry was involved, from their ''Agents''. A [[Glossary#Suite|suite]] is listed once; if the entry is named on single works of a suite and not on the suite, those works are listed;
 * ''Named on objects'': the works whose marks and inscriptions name the entry, for example in a dedication.
 Each list of works says how many there are. It shows the first 24; a button below it shows them all.
 
@@ -82,9 +82,9 @@ The directory holds sensitive information: who owns what, who bought what and fo
 |-
 | '''Public (shown on open.cr)''' || Unticked: open.cr does not show the entry's page, and public pages show ''Private collection'', ''Transactions are private'' or ''private data'' instead of its name; under a photo that the entry took, ''© Image protected by copyright'' (see [[Objects#The photographer|The photographer]]). In the editors' view, the editors of the catalogues it is linked to see it.
 |-
-| '''Collection private''' || The entry's public page does not show the list ''Artists in the collection'', and the entry is not named as the recipient of a dedication.
+| '''Collection private''' || The entry's public page does not show the list ''Artists in the collection'', the entry is not named on the pages ''Collections'' and ''Museums and collections on open.cr'', nor as the recipient of a dedication.
 |-
-| '''Provenance private''' || Where the entry owns or owned a work, the ownership history shows ''Private collection'' and the country instead of its name, and hides the sources of that entry. Its public page does not show its ''Objects owned or held'', and the entry is not named as the recipient of a dedication.
+| '''Provenance private''' || Where the entry owns or owned a work, the ownership history shows ''Private collection'' and the country instead of its name, and hides the sources of that entry. Its public page does not show its ''Objects owned or held'', and the entry is not named on the pages ''Collections'' and ''Museums and collections on open.cr'', nor as the recipient of a dedication.
 |-
 | '''Transactions private''' || Where the entry sold or bought a work, or acted as intermediary, the sale shows ''Transactions are private'' instead of its name.
 |-
@@ -96,6 +96,9 @@ The settings can be combined freely. A typical case: a collector agrees to be na
 
 <!--T:12-->
 The privacy ticks work across all artworks at once. To hide just one entry of one artwork's ownership history, untick ''Show on public pages'' on that entry instead.
+
+<!--T:22-->
+'''Where visitors find the names.''' The pages ''Collections'' and ''Who took part'' in each artist's menu, and ''Museums and collections on open.cr'' for all artists, list the public entries that the catalogues name (see [[Visiting openCR#Collections and who took part|Collections and who took part]]). There is nothing to enter for them: openCR reads ''Works in collections'', the ownership history, the ''Agents'' of works and publications, the organisers of exhibitions and the photographers. A person or a group of persons appears with the country only, an organisation with the city of its public primary address. An organisation stands under ''Museums'' or ''Galleries'' if it has the activity ''Museum'' or ''Gallery''.
 
 <!--T:13-->
 == Shared between catalogues ==

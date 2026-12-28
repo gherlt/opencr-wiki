@@ -15,7 +15,7 @@ Die Startseite listet alle Künstler auf, deren Werkverzeichnis veröffentlicht 
 Das Menü oben führt zu:
 * '''Startseite''': die Startseite;
 * '''Über das Projekt''': was openCR ist und für wen es gedacht ist;
-* '''Künstler''': die Liste aller Künstler;
+* '''Künstler''': die Liste aller Künstler, mit einem Link zu ''Museen und Sammlungen auf open.cr'';
 * '''Kontakt''': wie Sie das openCR-Team per E-Mail erreichen;
 * '''Einloggen''' und '''Registrieren''': siehe [[Your account/de|Ihr Konto]];
 * die '''Sprache''' der Website.
@@ -43,6 +43,10 @@ Die Seite jedes Künstlers beginnt mit einem Menü, das durch das Werkverzeichni
 |-
 | '''Auszeichnungen''' || Preise und Auszeichnungen
 |-
+| '''Sammlungen''' || Die Museen, weiteren Sammlungen, Galerien und Sammler, die Werke des Künstlers haben (siehe [[#Sammlungen und Beteiligte|Sammlungen und Beteiligte]])
+|-
+| '''Beteiligte''' || Verleger, Drucker und andere, die an den Werken beteiligt waren, Veranstalter von Ausstellungen, Fotografen sowie Verlage und Autoren der Literatur
+|-
 | '''Suche per Foto''' || Findet ein Werk anhand eines Fotos (siehe [[Search by photo/de|Suche per Foto]])
 |-
 | '''Werke zum Verkauf''' || Die Werke des Künstlers, die Galerien, Händler oder der Künstler selbst zum Verkauf anbieten (siehe [[Reading an artwork page/de#Werke zum Verkauf|Werke zum Verkauf]])
@@ -55,6 +59,15 @@ Ein '''grau''' dargestellter Menüpunkt bedeutet, dass das Werkverzeichnis noch 
 
 <!--T:9-->
 Unter dem Menü zeigt die Künstlerseite die Basisdaten und unter '''Über den Künstler''' den Anfang eines Textes (''Weiterlesen'' öffnet ihn ganz) und bietet schnelle Zugänge zu den Werken: '''Entdecken über Objekttyp''', '''Entdecken über Jahre''' und '''Entdecken über Inhaltsmarkierung''', die zuletzt hinzugefügten Werke und die Liste '''Zuletzt geändert''' (siehe [[Browsing a catalogue/de#Abkürzungen von der Künstlerseite|Abkürzungen von der Künstlerseite]]). '''Noch mehr Details des Künstlers''' führt zu einer ausführlicheren Seite mit Kontaktdaten, weiteren Namen und Beziehungen des Künstlers, soweit diese veröffentlicht sind.
+
+<!--T:13-->
+== Sammlungen und Beteiligte ==
+Zwei Seiten im Menü des Künstlers fassen die Namen zusammen, die über das Werkverzeichnis verteilt sind. Jeder Name führt zur Seite dieser Person oder Institution, die ihre Werke, Ausstellungen oder Publikationen zeigt.
+* '''Sammlungen''' nennt die Museen, weiteren Sammlungen, Galerien und Sammler, die heute Werke des Künstlers haben, nach Ländern geordnet. Wo das Werkverzeichnis ihre Werke einzeln erfasst, steht die Anzahl in Klammern. Werke, deren Besitzer nicht genannt wird, sind unter ''Privatsammlungen'' nach Ländern gezählt.
+* '''Beteiligte''' hat eine Überschrift für jede Rolle, zum Beispiel ''Verleger'', ''Drucker'', ''Ausstellungen organisiert von'' und ''Literatur: Autoren''. Die häufigsten Namen stehen zuerst; die Zahl in Klammern zählt ihre Werke, Ausstellungen, Abbildungen oder Publikationen.
+
+<!--T:14-->
+Eine [[Glossary/de#Suite|Suite]] zählt als ein Werk. Bei einer Person steht nur das Land. Eine lange Liste zeigt die ersten Namen, eine Schaltfläche öffnet die übrigen. '''Museen und Sammlungen auf open.cr''', verlinkt auf der Liste der Künstler, fasst die Sammlungen aller Künstler zusammen; die Künstler stehen in Klammern hinter jedem Namen.
 
 <!--T:10-->
 == Suchen ==

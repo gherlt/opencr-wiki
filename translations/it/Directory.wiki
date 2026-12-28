@@ -56,7 +56,7 @@ La pagina mostra anche dove la voce compare in altre schede. Questi elenchi si m
 * ''Pubblicazioni (come editore)'', ''Pubblicazioni (come autore)'' e un elenco per ogni altro ruolo, come ''Pubblicazioni (come curatore)'' o ''Pubblicazioni (come sponsor)'': le pubblicazioni a cui la voce ha contribuito, inserite in ''Persone ed enti'' della pubblicazione;
 * ''Artisti nella collezione'': gli artisti di cui la voce possiede opere in quanto collezione (gli stessi collegamenti di ''Opere in collezioni'' degli artisti; in ''Modalità di modifica'' può aggiungere gli artisti di cui è curatore);
 * ''Opere possedute o in deposito'': le opere che la voce possiede, ha posseduto o ha avuto per un certo periodo, per esempio in prestito, secondo la loro storia della proprietà;
-* ''Opere (come casa editrice)'', ''Opere (come stampatore)'' e un elenco per ogni altro ruolo: le opere a cui la voce ha partecipato, secondo le loro ''Persone ed enti'';
+* ''Opere (come casa editrice)'', ''Opere (come stampatore)'' e un elenco per ogni altro ruolo: le opere a cui la voce ha partecipato, secondo le loro ''Persone ed enti''. Una [[Glossary/it#Suite|suite]] vi compare una sola volta; se la voce è indicata in singole opere di una suite e non nella suite, vi compaiono quelle opere;
 * ''Menzioni su opere'': le opere i cui segni e le cui iscrizioni nominano la voce, per esempio in una dedica.
 Ogni elenco di opere indica quante sono. Mostra le prime 24; un pulsante sotto l’elenco le mostra tutte.
 
@@ -82,9 +82,9 @@ La rubrica contiene informazioni delicate: chi possiede che cosa, chi ha comprat
 |-
 | '''Pubblica (visibile su open.cr)''' || Deselezionato: open.cr non mostra la pagina della voce, e le pagine pubbliche indicano ''Collezione privata'', ''Le transazioni sono private'' o ''dati privati'' al posto del suo nome; sotto una foto scattata da questa voce, ''© Immagine protetta dal diritto d’autore'' (si veda [[Objects/it#Il fotografo|Il fotografo]]). Nella vista dei curatori la vedono i curatori dei cataloghi a cui è collegata.
 |-
-| '''Collezione: privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata come destinataria di una dedica.
+| '''Collezione: privata''' || La pagina pubblica della voce non mostra l’elenco ''Artisti nella collezione'', e la voce non viene nominata nelle pagine ''Collezioni'' e ''Musei e collezioni su open.cr'' né come destinataria di una dedica.
 |-
-| '''Provenienza: privata''' || Se la voce possiede o ha posseduto un’opera, la storia della proprietà mostra ''Collezione privata'' e il paese al posto del suo nome e nasconde le fonti di quella voce. La sua pagina pubblica non mostra le sue ''Opere possedute o in deposito'', e la voce non viene nominata come destinataria di una dedica.
+| '''Provenienza: privata''' || Se la voce possiede o ha posseduto un’opera, la storia della proprietà mostra ''Collezione privata'' e il paese al posto del suo nome e nasconde le fonti di quella voce. La sua pagina pubblica non mostra le sue ''Opere possedute o in deposito'', e la voce non viene nominata nelle pagine ''Collezioni'' e ''Musei e collezioni su open.cr'' né come destinataria di una dedica.
 |-
 | '''Transazioni: private''' || Se la voce ha venduto o comprato un’opera, o ha fatto da intermediario, la vendita mostra ''Le transazioni sono private'' al posto del suo nome.
 |-
@@ -96,6 +96,9 @@ Le impostazioni si possono combinare liberamente. Un caso tipico: un collezionis
 
 <!--T:12-->
 Le caselle di privacy valgono per tutte le opere contemporaneamente. Per nascondere una sola voce della storia della proprietà di una sola opera, deselezioni invece ''Mostra nelle pagine pubbliche'' in quella voce.
+
+<!--T:22-->
+'''Dove i visitatori trovano i nomi.''' Le pagine ''Collezioni'' e ''Persone ed enti'' nel menu di ogni artista, e ''Musei e collezioni su open.cr'' per tutti gli artisti, indicano le voci pubbliche nominate nei cataloghi (si veda [[Visiting openCR/it#Collezioni, persone ed enti|Collezioni, persone ed enti]]). Non c’è nulla da inserire: openCR legge ''Opere in collezioni'', la storia della proprietà, le ''Persone ed enti'' delle opere e delle pubblicazioni, gli organizzatori delle mostre e i fotografi. Una persona o un gruppo di persone compare solo con il paese, un’organizzazione con la città del suo indirizzo principale pubblico. Un’organizzazione compare sotto ''Musei'' o ''Gallerie'' se ha l’attività ''Museo'' o ''Galleria''.
 
 <!--T:13-->
 == Comune a più cataloghi ==

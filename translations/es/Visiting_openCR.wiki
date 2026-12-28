@@ -15,7 +15,7 @@ La página de inicio muestra todos los artistas cuyo catálogo está publicado, 
 El menú de la parte superior lleva a:
 * '''Inicio''': la página de inicio;
 * '''Acerca del proyecto''': qué es openCR y a quién se dirige;
-* '''Artistas''': la lista de todos los artistas;
+* '''Artistas''': la lista de todos los artistas, con un enlace a ''Museos y colecciones en open.cr'';
 * '''Contacto''': cómo escribir por correo electrónico al equipo de openCR;
 * '''Iniciar sesión''' y '''Registrarse''': véase [[Your account/es|Su cuenta]];
 * el '''idioma''' del sitio.
@@ -43,6 +43,10 @@ La página de cada artista se abre con un menú que guía por su catálogo:
 |-
 | '''Premios''' || Premios y distinciones
 |-
+| '''Colecciones''' || Los museos, otras colecciones, galerías y coleccionistas que tienen obras del artista (véase [[#Colecciones y partícipes|Colecciones y partícipes]])
+|-
+| '''Partícipes''' || Editoriales, imprentas y otros que intervinieron en las obras, organizadores de exposiciones, fotógrafos y las editoriales y los autores de la bibliografía
+|-
 | '''Buscar por foto''' || Encuentra una obra a partir de una foto (véase [[Search by photo/es|Buscar por foto]])
 |-
 | '''Obras en venta''' || Las obras del artista que galerías, marchantes o el propio artista ofrecen en venta (véase [[Reading an artwork page/es#Obras en venta|Obras en venta]])
@@ -55,6 +59,15 @@ Una entrada del menú en '''gris''' significa que el catálogo aún no tiene reg
 
 <!--T:9-->
 Debajo del menú, la página del artista muestra los datos básicos y, bajo '''Sobre el artista''', el comienzo de un texto sobre el artista (''Seguir leyendo'' lo abre entero), y ofrece accesos rápidos a las obras: '''Descubre por tipo de objeto''', '''Descubre por año''' y '''Descubre por marcador''', las obras añadidas por última vez y la lista '''Modificados recientemente''' (véase [[Browsing a catalogue/es#Accesos directos desde la página del artista|Accesos directos desde la página del artista]]). '''Más detalles del artista''' lleva a una página más completa con los datos de contacto, otros nombres y las relaciones del artista, en la medida en que estén publicados.
+
+<!--T:13-->
+== Colecciones y partícipes ==
+Dos páginas del menú del artista reúnen los nombres que están repartidos por el catálogo. Cada nombre lleva a la página de esa persona o institución, que muestra sus obras, exposiciones o publicaciones.
+* '''Colecciones''' nombra los museos, otras colecciones, galerías y coleccionistas que hoy tienen obras del artista, por países. Cuando el catálogo registra sus obras una por una, el número figura entre paréntesis. Las obras cuyo propietario no se nombra se cuentan en ''Colecciones privadas'', por países.
+* '''Partícipes''' tiene un apartado para cada función, por ejemplo ''Editoriales'', ''Imprentas'', ''Exposiciones organizadas por'' y ''Bibliografía: autores''. Los nombres más frecuentes van primero; el número entre paréntesis cuenta sus obras, exposiciones, imágenes o publicaciones.
+
+<!--T:14-->
+Una [[Glossary/es#Suite|suite]] cuenta como una obra. De una persona solo se muestra el país. Una lista larga muestra los primeros nombres y un botón abre los demás. '''Museos y colecciones en open.cr''', enlazada en la lista de artistas, reúne las colecciones de todos los artistas; los artistas figuran entre paréntesis detrás de cada nombre.
 
 <!--T:10-->
 == Buscar ==

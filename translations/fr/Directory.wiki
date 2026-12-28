@@ -56,7 +56,7 @@ La page montre aussi où l’entrée apparaît dans d’autres fiches. Ces liste
 * ''Publications (comme éditeur)'', ''Publications (comme auteur)'' et une liste pour chaque autre rôle, comme ''Publications (comme coauteur)'' ou ''Publications (comme sponsor)'' : les publications auxquelles l’entrée a contribué, saisies sous ''Intervenants'' dans la publication ;
 * ''Artistes de la collection'' : les artistes dont l’entrée possède des œuvres dans sa collection (les mêmes liens que ''Œuvres dans des collections'' chez les artistes ; en ''Mode édition'', vous pouvez ajouter les artistes dont vous êtes rédacteur) ;
 * ''Œuvres possédées ou en dépôt'' : les œuvres que l’entrée possède, a possédées ou a eues pendant un temps, par exemple en prêt, d’après leurs provenances ;
-* ''Œuvres (comme éditeur)'', ''Œuvres (comme imprimeur)'' et une liste pour chaque autre rôle : les œuvres auxquelles l’entrée a participé, d’après leurs ''Intervenants'' ;
+* ''Œuvres (comme éditeur)'', ''Œuvres (comme imprimeur)'' et une liste pour chaque autre rôle : les œuvres auxquelles l’entrée a participé, d’après leurs ''Intervenants''. Une [[Glossary/fr#Suite|suite]] n’y figure qu’une fois ; si l’entrée est nommée sur certaines œuvres d’une suite et non sur la suite, ce sont ces œuvres qui y figurent ;
 * ''Mentions sur des œuvres'' : les œuvres dont les marques et les inscriptions nomment l’entrée, par exemple dans une dédicace.
 Chaque liste d’œuvres indique leur nombre. Elle montre les 24 premières ; un bouton en dessous les affiche toutes.
 
@@ -82,9 +82,9 @@ Le carnet d’adresses contient des informations sensibles : qui possède quoi, 
 |-
 | '''Publique (affichée sur open.cr)''' || Non coché : open.cr n’affiche pas la page de l’entrée, et les pages publiques montrent ''Collection privée'', ''Les transactions sont privées'' ou ''données privées'' au lieu de son nom ; sous une photo prise par cette entrée, ''© Image protégée par le droit d’auteur'' (voir [[Objects/fr#Le photographe|Le photographe]]). Dans la vue des rédacteurs, les rédacteurs des catalogues auxquels elle est associée la voient.
 |-
-| '''Collection : privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+| '''Collection : privée''' || La page publique de l’entrée n’affiche pas la liste ''Artistes de la collection'', et l’entrée n’est nommée ni sur les pages ''Collections'' et ''Musées et collections sur open.cr'', ni comme destinataire d’une dédicace.
 |-
-| '''Provenance : privée''' || Là où l’entrée possède ou a possédé une œuvre, la provenance affiche ''Collection privée'' et le pays au lieu de son nom, et cache les sources de cette entrée. Sa page publique n’affiche pas ses ''Œuvres possédées ou en dépôt'', et l’entrée n’est pas nommée comme destinataire d’une dédicace.
+| '''Provenance : privée''' || Là où l’entrée possède ou a possédé une œuvre, la provenance affiche ''Collection privée'' et le pays au lieu de son nom, et cache les sources de cette entrée. Sa page publique n’affiche pas ses ''Œuvres possédées ou en dépôt'', et l’entrée n’est nommée ni sur les pages ''Collections'' et ''Musées et collections sur open.cr'', ni comme destinataire d’une dédicace.
 |-
 | '''Transactions : privées''' || Là où l’entrée a vendu ou acheté une œuvre, ou est intervenue comme intermédiaire, la vente affiche ''Les transactions sont privées'' au lieu de son nom.
 |-
@@ -96,6 +96,9 @@ Ces réglages se combinent librement. Un cas typique : un collectionneur accepte
 
 <!--T:12-->
 Les cases de confidentialité agissent sur toutes les œuvres à la fois. Pour ne cacher qu’une seule entrée de la provenance d’une œuvre, décochez plutôt ''Afficher sur les pages publiques'' dans cette entrée.
+
+<!--T:22-->
+'''Où les visiteurs trouvent les noms.''' Les pages ''Collections'' et ''Intervenants'' du menu de chaque artiste, et ''Musées et collections sur open.cr'' pour tous les artistes, nomment les entrées publiques qui figurent dans les catalogues (voir [[Visiting openCR/fr#Collections et intervenants|Collections et intervenants]]). Il n’y a rien à saisir pour elles : openCR lit ''Œuvres dans des collections'', la provenance, les ''Intervenants'' des œuvres et des publications, les organisateurs des expositions et les photographes. Une personne ou un groupe de personnes n’apparaît qu’avec le pays, une organisation avec la ville de son adresse principale publique. Une organisation figure sous ''Musées'' ou ''Galeries'' si elle a l’activité ''Musée'' ou ''Galerie''.
 
 <!--T:13-->
 == Partage entre les catalogues ==

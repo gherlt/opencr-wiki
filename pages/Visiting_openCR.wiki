@@ -15,7 +15,7 @@ The start page lists every artist whose catalogue is published, with their years
 The menu at the top leads to:
 * '''Home''': the start page;
 * '''About the project''': what openCR is and who it is for;
-* '''Artists''': the list of all artists;
+* '''Artists''': the list of all artists, with a link to ''Museums and collections on open.cr'';
 * '''Contact''': how to reach the openCR team by email;
 * '''Log in''' and '''Register''': see [[Your account]];
 * the '''language''' of the site.
@@ -43,6 +43,10 @@ Each artist's page opens with a menu that leads through their catalogue:
 |-
 | '''Awards''' || Prizes and distinctions
 |-
+| '''Collections''' || The museums, other collections, galleries and collectors that have works by the artist (see [[#Collections and who took part|Collections and who took part]])
+|-
+| '''Who took part''' || Publishers, printers and others who took part in the works, organisers of exhibitions, photographers, and the publishers and authors of the literature
+|-
 | '''Search by photo''' || Finds a work from a photo of it (see [[Search by photo]])
 |-
 | '''Works for sale''' || The artist's works that galleries, dealers or the artist offer for sale (see [[Reading an artwork page#Works for sale|Works for sale]])
@@ -55,6 +59,15 @@ A menu item shown in '''grey''' means that the catalogue has no entries of that 
 
 <!--T:9-->
 Below the menu, the artist's page shows the basic data and, under '''About the artist''', the beginning of a text about them (''Continue reading'' opens all of it), and offers quick ways into the works: '''Discover by object type''', '''Discover by years''' and '''Discover by tags''', the works added last, and the list '''Recently modified''' (see [[Browsing a catalogue#Shortcuts from the artist's page|Shortcuts from the artist's page]]). '''More artist details''' leads to a fuller page with contact details, other names and relations of the artist, as far as they are published.
+
+<!--T:13-->
+== Collections and who took part ==
+Two pages in the artist's menu gather the names that are spread over the catalogue. Each name leads to the page of that person or institution, which shows the works, exhibitions or publications.
+* '''Collections''' names the museums, other collections, galleries and collectors that have works by the artist today, country by country. Where the catalogue records their works one by one, the number stands in brackets. Works whose owner is not named are counted under ''Private collections'', by country.
+* '''Who took part''' has a heading for every role, for example ''Publishers'', ''Printers'', ''Exhibitions organised by'' and ''Literature: authors''. The most frequent names come first; the number in brackets counts their works, exhibitions, pictures or publications.
+
+<!--T:14-->
+A [[Glossary#Suite|suite]] counts as one work. A person is shown with the country only. A long list shows its first names, and a button opens the rest. '''Museums and collections on open.cr''', linked on the list of artists, brings together the collections of all artists; the artists stand in brackets after each name.
 
 <!--T:10-->
 == Searching ==

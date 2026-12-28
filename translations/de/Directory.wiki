@@ -56,7 +56,7 @@ Die Seite zeigt auch, wo der Eintrag in anderen Datensätzen vorkommt. Diese Lis
 * ''Publikationen (als Verleger)'', ''Publikationen (als Autor)'' und je eine Liste für jede andere Rolle, etwa ''Publikationen (als Herausgeber)'' oder ''Publikationen (als Sponsor)'': die Publikationen, an denen der Eintrag mitgewirkt hat, erfasst unter ''Beteiligte'' der Publikation;
 * ''Künstler in der Sammlung'': die Künstler, deren Werke der Eintrag als Sammlung besitzt (dieselben Verknüpfungen wie ''Werke in Sammlungen'' bei den Künstlern; im ''Bearbeitungsmodus'' können Sie die Künstler hinzufügen, die Sie bearbeiten);
 * ''Werke in Besitz oder Verwahrung'': die Werke, die der Eintrag besitzt, besaß oder eine Zeit lang hatte, etwa als Leihgabe, aus ihren Provenienzen;
-* ''Werke (als Verleger)'', ''Werke (als Drucker)'' und je eine Liste für jede andere Rolle: die Werke, an denen der Eintrag beteiligt war, aus ihren Abschnitten ''Beteiligte'';
+* ''Werke (als Verleger)'', ''Werke (als Drucker)'' und je eine Liste für jede andere Rolle: die Werke, an denen der Eintrag beteiligt war, aus ihren Abschnitten ''Beteiligte''. Eine [[Glossary/de#Suite|Suite]] steht dort einmal; ist der Eintrag bei einzelnen Werken einer Suite genannt und nicht bei der Suite, stehen dort diese Werke;
 * ''Auf Werken genannt'': die Werke, deren Zeichen und Inschriften den Eintrag nennen, zum Beispiel in einer Widmung.
 Jede Liste von Werken nennt deren Anzahl. Sie zeigt die ersten 24; eine Schaltfläche darunter zeigt alle.
 
@@ -82,9 +82,9 @@ Das Adressbuch enthält heikle Informationen: wer was besitzt, wer was gekauft h
 |-
 | '''Öffentlich (auf open.cr sichtbar)''' || Ohne Haken: open.cr zeigt die Seite des Eintrags nicht, und öffentliche Seiten zeigen statt seines Namens ''Privatsammlung'', ''Transaktionen sind privat'' oder ''Private Daten'', unter einem Foto, das von dem Eintrag stammt, ''© Abbildung urheberrechtlich geschützt'' (siehe [[Objects/de#Der Fotograf|Der Fotograf]]). In der Ansicht der Bearbeiter sehen ihn die Bearbeiter der Werkverzeichnisse, mit denen er verknüpft ist.
 |-
-| '''Sammlung: privat''' || Die öffentliche Seite des Eintrags zeigt die Liste ''Künstler in der Sammlung'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
+| '''Sammlung: privat''' || Die öffentliche Seite des Eintrags zeigt die Liste ''Künstler in der Sammlung'' nicht, und der Eintrag wird weder auf den Seiten ''Sammlungen'' und ''Museen und Sammlungen auf open.cr'' noch als Empfänger einer Widmung genannt.
 |-
-| '''Provenienz: privat''' || Wo der Eintrag ein Werk besitzt oder besaß, zeigt die Provenienz statt seines Namens ''Privatsammlung'' und das Land und verbirgt die Quellen dieses Eintrags. Seine öffentliche Seite zeigt seine ''Werke in Besitz oder Verwahrung'' nicht, und der Eintrag wird nicht als Empfänger einer Widmung genannt.
+| '''Provenienz: privat''' || Wo der Eintrag ein Werk besitzt oder besaß, zeigt die Provenienz statt seines Namens ''Privatsammlung'' und das Land und verbirgt die Quellen dieses Eintrags. Seine öffentliche Seite zeigt seine ''Werke in Besitz oder Verwahrung'' nicht, und der Eintrag wird weder auf den Seiten ''Sammlungen'' und ''Museen und Sammlungen auf open.cr'' noch als Empfänger einer Widmung genannt.
 |-
 | '''Transaktionen: privat''' || Wo der Eintrag ein Werk verkauft oder gekauft oder als Vermittler gehandelt hat, zeigt der Verkauf statt seines Namens ''Transaktionen sind privat''.
 |-
@@ -96,6 +96,9 @@ Die Einstellungen lassen sich frei kombinieren. Ein typischer Fall: Ein Sammler 
 
 <!--T:12-->
 Die Datenschutz-Haken wirken für alle Werke zugleich. Um nur einen Eintrag in der Provenienz eines einzelnen Werks zu verbergen, entfernen Sie stattdessen den Haken ''Auf öffentlichen Seiten zeigen'' bei diesem Eintrag.
+
+<!--T:22-->
+'''Wo Besucher die Namen finden.''' Die Seiten ''Sammlungen'' und ''Beteiligte'' im Menü jedes Künstlers und ''Museen und Sammlungen auf open.cr'' für alle Künstler nennen die öffentlichen Einträge, die in den Werkverzeichnissen vorkommen (siehe [[Visiting openCR/de#Sammlungen und Beteiligte|Sammlungen und Beteiligte]]). Dafür ist nichts einzugeben: openCR liest ''Werke in Sammlungen'', die Provenienz, die ''Beteiligten'' der Werke und Publikationen, die Veranstalter der Ausstellungen und die Fotografen. Eine Person oder Personengruppe erscheint nur mit dem Land, eine Organisation mit der Stadt ihrer öffentlichen Hauptadresse. Eine Organisation steht unter ''Museen'' oder ''Galerien'', wenn sie die Tätigkeit ''Museum'' oder ''Galerie'' hat.
 
 <!--T:13-->
 == Gemeinsam für mehrere Werkverzeichnisse ==

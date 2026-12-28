@@ -56,7 +56,7 @@ La página también muestra dónde aparece la entrada en otros registros. Estas 
 * ''Publicaciones (como editorial)'', ''Publicaciones (como autor)'' y una lista por cada otra función, como ''Publicaciones (como editor)'' o ''Publicaciones (como patrocinador)'': las publicaciones en las que intervino la entrada, introducidas en los ''Partícipes'' de la publicación;
 * ''Artistas en la colección'': los artistas cuyas obras posee la entrada como colección (los mismos enlaces que las ''Obras en colecciones'' de los artistas; en el ''Modo de edición'' puede añadir los artistas que usted edita);
 * ''Obras en propiedad o en depósito'': las obras que la entrada posee, poseyó o tuvo durante un tiempo, por ejemplo en préstamo, a partir de sus historiales de propiedad;
-* ''Obras (como editorial)'', ''Obras (como imprenta)'' y una lista por cada otra función: las obras en las que intervino la entrada, a partir de sus ''Partícipes'';
+* ''Obras (como editorial)'', ''Obras (como imprenta)'' y una lista por cada otra función: las obras en las que intervino la entrada, a partir de sus ''Partícipes''. Una [[Glossary/es#Suite|suite]] figura una sola vez; si la entrada se nombra en obras sueltas de una suite y no en la suite, figuran esas obras;
 * ''Mencionado en obras'': las obras cuyas marcas e inscripciones nombran la entrada, por ejemplo en una dedicatoria.
 Cada lista de obras indica cuántas hay. Muestra las 24 primeras; un botón debajo las muestra todas.
 
@@ -82,9 +82,9 @@ El directorio contiene información delicada: quién posee qué, quién compró 
 |-
 | '''Público (se muestra en open.cr)''' || Sin marcar: open.cr no muestra la página de la entrada, y las páginas públicas muestran ''Colección privada'', ''Transacciones privadas'' o ''Datos privados'' en lugar de su nombre; bajo una foto hecha por la entrada, ''© Imagen protegida por derechos de autor'' (véase [[Objects/es#El fotógrafo|El fotógrafo]]). En la vista de los editores, la ven los editores de los catálogos a los que está vinculada.
 |-
-| '''Colección: privada''' || La página pública de la entrada no muestra la lista ''Artistas en la colección'', y la entrada no se nombra como destinataria de una dedicatoria.
+| '''Colección: privada''' || La página pública de la entrada no muestra la lista ''Artistas en la colección'', y la entrada no se nombra en las páginas ''Colecciones'' y ''Museos y colecciones en open.cr'' ni como destinataria de una dedicatoria.
 |-
-| '''Proveniencia: privada''' || Donde la entrada posee o poseyó una obra, el historial de propiedad muestra ''Colección privada'' y el país en lugar de su nombre, y oculta las fuentes de esa entrada. Su página pública no muestra sus ''Obras en propiedad o en depósito'', y la entrada no se nombra como destinataria de una dedicatoria.
+| '''Proveniencia: privada''' || Donde la entrada posee o poseyó una obra, el historial de propiedad muestra ''Colección privada'' y el país en lugar de su nombre, y oculta las fuentes de esa entrada. Su página pública no muestra sus ''Obras en propiedad o en depósito'', y la entrada no se nombra en las páginas ''Colecciones'' y ''Museos y colecciones en open.cr'' ni como destinataria de una dedicatoria.
 |-
 | '''Transacciones: privadas''' || Donde la entrada vendió o compró una obra, o actuó como intermediaria, la venta muestra ''Transacciones privadas'' en lugar de su nombre.
 |-
@@ -96,6 +96,9 @@ Los ajustes pueden combinarse libremente. Un caso típico: un coleccionista acep
 
 <!--T:12-->
 Las casillas de privacidad actúan sobre todas las obras a la vez. Para ocultar una sola entrada del historial de propiedad de una obra, desmarque en su lugar ''Mostrar en las páginas públicas'' en esa entrada.
+
+<!--T:22-->
+'''Dónde encuentran los visitantes los nombres.''' Las páginas ''Colecciones'' y ''Partícipes'' del menú de cada artista, y ''Museos y colecciones en open.cr'' para todos los artistas, nombran las entradas públicas que figuran en los catálogos (véase [[Visiting openCR/es#Colecciones y partícipes|Colecciones y partícipes]]). No hay que introducir nada para ellas: openCR lee ''Obras en colecciones'', el historial de propiedad, los ''Partícipes'' de las obras y publicaciones, los organizadores de las exposiciones y los fotógrafos. Una persona o un grupo de personas aparece solo con el país; una organización, con la ciudad de su dirección principal pública. Una organización figura en ''Museos'' o ''Galerías'' si tiene la actividad ''Museo'' o ''Galería''.
 
 <!--T:13-->
 == Compartido entre catálogos ==

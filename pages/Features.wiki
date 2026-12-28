@@ -14,6 +14,7 @@
 * '''Everything about a work on one page.''' Images, materials, dimensions, signatures, [[Glossary#Edition|editions]], [[Glossary#Attribution|attribution]], [[Glossary#Provenance|ownership history]], exhibitions and literature, as far as they are known and may be published. See [[Reading an artwork page]].
 * '''The sources behind the facts.''' Where the authors have recorded where a piece of information comes from, a small book icon shows it. See [[Sources and citations#Reading sources|Reading sources]].
 * '''The artist's life and career.''' Chronology, bibliography, exhibitions, awards and texts about the artist. See [[Biography, bibliography and exhibitions]].
+* '''Who has the works, and who took part.''' Short lists name the museums, collections and galleries that have works by an artist, and the publishers, printers, exhibition organisers, photographers and authors who took part. One page brings together the museums and collections of all artists. See [[Visiting openCR#Collections and who took part|Collections and who took part]].
 * '''Works for sale.''' A page per artist shows the works on offer, with filters for type, seller and price. openCR leads you to the seller; it does not sell anything itself. See [[Reading an artwork page#Works for sale|Works for sale]].
 * '''Accessible view.''' A switch on the detail pages adds words to the icons, enlarges the buttons and writes out sources and notes.
 
