@@ -105,6 +105,28 @@ Because the directory is shared, an entry can be used in several artists' catalo
 <!--T:14-->
 Changes to a shared entry show up in every catalogue that uses it. Entries used by several artists' catalogues can only be deleted by someone with editing rights for all of them; in practice, ask the platform administrator. An entry cannot be deleted while other records still refer to it, for example an ownership history, an event or a publication; remove those links first.
 
+<!--T:19-->
+== Lists of people and institutions ==
+Four ready-made lists show who is named in an artist's catalogue. On the [[Glossary#EditorsSite|editors' site]], artist.open.cr, open the artist's ''[[Glossary#PROMenu|PRO menu]]'' and click ''Directory''. The page is called ''Directory reports''; only the editors of the catalogue can open it.
+{| class="wikitable"
+! List !! Who is on it !! Where the list reads it
+|-
+| ''Galleries of the artist'' || the entries with the relation ''Gallerist'' or ''Gallerist (coop.)'' to the artist || ''Artist - Relations with the directory'' on the [[Artists#Contacts, relations and collections|artist's page]]
+|-
+| ''Public collections'' || the museums, institutions and collectors that hold works by the artist || ''Works in collections'' on the artist's page
+|-
+| ''Owners with their objects'' || the owners of today, each with their works || the [[Objects#Provenance|ownership history]] of the works
+|-
+| ''Authors who wrote about the artist'' || the authors, each with their publications about the artist || the [[Publications#Contributors|contributors]] of the publications in the artist's bibliography
+|}
+The lists are made from your data. If somebody is missing, enter them in the place named in the third column.
+
+<!--T:20-->
+'''Filters''' stand above each list: ''Order'', ''Kind of entry'', ''Country'', ''Activity'' and ''Records shown'', and for owners and authors also ''Contents'', where ''Names and numbers only'' leaves out the works or publications. Each filter offers only what occurs in the list; ''(no country)'' and ''(no activity)'' find the entries that lack this detail. ''Show'' applies the filters, ''Reset'' removes them. A filtered list has its own web address, so you can bookmark it.
+
+<!--T:21-->
+''Print'', ''CSV file (Excel)'' and ''XML file'' give the list as you have filtered it: a page without menus to print, a table for a spreadsheet program, and a file for other programs. '''Before you pass a list on,''' set ''Records shown'' to ''Public only''; otherwise it also names entries that are not public.
+
 <!--T:15-->
 == Before publishing ==
 * Type, names and alias are complete.

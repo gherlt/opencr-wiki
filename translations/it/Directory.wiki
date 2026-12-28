@@ -105,6 +105,28 @@ Poiché la rubrica è comune, una voce può essere usata nei cataloghi di più a
 <!--T:14-->
 Le modifiche a una voce comune compaiono in tutti i cataloghi che la usano. Le voci usate dai cataloghi di più artisti possono essere eliminate solo da chi ha i diritti di modifica per tutti; in pratica, si rivolga all’amministratore della piattaforma. Una voce non si può eliminare finché altre schede vi rimandano, per esempio la storia della proprietà di un’opera, un evento o una pubblicazione; rimuova prima questi collegamenti.
 
+<!--T:19-->
+== Elenchi di persone e istituzioni ==
+Quattro elenchi già pronti mostrano chi è nominato nel catalogo di un artista. Nel [[Glossary/it#EditorsSite|sito dei curatori]], artist.open.cr, apra il ''[[Glossary/it#PROMenu|Menu PRO]]'' dell’artista e faccia clic su ''Rubrica''. La pagina si chiama ''Elenchi della rubrica''; possono aprirla solo i curatori del catalogo.
+{| class="wikitable"
+! Elenco !! Chi vi figura !! Da dove vengono i dati
+|-
+| ''Gallerie dell’artista'' || le voci che hanno con l’artista la relazione ''Gallerista'' o ''Gallerista (coop.)'' || ''Artista - Relazioni con la rubrica'' nella [[Artists/it#Recapiti, relazioni e collezioni|pagina dell’artista]]
+|-
+| ''Collezioni pubbliche'' || i musei, le istituzioni e i collezionisti che possiedono opere dell’artista || ''Opere in collezioni'' nella pagina dell’artista
+|-
+| ''Proprietari con le loro opere'' || i proprietari attuali, ciascuno con le sue opere || la [[Objects/it#Provenienza|storia della proprietà]] delle opere
+|-
+| ''Autori che hanno scritto sull’artista'' || gli autori, ciascuno con le sue pubblicazioni sull’artista || i [[Publications/it#Collaboratori|collaboratori]] delle pubblicazioni nella bibliografia dell’artista
+|}
+Gli elenchi nascono dai suoi dati. Se manca qualcuno, lo inserisca nel punto indicato nella terza colonna.
+
+<!--T:20-->
+I '''filtri''' stanno sopra ogni elenco: ''Ordine'', ''Tipo di voce'', ''Paese'', ''Attività'' e ''Schede mostrate'' e, per proprietari e autori, anche ''Contenuto'', dove ''Solo nomi e quantità'' tralascia le opere o le pubblicazioni. Ogni filtro offre solo ciò che compare nell’elenco; ''(senza paese)'' e ''(senza attività)'' trovano le voci a cui manca questo dato. ''Mostra'' applica i filtri, ''Reimposta'' li toglie. Un elenco filtrato ha un proprio indirizzo web, quindi può salvarlo tra i preferiti.
+
+<!--T:21-->
+''Stampa'', ''File CSV (Excel)'' e ''File XML'' danno l’elenco così come lo ha filtrato: una pagina senza menu da stampare, una tabella per un foglio di calcolo e un file per altri programmi. '''Prima di consegnare un elenco ad altri,''' scelga ''Solo pubbliche'' in ''Schede mostrate''; altrimenti nomina anche voci che non sono pubbliche.
+
 <!--T:15-->
 == Prima della pubblicazione ==
 * Il tipo, i nomi e l’alias sono completi.

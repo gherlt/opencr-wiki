@@ -105,6 +105,28 @@ Como el directorio es compartido, una entrada puede usarse en los catálogos de 
 <!--T:14-->
 Los cambios en una entrada compartida aparecen en todos los catálogos que la usan. Las entradas que usan los catálogos de varios artistas solo puede borrarlas alguien con derechos de edición en todos ellos; en la práctica, pídaselo al administrador de la plataforma. Una entrada no puede borrarse mientras otros registros sigan remitiendo a ella, por ejemplo un historial de propiedad, un evento o una publicación; elimine primero esos vínculos.
 
+<!--T:19-->
+== Listados de personas e instituciones ==
+Cuatro listados ya preparados muestran quién aparece en el catálogo de un artista. En el [[Glossary/es#EditorsSite|sitio de los editores]], artist.open.cr, abra el ''[[Glossary/es#PROMenu|Menú PRO]]'' del artista y haga clic en ''Directorio''. La página se llama ''Listados del directorio''; solo pueden abrirla los editores del catálogo.
+{| class="wikitable"
+! Listado !! Quién figura en él !! De dónde lo toma
+|-
+| ''Galerías del artista'' || las entradas con la relación ''Galerista'' o ''Galerista (coop.)'' con el artista || ''Artista - Relaciones con el directorio'' en la [[Artists/es#Contactos, relaciones y colecciones|página del artista]]
+|-
+| ''Colecciones públicas'' || los museos, instituciones y coleccionistas que poseen obras del artista || ''Obras en colecciones'' en la página del artista
+|-
+| ''Propietarios con sus obras'' || los propietarios actuales, cada uno con sus obras || el [[Objects/es#Proveniencia|historial de propiedad]] de las obras
+|-
+| ''Autores que han escrito sobre el artista'' || los autores, cada uno con sus publicaciones sobre el artista || los [[Publications/es#Colaboradores|colaboradores]] de las publicaciones de la bibliografía del artista
+|}
+Los listados se forman con sus datos. Si falta alguien, introdúzcalo en el lugar que indica la tercera columna.
+
+<!--T:20-->
+Los '''filtros''' están encima de cada listado: ''Orden'', ''Tipo de entrada'', ''País'', ''Actividad'' y ''Registros mostrados'' y, para propietarios y autores, también ''Contenido'', donde ''Solo nombres y cantidades'' omite las obras o las publicaciones. Cada filtro ofrece solo lo que aparece en el listado; ''(sin país)'' y ''(sin actividad)'' encuentran las entradas a las que les falta ese dato. ''Mostrar'' aplica los filtros y ''Restablecer'' los quita. Un listado filtrado tiene su propia dirección web, así que puede guardarlo como marcador.
+
+<!--T:21-->
+''Imprimir'', ''Archivo CSV (Excel)'' y ''Archivo XML'' dan el listado tal como lo ha filtrado: una página sin menús para imprimir, una tabla para un programa de hojas de cálculo y un archivo para otros programas. '''Antes de entregar un listado a otras personas,''' elija ''Solo públicos'' en ''Registros mostrados''; de lo contrario, nombra también entradas que no son públicas.
+
 <!--T:15-->
 == Antes de publicar ==
 * El tipo, los nombres y el alias están completos.

@@ -105,6 +105,28 @@ Da das Adressbuch gemeinsam ist, kann ein Eintrag in den Werkverzeichnissen mehr
 <!--T:14-->
 Änderungen an einem gemeinsamen Eintrag zeigen sich in jedem Werkverzeichnis, das ihn verwendet. Einträge, die mehrere Werkverzeichnisse verwenden, kann nur löschen, wer Bearbeitungsrechte für alle diese hat; in der Praxis wenden Sie sich an den Plattform-Administrator. Ein Eintrag lässt sich nicht löschen, solange andere Datensätze noch auf ihn verweisen, zum Beispiel eine Provenienz, ein Ereignis oder eine Publikation; entfernen Sie diese Verknüpfungen zuerst.
 
+<!--T:19-->
+== Listen der Personen und Institutionen ==
+Vier fertige Listen zeigen, wer im Werkverzeichnis eines Künstlers genannt ist. Öffnen Sie auf der [[Glossary/de#EditorsSite|Website der Bearbeiter]], artist.open.cr, das ''[[Glossary/de#PROMenu|PRO-Menü]]'' des Künstlers und klicken Sie auf ''Adressen''. Die Seite heißt ''Adressbuch-Listen''; nur die Bearbeiter des Werkverzeichnisses können sie öffnen.
+{| class="wikitable"
+! Liste !! Wer darin steht !! Woher die Liste es nimmt
+|-
+| ''Galerien des Künstlers'' || die Einträge mit der Beziehung ''Galerist'' oder ''Galerist (koop.)'' zum Künstler || ''Künstler - Beziehungen Adressbuch'' auf der [[Artists/de#Kontakte, Beziehungen und Sammlungen|Seite des Künstlers]]
+|-
+| ''Öffentliche Sammlungen'' || die Museen, Institutionen und Sammler, die Werke des Künstlers besitzen || ''Werke in Sammlungen'' auf der Seite des Künstlers
+|-
+| ''Besitzer mit ihren Werken'' || die heutigen Besitzer, jeweils mit ihren Werken || die [[Objects/de#Provenienz|Provenienz]] der Werke
+|-
+| ''Autoren, die über den Künstler geschrieben haben'' || die Autoren, jeweils mit ihren Publikationen über den Künstler || die [[Publications/de#Mitwirkende|Mitwirkenden]] der Publikationen in der Bibliographie des Künstlers
+|}
+Die Listen entstehen aus Ihren Daten. Fehlt jemand, tragen Sie die Person oder Institution an der Stelle ein, die in der dritten Spalte steht.
+
+<!--T:20-->
+'''Filter''' stehen über jeder Liste: ''Reihenfolge'', ''Art des Eintrags'', ''Land'', ''Aktivität'' und ''Angezeigte Datensätze'', bei Besitzern und Autoren auch ''Inhalt'', wo ''Nur Namen und Anzahl'' die Werke oder Publikationen weglässt. Jeder Filter bietet nur an, was in der Liste vorkommt; ''(ohne Land)'' und ''(ohne Aktivität)'' finden die Einträge, denen diese Angabe fehlt. ''Anzeigen'' wendet die Filter an, ''Zurücksetzen'' entfernt sie. Eine gefilterte Liste hat eine eigene Webadresse, Sie können sie also als Lesezeichen speichern.
+
+<!--T:21-->
+''Drucken'', ''CSV-Datei (Excel)'' und ''XML-Datei'' geben die Liste so aus, wie Sie sie gefiltert haben: eine Seite ohne Menüs zum Drucken, eine Tabelle für ein Tabellenprogramm und eine Datei für andere Programme. '''Bevor Sie eine Liste weitergeben,''' stellen Sie ''Angezeigte Datensätze'' auf ''Nur öffentliche''; sonst nennt sie auch Einträge, die nicht öffentlich sind.
+
 <!--T:15-->
 == Vor dem Veröffentlichen ==
 * Typ, Namen und Alias sind vollständig.

@@ -105,6 +105,28 @@ Comme le carnet d’adresses est commun, une entrée peut servir dans les catalo
 <!--T:14-->
 Les modifications d’une entrée commune se répercutent dans tous les catalogues qui l’utilisent. Les entrées utilisées par les catalogues de plusieurs artistes ne peuvent être supprimées que par une personne qui a des droits de modification pour tous ces artistes ; dans la pratique, adressez-vous à l’administrateur de la plateforme. Une entrée ne peut pas être supprimée tant que d’autres fiches y renvoient, par exemple une provenance, un événement ou une publication ; retirez d’abord ces liens.
 
+<!--T:19-->
+== Listes des personnes et des institutions ==
+Quatre listes toutes prêtes montrent qui est nommé dans le catalogue d’un artiste. Sur le [[Glossary/fr#EditorsSite|site des rédacteurs]], artist.open.cr, ouvrez le ''[[Glossary/fr#PROMenu|Menu PRO]]'' de l’artiste et cliquez sur ''Carnet d’adresses''. La page s’appelle ''Listes du carnet d’adresses'' ; seuls les rédacteurs du catalogue peuvent l’ouvrir.
+{| class="wikitable"
+! Liste !! Qui y figure !! D’où viennent les données
+|-
+| ''Galeries de l’artiste'' || les entrées qui ont avec l’artiste la relation ''Galeriste'' ou ''Galeriste (coop.)'' || ''Artiste - Relations avec le carnet d’adresses'' sur la [[Artists/fr#Contacts, relations et collections|page de l’artiste]]
+|-
+| ''Collections publiques'' || les musées, les institutions et les collectionneurs qui possèdent des œuvres de l’artiste || ''Œuvres dans des collections'' sur la page de l’artiste
+|-
+| ''Propriétaires avec leurs œuvres'' || les propriétaires actuels, chacun avec ses œuvres || la [[Objects/fr#Provenance|provenance]] des œuvres
+|-
+| ''Auteurs qui ont écrit sur l’artiste'' || les auteurs, chacun avec ses publications sur l’artiste || les [[Publications/fr#Contributeurs|contributeurs]] des publications de la bibliographie de l’artiste
+|}
+Les listes sont faites à partir de vos données. S’il manque quelqu’un, saisissez-le à l’endroit indiqué dans la troisième colonne.
+
+<!--T:20-->
+Les '''filtres''' se trouvent au-dessus de chaque liste : ''Ordre'', ''Type d’entrée'', ''Pays'', ''Activité'' et ''Fiches affichées'' et, pour les propriétaires et les auteurs, aussi ''Contenu'', où ''Noms et nombres seulement'' laisse de côté les œuvres ou les publications. Chaque filtre ne propose que ce qui figure dans la liste ; ''(sans pays)'' et ''(sans activité)'' trouvent les entrées auxquelles cette donnée manque. ''Afficher'' applique les filtres, ''Réinitialiser'' les retire. Une liste filtrée a sa propre adresse web : vous pouvez l’enregistrer dans vos favoris.
+
+<!--T:21-->
+''Imprimer'', ''Fichier CSV (Excel)'' et ''Fichier XML'' donnent la liste telle que vous l’avez filtrée : une page sans menus à imprimer, un tableau pour un tableur et un fichier pour d’autres programmes. '''Avant de transmettre une liste,''' choisissez ''Publiques seulement'' sous ''Fiches affichées'' ; sinon, elle nomme aussi des entrées qui ne sont pas publiques.
+
 <!--T:15-->
 == Avant de publier ==
 * Le type, les noms et l’alias sont complets.
