@@ -54,7 +54,7 @@ FAQ
 
 <!--T:12-->
 ; J’ai trouvé une erreur.
-: Écrivez à l’artiste ou aux auteurs du catalogue par '''Contacter l’artiste''' sur la page de l’œuvre, ou à info @ open.cr.
+: Sur open.cr, cliquez sur '''Signaler une erreur''' en bas de la page et dites ce qui ne va pas. Vous n’avez pas besoin de compte. Si vous laissez votre adresse e-mail, vous recevez une réponse quand votre message a été traité. Si une page n’a pas ce lien, écrivez à info @ open.cr.
 
 <!--T:13-->
 == Pour les artistes et leurs héritiers ==

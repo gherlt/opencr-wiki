@@ -161,6 +161,14 @@ In ''Modalità di modifica'', faccia clic sul triangolo di avviso accanto a ciò
 * '''Facoltativo:''' in ''Quale campo ?'' può indicare il campo in questione. ''Urgente'' significa che la questione andrebbe risolta prima della pubblicazione; non blocca nulla. Nella pagina di una suite, ''Anche per le opere di questa suite'' mostra la richiesta anche nelle pagine delle sue opere.
 * '''Da una nota:''' una nota esistente diventa una richiesta se ne cambia il ''Tipo'' in ''Richiesta di verifica''. Se la nota era pubblica, i visitatori non la vedono più.
 
+<!--T:33-->
+=== Segnalazioni dei visitatori ===
+In fondo alle pagine pubbliche di opere, artisti, eventi e pubblicazioni, i visitatori trovano il link ''Segnalare un errore''. Scelgono di che cosa si tratta, scrivono un testo e possono lasciare il loro indirizzo e-mail; non serve un account. La segnalazione arriva come richiesta di verifica con l’indicazione ''Da un visitatore''. I visitatori non la vedono mai su openCR, nemmeno chi l’ha scritta.
+* '''Trovarla:''' nell’elenco ''Richieste di verifica'', scelga ''Da visitatori'' in ''Origine''. Anche il suo pannello personale indica quante delle richieste aperte vengono da visitatori.
+* '''Rispondere:''' faccia clic su ''Risolvere'', scelga il risultato e scriva un commento. Se il visitatore ha lasciato un indirizzo, la mattina dopo riceve una sola e-mail con il risultato e il suo commento; non scriva quindi nulla di interno. Senza un indirizzo non riceve risposta.
+* '''Eliminare:''' tutti i curatori della scheda possono eliminare una segnalazione, per esempio della pubblicità. Il visitatore non viene informato.
+* '''L’indirizzo:''' i curatori e l’amministratore della piattaforma lo vedono nella richiesta. Lì viene cancellato dopo l’e-mail, o quando la segnalazione viene eliminata. Ogni segnalazione e ogni risposta resta inoltre nella casella info @ open.cr, per poter giustificare una modifica.
+
 <!--T:30-->
 === Risolvere una richiesta ===
 I pulsanti di una richiesta si trovano in tre punti: nella finestra pop-up che si apre da un triangolo arancione o rosso, sopra le note nella pagina della scheda e nell’elenco di tutte le richieste (si veda sotto).

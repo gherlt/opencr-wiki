@@ -161,6 +161,14 @@ Klicken Sie im ''Bearbeitungsmodus'' auf das Warndreieck neben dem, was zu prüf
 * '''Freiwillig:''' Unter ''Welches Feld ?'' können Sie angeben, um welches Feld es geht. ''Dringend'' bedeutet, dass die Frage vor der Veröffentlichung geklärt sein sollte; es sperrt nichts. Auf der Seite einer Suite sorgt ''Auch für die Werke dieser Suite'' dafür, dass die Anfrage auch auf den Seiten ihrer Werke steht.
 * '''Aus einer Notiz:''' Eine vorhandene Notiz wird zur Anfrage, wenn Sie ihre ''Art'' in ''Prüfanfrage'' ändern. War die Notiz öffentlich, sehen Besucher sie nicht mehr.
 
+<!--T:33-->
+=== Meldungen von Besuchern ===
+Unten auf den öffentlichen Seiten von Werken, Künstlern, Ereignissen und Publikationen finden Besucher den Link ''Fehler melden''. Sie wählen, worum es geht, schreiben einen Text und können ihre E-Mail-Adresse angeben; ein Konto brauchen sie nicht. Die Meldung kommt als Prüfanfrage mit dem Hinweis ''Von einem Besucher'' an. Besucher sehen sie auf openCR nie, auch nicht, wer sie geschrieben hat.
+* '''Finden:''' Wählen Sie in der Liste ''Prüfanfragen'' unter ''Herkunft'' die Angabe ''Von Besuchern''. Auch Ihre Übersicht nennt, wie viele der offenen Anfragen von Besuchern kommen.
+* '''Beantworten:''' Klicken Sie auf ''Erledigen'', wählen Sie das Ergebnis und schreiben Sie einen Kommentar. Hat der Besucher eine Adresse angegeben, erhält er am nächsten Morgen eine einzige E-Mail mit dem Ergebnis und Ihrem Kommentar; schreiben Sie dort also nichts Internes. Ohne Adresse erhält er keine Antwort.
+* '''Löschen:''' Alle Bearbeiter des Datensatzes können eine Meldung löschen, zum Beispiel Werbung. Der Besucher erfährt davon nichts.
+* '''Die Adresse:''' Die Bearbeiter und der Plattform-Administrator sehen sie in der Anfrage. Dort wird sie nach der E-Mail gelöscht oder wenn die Meldung gelöscht wird. Jede Meldung und jede Antwort bleibt außerdem im Postfach info @ open.cr, als Nachweis, warum etwas geändert wurde.
+
 <!--T:30-->
 === Eine Anfrage erledigen ===
 Die Schaltflächen zu einer Anfrage finden Sie an drei Stellen: im Pop-up, das ein orangefarbenes oder rotes Dreieck öffnet, über den Notizen auf der Seite des Datensatzes und in der Liste aller Anfragen (siehe unten).

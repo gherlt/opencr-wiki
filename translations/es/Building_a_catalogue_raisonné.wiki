@@ -161,6 +161,14 @@ En el ''Modo de edición'', haga clic en el triángulo de advertencia junto a lo
 * '''Opcional:''' en ''¿ Qué campo ?'' puede indicar de qué campo se trata. ''Urgente'' significa que la cuestión debería resolverse antes de la publicación; no bloquea nada. En la página de una suite, ''También para las obras de esta suite'' muestra la solicitud también en las páginas de sus obras.
 * '''A partir de una nota:''' una nota existente se convierte en solicitud si cambia su ''Tipo'' a ''Solicitud de revisión''. Si la nota era pública, los visitantes dejan de verla.
 
+<!--T:33-->
+=== Avisos de visitantes ===
+Al final de las páginas públicas de obras, artistas, eventos y publicaciones, los visitantes encuentran el enlace ''Informar de un error''. Eligen de qué se trata, escriben un texto y pueden dejar su correo electrónico; no necesitan una cuenta. El aviso llega como una solicitud de revisión con la indicación ''De un visitante''. Los visitantes nunca lo ven en openCR, ni siquiera quien lo escribió.
+* '''Encontrarlo:''' en la lista ''Solicitudes de revisión'', elija ''De visitantes'' en ''Origen''. Su panel de control también indica cuántas de las solicitudes abiertas son de visitantes.
+* '''Responder:''' haga clic en ''Resolver'', elija el resultado y escriba un comentario. Si el visitante dejó una dirección, a la mañana siguiente recibe un único correo con el resultado y su comentario; por eso, no escriba ahí nada interno. Sin una dirección no recibe respuesta.
+* '''Eliminar:''' todos los editores del registro pueden eliminar un aviso, por ejemplo si es publicidad. El visitante no recibe ningún mensaje.
+* '''La dirección:''' los editores y el administrador de la plataforma la ven en la solicitud. Se borra allí después del correo o cuando se elimina el aviso. Además, todos los avisos y todas las respuestas se conservan en el buzón info @ open.cr, como justificante de por qué se cambió algo.
+
 <!--T:30-->
 === Resolver una solicitud ===
 Los botones de una solicitud están en tres lugares: en la ventana emergente que abre un triángulo naranja o rojo, encima de las notas en la página del registro y en la lista de todas las solicitudes (véase más abajo).

@@ -160,6 +160,14 @@ In ''Edit Mode'', click the warning triangle next to what has to be checked, and
 * '''Optional:''' under ''Which field ?'' you can name the field in question. ''Urgent'' means that the question should be settled before publication; it does not block anything. On the page of a suite, ''Also for the works of this suite'' shows the request on the pages of its works, too.
 * '''From a note:''' an existing note becomes a request when you change its ''Type'' to ''Revision request''. If the note was public, visitors no longer see it.
 
+<!--T:33-->
+=== Reports from visitors ===
+At the bottom of the public pages of works, artists, events and publications, visitors find the link ''Report a problem''. They choose what it is about, write a text and can leave their email address; they do not need an account. The report arrives as a revision request marked ''From a visitor''. Visitors never see it on openCR, not even the person who wrote it.
+* '''Finding it:''' in the list ''Revision requests'', choose ''From visitors'' under ''Origin''. Your dashboard also says how many of the open requests come from visitors.
+* '''Answering:''' click ''Resolve'', choose the result and write a comment. If the visitor left an address, they get one email the next morning with the result and your comment, so write nothing internal there. Without an address they get no answer.
+* '''Deleting:''' every editor of the record can delete a report, for example advertising. The visitor is not told.
+* '''The address:''' editors and the platform administrator see it in the request. It is removed there after the email, or when the report is deleted. Every report and every answer is also kept in the mailbox info @ open.cr, as evidence of why something was changed.
+
 <!--T:30-->
 === Resolving a request ===
 The buttons for a request are in three places: in the pop-up that an orange or red triangle opens, above the notes on the record's page, and in the list of all requests (see below).
