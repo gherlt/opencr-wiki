@@ -474,11 +474,11 @@ Die [[Glossary/de#Cast|Güsse]] oder Exemplare einer Skulptur oder eines Multipl
 |-
 | '''Öffentlich''' || Anhaken, um die Abbildung zu veröffentlichen. || Ankreuzfeld || 
 |-
-| '''Für Web benutzen''' || Anhaken, um die Abbildung auf der Website zu zeigen. || Ankreuzfeld || 
+| '''Für Web benutzen''' || Anhaken, um die Abbildung auch in den Listen zu zeigen. Nicht angehakt, sehen Besucher sie nur auf der Seite des Werks. || Ankreuzfeld || 
 |-
 | '''Für WVZ benutzen''' || Anhaken, um die Abbildung im gedruckten Werkverzeichnis zu verwenden. || Ankreuzfeld || 
 |-
-| '''Als [[Objects/de#Abbildungen|Hauptbild]] Web festlegen''' || Bei der Abbildung anhaken, die in Listen und Galerien als Vorschaubild dient. Genau eine Abbildung je Werk. || Ankreuzfeld || 
+| '''Als [[Objects/de#Abbildungen|Hauptbild]] Web festlegen''' || Bei der Abbildung anhaken, die Suche und Listen zuerst zeigen. Genau eine Abbildung pro Werk, und zwar eine öffentliche. || Ankreuzfeld || 
 |-
 | '''Beziehung des Bildes zum Werk''' || Für eine Abbildung, die das Werk nicht so zeigt, wie es heute ist, zum Beispiel eine historische Ansicht oder eine Vergleichsabbildung. Die Bildunterschrift nennt die Beziehung vor der Beschreibung. Lassen Sie sonst „gewöhnliche Aufnahme“ stehen. || Liste || Historische Ansicht, Vergleichsabbildung, Rekonstruktion, Restaurierungsaufnahme, Dokumentationsaufnahme, Kontextaufnahme, Installationsansicht
 |-

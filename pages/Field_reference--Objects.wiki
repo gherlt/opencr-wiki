@@ -474,11 +474,11 @@ The [[Glossary#Cast|casts]] or copies of a sculpture or multiple, with the same 
 |-
 | '''Public''' || Tick to publish the image. || tick box || 
 |-
-| '''Use for web''' || Tick to show the image on the website. || tick box || 
+| '''Use for web''' || Tick to show the image in the lists too. Not ticked, visitors see it on the work's page only. || tick box || 
 |-
 | '''Use for CR''' || Tick to use the image in the printed catalogue raisonné. || tick box || 
 |-
-| '''Set as [[Objects#Images|main image]] for web''' || Tick for the image used as the thumbnail in lists and galleries. Exactly one image per work. || tick box || 
+| '''Set as [[Objects#Images|main image]] for web''' || Tick for the image that searches and lists show first. Exactly one image per work, and a public one. || tick box || 
 |-
 | '''Relationship of the image to the object''' || For an image that does not show the work as it is now, for example a historical view or a comparative image. The caption names it before the description. Leave it at "ordinary picture" otherwise. || list || Historical view, Comparative image, Reconstruction, Conservation image, Documentary image, Contextual image, Installation image
 |-

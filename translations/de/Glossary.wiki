@@ -114,7 +114,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:45-->
 ; <span id="MainImage"></span>Hauptbild (''main image'')
-: Die Abbildung, die in Listen und Galerien für ein Werk steht. Jedes Werk sollte genau eines haben. Siehe [[Objects/de#Abbildungen|Abbildungen]].
+: Die Abbildung, die in der Suche, in Listen und Galerien für ein Werk steht. Jedes Werk sollte genau eines haben, und es muss öffentlich sein. Siehe [[Objects/de#Abbildungen|Abbildungen]].
 
 <!--T:46-->
 ; <span id="MassUpload"></span>Massen-Upload (''mass upload'')

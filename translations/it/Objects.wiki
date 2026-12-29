@@ -257,14 +257,42 @@ Entrambi gli elenchi si possono compilare anche dall’altro lato: dalla [[Publi
 
 <!--T:19-->
 == Immagini ==
-Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''Modalità di modifica'', oppure, per molte opere nuove in una volta, con ''Caricamento in massa di nuove opere''. ''Gestione delle immagini'' elenca le immagini dell’opera; lì ''Modifica la scheda'' apre la finestra di un’immagine. Per ogni immagine:
-* '''Imposta come immagine principale per il web''' (solo per immagini pubbliche) la rende l’unica immagine principale dell’opera, la miniatura negli elenchi e nelle gallerie, e la mette al primo posto. Ogni opera dovrebbe averne '''esattamente una'''. L’elenco ''Opere con più immagini principali o nessuna'' in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'' trova le opere tra le cui immagini non c’è nessuna immagine principale, o ce n’è più di una.
-* '''Usa per il web''' e '''Usa per il CR''' segnano le immagini destinate al sito web e al catalogo ragionato a stampa. Le miniature nei risultati della ricerca provengono solo da immagini con ''Usa per il web'' selezionato; la pagina dell’opera mostra tutte le sue immagini pubbliche.
+Carichi le immagini con ''Carica un’immagine'' nella pagina dell’opera in ''Modalità di modifica'', oppure, per molte opere nuove in una volta, con ''Caricamento in massa di nuove opere''. Per un catalogo semplice basta una buona immagine pubblica per opera. Se è l’unica, diventa da sola l’[[Glossary/it#MainImage|immagine principale]].
+
+<!--T:54-->
+=== Quale immagine viene mostrata, e dove ===
+''Gestione delle immagini'', nella pagina dell’opera in ''Modalità di modifica'', mostra tutte le immagini dell’opera in una tabella. Cambi ciò che desidera e poi faccia clic su ''Salva''; prima di allora non viene salvato nulla.
+
+<!--T:55-->
+{| class="wikitable"
+! Colonna !! Che cosa significa
+|-
+| ''Pubblica'' || I visitatori vedono l’immagine. Senza questa casella la vedono solo i curatori.
+|-
+| ''Immagine principale'' || L’immagine che rappresenta l’opera: ricerche, elenchi e anteprime dei link la mostrano per prima. Ogni opera dovrebbe averne '''esattamente una''', e deve essere pubblica. Un’immagine principale appena scelta passa al primo posto.
+|-
+| ''Usa per il web'' || L’immagine è mostrata anche negli elenchi con immagini compatte, medie e grandi (si veda [[Browsing a catalogue/it#Scegliere la presentazione|Scegliere la presentazione]]). I visitatori vedono un’immagine pubblica senza questa casella solo nella pagina dell’opera. È utile quando un’opera ha molte foto, per esempio di dettagli. Per l’immagine principale la casella è sempre selezionata.
+|-
+| ''Nel catalogo stampato'' || L’immagine è destinata al catalogo ragionato a stampa. Più immagini di un’opera possono avere questa casella selezionata, anche quelle non pubbliche. Durante il caricamento e nella finestra dell’immagine la casella si chiama ''Usa per il CR''.
+|}
+
+<!--T:56-->
+I pulsanti ''tutte'' e ''nessuna'' selezionano o svuotano un’intera colonna, e le frecce ▲ e ▼ cambiano l’ordine delle immagini. Se toglie ''Pubblica'' all’immagine principale, la pagina chiede un’altra immagine principale prima di salvare. Un’immagine che non mostra l’opera nel suo stato attuale, come una veduta storica, non può essere l’immagine principale.
+
+<!--T:57-->
+''Dettagli'' apre una finestra con tutto ciò che riguarda un’immagine: la didascalia, il fotografo, i file con le loro dimensioni e le fonti. In questa finestra, ''Modifica'' apre la finestra di modifica dell’immagine, ''Gestione dei file'' e ''Ricrea'' riguardano i suoi file, ed ''Elimina la scheda'' elimina l’immagine. Un clic su un’immagine apre tutte le immagini dell’opera in grande.
+
+<!--T:58-->
+=== Che cosa può registrare su un’immagine ===
+La finestra di modifica dell’immagine ha le stesse caselle e altri campi, tutti facoltativi:
 * '''Fotografo (rubrica)''' e ''Indica il fotografo sotto l’immagine'' registrano chi ha scattato la foto e se i visitatori ne leggono il nome (si veda [[#Il fotografo|Il fotografo]]).
-* Descriva che cosa mostra l’immagine (recto, verso, dettaglio, firma) e usi la casella ''Pubblica'' propria dell’immagine.
+* '''Descrizione''': che cosa mostra l’immagine, per esempio il recto, il verso, un dettaglio o la firma.
 * '''Relazione dell’immagine con l’opera''' indica quando un’immagine non è una normale riproduzione dell’opera: ''Veduta storica'' (uno stato precedente), ''Immagine comparativa'', ''Ricostruzione'', ''Immagine di restauro'' e altre. Compare nella didascalia. La lasci su ''immagine ordinaria'' per un’immagine dell’opera nel suo stato attuale.
+
+<!--T:59-->
+Utile da sapere:
 * Le immagini si caricano e si gestiscono per l’opera nel suo insieme; anche un singolo esemplare può avere immagini proprie. La pagina ''Singoli esemplari'' le mostra sotto ciascun esemplare; faccia clic su una di esse per ingrandirla.
-* Le frecce ▲ e ▼ in ''Gestione delle immagini'' cambiano l’ordine delle immagini.
+* L’elenco ''Opere con più immagini principali o nessuna'' in ''[[#Prima della pubblicazione|Manutenzione dei dati]]'' trova le opere tra le cui immagini non c’è nessuna immagine principale, o ce n’è più di una.
 * Non rinomini mai a mano il file di un’immagine e rimuova le immagini solo con gli strumenti appositi. Altrimenti il catalogo e i file salvati non corrispondono più.
 
 <!--T:49-->

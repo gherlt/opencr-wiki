@@ -114,7 +114,7 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 
 <!--T:45-->
 ; <span id="MainImage"></span>Immagine principale (''main image'')
-: L’immagine che rappresenta un’opera negli elenchi e nelle gallerie. Ogni opera dovrebbe averne esattamente una. Si veda [[Objects/it#Immagini|Immagini]].
+: L’immagine che rappresenta un’opera nelle ricerche, negli elenchi e nelle gallerie. Ogni opera dovrebbe averne esattamente una, e deve essere pubblica. Si veda [[Objects/it#Immagini|Immagini]].
 
 <!--T:46-->
 ; <span id="MassUpload"></span>Caricamento in massa (''mass upload'')

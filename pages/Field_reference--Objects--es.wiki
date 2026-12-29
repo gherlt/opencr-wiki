@@ -474,11 +474,11 @@ Las [[Glossary/es#Cast|fundiciones]] o copias de una escultura o de un múltiple
 |-
 | '''Pública''' || Marque para publicar la imagen. || casilla || 
 |-
-| '''Usar para web''' || Marque para mostrar la imagen en el sitio web. || casilla || 
+| '''Usar para web''' || Marque para mostrar la imagen también en las listas. Sin marcar, los visitantes la ven solo en la página de la obra. || casilla || 
 |-
 | '''Usar para CR''' || Marque para usar la imagen en el catálogo razonado impreso. || casilla || 
 |-
-| '''Fijar como [[Objects/es#Imágenes|imagen principal]] web''' || Marque esta casilla en la imagen que se usa como miniatura en listas y galerías. Exactamente una imagen por obra. || casilla || 
+| '''Fijar como [[Objects/es#Imágenes|imagen principal]] web''' || Marque esta casilla en la imagen que las búsquedas y las listas muestran primero. Exactamente una imagen por obra, y tiene que ser pública. || casilla || 
 |-
 | '''Relación de la imagen con la obra''' || Para una imagen que no muestra la obra tal como es ahora, por ejemplo una vista histórica o una imagen comparativa. El pie de la imagen lo indica antes de la descripción. En los demás casos, déjelo en «foto normal». || lista || Vista histórica, Imagen comparativa, Reconstrucción, Imagen de conservación, Imagen documental, Imagen de contexto, Vista de instalación
 |-

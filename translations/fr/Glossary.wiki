@@ -114,7 +114,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:45-->
 ; <span id="MainImage"></span>Image principale (''main image'')
-: L’image qui représente une œuvre dans les listes et les galeries. Chaque œuvre devrait en avoir exactement une. Voir [[Objects/fr#Images|Images]].
+: L’image qui représente une œuvre dans les recherches, les listes et les galeries. Chaque œuvre devrait en avoir exactement une, et elle doit être publique. Voir [[Objects/fr#Images|Images]].
 
 <!--T:46-->
 ; <span id="MassUpload"></span>Téléversement en masse (''mass upload'')

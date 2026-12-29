@@ -257,14 +257,42 @@ Ambas listas pueden rellenarse también desde el otro lado: desde la [[Publicati
 
 <!--T:19-->
 == Imágenes ==
-Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Modo de edición'', o, para muchas obras nuevas a la vez, con ''Carga masiva de nuevos objetos''. ''Gestión imágenes'' enumera las imágenes de la obra; allí, ''Editar registro'' abre la ventana emergente de una imagen. Para cada imagen:
-* '''Fijar como imagen principal web''' (solo imágenes públicas) la convierte en la única imagen principal de la obra, la miniatura en listas y galerías, y la pone en primer lugar. Cada obra debe tener '''exactamente una'''. El listado ''Objetos con varias o ninguna imagen principal'' de ''[[#Antes de publicar|Mantenimiento de datos]]'' encuentra las obras entre cuyas imágenes no hay ninguna imagen principal, o hay varias.
-* '''Usar para web''' y '''Usar para CR''' marcan las imágenes destinadas al sitio web y al catálogo razonado impreso. Las miniaturas de los resultados de búsqueda proceden solo de imágenes con ''Usar para web'' marcado; la página de la obra muestra todas sus imágenes públicas.
+Suba las imágenes con ''Subir una imagen'' en la página de la obra, en el ''Modo de edición'', o, para muchas obras nuevas a la vez, con ''Carga masiva de nuevos objetos''. Para un catálogo sencillo basta con una buena imagen pública por obra. Si es la única, se convierte por sí sola en la [[Glossary/es#MainImage|imagen principal]].
+
+<!--T:54-->
+=== Qué imagen se muestra y dónde ===
+''Gestión imágenes'', en la página de la obra en el ''Modo de edición'', muestra todas las imágenes de la obra en una tabla. Cambie lo que desee y haga clic en ''Guardar''; antes de eso no se guarda nada.
+
+<!--T:55-->
+{| class="wikitable"
+! Columna !! Qué significa
+|-
+| ''Pública'' || Los visitantes ven la imagen. Sin esta casilla, solo la ven los editores.
+|-
+| ''Imagen principal'' || La imagen que representa la obra: las búsquedas, las listas y las vistas previas de enlaces la muestran primero. Cada obra debería tener '''exactamente una''', y tiene que ser pública. Una imagen principal recién elegida pasa al primer lugar.
+|-
+| ''Usar para web'' || La imagen se muestra también en los listados con imágenes compactas, medianas y grandes (véase [[Browsing a catalogue/es#Elegir la presentación|Elegir la presentación]]). Los visitantes ven una imagen pública sin esta casilla solo en la página de la obra. Es útil cuando una obra tiene muchas fotos, por ejemplo de detalles. La imagen principal siempre tiene la casilla marcada.
+|-
+| ''En el catálogo impreso'' || La imagen está destinada al catálogo razonado impreso. Varias imágenes de una obra pueden tener esta casilla marcada, también las que no son públicas. Al subir la imagen y en su ventana emergente se llama ''Usar para CR''.
+|}
+
+<!--T:56-->
+Los botones ''todas'' y ''ninguna'' marcan o vacían una columna entera, y las flechas ▲ y ▼ cambian el orden de las imágenes. Si quita ''Pública'' a la imagen principal, la página pide otra imagen principal antes de guardar. Una imagen que no muestra la obra tal como es ahora, como una vista histórica, no puede ser la imagen principal.
+
+<!--T:57-->
+''Detalles'' abre una ventana con todo sobre una imagen: su pie de imagen, su fotógrafo, sus archivos con su tamaño y sus fuentes. En esa ventana, ''Editar'' abre la ventana emergente de la imagen, ''Gestión ficheros'' y ''Regenerar'' se ocupan de sus archivos, y ''Borrar registro'' borra la imagen. Al hacer clic en una imagen se abren todas las imágenes de la obra en una vista grande.
+
+<!--T:58-->
+=== Qué puede registrar sobre una imagen ===
+La ventana emergente de la imagen tiene las mismas casillas y más campos, todos opcionales:
 * '''Fotógrafo (directorio)''' y ''Nombrar al fotógrafo bajo la imagen'' registran quién hizo la foto y si los visitantes leen su nombre (véase [[#El fotógrafo|El fotógrafo]]).
-* Describa lo que muestra la imagen (anverso, reverso, detalle, firma) y use la casilla ''Pública'' propia de la imagen.
+* '''Descripción''': lo que muestra la imagen, por ejemplo el anverso, el reverso, un detalle o la firma.
 * '''Relación de la imagen con la obra''' indica cuándo una imagen no es una imagen normal de la obra: ''Vista histórica'' (un estado anterior), ''Imagen comparativa'', ''Reconstrucción'', ''Imagen de conservación'' y otras. Aparece en el pie de la imagen. Déjela en ''foto normal'' para una imagen de la obra tal como es ahora.
+
+<!--T:59-->
+Conviene saber:
 * Las imágenes se suben y se gestionan para la obra en su conjunto; un ejemplar individual también puede tener imágenes propias. La página ''Ejemplares individuales'' las muestra debajo de cada ejemplar; haga clic en una para ampliarla.
-* Las flechas ▲ y ▼ de ''Gestión imágenes'' cambian el orden de las imágenes.
+* El listado ''Objetos con varias o ninguna imagen principal'' de ''[[#Antes de publicar|Mantenimiento de datos]]'' encuentra las obras entre cuyas imágenes no hay ninguna imagen principal, o hay varias.
 * No cambie nunca a mano el nombre de un archivo de imagen, y elimine imágenes solo con las herramientas de imágenes. De lo contrario, el catálogo y los archivos guardados dejan de coincidir.
 
 <!--T:49-->

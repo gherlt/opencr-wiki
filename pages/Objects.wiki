@@ -257,14 +257,42 @@ Both lists can also be filled from the other side: from the [[Publications|publi
 
 <!--T:19-->
 == Images ==
-Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', or for many new works at once with ''Mass New Objects Upload''. ''Images management'' lists the work's images; there, ''Edit record'' opens an image's pop-up. For each image:
-* '''Set as main image for web''' (public images only) makes it the work's only main image, the thumbnail in lists and galleries, and moves it to the front. Each work should have '''exactly one'''. The list ''Objects with several or no main image'' in ''[[#Before publishing|Data maintenance]]'' finds works whose images include no main image, or several.
-* '''Use for web''' and '''Use for CR''' mark the images meant for the website and for the printed catalogue raisonné. Thumbnails in search results come only from images with ''Use for web'' ticked; the artwork's own page shows all its public images.
+Upload images with ''Upload an image'' on the artwork's page in ''Edit Mode'', or for many new works at once with ''Mass New Objects Upload''. For a simple catalogue, one good public image per work is enough. If it is the only one, it becomes the [[Glossary#MainImage|main image]] by itself.
+
+<!--T:54-->
+=== Which image is shown where ===
+''Images management'' on the artwork's page in ''Edit Mode'' shows all images of the work in one table. Change what you like, then click ''Save''; before that, nothing is stored.
+
+<!--T:55-->
+{| class="wikitable"
+! Column !! What it means
+|-
+| ''Public'' || Visitors see the image. Without this tick, only editors do.
+|-
+| ''Main image'' || The image that stands for the work: searches, lists and link previews show it first. Each work should have '''exactly one''', and it must be public. A newly chosen main image moves to the front.
+|-
+| ''Use for web'' || The image is also shown in the lists with compact, medium and big images (see [[Browsing a catalogue#Choosing the presentation|Choosing the presentation]]). Visitors see a public image without this tick on the work's page only. This helps when a work has many photos, for example of details. The main image always has the tick.
+|-
+| ''In print'' || The image is meant for the printed catalogue raisonné. Several images of a work can have this tick, also images that are not public. The upload page and the image's pop-up call it ''Use for CR''.
+|}
+
+<!--T:56-->
+The buttons ''all'' and ''none'' set or clear a whole column, and the arrows ▲ and ▼ change the order of the images. If you take ''Public'' away from the main image, the page asks for another main image before it saves. An image that does not show the work as it is now, such as a historical view, cannot be the main image.
+
+<!--T:57-->
+''Details'' opens a window with everything about one image: its caption, its photographer, its files with their sizes, and its sources. In this window, ''Edit'' opens the image's pop-up, ''File management'' and ''Recreate'' are for its files, and ''Delete record'' deletes the image. A click on a picture opens all images of the work in a large view.
+
+<!--T:58-->
+=== What you can record about an image ===
+The image's pop-up has the same ticks and more fields, all of them optional:
 * '''Photographer (directory)''' and ''Name the photographer under the image'' record who took the photo and whether visitors read the name (see [[#The photographer|The photographer]]).
-* Describe what the image shows (front, back, detail, signature) and use the image's own ''Public'' tick.
+* '''Description''': what the image shows, for example the front, the back, a detail or the signature.
 * '''Relationship of the image to the object''' says when an image is not an ordinary picture of the work: ''Historical view'' (an earlier state), ''Comparative image'', ''Reconstruction'', ''Conservation image'' and others. It is shown in the caption. Leave it at ''ordinary picture'' for a picture of the work as it is now.
+
+<!--T:59-->
+Good to know:
 * Images are uploaded and managed for the work as a whole; an individual copy can also have images of its own. The page ''Individual copies'' shows them under each copy; click one to enlarge it.
-* The arrows ▲ and ▼ in ''Images management'' change the order of the images.
+* The list ''Objects with several or no main image'' in ''[[#Before publishing|Data maintenance]]'' finds works whose images include no main image, or several.
 * Never rename an image file by hand, and remove images only through the image tools. Otherwise the catalogue and the stored files drift apart.
 
 <!--T:49-->

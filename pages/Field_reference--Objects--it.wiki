@@ -474,11 +474,11 @@ Le [[Glossary/it#Cast|fusioni]] o gli esemplari di una scultura o di un multiplo
 |-
 | '''Pubblica''' || Selezionare per pubblicare l’immagine. || casella di spunta || 
 |-
-| '''Usa per il web''' || Selezionare per mostrare l’immagine nel sito web. || casella di spunta || 
+| '''Usa per il web''' || Selezionare per mostrare l’immagine anche negli elenchi. Non selezionata, i visitatori la vedono solo nella pagina dell’opera. || casella di spunta || 
 |-
 | '''Usa per il CR''' || Selezionare per usare l’immagine nel catalogo ragionato a stampa. || casella di spunta || 
 |-
-| '''Imposta come [[Objects/it#Immagini|immagine principale]] per il web''' || Selezionare per l’immagine usata come miniatura negli elenchi e nelle gallerie. Esattamente un’immagine per opera. || casella di spunta || 
+| '''Imposta come [[Objects/it#Immagini|immagine principale]] per il web''' || Selezionare per l’immagine che ricerche ed elenchi mostrano per prima. Esattamente un’immagine per opera, e deve essere pubblica. || casella di spunta || 
 |-
 | '''Relazione dell’immagine con l’opera''' || Per un’immagine che non mostra l’opera nel suo stato attuale, per esempio una veduta storica o un’immagine comparativa. La didascalia la indica prima della descrizione. Altrimenti lasciare «immagine ordinaria». || elenco || Veduta storica, Immagine comparativa, Ricostruzione, Immagine di restauro, Immagine documentaria, Immagine di contesto, Veduta dell’allestimento
 |-

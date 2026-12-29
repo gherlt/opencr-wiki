@@ -114,7 +114,7 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:45-->
 ; <span id="MainImage"></span>Main image
-: The image that stands for a work in lists and galleries. Each work should have exactly one. See [[Objects#Images|Images]].
+: The image that stands for a work in searches, lists and galleries. Each work should have exactly one, and it must be public. See [[Objects#Images|Images]].
 
 <!--T:46-->
 ; <span id="MassUpload"></span>Mass upload

@@ -257,14 +257,42 @@ Beide Listen lassen sich auch von der anderen Seite aus füllen: von der [[Publi
 
 <!--T:19-->
 == Abbildungen ==
-Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Bearbeitungsmodus'' hoch oder für viele neue Werke auf einmal mit ''Massen-Upload neuer Objekte''. ''Bildermanagement'' listet die Abbildungen des Werks auf; dort öffnet ''Datensatz bearbeiten'' das Pop-up einer Abbildung. Für jede Abbildung gilt:
-* '''Als Hauptbild Web festlegen''' (nur bei öffentlichen Abbildungen) macht sie zum einzigen Hauptbild des Werks, zum Vorschaubild in Listen und Galerien, und stellt sie an den Anfang. Jedes Werk sollte '''genau eines''' haben. Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''[[#Vor dem Veröffentlichen|Datenpflege]]'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
-* '''Für Web benutzen''' und '''Für WVZ benutzen''' kennzeichnen die Abbildungen, die für die Website und für das gedruckte Werkverzeichnis bestimmt sind. Vorschaubilder in Suchergebnissen stammen nur von Abbildungen mit Haken bei ''Für Web benutzen''; die Seite des Werks selbst zeigt alle seine öffentlichen Abbildungen.
+Laden Sie Abbildungen mit ''Ein Bild hochladen'' auf der Seite des Werks im ''Bearbeitungsmodus'' hoch oder für viele neue Werke auf einmal mit ''Massen-Upload neuer Objekte''. Für ein einfaches Werkverzeichnis genügt eine gute öffentliche Abbildung je Werk. Ist sie die einzige, wird sie von selbst zum [[Glossary/de#MainImage|Hauptbild]].
+
+<!--T:54-->
+=== Welche Abbildung wo gezeigt wird ===
+''Bildermanagement'' auf der Seite des Werks im ''Bearbeitungsmodus'' zeigt alle Abbildungen des Werks in einer Tabelle. Ändern Sie, was Sie möchten, und klicken Sie dann auf ''Speichern''; vorher wird nichts gespeichert.
+
+<!--T:55-->
+{| class="wikitable"
+! Spalte !! Was sie bedeutet
+|-
+| ''Öffentlich'' || Besucher sehen die Abbildung. Ohne diesen Haken sehen sie nur Bearbeiter.
+|-
+| ''Hauptbild'' || Die Abbildung, die für das Werk steht: Suche, Listen und Link-Vorschauen zeigen sie zuerst. Jedes Werk sollte '''genau eines''' haben, und es muss öffentlich sein. Ein neu gewähltes Hauptbild rückt an den Anfang.
+|-
+| ''Für Web benutzen'' || Die Abbildung erscheint auch in den Ausgabelisten mit kompakten, mittleren und großen Abbildungen (siehe [[Browsing a catalogue/de#Darstellung wählen|Darstellung wählen]]). Eine öffentliche Abbildung ohne diesen Haken sehen Besucher nur auf der Seite des Werks. Das hilft, wenn ein Werk viele Fotos hat, zum Beispiel von Details. Das Hauptbild hat den Haken immer.
+|-
+| ''Im gedruckten Werkverzeichnis'' || Die Abbildung ist für das gedruckte Werkverzeichnis bestimmt. Mehrere Abbildungen eines Werks können diesen Haken haben, auch nicht öffentliche. Beim Hochladen und im Pop-up der Abbildung heißt er ''Für WVZ benutzen''.
+|}
+
+<!--T:56-->
+Die Schaltflächen ''alle'' und ''keine'' setzen oder leeren eine ganze Spalte, und die Pfeile ▲ und ▼ ändern die Reihenfolge der Abbildungen. Nehmen Sie dem Hauptbild den Haken ''Öffentlich'', so verlangt die Seite vor dem Speichern ein anderes Hauptbild. Eine Abbildung, die das Werk nicht so zeigt, wie es heute ist, etwa eine historische Ansicht, kann nicht Hauptbild sein.
+
+<!--T:57-->
+''Details'' öffnet ein Fenster mit allem zu einer Abbildung: Bildunterschrift, Fotograf, Dateien mit ihrer Größe und Quellen. In diesem Fenster öffnet ''Bearbeiten'' das Pop-up der Abbildung, ''Dateimanagement'' und ''Neu erstellen'' betreffen ihre Dateien, und ''Datensatz löschen'' löscht die Abbildung. Ein Klick auf ein Bild öffnet alle Abbildungen des Werks in einer großen Ansicht.
+
+<!--T:58-->
+=== Was Sie zu einer Abbildung erfassen können ===
+Das Pop-up der Abbildung hat dieselben Haken und weitere Felder, alle freiwillig:
 * '''Fotograf (Adressbuch)''' und ''Fotografen unter dem Bild nennen'' halten fest, wer das Foto gemacht hat und ob Besucher den Namen lesen (siehe [[#Der Fotograf|Der Fotograf]]).
-* Beschreiben Sie, was die Abbildung zeigt (Vorderseite, Rückseite, Detail, Signatur), und verwenden Sie den eigenen Haken ''Öffentlich'' der Abbildung.
+* '''Beschreibung''': was die Abbildung zeigt, zum Beispiel die Vorderseite, die Rückseite, ein Detail oder die Signatur.
 * '''Beziehung des Bildes zum Werk''' gibt an, wenn eine Abbildung kein gewöhnliches Bild des Werks ist: ''Historische Ansicht'' (ein früherer Zustand), ''Vergleichsabbildung'', ''Rekonstruktion'', ''Restaurierungsaufnahme'' und andere. Sie steht in der Bildunterschrift. Für ein Bild des Werks, wie es heute ist, lassen Sie ''gewöhnliche Aufnahme'' stehen.
+
+<!--T:59-->
+Gut zu wissen:
 * Abbildungen werden für das Werk als Ganzes hochgeladen und verwaltet; ein Einzelexemplar kann auch eigene Abbildungen haben. Die Seite ''Einzelexemplare'' zeigt sie unter jedem Exemplar; ein Klick vergrößert sie.
-* Die Pfeile ▲ und ▼ im ''Bildermanagement'' ändern die Reihenfolge der Abbildungen.
+* Die Liste ''Objekte mit mehreren oder ohne Hauptbild'' in der ''[[#Vor dem Veröffentlichen|Datenpflege]]'' findet Werke, unter deren Abbildungen kein Hauptbild oder mehrere sind.
 * Benennen Sie eine Bilddatei nie von Hand um, und entfernen Sie Abbildungen nur über die Bildwerkzeuge. Sonst laufen Werkverzeichnis und gespeicherte Dateien auseinander.
 
 <!--T:49-->

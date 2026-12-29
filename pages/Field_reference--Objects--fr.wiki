@@ -474,11 +474,11 @@ Les [[Glossary/fr#Cast|fontes]] ou les exemplaires d’une sculpture ou d’un m
 |-
 | '''Publique''' || Cochez pour publier l’image. || case à cocher || 
 |-
-| '''Utiliser pour le web''' || Cochez pour afficher l’image sur le site web. || case à cocher || 
+| '''Utiliser pour le web''' || Cochez pour afficher l’image aussi dans les listes. Non cochée, les visiteurs la voient seulement sur la page de l’œuvre. || case à cocher || 
 |-
 | '''Utiliser pour le CR''' || Cochez pour utiliser l’image dans le catalogue raisonné imprimé. || case à cocher || 
 |-
-| '''Définir comme [[Objects/fr#Images|image principale]] pour le web''' || Cochez pour l’image utilisée comme vignette dans les listes et les galeries. Exactement une image par œuvre. || case à cocher || 
+| '''Définir comme [[Objects/fr#Images|image principale]] pour le web''' || Cochez pour l’image que les recherches et les listes montrent en premier. Exactement une image par œuvre, et elle doit être publique. || case à cocher || 
 |-
 | '''Relation entre l’image et l’œuvre''' || Pour une image qui ne montre pas l’œuvre telle qu’elle est aujourd’hui, par exemple une vue historique ou une image comparative. La légende l’indique avant la description. Sinon, laissez « image ordinaire ». || liste || Vue historique, Image comparative, Reconstitution, Image de conservation, Image documentaire, Image contextuelle, Vue d’installation
 |-
