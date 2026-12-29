@@ -74,7 +74,7 @@ Terms used in catalogues raisonnés and on openCR, in alphabetical order.
 
 <!--T:40-->
 ; <span id="Draft"></span>Draft
-: On openCR, a record that is not public yet. Only the editors and the readers of the artist see it, not the visitors. See [[Building a catalogue raisonné#From draft to publication|From draft to publication]].
+: On openCR, a record that is not public yet. Only the editors, readers and reviewers of the artist see it, not the visitors. See [[Building a catalogue raisonné#From draft to publication|From draft to publication]].
 
 <!--T:41-->
 ; <span id="EditMode"></span>Edit Mode

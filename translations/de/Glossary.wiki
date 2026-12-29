@@ -74,7 +74,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:40-->
 ; <span id="Draft"></span>Entwurf (''draft'')
-: In openCR ein Datensatz, der noch nicht öffentlich ist. Nur die Bearbeiter und die Leser des Künstlers sehen ihn, nicht die Besucher. Siehe [[Building a catalogue raisonné/de#Vom Entwurf zur Veröffentlichung|Vom Entwurf zur Veröffentlichung]].
+: In openCR ein Datensatz, der noch nicht öffentlich ist. Nur die Bearbeiter, Leser und Prüfer des Künstlers sehen ihn, nicht die Besucher. Siehe [[Building a catalogue raisonné/de#Vom Entwurf zur Veröffentlichung|Vom Entwurf zur Veröffentlichung]].
 
 <!--T:41-->
 ; <span id="EditMode"></span>Bearbeitungsmodus (''Edit Mode'')

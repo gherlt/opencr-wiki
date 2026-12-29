@@ -123,7 +123,7 @@ Die meisten Projekte verbinden beides: Sie beginnen mit den Abbildungen, um eine
 
 <!--T:13-->
 == Vom Entwurf zur Veröffentlichung ==
-Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter und die Leser des Künstlers. Bei neuen Werken ist ''Öffentlich'' zunächst angehakt: Entfernen Sie den Haken im Erstellungsformular, wenn das Werk ein Entwurf bleiben soll. Eine Kopie, die Sie mit ''Datensatzkopie erstellen'' anlegen, ist zunächst ein Entwurf.
+Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entwürfe sehen nur die Bearbeiter, Leser und Prüfer des Künstlers. Bei neuen Werken ist ''Öffentlich'' zunächst angehakt: Entfernen Sie den Haken im Erstellungsformular, wenn das Werk ein Entwurf bleiben soll. Eine Kopie, die Sie mit ''Datensatzkopie erstellen'' anlegen, ist zunächst ein Entwurf.
 
 <!--T:14-->
 # '''Erfassen''' Sie den Datensatz, ohne ''Öffentlich'' anzuhaken, und vervollständigen Sie seine Abschnitte.
@@ -151,7 +151,7 @@ Ein Datensatz ist ein Entwurf, solange ''Öffentlich'' nicht angehakt ist. Entw�
 Eine '''Prüfanfrage''' besagt, dass etwas noch einmal geprüft werden muss. Misst das Blatt 65 × 50 oder 60 × 50 cm? Stimmt das Jahr 1972? Sie ist eine private Notiz, die offen bleibt, bis jemand sie erledigt. Für ein Werkverzeichnis sind Prüfanfragen nicht nötig. Sie helfen, wenn mehrere Personen daran arbeiten, und eignen sich auch als Erinnerung an sich selbst.
 
 <!--T:28-->
-'''Wer sie sieht:''' die Bearbeiter des Werkverzeichnisses und der Plattform-Administrator, auf der Website der Bearbeiter. Besucher und Künstler-Leser sehen sie nicht, und sie erscheinen nie in Werklisten, gedruckten Entwürfen oder exportierten Dateien. Manche Datensätze gehören zu mehreren Werkverzeichnissen, etwa ein Museum oder eine Gruppenausstellung. Eine Anfrage zu einem solchen Datensatz sehen nur die Bearbeiter des Werkverzeichnisses, für das sie geschrieben wurde.
+'''Wer sie sieht:''' die Bearbeiter und die [[#Wer was darf|Prüfer]] des Werkverzeichnisses und der Plattform-Administrator, auf der Website der Bearbeiter. Besucher und Künstler-Leser sehen sie nicht, und sie erscheinen nie in Werklisten, gedruckten Entwürfen oder exportierten Dateien. Manche Datensätze gehören zu mehreren Werkverzeichnissen, etwa ein Museum oder eine Gruppenausstellung. Eine Anfrage zu einem solchen Datensatz sehen nur die Bearbeiter und Prüfer des Werkverzeichnisses, für das sie geschrieben wurde.
 
 <!--T:29-->
 === Eine Anfrage stellen ===
@@ -160,14 +160,15 @@ Klicken Sie im ''Bearbeitungsmodus'' auf das Warndreieck neben dem, was zu prüf
 * '''Auf den Seiten von Künstlern, Publikationen, Ereignissen, Adressbucheinträgen und Quellen''' steht ein Dreieck bei den Werten und bei manchen Einträgen, etwa bei einer Adresse. Das Dreieck neben der Überschrift ''Notizen'' gilt für den ganzen Datensatz.
 * '''Freiwillig:''' Unter ''Welches Feld ?'' können Sie angeben, um welches Feld es geht. ''Dringend'' bedeutet, dass die Frage vor der Veröffentlichung geklärt sein sollte; es sperrt nichts. Auf der Seite einer Suite sorgt ''Auch für die Werke dieser Suite'' dafür, dass die Anfrage auch auf den Seiten ihrer Werke steht.
 * '''Aus einer Notiz:''' Eine vorhandene Notiz wird zur Anfrage, wenn Sie ihre ''Art'' in ''Prüfanfrage'' ändern. War die Notiz öffentlich, sehen Besucher sie nicht mehr.
+* '''Als Prüfer''' brauchen Sie den ''Bearbeitungsmodus'' nicht: Sie sehen die Dreiecke beim Lesen der Seiten von Werken, Künstlern, Ereignissen und Publikationen.
 
 <!--T:33-->
 === Meldungen von Besuchern ===
 Unten auf den öffentlichen Seiten von Werken, Künstlern, Ereignissen und Publikationen finden Besucher den Link ''Fehler melden''. Sie wählen, worum es geht, schreiben einen Text und können ihre E-Mail-Adresse angeben; ein Konto brauchen sie nicht. Die Meldung kommt als Prüfanfrage mit dem Hinweis ''Von einem Besucher'' an. Besucher sehen sie auf openCR nie, auch nicht, wer sie geschrieben hat.
 * '''Finden:''' Wählen Sie in der Liste ''Prüfanfragen'' unter ''Herkunft'' die Angabe ''Von Besuchern''. Auch Ihre Übersicht nennt, wie viele der offenen Anfragen von Besuchern kommen.
-* '''Beantworten:''' Klicken Sie auf ''Erledigen'', wählen Sie das Ergebnis und schreiben Sie einen Kommentar. Hat der Besucher eine Adresse angegeben, erhält er am nächsten Morgen eine einzige E-Mail mit dem Ergebnis und Ihrem Kommentar; schreiben Sie dort also nichts Internes. Ohne Adresse erhält er keine Antwort.
+* '''Beantworten:''' Klicken Sie auf ''Erledigen'', wählen Sie das Ergebnis und schreiben Sie einen Kommentar. Hat der Besucher eine Adresse angegeben, erhält er am nächsten Morgen eine einzige E-Mail mit dem Ergebnis und Ihrem Kommentar; schreiben Sie dort also nichts Internes. Ohne Adresse erhält er keine Antwort. Was Sie über ''Antworten'' schreiben, sehen nur Bearbeiter und Prüfer, nicht der Besucher.
 * '''Löschen:''' Alle Bearbeiter des Datensatzes können eine Meldung löschen, zum Beispiel Werbung. Der Besucher erfährt davon nichts.
-* '''Die Adresse:''' Die Bearbeiter und der Plattform-Administrator sehen sie in der Anfrage. Dort wird sie nach der E-Mail gelöscht oder wenn die Meldung gelöscht wird. Jede Meldung und jede Antwort bleibt außerdem im Postfach info @ open.cr, als Nachweis, warum etwas geändert wurde.
+* '''Die Adresse:''' Die Bearbeiter und der Plattform-Administrator sehen sie in der Anfrage; Prüfer sehen die Meldung ohne die Adresse. Dort wird die Adresse nach der E-Mail gelöscht oder wenn die Meldung gelöscht wird. Jede Meldung und jede Antwort bleibt außerdem im Postfach info @ open.cr, als Nachweis, warum etwas geändert wurde.
 
 <!--T:30-->
 === Eine Anfrage erledigen ===
@@ -177,6 +178,8 @@ Die Schaltflächen zu einer Anfrage finden Sie an drei Stellen: im Pop-up, das e
 |-
 | ''Erledigen'' || alle Bearbeiter des Datensatzes || Schließt die Anfrage als ''Erledigt'' oder als ''Geprüft, es stimmt'' ab. Sie können einen Kommentar hinzufügen.
 |-
+| ''Antworten'' || alle Bearbeiter und Prüfer || Fügt Ihre Antwort unter der Anfrage hinzu, die offen bleibt. Prüfer können auch auf eine geschlossene Anfrage antworten; damit ist sie wieder offen.
+|-
 | ''Wieder öffnen'' || alle Bearbeiter des Datensatzes || Öffnet eine abgeschlossene Anfrage wieder. Sie müssen angeben, warum.
 |-
 | ''Bearbeiten'' || wer die Anfrage gestellt hat, solange sie offen ist || Ändert den Text, das Feld oder die Dringlichkeit.
@@ -185,7 +188,7 @@ Die Schaltflächen zu einer Anfrage finden Sie an drei Stellen: im Pop-up, das e
 |-
 | ''Wiederherstellen'' || wer die Anfrage gestellt hat || Holt eine gelöschte Anfrage zurück. Sie finden sie in der Liste, mit ''Gelöscht'' unter ''Stand''.
 |}
-Der Plattform-Administrator kann diese Schaltflächen bei jeder Anfrage benutzen und eine Anfrage auch endgültig löschen. ''Verlauf'' zeigt, wer wann was getan hat.
+Der Plattform-Administrator kann diese Schaltflächen bei jeder Anfrage benutzen und eine Anfrage auch endgültig löschen. ''Verlauf'' zeigt, wer wann was getan hat. Prüfer können ihre eigene Anfrage nur bearbeiten oder löschen, solange niemand sonst darauf geantwortet, sie erledigt oder wieder geöffnet hat.
 
 <!--T:31-->
 Eine Anfrage wird nie allein dadurch abgeschlossen, dass jemand den Wert ändert: Erledigen Sie sie selbst, wenn die Frage geklärt ist. Löschen Sie einen Eintrag, zu dem es eine offene Anfrage gibt, fragt openCR, was aus der Anfrage wird. ''Datensatzkopie erstellen'' kopiert keine Anfragen.
@@ -194,14 +197,15 @@ Eine Anfrage wird nie allein dadurch abgeschlossen, dass jemand den Wert ändert
 === Anfragen finden ===
 * '''Die Liste''' ''Prüfanfragen'' zeigt die offenen Anfragen zu allen Ihren Künstlern, die dringenden zuerst. Ein Dreieck mit ihrer Anzahl im oberen Menü führt dorthin; es ist nur da, solange Anfragen offen sind. Sie erreichen die Liste auch über Ihre Übersicht und über das ''PRO-Menü''. Sie können sie filtern, etwa nach Künstler, Abschnitt, Person oder Datum. ''Datensatz öffnen'' führt zur betreffenden Stelle.
 * '''Werke mit offenen Anfragen:''' Der Filter ''Prüfanfragen'' findet die Werke mit offenen Anfragen, mit dringenden oder ganz ohne offene Anfragen, etwa bevor ein Werkverzeichnis gedruckt wird. Er steht im ''PRO-Menü'' unter ''Werke'' und in der Liste ''Werke, die im Werkverzeichnis fehlen'' in der ''[[Objects/de#Vor dem Veröffentlichen|Datenpflege]]''.
-* '''Nachrichten:''' Wenn jemand anderes eine Ihrer Anfragen erledigt, bearbeitet, löscht oder wieder öffnet, erscheint im oberen Menü eine Glocke, und am nächsten Morgen erhalten Sie eine E-Mail. Die E-Mails können Sie in Ihren ''Einstellungen'' unter ''E-Mails über Ihre Prüfanfragen'' abschalten. Über eine neue Anfrage erhält niemand eine Nachricht: Sie zeigt sich an der Zahl im oberen Menü.
+* '''Nachrichten:''' Wenn jemand anderes auf eine Ihrer Anfragen antwortet oder sie erledigt, bearbeitet, löscht oder wieder öffnet, erscheint im oberen Menü eine Glocke, und am nächsten Morgen erhalten Sie eine E-Mail. Die E-Mails können Sie in Ihren ''Einstellungen'' unter ''E-Mails über Ihre Prüfanfragen'' abschalten. Über eine neue Anfrage erhält niemand eine Nachricht: Sie zeigt sich an der Zahl im oberen Menü.
 
 <!--T:16-->
 == Wer was darf ==
 Der Plattform-Administrator ordnet einem Künstler Personen zu, jede mit einer Rolle:
 * '''Künstler-Admins''' und '''Künstler-Bearbeiter''' haben im Werkverzeichnis die gleichen Rechte; nur Künstler-Admins können jedoch [[Dealers and offers/de|Werke im Namen des Künstlers zum Verkauf anbieten]].
 * '''Künstler-Leser''' sehen auf der Website der Bearbeiter das ganze Werkverzeichnis des Künstlers, mit den noch nicht veröffentlichten Werken, Ereignissen und Publikationen, können aber nichts ändern. Private Namen, nicht öffentliche Notizen und nicht öffentliche Abbildungen bleiben ihnen verborgen. Diese Rolle eignet sich für Kuratoren oder Erben, die das Werkverzeichnis vor der Veröffentlichung ansehen möchten.
-Dieselbe Person kann das Werkverzeichnis eines Künstlers bearbeiten und das eines anderen lesen.
+* '''Künstler-Prüfer''' sehen dasselbe wie Künstler-Leser und zusätzlich die [[#Prüfanfragen|Prüfanfragen]] zum Künstler. Sie können Anfragen stellen und beantworten, aber keine erledigen und nichts im Werkverzeichnis ändern. Diese Rolle eignet sich für Fachleute, die das Werkverzeichnis prüfen.
+Dieselbe Person kann das Werkverzeichnis eines Künstlers bearbeiten und das eines anderen lesen oder prüfen.
 
 <!--T:17-->
 == Siehe auch ==

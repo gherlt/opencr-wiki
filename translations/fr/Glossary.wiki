@@ -74,7 +74,7 @@ Termes employés dans les catalogues raisonnés et sur openCR, classés dans l�
 
 <!--T:40-->
 ; <span id="Draft"></span>Brouillon (''draft'')
-: Sur openCR, une fiche qui n’est pas encore publique. Seuls les rédacteurs et les lecteurs de l’artiste la voient, pas les visiteurs. Voir [[Building a catalogue raisonné/fr#Du brouillon à la publication|Du brouillon à la publication]].
+: Sur openCR, une fiche qui n’est pas encore publique. Seuls les rédacteurs, les lecteurs et les relecteurs de l’artiste la voient, pas les visiteurs. Voir [[Building a catalogue raisonné/fr#Du brouillon à la publication|Du brouillon à la publication]].
 
 <!--T:41-->
 ; <span id="EditMode"></span>Mode édition (''Edit Mode'')

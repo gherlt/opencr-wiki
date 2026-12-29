@@ -122,7 +122,7 @@ Most projects combine both: they start from the images to get an overview of the
 
 <!--T:13-->
 == From draft to publication ==
-A record is a draft as long as ''Public'' is not ticked. Drafts are visible only to the artist's editors and readers. New artworks start with ''Public'' ticked: untick it in the creation form if the work is to stay a draft. A copy made with ''Duplicate record'' starts as a draft.
+A record is a draft as long as ''Public'' is not ticked. Drafts are visible only to the artist's editors, readers and reviewers. New artworks start with ''Public'' ticked: untick it in the creation form if the work is to stay a draft. A copy made with ''Duplicate record'' starts as a draft.
 
 <!--T:14-->
 # '''Enter''' the record with ''Public'' unticked and complete its sections.
@@ -150,7 +150,7 @@ A record is a draft as long as ''Public'' is not ticked. Drafts are visible only
 A '''revision request''' says that something has to be checked again. Does the sheet measure 65 × 50 or 60 × 50 cm? Is 1972 the right year? It is a private note that stays open until someone resolves it. You don't need revision requests to build a catalogue. They help when several people work on one, and they also serve as reminders to yourself.
 
 <!--T:28-->
-'''Who sees them:''' the editors of the catalogue and the platform administrator, on the editors' site. Visitors and artist readers don't see them, and they never appear in lists of works, printed drafts or exported files. Some records are shared by several catalogues, such as a museum or a group exhibition. A request on one of these is seen only by the editors of the catalogue it was written for.
+'''Who sees them:''' the editors and the [[#Who can do what|reviewers]] of the catalogue and the platform administrator, on the editors' site. Visitors and artist readers don't see them, and they never appear in lists of works, printed drafts or exported files. Some records are shared by several catalogues, such as a museum or a group exhibition. A request on one of these is seen only by the editors and reviewers of the catalogue it was written for.
 
 <!--T:29-->
 === Raising a request ===
@@ -159,14 +159,15 @@ In ''Edit Mode'', click the warning triangle next to what has to be checked, and
 * '''On the pages of artists, publications, events, directory entries and sources''', there is a triangle at the values and at some entries, such as an address. The one next to the heading ''Notes'' is for the whole record.
 * '''Optional:''' under ''Which field ?'' you can name the field in question. ''Urgent'' means that the question should be settled before publication; it does not block anything. On the page of a suite, ''Also for the works of this suite'' shows the request on the pages of its works, too.
 * '''From a note:''' an existing note becomes a request when you change its ''Type'' to ''Revision request''. If the note was public, visitors no longer see it.
+* '''As a reviewer''' you do not need ''Edit Mode'': you see the triangles while you read the pages of works, artists, events and publications.
 
 <!--T:33-->
 === Reports from visitors ===
 At the bottom of the public pages of works, artists, events and publications, visitors find the link ''Report a problem''. They choose what it is about, write a text and can leave their email address; they do not need an account. The report arrives as a revision request marked ''From a visitor''. Visitors never see it on openCR, not even the person who wrote it.
 * '''Finding it:''' in the list ''Revision requests'', choose ''From visitors'' under ''Origin''. Your dashboard also says how many of the open requests come from visitors.
-* '''Answering:''' click ''Resolve'', choose the result and write a comment. If the visitor left an address, they get one email the next morning with the result and your comment, so write nothing internal there. Without an address they get no answer.
+* '''Answering:''' click ''Resolve'', choose the result and write a comment. If the visitor left an address, they get one email the next morning with the result and your comment, so write nothing internal there. Without an address they get no answer. What you write with ''Reply'' is seen only by editors and reviewers, not by the visitor.
 * '''Deleting:''' every editor of the record can delete a report, for example advertising. The visitor is not told.
-* '''The address:''' editors and the platform administrator see it in the request. It is removed there after the email, or when the report is deleted. Every report and every answer is also kept in the mailbox info @ open.cr, as evidence of why something was changed.
+* '''The address:''' editors and the platform administrator see it in the request; reviewers see the report without it. The address is removed there after the email, or when the report is deleted. Every report and every answer is also kept in the mailbox info @ open.cr, as evidence of why something was changed.
 
 <!--T:30-->
 === Resolving a request ===
@@ -176,6 +177,8 @@ The buttons for a request are in three places: in the pop-up that an orange or r
 |-
 | ''Resolve'' || every editor of the record || Closes the request as ''Solved'' or as ''Checked, it is right''. You can add a comment.
 |-
+| ''Reply'' || every editor and reviewer || Adds your reply below the request, which stays open. A reviewer can also reply to a closed request; that opens it again.
+|-
 | ''Open again'' || every editor of the record || Opens a closed request again. You have to say why.
 |-
 | ''Edit'' || whoever raised the request, while it is open || Changes the text, the field or the urgency.
@@ -184,7 +187,7 @@ The buttons for a request are in three places: in the pop-up that an orange or r
 |-
 | ''Restore'' || whoever raised the request || Brings a deleted request back. You find it in the list, with ''Deleted'' under ''State''.
 |}
-The platform administrator can use these buttons for every request, and can also delete one for good. ''History'' shows who did what, and when.
+The platform administrator can use these buttons for every request, and can also delete one for good. ''History'' shows who did what, and when. Reviewers can edit or delete their own request only until someone else has replied to it, resolved it or opened it again.
 
 <!--T:31-->
 A request is never closed just because somebody changes the value: resolve it yourself when the question is settled. If you delete an entry that has an open request, openCR asks what becomes of the request. ''Duplicate record'' does not copy requests.
@@ -193,14 +196,15 @@ A request is never closed just because somebody changes the value: resolve it yo
 === Finding requests ===
 * '''The list''' ''Revision requests'' shows the open requests of all your artists, the urgent ones first. A triangle with their number in the top menu leads to it; it is there only while requests are open. You also reach the list from your dashboard and from the ''PRO menu''. You can filter it, for example by artist, section, person or date. ''Open the record'' leads to the place in question.
 * '''Works with open requests:''' the filter ''Revision requests'' finds the works with open requests, with urgent ones or without any, for example before a catalogue is printed. It is in the ''PRO menu'' under ''Objects'', and in the list ''Objects missing from a catalogue raisonné'' in ''[[Objects#Before publishing|Data maintenance]]''.
-* '''Messages:''' when someone else resolves, edits, deletes or reopens one of your requests, a bell appears in the top menu, and you get an email the next morning. You can turn the emails off in your ''Settings'', under ''E-mails about your revision requests''. Nobody gets a message about a new request: the number in the top menu shows it.
+* '''Messages:''' when someone else replies to, resolves, edits, deletes or reopens one of your requests, a bell appears in the top menu, and you get an email the next morning. You can turn the emails off in your ''Settings'', under ''E-mails about your revision requests''. Nobody gets a message about a new request: the number in the top menu shows it.
 
 <!--T:16-->
 == Who can do what ==
 The platform administrator assigns people to an artist, each with a role:
 * '''Artist administrators''' and '''artist editors''' have the same rights within the catalogue, except that only artist administrators can [[Dealers and offers|offer works for sale]] in the artist's name.
 * '''Artist readers''' see the artist's whole catalogue on the editors' site, with the works, events and publications not published yet, but cannot change anything. Private names, private notes and images that are not public stay hidden from them. This role suits a curator or an heir who wants to look at the catalogue before it is published.
-One person can edit the catalogue of one artist and read that of another.
+* '''Artist reviewers''' see the same as artist readers, and also the artist's [[#Revision requests|revision requests]]. They can raise requests and reply to them, but cannot resolve them or change anything in the catalogue. This role suits an expert who checks the catalogue.
+One person can edit the catalogue of one artist and read or review that of another.
 
 <!--T:17-->
 == See also ==

@@ -21,7 +21,7 @@ A fellow artist without a catalogue here, such as a friend or a teacher, is ente
 
 <!--T:3-->
 == Who works on an artist ==
-Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). To add or remove someone for an artist, contact the [[Glossary#PlatformAdministrator|platform administrator]].
+Each editor is assigned to one or more artists, as '''artist administrator''' or '''artist editor'''. Both roles have the same rights within their artists' catalogues, except that only artist administrators can offer works for sale in the artist's name (see [[Dealers and offers]]). An '''artist reader''' sees the whole catalogue, with what is not published yet, but cannot change anything (see [[Building a catalogue raisonné#Who can do what|Who can do what]]). An '''artist reviewer''' can also raise [[Building a catalogue raisonné#Revision requests|revision requests]] and reply to them. To add or remove someone for an artist, contact the [[Glossary#PlatformAdministrator|platform administrator]].
 
 <!--T:4-->
 New artists are set up by the platform administrator. At that point the name of the folder for the artist's image files is fixed as well. It is managed in the background and never renamed, so that existing images keep working; the [[Glossary#MainData|main data]] show it as ''Image folder'', which cannot be changed.

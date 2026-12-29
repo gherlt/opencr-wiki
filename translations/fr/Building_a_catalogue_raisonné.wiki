@@ -123,7 +123,7 @@ La plupart des projets combinent les deux : ils partent des images pour avoir un
 
 <!--T:13-->
 == Du brouillon à la publication ==
-Une fiche est un brouillon tant que la case ''Public'' ou ''Publique'' n’est pas cochée. Seuls les rédacteurs et les lecteurs de l’artiste voient les brouillons. Pour les nouvelles œuvres, ''Publique'' est coché au départ : décochez la case dans le formulaire de création si l’œuvre doit rester un brouillon. Une copie créée avec ''Dupliquer la fiche'' est d’abord un brouillon.
+Une fiche est un brouillon tant que la case ''Public'' ou ''Publique'' n’est pas cochée. Seuls les rédacteurs, les lecteurs et les relecteurs de l’artiste voient les brouillons. Pour les nouvelles œuvres, ''Publique'' est coché au départ : décochez la case dans le formulaire de création si l’œuvre doit rester un brouillon. Une copie créée avec ''Dupliquer la fiche'' est d’abord un brouillon.
 
 <!--T:14-->
 # '''Saisissez''' la fiche sans cocher ''Publique'' et complétez ses sections.
@@ -151,7 +151,7 @@ Une fiche est un brouillon tant que la case ''Public'' ou ''Publique'' n’est p
 Une '''demande de vérification''' signale qu’il faut vérifier quelque chose encore une fois. La feuille mesure-t-elle 65 × 50 ou 60 × 50 cm ? L’année 1972 est-elle exacte ? C’est une note privée qui reste ouverte jusqu’à ce que quelqu’un la résolve. Les demandes de vérification ne sont pas nécessaires pour établir un catalogue. Elles sont utiles quand plusieurs personnes y travaillent, et servent aussi d’aide-mémoire pour soi-même.
 
 <!--T:28-->
-'''Qui les voit :''' les rédacteurs du catalogue et l’administrateur de la plateforme, sur le site des rédacteurs. Les visiteurs et les lecteurs de l’artiste ne les voient pas, et elles n’apparaissent jamais dans les listes d’œuvres, les maquettes imprimées ou les fichiers exportés. Certaines fiches sont communes à plusieurs catalogues, comme celle d’un musée ou d’une exposition collective. Seuls les rédacteurs du catalogue pour lequel la demande a été écrite voient une demande sur une telle fiche.
+'''Qui les voit :''' les rédacteurs et les [[#Qui peut faire quoi|relecteurs]] du catalogue et l’administrateur de la plateforme, sur le site des rédacteurs. Les visiteurs et les lecteurs de l’artiste ne les voient pas, et elles n’apparaissent jamais dans les listes d’œuvres, les maquettes imprimées ou les fichiers exportés. Certaines fiches sont communes à plusieurs catalogues, comme celle d’un musée ou d’une exposition collective. Seuls les rédacteurs et les relecteurs du catalogue pour lequel la demande a été écrite voient une demande sur une telle fiche.
 
 <!--T:29-->
 === Faire une demande ===
@@ -160,14 +160,15 @@ En ''Mode édition'', cliquez sur le triangle d’avertissement à côté de ce 
 * '''Sur les pages des artistes, des publications, des événements, des entrées du carnet d’adresses et des sources''', il y a un triangle à côté des valeurs et de certaines entrées, comme une adresse. Celui qui se trouve à côté du titre ''Notes'' concerne toute la fiche.
 * '''Facultatif :''' sous ''Quel champ ?'', vous pouvez indiquer le champ concerné. ''Urgente'' signifie que la question devrait être réglée avant la publication ; cela ne bloque rien. Sur la page d’une suite, ''Aussi pour les œuvres de cette suite'' affiche aussi la demande sur les pages de ses œuvres.
 * '''À partir d’une note :''' une note existante devient une demande quand vous changez son ''Type'' en ''Demande de vérification''. Si la note était publique, les visiteurs ne la voient plus.
+* '''En tant que relecteur''', vous n’avez pas besoin du ''Mode édition'' : vous voyez les triangles en lisant les pages des œuvres, des artistes, des événements et des publications.
 
 <!--T:33-->
 === Messages des visiteurs ===
 En bas des pages publiques des œuvres, des artistes, des événements et des publications, les visiteurs trouvent le lien ''Signaler une erreur''. Ils choisissent de quoi il s’agit, écrivent un texte et peuvent laisser leur adresse e-mail ; ils n’ont pas besoin de compte. Le message arrive comme demande de vérification, avec la mention ''D’un visiteur''. Les visiteurs ne le voient jamais sur openCR, pas même la personne qui l’a écrit.
 * '''Le trouver :''' dans la liste ''Demandes de vérification'', choisissez ''De visiteurs'' sous ''Origine''. Votre tableau de bord indique aussi combien de demandes ouvertes viennent de visiteurs.
-* '''Répondre :''' cliquez sur ''Résoudre'', choisissez le résultat et écrivez un commentaire. Si le visiteur a laissé une adresse, il reçoit le lendemain matin un seul e-mail avec le résultat et votre commentaire ; n’y écrivez donc rien d’interne. Sans adresse, il ne reçoit pas de réponse.
+* '''Répondre :''' cliquez sur ''Résoudre'', choisissez le résultat et écrivez un commentaire. Si le visiteur a laissé une adresse, il reçoit le lendemain matin un seul e-mail avec le résultat et votre commentaire ; n’y écrivez donc rien d’interne. Sans adresse, il ne reçoit pas de réponse. Ce que vous écrivez avec ''Répondre'' n’est visible que des rédacteurs et des relecteurs, pas du visiteur.
 * '''Supprimer :''' tous les rédacteurs de la fiche peuvent supprimer un message, par exemple de la publicité. Le visiteur n’en est pas informé.
-* '''L’adresse :''' les rédacteurs et l’administrateur de la plateforme la voient dans la demande. Elle y est effacée après l’e-mail, ou quand le message est supprimé. Tous les messages et toutes les réponses sont en outre conservés dans la boîte info @ open.cr, pour pouvoir justifier une modification.
+* '''L’adresse :''' les rédacteurs et l’administrateur de la plateforme la voient dans la demande ; les relecteurs voient le message sans elle. L’adresse y est effacée après l’e-mail, ou quand le message est supprimé. Tous les messages et toutes les réponses sont en outre conservés dans la boîte info @ open.cr, pour pouvoir justifier une modification.
 
 <!--T:30-->
 === Résoudre une demande ===
@@ -177,6 +178,8 @@ Les boutons d’une demande se trouvent à trois endroits : dans la fenêtre con
 |-
 | ''Résoudre'' || tous les rédacteurs de la fiche || Clôt la demande comme ''Résolue'' ou comme ''Vérifié, c’est exact''. Vous pouvez ajouter un commentaire.
 |-
+| ''Répondre'' || tous les rédacteurs et relecteurs || Ajoute votre réponse sous la demande, qui reste ouverte. Un relecteur peut aussi répondre à une demande close ; cela la rouvre.
+|-
 | ''Rouvrir'' || tous les rédacteurs de la fiche || Rouvre une demande close. Vous devez indiquer pourquoi.
 |-
 | ''Modifier'' || l’auteur de la demande, tant qu’elle est ouverte || Modifie le texte, le champ ou l’urgence.
@@ -185,7 +188,7 @@ Les boutons d’une demande se trouvent à trois endroits : dans la fenêtre con
 |-
 | ''Restaurer'' || l’auteur de la demande || Remet en place une demande supprimée. Vous la trouvez dans la liste, avec ''Supprimées'' sous ''État''.
 |}
-L’administrateur de la plateforme peut utiliser ces boutons pour toutes les demandes, et aussi en supprimer une définitivement. ''Historique'' montre qui a fait quoi, et quand.
+L’administrateur de la plateforme peut utiliser ces boutons pour toutes les demandes, et aussi en supprimer une définitivement. ''Historique'' montre qui a fait quoi, et quand. Un relecteur ne peut modifier ou supprimer sa propre demande que tant que personne d’autre n’y a répondu, ne l’a résolue ou ne l’a rouverte.
 
 <!--T:31-->
 Une demande n’est jamais close du seul fait que quelqu’un modifie la valeur : résolvez-la vous-même quand la question est réglée. Si vous supprimez une entrée qui a une demande ouverte, openCR vous demande ce que devient cette demande. ''Dupliquer la fiche'' ne copie pas les demandes.
@@ -194,14 +197,15 @@ Une demande n’est jamais close du seul fait que quelqu’un modifie la valeur 
 === Trouver les demandes ===
 * '''La liste''' ''Demandes de vérification'' montre les demandes ouvertes de tous vos artistes, les urgentes d’abord. Un triangle avec leur nombre, dans le menu du haut, y mène ; il n’apparaît que s’il y a des demandes ouvertes. On accède aussi à la liste depuis le tableau de bord et depuis le ''Menu PRO''. Vous pouvez la filtrer, par exemple par artiste, section, personne ou date. ''Ouvrir la fiche'' mène à l’endroit concerné.
 * '''Œuvres avec des demandes ouvertes :''' le filtre ''Demandes de vérification'' trouve les œuvres avec des demandes ouvertes, avec des demandes urgentes ou sans aucune, par exemple avant l’impression d’un catalogue. Il se trouve dans le ''Menu PRO'' sous ''Œuvres'', et dans la liste ''Œuvres absentes d’un catalogue raisonné'' de la ''[[Objects/fr#Avant de publier|Maintenance des données]]''.
-* '''Messages :''' quand une autre personne résout, modifie, supprime ou rouvre une de vos demandes, une cloche apparaît dans le menu du haut, et vous recevez un e-mail le lendemain matin. Vous pouvez désactiver ces e-mails dans vos ''Paramètres'', sous ''E-mails sur vos demandes de vérification''. Personne ne reçoit de message pour une nouvelle demande : c’est le nombre dans le menu du haut qui l’indique.
+* '''Messages :''' quand une autre personne répond à une de vos demandes, la résout, la modifie, la supprime ou la rouvre, une cloche apparaît dans le menu du haut, et vous recevez un e-mail le lendemain matin. Vous pouvez désactiver ces e-mails dans vos ''Paramètres'', sous ''E-mails sur vos demandes de vérification''. Personne ne reçoit de message pour une nouvelle demande : c’est le nombre dans le menu du haut qui l’indique.
 
 <!--T:16-->
 == Qui peut faire quoi ==
 L’administrateur de la plateforme rattache des personnes à un artiste, chacune avec un rôle :
 * Les '''administrateurs de l’artiste''' et les '''rédacteurs de l’artiste''' ont les mêmes droits dans le catalogue, à ceci près que seuls les administrateurs de l’artiste peuvent [[Dealers and offers/fr|proposer des œuvres à la vente]] au nom de l’artiste.
 * Les '''lecteurs de l’artiste''' voient tout le catalogue de l’artiste sur le site des rédacteurs, avec les œuvres, les événements et les publications qui ne sont pas encore publiés, mais ne peuvent rien modifier. Les noms privés, les notes privées et les images non publiques leur restent cachés. Ce rôle convient à un commissaire d’exposition ou à un héritier qui souhaite consulter le catalogue avant sa publication.
-Une même personne peut être rédactrice du catalogue d’un artiste et lectrice de celui d’un autre.
+* Les '''relecteurs de l’artiste''' voient la même chose que les lecteurs de l’artiste et, en plus, les [[#Demandes de vérification|demandes de vérification]] de l’artiste. Ils peuvent faire des demandes et y répondre, mais ne peuvent ni les résoudre ni rien modifier dans le catalogue. Ce rôle convient à un expert qui vérifie le catalogue.
+Une même personne peut modifier le catalogue d’un artiste et lire ou relire celui d’un autre.
 
 <!--T:17-->
 == Voir aussi ==

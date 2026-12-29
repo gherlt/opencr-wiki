@@ -74,7 +74,7 @@ Términos usados en los catálogos razonados y en openCR, ordenados alfabéticam
 
 <!--T:40-->
 ; <span id="Draft"></span>Borrador (''draft'')
-: En openCR, un registro que todavía no es público. Solo lo ven los editores y los lectores del artista, no los visitantes. Véase [[Building a catalogue raisonné/es#Del borrador a la publicación|Del borrador a la publicación]].
+: En openCR, un registro que todavía no es público. Solo lo ven los editores, los lectores y los revisores del artista, no los visitantes. Véase [[Building a catalogue raisonné/es#Del borrador a la publicación|Del borrador a la publicación]].
 
 <!--T:41-->
 ; <span id="EditMode"></span>Modo de edición (''Edit Mode'')

@@ -123,7 +123,7 @@ La maggior parte dei progetti combina le due strade: parte dalle immagini per av
 
 <!--T:13-->
 == Dalla bozza alla pubblicazione ==
-Una scheda è una bozza finché la casella ''Pubblica'' (o ''Pubblico'') non è selezionata. Le bozze sono visibili solo ai curatori e ai lettori dell’artista. Nelle nuove opere la casella è già selezionata: la deselezioni nel modulo di creazione se l’opera deve restare una bozza. Una copia creata con ''Duplica la scheda'' nasce come bozza.
+Una scheda è una bozza finché la casella ''Pubblica'' (o ''Pubblico'') non è selezionata. Le bozze sono visibili solo ai curatori, ai lettori e ai revisori dell’artista. Nelle nuove opere la casella è già selezionata: la deselezioni nel modulo di creazione se l’opera deve restare una bozza. Una copia creata con ''Duplica la scheda'' nasce come bozza.
 
 <!--T:14-->
 # '''Inserisca''' la scheda con ''Pubblica'' deselezionato e ne completi le sezioni.
@@ -151,7 +151,7 @@ Una scheda è una bozza finché la casella ''Pubblica'' (o ''Pubblico'') non è 
 Una '''richiesta di verifica''' segnala che qualcosa va controllato di nuovo. Il foglio misura 65 × 50 o 60 × 50 cm? Il 1972 è l’anno giusto? È una nota privata che resta aperta finché qualcuno non la risolve. Per creare un catalogo le richieste di verifica non sono necessarie. Sono utili quando ci lavorano più persone, e servono anche come promemoria per sé stessi.
 
 <!--T:28-->
-'''Chi le vede:''' i curatori del catalogo e l’amministratore della piattaforma, sul sito dei curatori. I visitatori e i lettori dell’artista non le vedono, e le richieste non compaiono mai negli elenchi di opere, nelle bozze di impaginazione o nei file esportati. Alcune schede sono comuni a più cataloghi, come quella di un museo o di una mostra collettiva. Una richiesta su una di queste schede è visibile solo ai curatori del catalogo per cui è stata scritta.
+'''Chi le vede:''' i curatori e i [[#Chi può fare che cosa|revisori]] del catalogo e l’amministratore della piattaforma, sul sito dei curatori. I visitatori e i lettori dell’artista non le vedono, e le richieste non compaiono mai negli elenchi di opere, nelle bozze di impaginazione o nei file esportati. Alcune schede sono comuni a più cataloghi, come quella di un museo o di una mostra collettiva. Una richiesta su una di queste schede è visibile solo ai curatori e ai revisori del catalogo per cui è stata scritta.
 
 <!--T:29-->
 === Fare una richiesta ===
@@ -160,14 +160,15 @@ In ''Modalità di modifica'', faccia clic sul triangolo di avviso accanto a ciò
 * '''Nelle pagine di artisti, pubblicazioni, eventi, voci della rubrica e fonti''' c’è un triangolo accanto ai valori e ad alcune voci, come un indirizzo. Quello accanto al titolo ''Note'' vale per l’intera scheda.
 * '''Facoltativo:''' in ''Quale campo ?'' può indicare il campo in questione. ''Urgente'' significa che la questione andrebbe risolta prima della pubblicazione; non blocca nulla. Nella pagina di una suite, ''Anche per le opere di questa suite'' mostra la richiesta anche nelle pagine delle sue opere.
 * '''Da una nota:''' una nota esistente diventa una richiesta se ne cambia il ''Tipo'' in ''Richiesta di verifica''. Se la nota era pubblica, i visitatori non la vedono più.
+* '''Come revisore''' non le serve la ''Modalità di modifica'': vede i triangoli mentre legge le pagine di opere, artisti, eventi e pubblicazioni.
 
 <!--T:33-->
 === Segnalazioni dei visitatori ===
 In fondo alle pagine pubbliche di opere, artisti, eventi e pubblicazioni, i visitatori trovano il link ''Segnalare un errore''. Scelgono di che cosa si tratta, scrivono un testo e possono lasciare il loro indirizzo e-mail; non serve un account. La segnalazione arriva come richiesta di verifica con l’indicazione ''Da un visitatore''. I visitatori non la vedono mai su openCR, nemmeno chi l’ha scritta.
 * '''Trovarla:''' nell’elenco ''Richieste di verifica'', scelga ''Da visitatori'' in ''Origine''. Anche il suo pannello personale indica quante delle richieste aperte vengono da visitatori.
-* '''Rispondere:''' faccia clic su ''Risolvere'', scelga il risultato e scriva un commento. Se il visitatore ha lasciato un indirizzo, la mattina dopo riceve una sola e-mail con il risultato e il suo commento; non scriva quindi nulla di interno. Senza un indirizzo non riceve risposta.
+* '''Rispondere:''' faccia clic su ''Risolvere'', scelga il risultato e scriva un commento. Se il visitatore ha lasciato un indirizzo, la mattina dopo riceve una sola e-mail con il risultato e il suo commento; non scriva quindi nulla di interno. Senza un indirizzo non riceve risposta. Ciò che lei scrive con ''Rispondere'' lo vedono solo i curatori e i revisori, non il visitatore.
 * '''Eliminare:''' tutti i curatori della scheda possono eliminare una segnalazione, per esempio della pubblicità. Il visitatore non viene informato.
-* '''L’indirizzo:''' i curatori e l’amministratore della piattaforma lo vedono nella richiesta. Lì viene cancellato dopo l’e-mail, o quando la segnalazione viene eliminata. Ogni segnalazione e ogni risposta resta inoltre nella casella info @ open.cr, per poter giustificare una modifica.
+* '''L’indirizzo:''' i curatori e l’amministratore della piattaforma lo vedono nella richiesta; i revisori vedono la segnalazione senza l’indirizzo. Lì l’indirizzo viene cancellato dopo l’e-mail, o quando la segnalazione viene eliminata. Ogni segnalazione e ogni risposta resta inoltre nella casella info @ open.cr, per poter giustificare una modifica.
 
 <!--T:30-->
 === Risolvere una richiesta ===
@@ -177,6 +178,8 @@ I pulsanti di una richiesta si trovano in tre punti: nella finestra pop-up che s
 |-
 | ''Risolvere'' || tutti i curatori della scheda || Chiude la richiesta come ''Risolta'' o come ''Verificato, è corretto''. Può aggiungere un commento.
 |-
+| ''Rispondere'' || tutti i curatori e i revisori || Aggiunge la sua risposta sotto la richiesta, che resta aperta. Un revisore può rispondere anche a una richiesta chiusa; in questo modo la riapre.
+|-
 | ''Riaprire'' || tutti i curatori della scheda || Riapre una richiesta chiusa. Deve indicare perché.
 |-
 | ''Modificare'' || chi ha fatto la richiesta, finché è aperta || Modifica il testo, il campo o l’urgenza.
@@ -185,7 +188,7 @@ I pulsanti di una richiesta si trovano in tre punti: nella finestra pop-up che s
 |-
 | ''Ripristinare'' || chi ha fatto la richiesta || Recupera una richiesta eliminata. La trova nell’elenco, con ''Eliminate'' in ''Stato''.
 |}
-L’amministratore della piattaforma può usare questi pulsanti per ogni richiesta e può anche eliminarne una definitivamente. ''Cronologia'' mostra chi ha fatto che cosa, e quando.
+L’amministratore della piattaforma può usare questi pulsanti per ogni richiesta e può anche eliminarne una definitivamente. ''Cronologia'' mostra chi ha fatto che cosa, e quando. I revisori possono modificare o eliminare la propria richiesta solo finché nessun altro ha risposto, l’ha risolta o l’ha riaperta.
 
 <!--T:31-->
 Una richiesta non si chiude mai solo perché qualcuno modifica il valore: la deve risolvere lei quando la questione è chiarita. Se elimina una voce che ha una richiesta aperta, openCR le chiede che cosa ne è della richiesta. ''Duplica la scheda'' non copia le richieste.
@@ -194,14 +197,15 @@ Una richiesta non si chiude mai solo perché qualcuno modifica il valore: la dev
 === Trovare le richieste ===
 * '''L’elenco''' ''Richieste di verifica'' mostra le richieste aperte di tutti i suoi artisti, prima quelle urgenti. Vi porta un triangolo con il loro numero nel menu in alto, che c’è solo finché ci sono richieste aperte. All’elenco si arriva anche dal pannello personale e dal ''Menu PRO''. Lo può filtrare, per esempio per artista, sezione, persona o data. ''Apri la scheda'' porta al punto in questione.
 * '''Opere con richieste aperte:''' il filtro ''Richieste di verifica'' trova le opere con richieste aperte, con richieste urgenti o senza richieste aperte, per esempio prima della stampa di un catalogo. È nel ''Menu PRO'', in ''Opere'', e nell’elenco ''Opere mancanti in un catalogo ragionato'' in ''[[Objects/it#Prima della pubblicazione|Manutenzione dei dati]]''.
-* '''Messaggi:''' quando un’altra persona risolve, modifica, elimina o riapre una delle sue richieste, nel menu in alto compare una campanella, e la mattina dopo lei riceve un’e-mail. Può disattivare queste e-mail nelle sue ''Impostazioni'', in ''E-mail sulle Sue richieste di verifica''. Per una nuova richiesta nessuno riceve un messaggio: la segnala il numero nel menu in alto.
+* '''Messaggi:''' quando un’altra persona risponde a una delle sue richieste, la risolve, la modifica, la elimina o la riapre, nel menu in alto compare una campanella, e la mattina dopo lei riceve un’e-mail. Può disattivare queste e-mail nelle sue ''Impostazioni'', in ''E-mail sulle Sue richieste di verifica''. Per una nuova richiesta nessuno riceve un messaggio: la segnala il numero nel menu in alto.
 
 <!--T:16-->
 == Chi può fare che cosa ==
 L’amministratore della piattaforma assegna le persone a un artista, ciascuna con un ruolo:
 * Gli '''amministratori dell’artista''' e i '''curatori dell’artista''' hanno gli stessi diritti nel catalogo, con una sola eccezione: solo gli amministratori dell’artista possono [[Dealers and offers/it|mettere in vendita opere]] a nome dell’artista.
 * I '''lettori dell’artista''' vedono l’intero catalogo dell’artista sul sito dei curatori, con le opere, gli eventi e le pubblicazioni non ancora pubblicati, ma non possono modificare nulla. I nomi privati, le note private e le immagini non pubbliche restano loro nascosti. Questo ruolo è adatto a un curatore di mostre o a un erede che voglia vedere il catalogo prima della pubblicazione.
-Una stessa persona può modificare il catalogo di un artista e leggere quello di un altro.
+* I '''revisori dell’artista''' vedono le stesse cose dei lettori dell’artista e, in più, le [[#Richieste di verifica|richieste di verifica]] dell’artista. Possono fare richieste e rispondere, ma non possono risolverle né modificare nulla nel catalogo. Questo ruolo è adatto a un esperto che controlla il catalogo.
+Una stessa persona può modificare il catalogo di un artista e leggere o rivedere quello di un altro.
 
 <!--T:17-->
 == Si veda anche ==

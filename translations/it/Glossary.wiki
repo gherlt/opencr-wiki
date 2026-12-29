@@ -74,7 +74,7 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 
 <!--T:40-->
 ; <span id="Draft"></span>Bozza (''draft'')
-: Su openCR, una scheda non ancora pubblica. La vedono solo i curatori e i lettori dell’artista, non i visitatori. Si veda [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|Dalla bozza alla pubblicazione]].
+: Su openCR, una scheda non ancora pubblica. La vedono solo i curatori, i lettori e i revisori dell’artista, non i visitatori. Si veda [[Building a catalogue raisonné/it#Dalla bozza alla pubblicazione|Dalla bozza alla pubblicazione]].
 
 <!--T:41-->
 ; <span id="EditMode"></span>Modalità di modifica (''Edit Mode'')
