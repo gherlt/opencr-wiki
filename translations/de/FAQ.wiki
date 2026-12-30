@@ -54,7 +54,7 @@ Häufige Fragen
 
 <!--T:12-->
 ; Ich habe einen Fehler gefunden.
-: Klicken Sie auf open.cr unten auf der Seite auf '''Fehler melden''' und schreiben Sie, was nicht stimmt. Ein Konto brauchen Sie dafür nicht. Wenn Sie Ihre E-Mail-Adresse angeben, erhalten Sie eine Antwort, sobald die Meldung bearbeitet ist. Hat eine Seite diesen Link nicht, schreiben Sie an info @ open.cr.
+: Klicken Sie in open.cr auf der betreffenden Seite auf '''Fehler melden''' und schreiben Sie, was nicht stimmt. Ein Konto brauchen Sie dafür nicht. Wenn Sie Ihre E-Mail-Adresse angeben, erhalten Sie eine Antwort, sobald die Meldung bearbeitet ist. Hat eine Seite diesen Link nicht, schreiben Sie an info @ open.cr.
 
 <!--T:13-->
 == Für Künstler und Erben ==

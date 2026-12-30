@@ -164,7 +164,7 @@ Klicken Sie im ''Bearbeitungsmodus'' auf das Warndreieck neben dem, was zu prüf
 
 <!--T:33-->
 === Meldungen von Besuchern ===
-Unten auf den öffentlichen Seiten von Werken, Künstlern, Ereignissen und Publikationen finden Besucher den Link ''Fehler melden''. Sie wählen, worum es geht, schreiben einen Text und können ihre E-Mail-Adresse angeben; ein Konto brauchen sie nicht. Die Meldung kommt als Prüfanfrage mit dem Hinweis ''Von einem Besucher'' an. Besucher sehen sie auf openCR nie, auch nicht, wer sie geschrieben hat.
+Auf den öffentlichen Seiten von Werken, Künstlern, Ereignissen und Publikationen finden Besucher den Link ''Fehler melden''. Sie wählen, worum es geht, schreiben einen Text und können ihre E-Mail-Adresse angeben; ein Konto brauchen sie nicht. Die Meldung kommt als Prüfanfrage mit dem Hinweis ''Von einem Besucher'' an. Besucher sehen sie auf openCR nie, auch nicht, wer sie geschrieben hat.
 * '''Finden:''' Wählen Sie in der Liste ''Prüfanfragen'' unter ''Herkunft'' die Angabe ''Von Besuchern''. Auch Ihre Übersicht nennt, wie viele der offenen Anfragen von Besuchern kommen.
 * '''Beantworten:''' Klicken Sie auf ''Erledigen'', wählen Sie das Ergebnis und schreiben Sie einen Kommentar. Hat der Besucher eine Adresse angegeben, erhält er am nächsten Morgen eine einzige E-Mail mit dem Ergebnis und Ihrem Kommentar; schreiben Sie dort also nichts Internes. Ohne Adresse erhält er keine Antwort. Was Sie über ''Antworten'' schreiben, sehen nur Bearbeiter und Prüfer, nicht der Besucher.
 * '''Löschen:''' Alle Bearbeiter des Datensatzes können eine Meldung löschen, zum Beispiel Werbung. Der Besucher erfährt davon nichts.

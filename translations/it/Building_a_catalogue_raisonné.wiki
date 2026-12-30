@@ -164,7 +164,7 @@ In ''Modalità di modifica'', faccia clic sul triangolo di avviso accanto a ciò
 
 <!--T:33-->
 === Segnalazioni dei visitatori ===
-In fondo alle pagine pubbliche di opere, artisti, eventi e pubblicazioni, i visitatori trovano il link ''Segnalare un errore''. Scelgono di che cosa si tratta, scrivono un testo e possono lasciare il loro indirizzo e-mail; non serve un account. La segnalazione arriva come richiesta di verifica con l’indicazione ''Da un visitatore''. I visitatori non la vedono mai su openCR, nemmeno chi l’ha scritta.
+Nelle pagine pubbliche di opere, artisti, eventi e pubblicazioni, i visitatori trovano il link ''Segnalare un errore''. Scelgono di che cosa si tratta, scrivono un testo e possono lasciare il loro indirizzo e-mail; non serve un account. La segnalazione arriva come richiesta di verifica con l’indicazione ''Da un visitatore''. I visitatori non la vedono mai su openCR, nemmeno chi l’ha scritta.
 * '''Trovarla:''' nell’elenco ''Richieste di verifica'', scelga ''Da visitatori'' in ''Origine''. Anche il suo pannello personale indica quante delle richieste aperte vengono da visitatori.
 * '''Rispondere:''' faccia clic su ''Risolvere'', scelga il risultato e scriva un commento. Se il visitatore ha lasciato un indirizzo, la mattina dopo riceve una sola e-mail con il risultato e il suo commento; non scriva quindi nulla di interno. Senza un indirizzo non riceve risposta. Ciò che lei scrive con ''Rispondere'' lo vedono solo i curatori e i revisori, non il visitatore.
 * '''Eliminare:''' tutti i curatori della scheda possono eliminare una segnalazione, per esempio della pubblicità. Il visitatore non viene informato.

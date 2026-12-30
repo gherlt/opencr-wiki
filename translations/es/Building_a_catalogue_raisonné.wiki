@@ -164,7 +164,7 @@ En el ''Modo de edición'', haga clic en el triángulo de advertencia junto a lo
 
 <!--T:33-->
 === Avisos de visitantes ===
-Al final de las páginas públicas de obras, artistas, eventos y publicaciones, los visitantes encuentran el enlace ''Informar de un error''. Eligen de qué se trata, escriben un texto y pueden dejar su correo electrónico; no necesitan una cuenta. El aviso llega como una solicitud de revisión con la indicación ''De un visitante''. Los visitantes nunca lo ven en openCR, ni siquiera quien lo escribió.
+En las páginas públicas de obras, artistas, eventos y publicaciones, los visitantes encuentran el enlace ''Informar de un error''. Eligen de qué se trata, escriben un texto y pueden dejar su correo electrónico; no necesitan una cuenta. El aviso llega como una solicitud de revisión con la indicación ''De un visitante''. Los visitantes nunca lo ven en openCR, ni siquiera quien lo escribió.
 * '''Encontrarlo:''' en la lista ''Solicitudes de revisión'', elija ''De visitantes'' en ''Origen''. Su panel de control también indica cuántas de las solicitudes abiertas son de visitantes.
 * '''Responder:''' haga clic en ''Resolver'', elija el resultado y escriba un comentario. Si el visitante dejó una dirección, a la mañana siguiente recibe un único correo con el resultado y su comentario; por eso, no escriba ahí nada interno. Sin una dirección no recibe respuesta. Lo que escriba con ''Responder'' solo lo ven los editores y los revisores, no el visitante.
 * '''Eliminar:''' todos los editores del registro pueden eliminar un aviso, por ejemplo si es publicidad. El visitante no recibe ningún mensaje.

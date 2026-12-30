@@ -54,7 +54,7 @@
 
 <!--T:12-->
 ; I have found a mistake.
-: On open.cr, click '''Report a problem''' at the bottom of the page and say what is wrong. You do not need an account. If you leave your email address, you get an answer when the report has been dealt with. If a page does not have this link, write to info @ open.cr.
+: On open.cr, click '''Report a problem''' on the page with the mistake and say what is wrong. You do not need an account. If you leave your email address, you get an answer when the report has been dealt with. If a page does not have this link, write to info @ open.cr.
 
 <!--T:13-->
 == For artists and heirs ==

@@ -164,7 +164,7 @@ En ''Mode édition'', cliquez sur le triangle d’avertissement à côté de ce 
 
 <!--T:33-->
 === Messages des visiteurs ===
-En bas des pages publiques des œuvres, des artistes, des événements et des publications, les visiteurs trouvent le lien ''Signaler une erreur''. Ils choisissent de quoi il s’agit, écrivent un texte et peuvent laisser leur adresse e-mail ; ils n’ont pas besoin de compte. Le message arrive comme demande de vérification, avec la mention ''D’un visiteur''. Les visiteurs ne le voient jamais sur openCR, pas même la personne qui l’a écrit.
+Sur les pages publiques des œuvres, des artistes, des événements et des publications, les visiteurs trouvent le lien ''Signaler une erreur''. Ils choisissent de quoi il s’agit, écrivent un texte et peuvent laisser leur adresse e-mail ; ils n’ont pas besoin de compte. Le message arrive comme demande de vérification, avec la mention ''D’un visiteur''. Les visiteurs ne le voient jamais sur openCR, pas même la personne qui l’a écrit.
 * '''Le trouver :''' dans la liste ''Demandes de vérification'', choisissez ''De visiteurs'' sous ''Origine''. Votre tableau de bord indique aussi combien de demandes ouvertes viennent de visiteurs.
 * '''Répondre :''' cliquez sur ''Résoudre'', choisissez le résultat et écrivez un commentaire. Si le visiteur a laissé une adresse, il reçoit le lendemain matin un seul e-mail avec le résultat et votre commentaire ; n’y écrivez donc rien d’interne. Sans adresse, il ne reçoit pas de réponse. Ce que vous écrivez avec ''Répondre'' n’est visible que des rédacteurs et des relecteurs, pas du visiteur.
 * '''Supprimer :''' tous les rédacteurs de la fiche peuvent supprimer un message, par exemple de la publicité. Le visiteur n’en est pas informé.

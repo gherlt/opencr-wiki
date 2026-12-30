@@ -163,7 +163,7 @@ In ''Edit Mode'', click the warning triangle next to what has to be checked, and
 
 <!--T:33-->
 === Reports from visitors ===
-At the bottom of the public pages of works, artists, events and publications, visitors find the link ''Report a problem''. They choose what it is about, write a text and can leave their email address; they do not need an account. The report arrives as a revision request marked ''From a visitor''. Visitors never see it on openCR, not even the person who wrote it.
+On the public pages of works, artists, events and publications, visitors find the link ''Report a problem''. They choose what it is about, write a text and can leave their email address; they do not need an account. The report arrives as a revision request marked ''From a visitor''. Visitors never see it on openCR, not even the person who wrote it.
 * '''Finding it:''' in the list ''Revision requests'', choose ''From visitors'' under ''Origin''. Your dashboard also says how many of the open requests come from visitors.
 * '''Answering:''' click ''Resolve'', choose the result and write a comment. If the visitor left an address, they get one email the next morning with the result and your comment, so write nothing internal there. Without an address they get no answer. What you write with ''Reply'' is seen only by editors and reviewers, not by the visitor.
 * '''Deleting:''' every editor of the record can delete a report, for example advertising. The visitor is not told.
