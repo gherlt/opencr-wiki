@@ -143,7 +143,7 @@ Abbildungen (außer denen eines Einzelexemplars), Eigentum, Verkäufe und Litera
 
 <!--T:15-->
 == Verknüpfungen zwischen Adressbucheinträgen ==
-''Verknüpfte Personen und Organisationen'' verknüpft Personen und Institutionen miteinander: arbeitet für, ist Mitglied von, ist Kollege von, ist Gründer von, ist der Finanzier von, ist Eigentümer von, ist Sponsor von, ist Lehrer von / ist Schüler von, ist Kind von, ist Geschwister von, ist verwandt (Familie, emotional oder abstrakt), ist Nachfolger von / ist Vorgänger von, hat übernommen, hat aufgenommen, hat getroffen, kennt. Eine Beziehung kann den Zeitraum tragen, in dem sie bestand, und das Pop-up lehnt dieselbe Beziehung mit denselben Daten ein zweites Mal ab, von beiden Seiten aus. Siehe [[Directory/de#Abschnitte|Adressbuch]].
+''Verknüpfte Personen und Organisationen'' verknüpft Personen und Institutionen miteinander: arbeitet für, ist Mitglied von, ist Kollege von, ist Gründer von, ist der Finanzier von, ist Eigentümer von, ist Träger von, ist Sponsor von, ist Lehrer von / ist Schüler von, ist Kind von, ist Geschwister von, ist verwandt (Familie, emotional oder abstrakt), ist Nachfolger von / ist Vorgänger von, hat übernommen, hat aufgenommen, hat getroffen, kennt. Eine Beziehung kann den Zeitraum tragen, in dem sie bestand, und das Pop-up lehnt dieselbe Beziehung mit denselben Daten ein zweites Mal ab, von beiden Seiten aus. Siehe [[Directory/de#Abschnitte|Adressbuch]].
 
 <!--T:16-->
 == Künstler und Ereignisse ==

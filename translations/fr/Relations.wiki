@@ -143,7 +143,7 @@ Les images (sauf celles d’un exemplaire individuel), les propriétaires, les v
 
 <!--T:15-->
 == Liens entre les entrées du carnet d’adresses ==
-''Personnes et organisations liées'' relie des personnes et des institutions entre elles : travaille pour, est membre de, est collègue de, est le fondateur de, est le bailleur de fonds de, est propriétaire de, est le sponsor de, est professeur de / est élève de, est l’enfant de, est frère ou sœur de, est apparenté (famille) ou lié (émotionnel ou abstrait), est le successeur de / est le prédécesseur de, a repris, a absorbé, a rencontré, connaît. Une relation peut porter la période pendant laquelle elle a existé, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. Voir [[Directory/fr#Sections|Carnet d’adresses]].
+''Personnes et organisations liées'' relie des personnes et des institutions entre elles : travaille pour, est membre de, est collègue de, est le fondateur de, est le bailleur de fonds de, est propriétaire de, est gestionnaire de, est le sponsor de, est professeur de / est élève de, est l’enfant de, est frère ou sœur de, est apparenté (famille) ou lié (émotionnel ou abstrait), est le successeur de / est le prédécesseur de, a repris, a absorbé, a rencontré, connaît. Une relation peut porter la période pendant laquelle elle a existé, et la fenêtre contextuelle refuse une deuxième fois la même relation avec les mêmes dates, de quelque côté que ce soit. Voir [[Directory/fr#Sections|Carnet d’adresses]].
 
 <!--T:16-->
 == Artistes et événements ==

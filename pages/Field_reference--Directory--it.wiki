@@ -101,7 +101,7 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 |-
 | '''Altra voce (rubrica)''' || L’altra voce della rubrica. || collegamento a una voce della rubrica<br />'''obbligatorio''' || 
 |-
-| '''Relazione''' || In che relazione stanno le due voci, dal punto di vista di questa voce: «lavora per», «è membro di», «è insegnante di» e così via. Inserire ogni relazione una sola volta. || elenco<br />'''obbligatorio''' || ha incontrato, è insegnante di, è allievo di, è imparentato (famiglia), è correlato (astratto), è correlato (emotivo), è il successore di, è il predecessore di, ha rilevato, ha assorbito, è fratello o sorella di, è sponsor di, è proprietario di, è membro di, è figlio di, lavora per, è fondatore di, è il finanziatore di, conosce, è collega di
+| '''Relazione''' || In che relazione stanno le due voci, dal punto di vista di questa voce: «lavora per», «è membro di», «è insegnante di» e così via. Inserire ogni relazione una sola volta. || elenco<br />'''obbligatorio''' || ha incontrato, è insegnante di, è allievo di, è imparentato (famiglia), è correlato (astratto), è correlato (emotivo), è il successore di, è il predecessore di, ha rilevato, ha assorbito, è fratello o sorella di, è sponsor di, è proprietario di, è membro di, è figlio di, lavora per, è fondatore di, è il finanziatore di, conosce, è collega di, è gestore di
 |-
 | '''Da: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
 |-

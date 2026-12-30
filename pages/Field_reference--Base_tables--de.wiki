@@ -66,7 +66,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 == Adressbuch-Beziehungstypen ==
 '''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]).
 
-20 Einträge:
+21 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * hat getroffen
 * ist Lehrer von
@@ -88,6 +88,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * ist der Finanzier von
 * kennt
 * ist Kollege von
+* ist Träger von
 </div>
 
 == Adresstypen ==

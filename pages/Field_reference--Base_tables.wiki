@@ -1577,7 +1577,7 @@ The terms follow the categories of the Getty for describing works of art. Withou
 == Directory relation types ==
 '''Used in:''' Directory ([[Field reference/Directory#Related persons and organizations|Related persons and organizations]]).
 
-20 entries:
+21 entries:
 <div style="column-width:15em; column-gap:2em;">
 * has met
 * is teacher of
@@ -1599,6 +1599,7 @@ The terms follow the categories of the Getty for describing works of art. Withou
 * is funder of
 * knows
 * is colleague of
+* is operator of
 </div>
 
 == Directory types ==

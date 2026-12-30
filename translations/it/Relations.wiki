@@ -143,7 +143,7 @@ Le immagini (a parte quelle di un singolo esemplare), la proprietà, le vendite 
 
 <!--T:15-->
 == Collegamenti tra voci della rubrica ==
-''Persone e organizzazioni correlate'' collega tra loro persone e istituzioni: lavora per, è membro di, è collega di, è fondatore di, è il finanziatore di, è proprietario di, è sponsor di, è insegnante di / è allievo di, è figlio di, è fratello o sorella di, è imparentato (famiglia) o correlato (emotivo o astratto), è il successore di / è il predecessore di, ha rilevato, ha assorbito, ha incontrato, conosce. Una relazione può riportare il periodo in cui è esistita, e la finestra pop-up rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. Si veda [[Directory/it#Sezioni|Rubrica]].
+''Persone e organizzazioni correlate'' collega tra loro persone e istituzioni: lavora per, è membro di, è collega di, è fondatore di, è il finanziatore di, è proprietario di, è gestore di, è sponsor di, è insegnante di / è allievo di, è figlio di, è fratello o sorella di, è imparentato (famiglia) o correlato (emotivo o astratto), è il successore di / è il predecessore di, ha rilevato, ha assorbito, ha incontrato, conosce. Una relazione può riportare il periodo in cui è esistita, e la finestra pop-up rifiuta una seconda volta la stessa relazione con le stesse date, da entrambi i lati. Si veda [[Directory/it#Sezioni|Rubrica]].
 
 <!--T:16-->
 == Artisti ed eventi ==

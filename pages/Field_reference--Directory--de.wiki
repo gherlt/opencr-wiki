@@ -101,7 +101,7 @@ Jedes Feld der Formulare im Bereich [[Directory/de|Adressbuch]], geordnet nach d
 |-
 | '''Anderer Eintrag (Adressbuch)''' || Der andere Adressbucheintrag. || Verknüpfung mit einem Adressbucheintrag<br />'''Pflicht''' || 
 |-
-| '''Beziehung''' || Wie die beiden zusammenhängen, von diesem Eintrag aus gesehen: arbeitet für, ist Mitglied von, ist Lehrer von usw. Erfassen Sie jede Beziehung nur einmal. || Liste<br />'''Pflicht''' || hat getroffen, ist Lehrer von, ist Schüler von, ist verwandt (Familie), ist verwandt (abstrakt), ist verwandt (emotional), ist Nachfolger von, ist Vorgänger von, hat übernommen, hat aufgenommen, ist Geschwister von, ist Sponsor von, ist Eigentümer von, ist Mitglied von, ist Kind von, arbeitet für, ist Gründer von, ist der Finanzier von, kennt, ist Kollege von
+| '''Beziehung''' || Wie die beiden zusammenhängen, von diesem Eintrag aus gesehen: arbeitet für, ist Mitglied von, ist Lehrer von usw. Erfassen Sie jede Beziehung nur einmal. || Liste<br />'''Pflicht''' || hat getroffen, ist Lehrer von, ist Schüler von, ist verwandt (Familie), ist verwandt (abstrakt), ist verwandt (emotional), ist Nachfolger von, ist Vorgänger von, hat übernommen, hat aufgenommen, ist Geschwister von, ist Sponsor von, ist Eigentümer von, ist Mitglied von, ist Kind von, arbeitet für, ist Gründer von, ist der Finanzier von, kennt, ist Kollege von, ist Träger von
 |-
 | '''Von: [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
 |-

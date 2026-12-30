@@ -2553,7 +2553,7 @@ Solo los datos principales aparecen como obras; los datos de corrección y los d
 == Tipos de relación del directorio ==
 '''Se usa en:''' Directorio ([[Field reference/Directory/es#Personas y organizaciones relacionadas|Personas y organizaciones relacionadas]]).
 
-20 entradas:
+21 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * ha conocido
 * es profesor de
@@ -2575,6 +2575,7 @@ Solo los datos principales aparecen como obras; los datos de corrección y los d
 * es financiador de
 * conoce
 * es colega de
+* es gestor de
 </div>
 
 == Tipos de relación entre obras ==

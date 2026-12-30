@@ -2269,7 +2269,7 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 == Types de relations du carnet d’adresses ==
 '''Utilisée dans :''' Carnet d’adresses ([[Field reference/Directory/fr#Personnes et organisations liées|Personnes et organisations liées]]).
 
-20 entrées :
+21 entrées :
 <div style="column-width:15em; column-gap:2em;">
 * a rencontré
 * est professeur de
@@ -2291,6 +2291,7 @@ Seules les données principales apparaissent comme des œuvres ; les données de
 * est le bailleur de fonds de
 * connaît
 * est collègue de
+* est gestionnaire de
 </div>
 
 == Types de relations entre artiste et carnet d’adresses ==

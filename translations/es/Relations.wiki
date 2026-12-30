@@ -143,7 +143,7 @@ Las imágenes (salvo las de un ejemplar individual), la propiedad, las ventas y 
 
 <!--T:15-->
 == Enlaces entre entradas del directorio ==
-''Personas y organizaciones relacionadas'' enlaza personas e instituciones entre sí: trabaja para, es miembro de, es colega de, es fundador de, es financiador de, es dueño de, es patrocinador de, es profesor de / es alumno de, es hijo de, es hermano de, es pariente o está relacionado (familia, emocional o abstracto), es el sucesor de / es el predecesor de, ha adquirido, ha absorbido, ha conocido, conoce. Una relación puede llevar el periodo en que existió, y la ventana emergente rechaza la misma relación con las mismas fechas una segunda vez, desde cualquiera de los dos lados. Véase [[Directory/es#Secciones|Directorio]].
+''Personas y organizaciones relacionadas'' enlaza personas e instituciones entre sí: trabaja para, es miembro de, es colega de, es fundador de, es financiador de, es dueño de, es gestor de, es patrocinador de, es profesor de / es alumno de, es hijo de, es hermano de, es pariente o está relacionado (familia, emocional o abstracto), es el sucesor de / es el predecesor de, ha adquirido, ha absorbido, ha conocido, conoce. Una relación puede llevar el periodo en que existió, y la ventana emergente rechaza la misma relación con las mismas fechas una segunda vez, desde cualquiera de los dos lados. Véase [[Directory/es#Secciones|Directorio]].
 
 <!--T:16-->
 == Artistas y eventos ==

@@ -2506,7 +2506,7 @@ Gli elenchi «Artisti» e «Persone e istituzioni» di un evento propongono cias
 == Tipi di relazioni della rubrica ==
 '''Usato in:''' Rubrica ([[Field reference/Directory/it#Persone e organizzazioni correlate|Persone e organizzazioni correlate]]).
 
-20 voci:
+21 voci:
 <div style="column-width:15em; column-gap:2em;">
 * ha incontrato
 * è insegnante di
@@ -2528,6 +2528,7 @@ Gli elenchi «Artisti» e «Persone e istituzioni» di un evento propongono cias
 * è il finanziatore di
 * conosce
 * è collega di
+* è gestore di
 </div>
 
 == Tipi di relazioni tra opere ==

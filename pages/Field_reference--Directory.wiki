@@ -101,7 +101,7 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 |-
 | '''Other entry (address book)''' || The other directory entry. || link to a directory entry<br />'''required''' || 
 |-
-| '''Relation''' || How the two are related, seen from this entry: works for, is member of, is teacher of and so on. Enter each relation only once. || list<br />'''required''' || has met, is teacher of, is student of, is related (family), is related (abstract), is related (emotional), is successor of, is predecessor of, has taken over, has absorbed, is sibling of, is sponsor of, is owner of, is member of, is child of, works for, is founder of, is funder of, knows, is colleague of
+| '''Relation''' || How the two are related, seen from this entry: works for, is member of, is teacher of and so on. Enter each relation only once. || list<br />'''required''' || has met, is teacher of, is student of, is related (family), is related (abstract), is related (emotional), is successor of, is predecessor of, has taken over, has absorbed, is sibling of, is sponsor of, is owner of, is member of, is child of, works for, is founder of, is funder of, knows, is colleague of, is operator of
 |-
 | '''From: [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
 |-

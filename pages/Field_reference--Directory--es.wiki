@@ -101,7 +101,7 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 |-
 | '''Otra entrada (directorio)''' || La otra entrada del directorio. || enlace a una entrada del directorio<br />'''obligatorio''' || 
 |-
-| '''Relación''' || Cómo se relacionan las dos, vistas desde esta entrada: trabaja para, es miembro de, es profesor de, etc. Introduzca cada relación una sola vez. || lista<br />'''obligatorio''' || ha conocido, es profesor de, es alumno de, es pariente (familia), está relacionado (abstracto), está relacionado (emocional), es el sucesor de, es el predecesor de, ha adquirido, ha absorbido, es hermano de, es patrocinador de, es dueño de, es miembro de, es hijo de, trabaja para, es fundador de, es financiador de, conoce, es colega de
+| '''Relación''' || Cómo se relacionan las dos, vistas desde esta entrada: trabaja para, es miembro de, es profesor de, etc. Introduzca cada relación una sola vez. || lista<br />'''obligatorio''' || ha conocido, es profesor de, es alumno de, es pariente (familia), está relacionado (abstracto), está relacionado (emocional), es el sucesor de, es el predecesor de, ha adquirido, ha absorbido, es hermano de, es patrocinador de, es dueño de, es miembro de, es hijo de, trabaja para, es fundador de, es financiador de, conoce, es colega de, es gestor de
 |-
 | '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
 |-

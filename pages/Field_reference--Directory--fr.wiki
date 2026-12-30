@@ -101,7 +101,7 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 |-
 | '''Autre entrée (carnet d’adresses)''' || L’autre entrée du carnet d’adresses. || lien vers une entrée du carnet d’adresses<br />'''obligatoire''' || 
 |-
-| '''Relation''' || Le lien entre les deux, vu depuis cette entrée : travaille pour, est membre de, est professeur de, etc. Saisissez chaque relation une seule fois. || liste<br />'''obligatoire''' || a rencontré, est professeur de, est élève de, est apparenté (famille), est lié (abstrait), est lié (émotionnel), est le successeur de, est le prédécesseur de, a repris, a absorbé, est frère ou sœur de, est le sponsor de, est propriétaire de, est membre de, est l’enfant de, travaille pour, est le fondateur de, est le bailleur de fonds de, connaît, est collègue de
+| '''Relation''' || Le lien entre les deux, vu depuis cette entrée : travaille pour, est membre de, est professeur de, etc. Saisissez chaque relation une seule fois. || liste<br />'''obligatoire''' || a rencontré, est professeur de, est élève de, est apparenté (famille), est lié (abstrait), est lié (émotionnel), est le successeur de, est le prédécesseur de, a repris, a absorbé, est frère ou sœur de, est le sponsor de, est propriétaire de, est membre de, est l’enfant de, travaille pour, est le fondateur de, est le bailleur de fonds de, connaît, est collègue de, est gestionnaire de
 |-
 | '''De: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de début, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
 |-

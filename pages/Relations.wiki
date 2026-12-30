@@ -143,7 +143,7 @@ Images (apart from those of an individual copy), ownership, sales and literature
 
 <!--T:15-->
 == Links between directory entries ==
-''Related persons and organizations'' links people and institutions to each other: works for, is member of, is colleague of, is founder of, is funder of, is owner of, is sponsor of, is teacher of / is student of, is child of, is sibling of, is related (family, emotional or abstract), is successor of / is predecessor of, has taken over, has absorbed, has met, knows. A relation can carry the period during which it existed, and the pop-up refuses the same relation with the same dates a second time, from either side. See [[Directory#Sections|Directory]].
+''Related persons and organizations'' links people and institutions to each other: works for, is member of, is colleague of, is founder of, is funder of, is owner of, is operator of, is sponsor of, is teacher of / is student of, is child of, is sibling of, is related (family, emotional or abstract), is successor of / is predecessor of, has taken over, has absorbed, has met, knows. A relation can carry the period during which it existed, and the pop-up refuses the same relation with the same dates a second time, from either side. See [[Directory#Sections|Directory]].
 
 <!--T:16-->
 == Artists and events ==
