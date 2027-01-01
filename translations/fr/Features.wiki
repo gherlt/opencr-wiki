@@ -59,7 +59,7 @@ Les fonctionnalités ci-dessous s’adressent à ceux qui élaborent un catalogu
 * '''Des lecteurs sans droits de modification.''' Un commissaire d’exposition ou un héritier peut être autorisé à voir tout le catalogue, avec les œuvres qui ne sont pas encore publiées, sans pouvoir rien modifier. Un expert peut en plus être autorisé à faire des demandes de vérification. Voir [[Building a catalogue raisonné/fr#Qui peut faire quoi|Qui peut faire quoi]].
 * '''La mention des catalogueurs.''' La page de chaque œuvre peut nommer les personnes qui ont établi le catalogue. Voir [[Artists/fr#Catalogueurs|Catalogueurs]].
 * '''Les images et les droits.''' Chaque image peut mentionner son photographe, ou indiquer seulement qu’elle est protégée par le droit d’auteur. Les images des artistes dont les droits sont gérés par une [[Glossary/fr#CollectingSociety|société de gestion collective]] ne sont pas affichées sur open.cr. Voir [[Objects/fr#Images|Images]].
-* '''Vers le livre imprimé.''' Des maquettes avec une ou deux œuvres par page, et des fichiers (XML) que peut lire Adobe InDesign, un logiciel de mise en page de livres.
+* '''Vers le livre imprimé.''' Des maquettes avec une ou deux œuvres par page ; un contrôle qui trouve en une fois les lacunes de toutes les œuvres d’un livre ; des fichiers (XML) que peut lire Adobe InDesign, un logiciel de mise en page de livres ; et les images du livre en un seul téléchargement. Voir [[Publications/fr#Préparer un catalogue imprimé|Préparer un catalogue imprimé]].
 
 <!--T:8-->
 === Vendre ===

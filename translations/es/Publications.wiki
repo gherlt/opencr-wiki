@@ -17,7 +17,7 @@ Son dos preguntas distintas: qué introduce sobre cada publicación, y qué publ
 |-
 | '''Máximo''' || además, el año y la ciudad, los autores, la editorial y todos los demás colaboradores en ''Partícipes'', la edición, el volumen y el ISBN, los idiomas, una imagen de la cubierta, los eventos y las publicaciones relacionados y, para cada obra, la página y la ilustración || todo lo que menciona al artista o muestra una obra: también artículos, reseñas, folletos, tesis, notas de prensa, vídeos y sitios web
 |}
-Las dos preguntas son independientes: puede registrar cada artículo de periódico solo con el mínimo, y un catálogo importante por completo. Un catálogo que solo muestra obras no necesita ninguna publicación. Para un catálogo impreso, marque ''Usar en el CR'' en [[#Artistas relacionados|Artistas relacionados]]; sus borradores omiten las publicaciones que no lo tienen marcado.
+Las dos preguntas son independientes: puede registrar cada artículo de periódico solo con el mínimo, y un catálogo importante por completo. Un catálogo que solo muestra obras no necesita ninguna publicación. Para un catálogo impreso, marque ''Usar en el CR'' en [[#Artistas relacionados|Artistas relacionados]]; sus borradores omiten las publicaciones que no lo tienen marcado. Cómo comprobar las obras de un libro y obtener sus ficheros: [[#Preparar un catálogo impreso|Preparar un catálogo impreso]].
 
 <!--T:3-->
 == Antes de crear una publicación ==
@@ -114,6 +114,35 @@ Compruebe estos puntos en la medida en que su catálogo los necesite (véase [[#
 * Los autores y los editores están registrados con esas funciones.
 * Cada artista del que trata la publicación figura en ''Artistas relacionados''.
 Después marque ''Pública (se muestra en open.cr)'' en los datos principales.
+
+<!--T:23-->
+== Preparar un catálogo impreso ==
+Solo necesita esta sección si una publicación va a imprimirse, por ejemplo un volumen de su catálogo razonado. En cuanto la publicación enumera sus obras en ''Obras en esta publicación'', openCR las comprueba todas a la vez y le ofrece los ficheros para la maquetación. Hay dos maneras de llegar:
+* en la página de la publicación, en el ''Modo de edición'': el enlace ''Comprobar publicación'' encima de las obras;
+* en el ''Menú PRO'': ''Mantenimiento de datos'', ''Publicaciones'', ''Comprobar publicación''. Una tabla muestra las publicaciones que incluyen obras del artista. Puede buscar en ella por título, autor, editorial o lugar y limitarla por tipo y año; el botón ''Comprobar publicación'' abre la publicación que necesita.
+Abarca las obras de los artistas cuyo catálogo puede editar. Si la publicación incluye también obras de otros artistas, estas ni se comprueban ni figuran en los ficheros.
+
+<!--T:24-->
+=== Qué se comprueba ===
+Cada línea es una comprobación. Indica ''sin problemas'' o cuántas obras ha encontrado. El botón ''Lista detallada'' muestra entonces esas obras en el orden de la publicación, cada una con todo lo que le falta. Hay dos grupos:
+{| class="wikitable"
+! Grupo !! Qué encuentra
+|-
+| '''Lagunas que hay que completar antes de imprimir''' || obras sin título, tipo, dimensiones, componentes (materiales y técnicas), año de creación o referencia; una observación pública sin texto en alguno de los idiomas; la misma referencia que otra obra del artista; obras sin imagen, o sin ninguna marcada con ''Usar para CR''; un fichero de imagen que falta o está vacío
+|-
+| '''Conviene mirarlo: puede estar bien así''' || el mismo título que otra obra de la publicación; ninguna [[Objects/es#Imágenes|imagen principal]], o varias; una imagen demasiado pequeña para imprimir
+|}
+La comprobación en sí no cambia nada. Está pensada para el libro impreso; lo que necesita una obra en openCR se describe en [[Objects/es#Antes de publicar|Antes de publicar]].
+* '''Idiomas.''' Las observaciones se comparan con los idiomas registrados para la publicación en ''Idiomas''. Si no hay ninguno, cuentan los de ''[[Artists/es#Idiomas seleccionados|Artista - idiomas seleccionados]]''.
+* '''Tamaño de las imágenes.''' Indique el lado más largo de la imagen más grande del libro, en centímetros, y haga clic en ''Comprobar de nuevo''. La página le dice cuántos píxeles hacen falta: para 8,5 cm, por ejemplo, 1.004 píxeles a 300 dpi (puntos por pulgada), la resolución habitual para imprimir.
+* '''Suites.''' Si la publicación incluye una [[Glossary/es#Suite|suite]] solo como conjunto, se comprueban todas sus obras; si incluye obras sueltas de la suite, solo esas.
+
+<!--T:25-->
+=== Ficheros para la maquetación ===
+Debajo de las obras están los ficheros para quien diseña el libro:
+* '''Exportación XML''': un fichero con los datos de todas las obras, en el orden de la publicación. ''Por secciones'' y ''Obra completa preformateada'' están pensados para Adobe InDesign, un programa para maquetar libros; ''Campo por campo'' da cada campo por separado. Incluye también las obras que no son públicas; no incluye las imágenes, notas y otras entradas de una obra que no son públicas.
+* '''Descargar las imágenes''': las imágenes marcadas con ''Usar para CR'', también las que no son públicas, en un fichero ZIP (un solo fichero que contiene muchos otros). Elija el tamaño: ''Web'', ''Impresión'' u ''Original''. El fichero contiene además una tabla, ''images.csv'', con el número, el título, la fecha, el fotógrafo y el crédito de cada imagen; también figuran en ella las obras sin imagen. Donde falta un original, recibe en su lugar el tamaño de impresión, y la tabla lo indica. Más de 400 MB se reparten en varias partes; descomprímalas todas en la misma carpeta.
+openCR no comprueba aquí si una imagen puede imprimirse. Aclare los derechos del artista o de sus herederos, y los de los fotógrafos, antes de entregar los ficheros.
 
 <!--T:16-->
 == Errores frecuentes ==

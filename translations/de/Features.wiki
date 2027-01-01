@@ -59,7 +59,7 @@ Die folgenden Funktionen sind für alle, die ein Werkverzeichnis aufbauen. Womit
 * '''Leser ohne Bearbeitungsrechte.''' Kuratoren oder Erben können das ganze Werkverzeichnis mit den noch nicht veröffentlichten Werken sehen, ohne etwas ändern zu können. Fachleute können außerdem Prüfanfragen stellen. Siehe [[Building a catalogue raisonné/de#Wer was darf|Wer was darf]].
 * '''Die Katalogisierer werden genannt.''' Die Seite jedes Werks kann die Personen nennen, die das Werkverzeichnis erarbeitet haben. Siehe [[Artists/de#Katalogisierer|Katalogisierer]].
 * '''Bilder und Rechte.''' Jede Abbildung kann ihren Fotografen nennen oder nur angeben, dass sie urheberrechtlich geschützt ist. Abbildungen von Künstlern, deren Rechte eine [[Glossary/de#CollectingSociety|Verwertungsgesellschaft]] wahrnimmt, werden auf open.cr nicht gezeigt. Siehe [[Objects/de#Abbildungen|Abbildungen]].
-* '''Auf dem Weg zum gedruckten Buch.''' Entwürfe mit einem oder zwei Werken je Seite und Dateien (XML), die Adobe InDesign lesen kann, ein Programm für die Buchgestaltung.
+* '''Auf dem Weg zum gedruckten Buch.''' Entwürfe mit einem oder zwei Werken je Seite; eine Prüfung, die die Lücken in allen Werken eines Buches auf einmal findet; Dateien (XML), die Adobe InDesign lesen kann, ein Programm für die Buchgestaltung; und die Bilder des Buches in einem Download. Siehe [[Publications/de#Einen gedruckten Katalog vorbereiten|Einen gedruckten Katalog vorbereiten]].
 
 <!--T:8-->
 === Verkaufen ===

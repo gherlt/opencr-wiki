@@ -12,7 +12,7 @@ Un catalogue n’est pas forcément un travail scientifique. openCR peut s’uti
 Vous n’avez même pas besoin de savoir dès maintenant quel genre d’objet montre chaque image. Téléversez vos images, créez toutes les œuvres en une fois et attribuez-leur un type plus tard, à beaucoup d’œuvres à la fois (voir [[Objects/fr#Œuvres de type inconnu|Œuvres de type inconnu]]).
 
 <!--T:21-->
-'''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une [[Artists/fr#Biographies|biographie]]. Vous avez alors la base d’un [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]] imprimé.
+'''La voie organisée : préparer un catalogue imprimé.''' Ajoutez les publications, les expositions et les personnes liées aux œuvres, ainsi qu’une [[Artists/fr#Biographies|biographie]]. Vous avez alors la base d’un [[Glossary/fr#CatalogueRaisonne|catalogue raisonné]] imprimé. Avant l’impression, un contrôle montre ce qui manque encore à ses œuvres (voir [[Publications/fr#Préparer un catalogue imprimé|Préparer un catalogue imprimé]]).
 
 <!--T:22-->
 '''La voie scientifique : tout documenter.''' Enregistrez chaque information avec autant de détails que possible, et indiquez d’où elle vient. Par exemple : qui a mesuré l’œuvre et trouvé 294 × 122 cm, ou quelle facture et quelle lettre prouvent qu’un collectionneur l’a possédée de décembre 1972 à janvier 1989. Voir [[Sources and citations/fr|Sources et citations]].

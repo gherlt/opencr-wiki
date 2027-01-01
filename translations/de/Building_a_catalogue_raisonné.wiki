@@ -12,7 +12,7 @@ Nicht jedes Werkverzeichnis muss eine wissenschaftliche Arbeit sein. openCR läs
 Sie müssen noch nicht einmal wissen, was für ein Objekt die einzelnen Bilder zeigen. Laden Sie Ihre Bilder hoch, legen Sie alle Werke auf einmal an und geben Sie ihnen den Objekttyp später, vielen Werken auf einmal (siehe [[Objects/de#Werke mit unbekanntem Objekttyp|Werke mit unbekanntem Objekttyp]]).
 
 <!--T:21-->
-'''Der geordnete Weg: ein gedrucktes Werkverzeichnis vorbereiten.''' Ergänzen Sie die Publikationen, Ausstellungen und Personen, die zu den Werken gehören, und eine [[Artists/de#Biographien|Biographie]]. Damit haben Sie die Grundlage für ein gedrucktes [[Glossary/de#CatalogueRaisonne|Werkverzeichnis]].
+'''Der geordnete Weg: ein gedrucktes Werkverzeichnis vorbereiten.''' Ergänzen Sie die Publikationen, Ausstellungen und Personen, die zu den Werken gehören, und eine [[Artists/de#Biographien|Biographie]]. Damit haben Sie die Grundlage für ein gedrucktes [[Glossary/de#CatalogueRaisonne|Werkverzeichnis]]. Vor dem Druck zeigt eine Prüfung, was in den Werken noch fehlt (siehe [[Publications/de#Einen gedruckten Katalog vorbereiten|Einen gedruckten Katalog vorbereiten]]).
 
 <!--T:22-->
 '''Der wissenschaftliche Weg: alles belegen.''' Erfassen Sie jede Angabe so genau wie möglich, und auch, woher sie stammt. Zum Beispiel: wer das Werk mit 294 × 122 cm gemessen hat oder welche Rechnung und welcher Brief belegen, dass es von Dezember 1972 bis Januar 1989 einem Sammler gehörte. Siehe [[Sources and citations/de|Quellen und Quellenangaben]].

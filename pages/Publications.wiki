@@ -17,7 +17,7 @@ There are two separate questions: what you enter about each publication, and whi
 |-
 | '''Maximum''' || also the year and the city, the authors, the publisher and everyone else who contributed under ''Agents'', the edition, the volume and the ISBN, the languages, a picture of the cover, the related events and publications, and for each work the page and the illustration || everything that mentions the artist or shows a work: also articles, reviews, brochures, theses, press releases, videos and websites
 |}
-The two questions are independent: you can list every newspaper article with only the minimum, and record one important catalogue in full. A catalogue that only shows works needs no publications. For a printed catalogue, tick ''Use in CR'' under [[#Related artists|Related artists]]; its drafts leave out publications without it.
+The two questions are independent: you can list every newspaper article with only the minimum, and record one important catalogue in full. A catalogue that only shows works needs no publications. For a printed catalogue, tick ''Use in CR'' under [[#Related artists|Related artists]]; its drafts leave out publications without it. How to check the works of a book and get its files: [[#Preparing a printed catalogue|Preparing a printed catalogue]].
 
 <!--T:3-->
 == Before creating a publication ==
@@ -114,6 +114,35 @@ Check these points as far as your catalogue needs them (see [[#What is enough, w
 * Authors and editors are recorded with those roles.
 * Each artist the publication is about is listed in ''Related artists''.
 Then tick ''Public (shown on open.cr)'' in the main data.
+
+<!--T:23-->
+== Preparing a printed catalogue ==
+You need this section only if a publication is to be printed, for example a volume of your catalogue raisonné. As soon as the publication lists its works under ''Objects in this publication'', openCR checks all of them at once and gives you the files for the layout. There are two ways to get there:
+* on the publication's page, in ''Edit Mode'': the link ''Publication check'' above the works;
+* in the ''PRO menu'': ''Data maintenance'', ''Publications'', ''Publication check''. A table shows the publications that list works of the artist. You can search it by title, author, publisher or place, and narrow it down by type and year; the button ''Publication check'' opens the publication you need.
+It covers the works of the artists whose catalogue you may edit. If the publication also lists works by other artists, those are neither checked nor included in the files.
+
+<!--T:24-->
+=== What is checked ===
+Each line is one check. It says ''no problems'', or how many works it has found. The button ''Detailed list'' then shows these works in the order of the publication, each with everything that is wrong with it. There are two groups:
+{| class="wikitable"
+! Group !! What it finds
+|-
+| '''Gaps, to be put right before printing''' || works without a title, type, dimensions, components (materials and techniques), year of creation or reference; a public note without a text in one of the languages; the same reference as another work of the artist; works without an image, or without one ticked ''Use for CR''; an image file that is missing or empty
+|-
+| '''Worth a look, may be right as it is''' || the same title as another work in the publication; no [[Objects#Images|main image]], or several; an image too small for printing
+|}
+The check itself changes nothing. It is meant for the printed book; what a work needs on openCR is described under [[Objects#Before publishing|Before publishing]].
+* '''Languages.''' The notes are compared with the languages entered for the publication under ''Languages''. If none is entered, the ones under ''[[Artists#Selected languages|Artist - selected languages]]'' count.
+* '''Size of the images.''' Enter the longest side of the largest picture in the book, in centimetres, and click ''Check again''. The page tells you how many pixels this needs: for 8.5 cm, for example, 1,004 pixels at 300 dpi (dots per inch), the usual resolution for printing.
+* '''Suites.''' If the publication lists a [[Glossary#Suite|suite]] only as a whole, all its works are checked; if it lists single works of the suite, only those are.
+
+<!--T:25-->
+=== Files for the layout ===
+Below the works are the files for the person who designs the book:
+* '''XML export''': one file with the data of all works, in the order of the publication. ''By section'' and ''Whole work preformatted'' are meant for Adobe InDesign, a program for designing books; ''Field by field'' gives each field separately. Works that are not public are included; images, notes and other entries of a work that are not public are left out.
+* '''Download the images''': the images ticked ''Use for CR'', also those that are not public, in one ZIP file (a single file that holds many others). Choose the size: ''Web'', ''Print'' or ''Original''. The file also holds a table, ''images.csv'', with the number, title, date, photographer and credit line of each image; works without an image are listed there, too. Where an original is missing, you get the print size instead, and the table says so. More than 400 MB comes in several parts; unpack them all into the same folder.
+openCR does not check here whether an image may be printed. Clear the rights of the artist or the heirs, and of the photographers, before you pass the files on.
 
 <!--T:16-->
 == Common pitfalls ==

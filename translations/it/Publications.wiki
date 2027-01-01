@@ -17,7 +17,7 @@ Sono due domande distinte: che cosa inserisce su ogni pubblicazione, e quali pub
 |-
 | '''Massimo''' || inoltre l’anno e la città, gli autori, l’editore e tutti gli altri collaboratori in ''Persone ed enti'', l’edizione, il volume e l’ISBN, le lingue, un’immagine della copertina, gli eventi e le pubblicazioni correlati e, per ogni opera, la pagina e l’illustrazione || tutto ciò che cita l’artista o mostra un’opera: anche articoli, recensioni, opuscoli, tesi, comunicati stampa, video e siti web
 |}
-Le due domande sono indipendenti: può registrare ogni articolo di giornale solo con il minimo, e un catalogo importante per intero. Un catalogo che mostra soltanto opere non ha bisogno di alcuna pubblicazione. Per un catalogo a stampa, selezioni ''Utilizzo nel CR'' in [[#Artisti correlati|Artisti correlati]]; le sue bozze tralasciano le pubblicazioni senza questa spunta.
+Le due domande sono indipendenti: può registrare ogni articolo di giornale solo con il minimo, e un catalogo importante per intero. Un catalogo che mostra soltanto opere non ha bisogno di alcuna pubblicazione. Per un catalogo a stampa, selezioni ''Utilizzo nel CR'' in [[#Artisti correlati|Artisti correlati]]; le sue bozze tralasciano le pubblicazioni senza questa spunta. Come controllare le opere di un libro e ottenerne i file: [[#Preparare un catalogo a stampa|Preparare un catalogo a stampa]].
 
 <!--T:3-->
 == Prima di creare una pubblicazione ==
@@ -114,6 +114,35 @@ Controlli questi punti nella misura in cui servono al suo catalogo (si veda [[#C
 * Autori e curatori sono registrati con questi ruoli.
 * Ogni artista di cui tratta la pubblicazione è elencato in ''Artisti correlati''.
 Poi selezioni ''Pubblica (visibile su open.cr)'' nei dati principali.
+
+<!--T:23-->
+== Preparare un catalogo a stampa ==
+Questa sezione serve solo se una pubblicazione deve essere stampata, per esempio un volume del suo catalogo ragionato. Non appena la pubblicazione elenca le sue opere in ''Opere in questa pubblicazione'', openCR le controlla tutte in una volta e le fornisce i file per l’impaginazione. Ci si arriva in due modi:
+* nella pagina della pubblicazione, in ''Modalità di modifica'': il link ''Controllo della pubblicazione'' sopra le opere;
+* nel ''Menu PRO'': ''Manutenzione dei dati'', ''Pubblicazioni'', ''Controllo della pubblicazione''. Una tabella mostra le pubblicazioni che elencano opere dell’artista. Può cercarvi per titolo, autore, casa editrice o luogo e limitarla per tipo e anno; il pulsante ''Controllo della pubblicazione'' apre la pubblicazione desiderata.
+Vengono considerate le opere degli artisti di cui può modificare il catalogo. Se la pubblicazione elenca anche opere di altri artisti, queste non vengono controllate né incluse nei file.
+
+<!--T:24-->
+=== Che cosa viene controllato ===
+Ogni riga è un controllo. Indica ''nessun problema'' oppure quante opere ha trovato. Il pulsante ''Elenco dettagliato'' mostra allora queste opere nell’ordine della pubblicazione, ognuna con tutto ciò che le manca. Ci sono due gruppi:
+{| class="wikitable"
+! Gruppo !! Che cosa trova
+|-
+| '''Lacune da colmare prima della stampa''' || opere senza titolo, tipo, dimensioni, materiali né tecniche, anno di creazione o riferimento; una nota pubblica senza testo in una delle lingue; lo stesso riferimento di un’altra opera dell’artista; opere senza immagine, o senza alcuna immagine per cui è selezionato ''Usa per il CR''; un file immagine mancante o vuoto
+|-
+| '''Da guardare: può andare bene così''' || lo stesso titolo di un’altra opera della pubblicazione; nessuna [[Objects/it#Immagini|immagine principale]], o più di una; un’immagine troppo piccola per la stampa
+|}
+Il controllo in sé non cambia nulla. È pensato per il libro stampato; ciò che serve a un’opera su openCR è descritto in [[Objects/it#Prima della pubblicazione|Prima della pubblicazione]].
+* '''Lingue.''' Le note vengono confrontate con le lingue registrate per la pubblicazione in ''Lingue''. Se non ce n’è nessuna, contano quelle di ''[[Artists/it#Lingue scelte|Artista - lingue scelte]]''.
+* '''Dimensioni delle immagini.''' Indichi il lato più lungo dell’immagine più grande del libro, in centimetri, e faccia clic su ''Controllare di nuovo''. La pagina le dice quanti pixel occorrono: per 8,5 cm, per esempio, 1.004 pixel a 300 dpi (punti per pollice), la risoluzione abituale per la stampa.
+* '''Suite.''' Se la pubblicazione elenca una [[Glossary/it#Suite|suite]] solo nel suo insieme, vengono controllate tutte le sue opere; se elenca singole opere della suite, solo quelle.
+
+<!--T:25-->
+=== File per l’impaginazione ===
+Sotto le opere si trovano i file per chi impagina il libro:
+* '''Esportazione XML''': un file con i dati di tutte le opere, nell’ordine della pubblicazione. ''Per sezione'' e ''Opera intera preformattata'' sono pensati per Adobe InDesign, un programma per impaginare libri; ''Campo per campo'' dà ogni campo separatamente. Sono comprese anche le opere non pubbliche; non vi compaiono le immagini, le note e le altre voci di un’opera che non sono pubbliche.
+* '''Scaricare le immagini''': le immagini per cui è selezionato ''Usa per il CR'', anche quelle non pubbliche, in un file ZIP (un unico file che ne contiene molti altri). Scelga la dimensione: ''Web'', ''Stampa'' o ''Originale''. Il file contiene anche una tabella, ''images.csv'', con il numero, il titolo, la data, il fotografo e i crediti di ogni immagine; vi sono elencate anche le opere senza immagine. Dove manca un originale, riceve al suo posto la dimensione di stampa, e la tabella lo segnala. Oltre i 400 MB il file è diviso in più parti; le decomprima tutte nella stessa cartella.
+openCR non controlla qui se un’immagine può essere stampata. Chiarisca i diritti dell’artista o degli eredi, e quelli dei fotografi, prima di consegnare i file.
 
 <!--T:16-->
 == Errori frequenti ==

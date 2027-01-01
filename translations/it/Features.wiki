@@ -59,7 +59,7 @@ Le funzionalità che seguono sono destinate a chi realizza un catalogo. Da dove 
 * '''Lettori senza diritti di modifica.''' Si può permettere a un curatore di mostre o a un erede di vedere l’intero catalogo, comprese le opere non ancora pubblicate, senza poter modificare nulla. A un esperto si può permettere anche di fare richieste di verifica. Si veda [[Building a catalogue raisonné/it#Chi può fare che cosa|Chi può fare che cosa]].
 * '''Riconoscimento ai catalogatori.''' La pagina di ogni opera può indicare il nome delle persone che hanno redatto il catalogo. Si veda [[Artists/it#Catalogatori|Catalogatori]].
 * '''Immagini e diritti.''' Per ogni immagine si può indicare il fotografo, oppure solo che è protetta dal diritto d’autore. Le immagini degli artisti i cui diritti sono gestiti da una [[Glossary/it#CollectingSociety|società di gestione collettiva]] non vengono mostrate su open.cr. Si veda [[Objects/it#Immagini|Immagini]].
-* '''Verso il libro stampato.''' Bozze di impaginazione con una o due opere per pagina e file (XML) che Adobe InDesign, un programma per impaginare libri, può leggere.
+* '''Verso il libro stampato.''' Bozze di impaginazione con una o due opere per pagina; un controllo che trova in una volta le lacune di tutte le opere di un libro; file (XML) che Adobe InDesign, un programma per impaginare libri, può leggere; e le immagini del libro in un unico download. Si veda [[Publications/it#Preparare un catalogo a stampa|Preparare un catalogo a stampa]].
 
 <!--T:8-->
 === Vendere ===

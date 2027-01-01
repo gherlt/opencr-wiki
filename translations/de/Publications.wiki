@@ -17,7 +17,7 @@ Das sind zwei getrennte Fragen: was Sie zu jeder Publikation erfassen, und welch
 |-
 | '''Maximum''' || außerdem das Jahr und die Stadt, die Autoren, der Verlag und alle anderen Mitwirkenden unter ''Beteiligte'', die Ausgabe, der Band und die ISBN, die Sprachen, ein Bild des Umschlags, die verwandten Ereignisse und Publikationen und zu jedem Werk die Seite und die Abbildung || alles, was den Künstler erwähnt oder ein Werk zeigt: auch Artikel, Rezensionen, Broschüren, Dissertationen, Pressemitteilungen, Videos und Websites
 |}
-Die beiden Fragen sind voneinander unabhängig: Sie können jeden Zeitungsartikel nur mit dem Minimum erfassen und einen wichtigen Katalog vollständig. Ein Werkverzeichnis, das nur Werke zeigt, braucht keine Publikationen. Für ein gedrucktes Werkverzeichnis haken Sie unter [[#Erwähnte Künstler|Erwähnte Künstler]] ''Verwendung in WVZ'' an; ohne diesen Haken lassen seine Entwürfe die Publikation weg.
+Die beiden Fragen sind voneinander unabhängig: Sie können jeden Zeitungsartikel nur mit dem Minimum erfassen und einen wichtigen Katalog vollständig. Ein Werkverzeichnis, das nur Werke zeigt, braucht keine Publikationen. Für ein gedrucktes Werkverzeichnis haken Sie unter [[#Erwähnte Künstler|Erwähnte Künstler]] ''Verwendung in WVZ'' an; ohne diesen Haken lassen seine Entwürfe die Publikation weg. Wie Sie die Werke eines Buches prüfen und seine Dateien erhalten: [[#Einen gedruckten Katalog vorbereiten|Einen gedruckten Katalog vorbereiten]].
 
 <!--T:3-->
 == Bevor Sie eine Publikation anlegen ==
@@ -114,6 +114,35 @@ Prüfen Sie diese Punkte, soweit Ihr Werkverzeichnis sie braucht (siehe [[#Was g
 * Autoren und Herausgeber sind mit diesen Rollen erfasst.
 * Jeder Künstler, von dem die Publikation handelt, steht in ''Erwähnte Künstler''.
 Haken Sie dann in den Hauptdaten ''Öffentlich (auf open.cr sichtbar)'' an.
+
+<!--T:23-->
+== Einen gedruckten Katalog vorbereiten ==
+Diesen Abschnitt brauchen Sie nur, wenn eine Publikation gedruckt werden soll, zum Beispiel ein Band Ihres Werkverzeichnisses. Sobald die Publikation ihre Werke unter ''Werke in dieser Publikation'' aufführt, prüft openCR alle auf einmal und gibt Ihnen die Dateien für das Layout. Zwei Wege führen dorthin:
+* auf der Seite der Publikation, im ''Bearbeitungsmodus'': der Link ''Publikationsprüfung'' über den Werken;
+* im ''PRO-Menü'': ''Datenpflege'', ''Publikationen'', ''Publikationsprüfung''. Eine Tabelle zeigt die Publikationen, die Werke des Künstlers aufführen. Sie können sie nach Titel, Autor, Verleger oder Ort durchsuchen und nach Art und Jahr eingrenzen; die Schaltfläche ''Publikationsprüfung'' öffnet die gewünschte Publikation.
+Berücksichtigt werden die Werke der Künstler, deren Werkverzeichnis Sie bearbeiten dürfen. Führt die Publikation auch Werke anderer Künstler auf, werden diese weder geprüft noch in die Dateien aufgenommen.
+
+<!--T:24-->
+=== Was geprüft wird ===
+Jede Zeile ist eine Prüfung. Sie meldet ''keine Probleme'' oder wie viele Werke sie gefunden hat. Die Schaltfläche ''Ausführliche Liste'' zeigt dann diese Werke in der Reihenfolge der Publikation, jedes mit allem, was daran fehlt. Es gibt zwei Gruppen:
+{| class="wikitable"
+! Gruppe !! Was sie findet
+|-
+| '''Lücken, vor dem Druck zu schließen''' || Werke ohne Titel, Objekttyp, Größenangabe, Zusammensetzung (Materialien und Techniken), Schaffungsjahr oder Referenz; eine öffentliche Anmerkung ohne Text in einer der Sprachen; die gleiche Referenz wie ein anderes Werk des Künstlers; Werke ohne Bild oder ohne ein Bild, bei dem ''Für WVZ benutzen'' angehakt ist; eine Bilddatei, die fehlt oder leer ist
+|-
+| '''Ansehen lohnt sich, kann aber so richtig sein''' || der gleiche Titel wie ein anderes Werk der Publikation; kein [[Objects/de#Abbildungen|Hauptbild]] oder mehrere; ein Bild, das für den Druck zu klein ist
+|}
+Die Prüfung selbst ändert nichts. Sie ist für das gedruckte Buch gedacht; was ein Werk auf openCR braucht, steht unter [[Objects/de#Vor dem Veröffentlichen|Vor dem Veröffentlichen]].
+* '''Sprachen.''' Die Anmerkungen werden mit den Sprachen verglichen, die bei der Publikation unter ''Sprachen'' eingetragen sind. Ist keine eingetragen, zählen die unter ''[[Artists/de#Ausgewählte Sprachen|Künstler - ausgewählte Sprachen]]''.
+* '''Größe der Bilder.''' Geben Sie die längste Seite des größten Bildes im Buch in Zentimetern ein und klicken Sie auf ''Erneut prüfen''. Die Seite sagt Ihnen, wie viele Pixel dafür nötig sind: für 8,5 cm zum Beispiel 1.004 Pixel bei 300 dpi (Punkten pro Zoll), der üblichen Auflösung für den Druck.
+* '''Suiten.''' Führt die Publikation eine [[Glossary/de#Suite|Suite]] nur als Ganzes auf, werden alle ihre Werke geprüft; führt sie einzelne Werke der Suite auf, nur diese.
+
+<!--T:25-->
+=== Dateien für das Layout ===
+Unter den Werken stehen die Dateien für die Person, die das Buch gestaltet:
+* '''XML-Export''': eine Datei mit den Daten aller Werke in der Reihenfolge der Publikation. ''Nach Abschnitten'' und ''Ganzes Werk vorformatiert'' sind für Adobe InDesign gedacht, ein Programm für die Buchgestaltung; ''Feld für Feld'' gibt jedes Feld einzeln aus. Auch nicht öffentliche Werke sind enthalten; nicht öffentliche Bilder, Notizen und andere Einträge eines Werks fehlen.
+* '''Bilder herunterladen''': die Bilder, bei denen ''Für WVZ benutzen'' angehakt ist, auch nicht öffentliche, in einer ZIP-Datei (einer einzigen Datei, die viele andere enthält). Wählen Sie die Größe: ''Web'', ''Druck'' oder ''Original''. Die Datei enthält außerdem eine Tabelle, ''images.csv'', mit Nummer, Titel, Datum, Fotograf und Bildnachweis jedes Bildes; auch Werke ohne Bild sind dort aufgeführt. Fehlt ein Original, erhalten Sie stattdessen die Druckgröße, und die Tabelle weist darauf hin. Mehr als 400 MB kommen in mehreren Teilen; entpacken Sie alle in denselben Ordner.
+openCR prüft hier nicht, ob ein Bild gedruckt werden darf. Klären Sie die Rechte des Künstlers oder der Erben und die der Fotografen, bevor Sie die Dateien weitergeben.
 
 <!--T:16-->
 == Häufige Fehler ==

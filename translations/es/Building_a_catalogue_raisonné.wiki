@@ -12,7 +12,7 @@ No todos los catálogos tienen que ser un trabajo científico. openCR puede usar
 Ni siquiera hace falta que sepa ya qué clase de objeto muestra cada imagen. Suba sus imágenes, cree todas las obras de una vez y asígneles el tipo más adelante, a muchas a la vez (véase [[Objects/es#Obras de tipo desconocido|Obras de tipo desconocido]]).
 
 <!--T:21-->
-'''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una [[Artists/es#Biografías|biografía]]. Con ello tiene la base de un [[Glossary/es#CatalogueRaisonne|catálogo razonado]] impreso.
+'''La manera organizada: preparar un catálogo impreso.''' Añada las publicaciones, las exposiciones y las personas relacionadas con las obras, y una [[Artists/es#Biografías|biografía]]. Con ello tiene la base de un [[Glossary/es#CatalogueRaisonne|catálogo razonado]] impreso. Antes de imprimirlo, una comprobación muestra qué falta todavía en sus obras (véase [[Publications/es#Preparar un catálogo impreso|Preparar un catálogo impreso]]).
 
 <!--T:22-->
 '''La manera científica: documentarlo todo.''' Registre cada dato con el mayor detalle posible, y de dónde procede. Por ejemplo: quién midió la obra y obtuvo 294 × 122 cm, o qué factura y qué carta demuestran que un coleccionista fue su propietario desde diciembre de 1972 hasta enero de 1989. Véase [[Sources and citations/es|Fuentes y citas]].

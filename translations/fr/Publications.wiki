@@ -17,7 +17,7 @@ Ce sont deux questions distinctes : ce que vous saisissez sur chaque publication
 |-
 | '''Maximum''' || en plus, l’année et la ville, les auteurs, l’éditeur et tous les autres contributeurs sous ''Intervenants'', l’édition, le volume et l’ISBN, les langues, une image de la couverture, les événements et les publications liés et, pour chaque œuvre, la page et l’illustration || tout ce qui mentionne l’artiste ou montre une œuvre : aussi les articles, les comptes rendus, les brochures, les thèses, les communiqués de presse, les vidéos et les sites web
 |}
-Les deux questions sont indépendantes : vous pouvez enregistrer chaque article de journal avec le seul minimum, et un catalogue important dans tous ses détails. Un catalogue qui ne montre que des œuvres n’a besoin d’aucune publication. Pour un catalogue imprimé, cochez ''Utilisation dans le CR'' sous [[#Artistes liés|Artistes liés]] ; ses maquettes omettent les publications pour lesquelles cette case n’est pas cochée.
+Les deux questions sont indépendantes : vous pouvez enregistrer chaque article de journal avec le seul minimum, et un catalogue important dans tous ses détails. Un catalogue qui ne montre que des œuvres n’a besoin d’aucune publication. Pour un catalogue imprimé, cochez ''Utilisation dans le CR'' sous [[#Artistes liés|Artistes liés]] ; ses maquettes omettent les publications pour lesquelles cette case n’est pas cochée. Pour contrôler les œuvres d’un livre et obtenir ses fichiers, voir [[#Préparer un catalogue imprimé|Préparer un catalogue imprimé]].
 
 <!--T:3-->
 == Avant de créer une publication ==
@@ -114,6 +114,35 @@ Vérifiez ces points dans la mesure où votre catalogue en a besoin (voir [[#Ce 
 * Les auteurs et les éditeurs scientifiques sont enregistrés avec ces rôles.
 * Chaque artiste dont traite la publication figure sous ''Artistes liés''.
 Cochez ensuite ''Publique (affichée sur open.cr)'' dans les données principales.
+
+<!--T:23-->
+== Préparer un catalogue imprimé ==
+Cette section ne vous concerne que si une publication doit être imprimée, par exemple un volume de votre catalogue raisonné. Dès que la publication énumère ses œuvres sous ''Œuvres dans cette publication'', openCR les contrôle toutes en une fois et vous fournit les fichiers pour la mise en page. Deux chemins y mènent :
+* sur la page de la publication, en ''Mode édition'' : le lien ''Contrôle de la publication'' au-dessus des œuvres ;
+* dans le ''Menu PRO'' : ''Maintenance des données'', ''Publications'', ''Contrôle de la publication''. Un tableau montre les publications qui comprennent des œuvres de l’artiste. Vous pouvez y chercher par titre, auteur, éditeur ou lieu, et le limiter par type et par année ; le bouton ''Contrôle de la publication'' ouvre la publication voulue.
+Sont prises en compte les œuvres des artistes dont vous pouvez modifier le catalogue. Si la publication comprend aussi des œuvres d’autres artistes, celles-ci ne sont ni contrôlées ni reprises dans les fichiers.
+
+<!--T:24-->
+=== Ce qui est contrôlé ===
+Chaque ligne est un contrôle. Elle indique ''aucun problème'' ou le nombre d’œuvres trouvées. Le bouton ''Liste détaillée'' montre alors ces œuvres dans l’ordre de la publication, chacune avec tout ce qui lui manque. Il y a deux groupes :
+{| class="wikitable"
+! Groupe !! Ce qu’il trouve
+|-
+| '''Lacunes à combler avant l’impression''' || des œuvres sans titre, type, dimensions, matériaux ni techniques, année de création ou référence ; une note publique sans texte dans l’une des langues ; la même référence qu’une autre œuvre de l’artiste ; des œuvres sans image, ou sans aucune image pour laquelle ''Utiliser pour le CR'' est coché ; un fichier image manquant ou vide
+|-
+| '''À regarder : peut être juste ainsi''' || le même titre qu’une autre œuvre de la publication ; aucune [[Objects/fr#Images|image principale]], ou plusieurs ; une image trop petite pour l’impression
+|}
+Le contrôle lui-même ne change rien. Il est destiné au livre imprimé ; ce dont une œuvre a besoin sur openCR est décrit sous [[Objects/fr#Avant de publier|Avant de publier]].
+* '''Langues.''' Les notes sont comparées avec les langues enregistrées pour la publication sous ''Langues''. Si aucune n’est indiquée, ce sont celles de ''[[Artists/fr#Langues choisies|Artiste - langues choisies]]'' qui comptent.
+* '''Taille des images.''' Indiquez le côté le plus long de la plus grande image du livre, en centimètres, et cliquez sur ''Contrôler à nouveau''. La page vous dit combien de pixels il faut : pour 8,5 cm, par exemple, 1 004 pixels à 300 dpi (points par pouce), la résolution habituelle pour l’impression.
+* '''Suites.''' Si la publication ne mentionne une [[Glossary/fr#Suite|suite]] que dans son ensemble, toutes ses œuvres sont contrôlées ; si elle mentionne des œuvres isolées de la suite, seulement celles-ci.
+
+<!--T:25-->
+=== Fichiers pour la mise en page ===
+Sous les œuvres se trouvent les fichiers pour la personne qui met le livre en page :
+* '''Export XML''' : un fichier avec les données de toutes les œuvres, dans l’ordre de la publication. ''Par section'' et ''Œuvre entière préformatée'' sont destinés à Adobe InDesign, un logiciel de mise en page de livres ; ''Champ par champ'' donne chaque champ séparément. Les œuvres qui ne sont pas publiques y figurent aussi ; les images, notes et autres entrées d’une œuvre qui ne sont pas publiques n’y figurent pas.
+* '''Télécharger les images''' : les images pour lesquelles ''Utiliser pour le CR'' est coché, même si elles ne sont pas publiques, dans un fichier ZIP (un seul fichier qui en contient beaucoup d’autres). Choisissez la taille : ''Web'', ''Impression'' ou ''Original''. Le fichier contient aussi un tableau, ''images.csv'', avec le numéro, le titre, la date, le photographe et le crédit de chaque image ; les œuvres sans image y sont également indiquées. Là où un original manque, vous recevez à sa place la taille d’impression, et le tableau le signale. Au-delà de 400 Mo, le fichier est divisé en plusieurs parties ; décompressez-les toutes dans le même dossier.
+openCR ne contrôle pas ici si une image peut être imprimée. Assurez-vous des droits de l’artiste ou de ses héritiers, et de ceux des photographes, avant de transmettre les fichiers.
 
 <!--T:16-->
 == Pièges fréquents ==
