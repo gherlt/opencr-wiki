@@ -15,7 +15,7 @@ There are two separate questions: what you enter about an artist, and for how ma
 |-
 | '''Minimum''' || the name and the gender, which are required; the [[Glossary#PlatformAdministrator|platform administrator]] enters them when setting up the artist, and you can start with the works || one: the artist whose works you catalogue
 |-
-| '''Maximum''' || also the dates and places of birth and death, the nationality, [[#Biographies|biographies]] in each language, contact details, other forms of the name in ''Alias of the artist'', ''Artist - Relations with the directory'', ''Works in collections'', ''Publications used as reference'', and a [[Sources and citations|source]] for each single fact || several: every artist whose works you want to catalogue, for example those of one family or one gallery
+| '''Maximum''' || also the dates and places of birth and death, the nationality, [[#Biographies|biographies]] in each language, contact details, [[#Other names|other names]], ''Artist - Relations with the directory'', ''Works in collections'', ''Publications used as reference'', and a [[Sources and citations|source]] for each single fact || several: every artist whose works you want to catalogue, for example those of one family or one gallery
 |}
 A fellow artist without a catalogue here, such as a friend or a teacher, is entered in the [[Directory|directory]] instead. [[#Tags|Tags]], [[#Templates|templates]] and categories of your own save work, but no catalogue has to use them.
 
@@ -36,7 +36,7 @@ The main data of an artist are edited in a pop-up: on the artist's home page in 
 === Name and person ===
 * '''Last name''' and '''First name''' are the artist's names as used in the catalogue. The last name is required.
 * '''Gender''' (required) and '''Nationality''' come from shared lists.
-* Other forms of the name, such as pseudonyms, translations and alternative spellings, are '''not''' entered here but as alternative names (see [[#Alternative names|below]]).
+* Other forms of the name, such as pseudonyms, translations and alternative spellings, are '''not''' entered here but as other names (see [[#Other names|below]]).
 
 <!--T:6-->
 === Birth and death ===
@@ -76,15 +76,11 @@ The home page shows the beginning of the life text, or of the art text where the
 Write a biography for each language the catalogue is published in. Where one is missing, visitors see the English text or, failing that, the text in another language, with the name of that language. The texts are plain text; line breaks are kept.
 
 <!--T:11-->
-== Alternative names ==
-Every other known form of the artist's name is recorded as an '''alternative name''', in the section ''Alias of the artist'' of the details page. Each has its ''Kind of name'':
-* ''Translated'': the name in another language or script;
-* ''Pseudonym'';
-* ''Alternative (by artist)'': a spelling the artist used;
-* ''Alternative (by 3rd parties)'': a spelling used by others, for example in literature.
+== Other names ==
+Every other known form of the artist's name, such as a pseudonym, a birth name, a name in another language or a different spelling, is recorded under '''Other names''' on the details page. These are the names of the artist's ''Own address-book entry'': the entry's page shows the same list, and a change on one page shows on the other. The fields are explained under [[Directory#Other names|Directory]]. While the artist has no address-book entry of their own, no name can be entered; the platform administrator can choose the entry.
 
 <!--T:12-->
-Each alternative name has its own ''Public'' tick, which is ticked for a new name. The same name cannot be entered twice. Where a name was found is recorded as a citation, which the artist's page shows as a marker after the name. In the editors' view, the book after the name adds one; see [[Sources and citations#Adding citations|Adding citations]].
+Each name has its own tick ''Show on public pages'', which is not ticked for a new name. The same name cannot be entered twice. Where a name was found is recorded as a citation, which the artist's page shows as a marker after the name. In the editors' view, the book after the name adds one; see [[Sources and citations#Adding citations|Adding citations]].
 
 <!--T:13-->
 == Contacts, relations and collections ==
@@ -132,13 +128,13 @@ Templates for new artworks are kept in the section ''Template Management'', whic
 Check these points as far as your catalogue needs them (see [[#What is enough, what is extra|What is enough, what is extra]]):
 * The names, life dates and nationality are complete, as far as they are known.
 * A biography exists in every language the catalogue is published in.
-* Only the contact details, alternative names and relations that may be public are ticked ''Public''.
+* Only the contact details, other names and relations that may be public are ticked ''Public'' or ''Show on public pages''.
 * ''Address public'' is ticked only if the address may really be published.
 Then ask the platform administrator to tick ''Public (shown on open.cr)''.
 
 <!--T:23-->
 == Common pitfalls ==
-* '''Alias versus alternative names.''' The ''Alias'' in the main data is the catalogue's short name. Pseudonyms and other names belong in the alternative names, even though their section is headed ''Alias of the artist''.
+* '''Alias versus other names.''' The ''Alias'' in the main data is the catalogue's short name. Pseudonyms and other forms of the name belong under ''Other names''.
 * '''Address published with the artist.''' ''Public (shown on open.cr)'' and ''Address public'' are separate switches; check both.
 * '''Relations versus catalogue links.''' A relation (gallerist, publisher and so on) is entered in ''Artist - Relations with the directory''. Linking a directory entry to the catalogue only lets the artist's editors edit and use it.
 * '''Biographies in one language only.''' Without a translation, visitors who read the catalogue in another language get a foreign-language text.

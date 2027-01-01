@@ -71,7 +71,7 @@ A [[Glossary#Suite|suite]] counts as one work. A person is shown with the countr
 
 <!--T:10-->
 == Searching ==
-The '''search''' field at the top of the page (a magnifying glass on the start page) searches all published catalogues at once. Enter a word, for example part of a title, a name or a place. The results are grouped by kind (artists, objects, events, publications and directory entries such as galleries or collectors) with the number of hits for each; open a group to see the entries.
+The '''search''' field at the top of the page (a magnifying glass on the start page) searches all published catalogues at once. Enter a word, for example part of a title, a name or a place. The results are grouped by kind (artists, objects, events, publications and directory entries such as galleries or collectors) with the number of hits for each; open a group to see the entries. A person or an institution in the directory is also found by its other names, such as a former name.
 
 <!--T:11-->
 To search within one artist's works, with filters for type, year and keywords, use the artist's '''Objects''' page instead (see [[Browsing a catalogue]]).

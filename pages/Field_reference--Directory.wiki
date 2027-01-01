@@ -95,6 +95,43 @@ Every field of the [[Directory]] forms, under the headings of the page. Fields a
 | '''Public''' || Tick to publish this contact detail. || tick box || 
 |}
 
+== Other names ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
+|-
+| '''First name or organization's name''' || The name, or the first name of a person. || text<br />'''required''' || 
+|-
+| '''Surname, department or parent body''' || The surname of a person, or the department of an organization. || text || 
+|-
+| '''Kind of name''' || What kind of name it is: pseudonym, birth name, abbreviation, changed name and so on. If you do not know, leave "Alternate name". || list<br />'''required''' || Abbreviation, Adult name, Alternate name, Appellation, Art name, Avoid use, Birth name, Changed name, Chosen name, Common name, Deprecated name, Full name, Married name, Misspelling, Official name, Pejorative name, Posthumous name, Pseudonym, Regnal name, Religious name, Signature, Standard name
+|-
+| '''Language of the name''' || The language of the name, if it is a translation or belongs to one language. || list || 141 entries, see [[Field reference/Base tables#Languages|Languages]]
+|-
+| '''The preferred name in this language''' || Tick if this is the name to use in that language. One per language. || tick box || 
+|-
+| '''Historical: no longer in use today''' || Tick if the name is no longer in use today. || tick box || 
+|-
+| '''From: [[Glossary#Qualifier|Qualifier]]''' || How certain the start date is, for example approximate, before or after. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+|-
+| '''From: Day''' || Day from which the name was used, if known. || number || 
+|-
+| '''From: Month''' || Month from which the name was used, if known. || month (1 to 12) || 
+|-
+| '''From: Year''' || Year from which the name was used. || number || 
+|-
+| '''To: Qualifier''' || How certain the end date is, for example approximate, before or at latest. || list || approximate, exact, estimate, minimum, unknown, earliest, after, before, at latest, unverified, unlimited, in part
+|-
+| '''To: Day''' || Day until which the name was used, if known. || number || 
+|-
+| '''To: Month''' || Month until which the name was used, if known. || month (1 to 12) || 
+|-
+| '''To: Year''' || Year until which the name was used. || number || 
+|-
+| '''Remark on the period''' || What the two dates cannot say, in a few words. || text || 
+|-
+| '''Show on public pages''' || Tick to publish this name. || tick box || 
+|}
+
 == Related persons and organizations ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values

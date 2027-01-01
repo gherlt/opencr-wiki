@@ -71,7 +71,7 @@ Una [[Glossary/es#Suite|suite]] cuenta como una obra. De una persona solo se mue
 
 <!--T:10-->
 == Buscar ==
-El campo de '''búsqueda''' de la parte superior de la página (una lupa en la página de inicio) busca en todos los catálogos publicados a la vez. Introduzca una palabra, por ejemplo parte de un título, un nombre o un lugar. Los resultados se agrupan por tipo (artistas, objetos, eventos, publicaciones y entradas del directorio, como galerías o coleccionistas), con el número de resultados de cada grupo; abra un grupo para ver sus entradas.
+El campo de '''búsqueda''' de la parte superior de la página (una lupa en la página de inicio) busca en todos los catálogos publicados a la vez. Introduzca una palabra, por ejemplo parte de un título, un nombre o un lugar. Los resultados se agrupan por tipo (artistas, objetos, eventos, publicaciones y entradas del directorio, como galerías o coleccionistas), con el número de resultados de cada grupo; abra un grupo para ver sus entradas. Una persona o institución del directorio también se encuentra por sus otros nombres, por ejemplo un nombre anterior.
 
 <!--T:11-->
 Para buscar dentro de las obras de un solo artista, con filtros por tipo, año y palabras clave, utilice en cambio la página '''Obras''' del artista (véase [[Browsing a catalogue/es|Explorar un catálogo]]).

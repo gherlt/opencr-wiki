@@ -71,7 +71,7 @@ Une [[Glossary/fr#Suite|suite]] compte pour une œuvre. Pour une personne, seul 
 
 <!--T:10-->
 == Rechercher ==
-Le champ de '''recherche''' en haut de la page (une loupe sur la page d’accueil) interroge tous les catalogues publiés à la fois. Saisissez un mot, par exemple une partie d’un titre, un nom ou un lieu. Les résultats sont regroupés par type (artistes, œuvres, événements, publications et entrées du carnet d’adresses, comme les galeries ou les collectionneurs), avec le nombre de résultats pour chacun ; ouvrez un groupe pour en voir les entrées.
+Le champ de '''recherche''' en haut de la page (une loupe sur la page d’accueil) interroge tous les catalogues publiés à la fois. Saisissez un mot, par exemple une partie d’un titre, un nom ou un lieu. Les résultats sont regroupés par type (artistes, œuvres, événements, publications et entrées du carnet d’adresses, comme les galeries ou les collectionneurs), avec le nombre de résultats pour chacun ; ouvrez un groupe pour en voir les entrées. Une personne ou une institution du carnet d’adresses se trouve aussi par ses autres noms, par exemple un ancien nom.
 
 <!--T:11-->
 Pour chercher parmi les œuvres d’un seul artiste, avec des filtres par type, par année et par mots-clés, utilisez plutôt la page '''Œuvres''' de l’artiste (voir [[Browsing a catalogue/fr|Parcourir un catalogue]]).

@@ -71,7 +71,7 @@ Eine [[Glossary/de#Suite|Suite]] zählt als ein Werk. Bei einer Person steht nur
 
 <!--T:10-->
 == Suchen ==
-Das '''Suchfeld''' oben auf der Seite (eine Lupe auf der Startseite) durchsucht alle veröffentlichten Werkverzeichnisse auf einmal. Geben Sie ein Wort ein, zum Beispiel einen Teil eines Titels, einen Namen oder einen Ort. Die Ergebnisse sind nach Art gruppiert (Künstler, Objekte, Events, Publikationen und Verzeichniseinträge wie Galerien oder Sammler), jeweils mit der Zahl der Treffer; öffnen Sie eine Gruppe, um ihre Einträge zu sehen.
+Das '''Suchfeld''' oben auf der Seite (eine Lupe auf der Startseite) durchsucht alle veröffentlichten Werkverzeichnisse auf einmal. Geben Sie ein Wort ein, zum Beispiel einen Teil eines Titels, einen Namen oder einen Ort. Die Ergebnisse sind nach Art gruppiert (Künstler, Objekte, Events, Publikationen und Verzeichniseinträge wie Galerien oder Sammler), jeweils mit der Zahl der Treffer; öffnen Sie eine Gruppe, um ihre Einträge zu sehen. Eine Person oder Institution im Adressbuch wird auch über ihre weiteren Namen gefunden, etwa über einen früheren Namen.
 
 <!--T:11-->
 Um nur in den Werken eines Künstlers zu suchen, mit Filtern für Typ, Jahr und Schlagwörter, verwenden Sie stattdessen die Seite '''Werke''' des Künstlers (siehe [[Browsing a catalogue/de|Ein Werkverzeichnis durchsuchen]]).

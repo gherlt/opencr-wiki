@@ -95,6 +95,43 @@ Todos los campos de los formularios de [[Directory/es|Directorio]], bajo los enc
 | '''Público''' || Marque para publicar este dato de contacto. || casilla || 
 |}
 
+== Otros nombres ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
+|-
+| '''Nombre de la persona o de la organización''' || El nombre; si es una persona, el nombre de pila. || texto<br />'''obligatorio''' || 
+|-
+| '''Apellidos, departamento o entidad a la que pertenece''' || El apellido de una persona, o el departamento de una organización. || texto || 
+|-
+| '''Tipo de nombre''' || Qué tipo de nombre es: seudónimo, nombre de nacimiento, abreviatura, nombre cambiado, etc. Si no lo sabe, deje «Nombre alternativo». || lista<br />'''obligatorio''' || Abreviación, Nombre de la edad adulta, Nombre alternativo, Apelativo, Nombre artístico, Evitar su uso, Nombre de nacimiento, Nombre cambiado, Nombre elegido, Nombre usual, Nombre ya no preferido, Nombre completo, Nombre de casado/a, Grafía errónea, Nombre oficial, Nombre peyorativo, Nombre póstumo, Seudónimo, Nombre de reinado, Nombre religioso, Firma, Nombre estándar
+|-
+| '''Idioma del nombre''' || El idioma del nombre, si es una traducción o pertenece a un idioma determinado. || lista || 141 entradas, véase [[Field reference/Base tables/es#Idiomas|Idiomas]]
+|-
+| '''El nombre preferido en este idioma''' || Marque si este es el nombre que debe usarse en ese idioma. Uno por idioma. || casilla || 
+|-
+| '''Histórico: ya no se usa''' || Marque si el nombre ya no se usa. || casilla || 
+|-
+| '''Desde: [[Glossary/es#Qualifier|Calificador]]''' || Grado de certeza de la fecha inicial, por ejemplo aproximado, antes de o después de. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Desde: Día''' || Día desde el que se usó el nombre, si se conoce. || número || 
+|-
+| '''Desde: Mes''' || Mes desde el que se usó el nombre, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Desde: Año''' || Año desde el que se usó el nombre. || número || 
+|-
+| '''Hasta: Calificador''' || Grado de certeza de la fecha final, por ejemplo aproximado, antes de o como muy tarde. || lista || aproximado, exacto, estimación, mínimo, desconocido, como muy pronto, después de, antes de, como muy tarde, no verificado, ilimitado, en parte
+|-
+| '''Hasta: Día''' || Día hasta el que se usó el nombre, si se conoce. || número || 
+|-
+| '''Hasta: Mes''' || Mes hasta el que se usó el nombre, si se conoce. || mes (de 1 a 12) || 
+|-
+| '''Hasta: Año''' || Año hasta el que se usó el nombre. || número || 
+|-
+| '''Observación sobre el período''' || Lo que las dos fechas no pueden decir, en pocas palabras. || texto || 
+|-
+| '''Mostrar en las páginas públicas''' || Marque para publicar este nombre. || casilla || 
+|}
+
 == Personas y organizaciones relacionadas ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores

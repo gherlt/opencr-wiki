@@ -62,7 +62,7 @@ La página de inicio del artista muestra los datos principales. Las secciones es
 |-
 | Información de contacto || Teléfonos, direcciones de correo electrónico, sitios web, redes sociales
 |-
-| Alias del artista || Los nombres alternativos: traducciones, seudónimos y otras grafías del nombre del artista
+| Otros nombres || Seudónimos, nombres en otros idiomas y otras grafías del nombre del artista
 |-
 | Artista - Relaciones con el directorio || Enlaces con personas e instituciones: galerista, editor, familia, mentor, heredero y otros
 |-
@@ -128,6 +128,8 @@ Las biografías tienen una página propia, ''Sobre el artista'', con un texto po
 ! Sección !! Qué se registra
 |-
 | Imágenes || Imágenes de la persona o la institución
+|-
+| Otros nombres || Nombres anteriores, seudónimos, abreviaturas y nombres en otros idiomas
 |-
 | Dirección || Las direcciones, la principal primero, cada una con su tipo y su periodo de validez; en el ''Modo de edición'', un enlace a la página ''Direcciones'', donde se introducen y se modifican
 |-

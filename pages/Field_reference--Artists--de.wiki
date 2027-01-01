@@ -15,7 +15,7 @@ Jedes Feld der Formulare im Bereich [[Artists/de|Künstler]], geordnet nach den 
 |-
 | '''Vorname''' || Der Vorname oder die Vornamen des Künstlers, wie sie im Werkverzeichnis verwendet werden. || Text || 
 |-
-| '''[[Glossary/de#Alias|Alias]]''' || Kurzname des Künstlers in Listen und Auswahlfeldern. Andere Namen des Künstlers gehören zu den alternativen Namen. || Text<br />'''Pflicht''' || 
+| '''[[Glossary/de#Alias|Alias]]''' || Kurzname des Künstlers in Listen und Auswahlfeldern. Andere Namen des Künstlers gehören in den Abschnitt „Weitere Namen“. || Text<br />'''Pflicht''' || 
 |-
 | '''Geschlecht''' || Das Geschlecht des Künstlers. || Liste<br />'''Pflicht''' || weiblich, männlich, divers, trans Frau, trans Mann, intergeschlechtlich, nichtbinär, unbekannt, nicht zutreffend
 |-
@@ -91,17 +91,6 @@ Jedes Feld der Formulare im Bereich [[Artists/de|Künstler]], geordnet nach den 
 | '''Sprache''' || Sprache der Biographie; ein Eintrag je Sprache und Art. || ein Text je Sprache<br />'''Pflicht''' || Deutsch, Englisch, Spanisch, Französisch, Italienisch
 |-
 | '''Text''' || Reiner Text; die Zeilenumbrüche bleiben erhalten. Die Hauptseite des Künstlers zeigt seinen Anfang. || langer Text || 
-|}
-
-== Alias des Künstlers ==
-{| class="wikitable" style="width:100%"
-! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
-|-
-| '''[[Glossary/de#Alias|Alias]]''' || Der alternative Name. || Text<br />'''Pflicht''' || 
-|-
-| '''Art des Namens''' || Die Art des Namens: übersetzt, Pseudonym, eine Schreibweise, die der Künstler verwendet hat, oder eine, die andere verwendet haben. || Liste<br />'''Pflicht''' || Übersetzt, Pseudonym, Alternative (vom Künstler), Alternative (von Dritten)
-|-
-| '''Öffentlich''' || Anhaken, um diesen Namen zu veröffentlichen. || Ankreuzfeld || 
 |}
 
 == Kontaktinformation ==

@@ -62,7 +62,7 @@ La pagina iniziale dell’artista mostra i dati principali. Le sezioni si trovan
 |-
 | Recapiti || Numeri di telefono, indirizzi e-mail, siti web, social media
 |-
-| Alias dell’artista || I nomi alternativi: traduzioni, pseudonimi e altre grafie del nome dell’artista
+| Altri nomi || Pseudonimi, nomi in altre lingue e altre grafie del nome dell’artista
 |-
 | Artista - Relazioni con la rubrica || Collegamenti a persone e istituzioni: gallerista, editore, famiglia, mentore, erede e altri
 |-
@@ -128,6 +128,8 @@ Le biografie hanno una pagina propria, ''Sull’artista'', con un testo per ling
 ! Sezione !! Che cosa vi si inserisce
 |-
 | Immagini || Immagini della persona o dell’istituzione
+|-
+| Altri nomi || Nomi precedenti, pseudonimi, abbreviazioni e nomi in altre lingue
 |-
 | Indirizzo || Gli indirizzi, il principale per primo, ciascuno con il suo tipo e il periodo di validità; in ''Modalità di modifica'', un link alla pagina ''Indirizzi'', dove si inseriscono e si modificano
 |-

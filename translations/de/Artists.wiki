@@ -15,7 +15,7 @@ Das sind zwei getrennte Fragen: was Sie über einen Künstler erfassen, und für
 |-
 | '''Minimum''' || der Name und das Geschlecht, beides Pflicht; der [[Glossary/de#PlatformAdministrator|Plattform-Administrator]] trägt sie ein, wenn er den Künstler anlegt, und Sie können mit den Werken beginnen || einer: der Künstler, dessen Werke Sie verzeichnen
 |-
-| '''Maximum''' || außerdem Daten und Orte von Geburt und Tod, die Staatsangehörigkeit, [[#Biographien|Biographien]] in jeder Sprache, Kontaktdaten, weitere Namensformen in ''Alias des Künstlers'', ''Künstler - Beziehungen Adressbuch'', ''Werke in Sammlungen'', ''Als Referenz benutzte Publikationen'' und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || mehrere: jeder Künstler, dessen Werke Sie verzeichnen möchten, zum Beispiel die Künstler einer Familie oder einer Galerie
+| '''Maximum''' || außerdem Daten und Orte von Geburt und Tod, die Staatsangehörigkeit, [[#Biographien|Biographien]] in jeder Sprache, Kontaktdaten, [[#Weitere Namen|weitere Namen]], ''Künstler - Beziehungen Adressbuch'', ''Werke in Sammlungen'', ''Als Referenz benutzte Publikationen'' und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || mehrere: jeder Künstler, dessen Werke Sie verzeichnen möchten, zum Beispiel die Künstler einer Familie oder einer Galerie
 |}
 Ein anderer Künstler, der hier kein Werkverzeichnis hat, etwa ein Freund oder Lehrer, kommt stattdessen ins [[Directory/de|Adressbuch]]. [[#Tags|Tags]], [[#Vorlagen|Vorlagen]] und eigene Kategorien sparen Arbeit, aber kein Werkverzeichnis muss sie verwenden.
 
@@ -36,7 +36,7 @@ Die Hauptdaten eines Künstlers werden in einem Pop-up bearbeitet: Auf der Start
 === Name und Person ===
 * '''Nachname''' und '''Vorname''' sind die Namen des Künstlers, wie sie im Werkverzeichnis verwendet werden. Der Nachname ist Pflicht.
 * '''Geschlecht''' (Pflicht) und '''Staatsangehörigkeit''' stammen aus gemeinsamen Listen.
-* Andere Formen des Namens, etwa Pseudonyme, Übersetzungen und abweichende Schreibweisen, werden '''nicht''' hier erfasst, sondern als alternative Namen (siehe [[#Alternative Namen|unten]]).
+* Andere Formen des Namens, etwa Pseudonyme, Übersetzungen und abweichende Schreibweisen, werden '''nicht''' hier erfasst, sondern als weitere Namen (siehe [[#Weitere Namen|unten]]).
 
 <!--T:6-->
 === Geburt und Tod ===
@@ -76,15 +76,11 @@ Die Startseite zeigt im Feld ''Über den Künstler'' den Anfang des Textes ''Leb
 Schreiben Sie eine Biographie für jede Sprache, in der das Werkverzeichnis veröffentlicht wird. Fehlt eine, sehen Besucher den englischen Text oder ersatzweise den Text in einer anderen Sprache, mit dem Namen dieser Sprache. Die Texte sind unformatiert; Zeilenumbrüche bleiben erhalten.
 
 <!--T:11-->
-== Alternative Namen ==
-Jede andere bekannte Form des Künstlernamens wird als '''alternativer Name''' erfasst, im Abschnitt ''Alias des Künstlers'' der Detailseite. Jeder hat seine ''Art des Namens'':
-* ''Übersetzt'': der Name in einer anderen Sprache oder Schrift;
-* ''Pseudonym'';
-* ''Alternative (vom Künstler)'': eine Schreibweise, die der Künstler verwendet hat;
-* ''Alternative (von Dritten)'': eine Schreibweise anderer, zum Beispiel in der Literatur.
+== Weitere Namen ==
+Jede andere bekannte Form des Künstlernamens, etwa ein Pseudonym, ein Geburtsname, ein Name in einer anderen Sprache oder eine abweichende Schreibweise, wird auf der Detailseite unter '''Weitere Namen''' erfasst. Es sind die Namen aus ''Eigener Adressbuch-Eintrag'' des Künstlers: Die Seite dieses Eintrags zeigt dieselbe Liste, und was Sie auf der einen Seite ändern, steht auch auf der anderen. Die Felder sind beim [[Directory/de#Weitere Namen|Adressbuch]] erklärt. Solange der Künstler keinen eigenen Adressbuch-Eintrag hat, kann kein Name erfasst werden; der Plattform-Administrator kann den Eintrag wählen.
 
 <!--T:12-->
-Jeder alternative Name hat einen eigenen Haken ''Öffentlich'', der bei einem neuen Namen gesetzt ist. Derselbe Name kann nicht zweimal erfasst werden. Wo ein Name gefunden wurde, wird als Quellenangabe erfasst, die die Seite des Künstlers als Markierung hinter dem Namen zeigt. In der Ansicht der Bearbeiter fügt das Buch hinter dem Namen eine hinzu; siehe [[Sources and citations/de#Quellenangaben hinzufügen|Quellenangaben hinzufügen]].
+Jeder Name hat einen eigenen Haken ''Auf öffentlichen Seiten zeigen'', der bei einem neuen Namen nicht gesetzt ist. Derselbe Name kann nicht zweimal erfasst werden. Wo ein Name gefunden wurde, wird als Quellenangabe erfasst, die die Seite des Künstlers als Markierung hinter dem Namen zeigt. In der Ansicht der Bearbeiter fügt das Buch hinter dem Namen eine hinzu; siehe [[Sources and citations/de#Quellenangaben hinzufügen|Quellenangaben hinzufügen]].
 
 <!--T:13-->
 == Kontakte, Beziehungen und Sammlungen ==
@@ -132,13 +128,13 @@ Vorlagen für neue Werke liegen im Abschnitt ''Vorlagenverwaltung'', den nur die
 Prüfen Sie diese Punkte, soweit Ihr Werkverzeichnis sie braucht (siehe [[#Was genügt, was zusätzlich möglich ist|Was genügt, was zusätzlich möglich ist]]):
 * Die Namen, Lebensdaten und die Staatsangehörigkeit sind vollständig, soweit bekannt.
 * In jeder Sprache, in der das Werkverzeichnis veröffentlicht wird, gibt es eine Biographie.
-* Nur die Kontaktdaten, alternativen Namen und Beziehungen, die öffentlich sein dürfen, sind bei ''Öffentlich'' angehakt.
+* Nur die Kontaktdaten, weiteren Namen und Beziehungen, die öffentlich sein dürfen, sind bei ''Öffentlich'' oder ''Auf öffentlichen Seiten zeigen'' angehakt.
 * ''Adresse öffentlich'' ist nur angehakt, wenn die Adresse wirklich veröffentlicht werden darf.
 Bitten Sie dann den Plattform-Administrator, ''Öffentlich (auf open.cr sichtbar)'' anzuhaken.
 
 <!--T:23-->
 == Häufige Fehler ==
-* '''Alias oder alternative Namen.''' Der ''Alias'' in den Hauptdaten ist der Kurzname im Werkverzeichnis. Pseudonyme und andere Namen gehören zu den alternativen Namen, auch wenn ihr Abschnitt ''Alias des Künstlers'' heißt.
+* '''Alias oder weitere Namen.''' Der ''Alias'' in den Hauptdaten ist der Kurzname im Werkverzeichnis. Pseudonyme und andere Formen des Namens gehören unter ''Weitere Namen''.
 * '''Adresse mit dem Künstler veröffentlicht.''' ''Öffentlich (auf open.cr sichtbar)'' und ''Adresse öffentlich'' sind getrennte Schalter; prüfen Sie beide.
 * '''Beziehungen oder Verknüpfungen mit dem Werkverzeichnis.''' Eine Beziehung (Galerist, Verleger usw.) wird in ''Künstler - Beziehungen Adressbuch'' erfasst. Einen Adressbucheintrag mit dem Werkverzeichnis zu verknüpfen, erlaubt den Bearbeitern des Künstlers nur, ihn zu bearbeiten und zu verwenden.
 * '''Biographien in nur einer Sprache.''' Ohne Übersetzung bekommen Besucher, die das Werkverzeichnis in einer anderen Sprache lesen, einen fremdsprachigen Text.

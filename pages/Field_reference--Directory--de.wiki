@@ -95,6 +95,43 @@ Jedes Feld der Formulare im Bereich [[Directory/de|Adressbuch]], geordnet nach d
 | '''Öffentlich''' || Anhaken, um diesen Kontakt zu veröffentlichen. || Ankreuzfeld || 
 |}
 
+== Weitere Namen ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte
+|-
+| '''Vorname oder Name der Organisation''' || Der Name; bei einer Person der Vorname. || Text<br />'''Pflicht''' || 
+|-
+| '''Nachname, Abteilung oder übergeordnete Einrichtung''' || Bei einer Person der Nachname, bei einer Organisation die Abteilung. || Text || 
+|-
+| '''Art des Namens''' || Was für ein Name es ist: Pseudonym, Geburtsname, Abkürzung, geänderter Name und so weiter. Wenn Sie es nicht wissen, lassen Sie „Alternativer Name“ stehen. || Liste<br />'''Pflicht''' || Abkürzung, Erwachsenenname, Alternativer Name, Bezeichnung, Künstlername, Zu vermeiden, Geburtsname, Geänderter Name, Gewählter Name, Gebräuchlicher Name, Nicht mehr bevorzugter Name, Vollständiger Name, Ehename, Falsche Schreibweise, Offizieller Name, Abwertender Name, Posthumer Name, Pseudonym, Herrschername, Religiöser Name, Signatur, Standardname
+|-
+| '''Sprache des Namens''' || Die Sprache des Namens, wenn er eine Übersetzung ist oder zu einer bestimmten Sprache gehört. || Liste || 141 Einträge, siehe [[Field reference/Base tables/de#Sprachen|Sprachen]]
+|-
+| '''In dieser Sprache der bevorzugte Name''' || Anhaken, wenn in dieser Sprache dieser Name zu verwenden ist. Einer je Sprache. || Ankreuzfeld || 
+|-
+| '''Historisch: heute nicht mehr in Gebrauch''' || Anhaken, wenn der Name heute nicht mehr in Gebrauch ist. || Ankreuzfeld || 
+|-
+| '''Von: [[Glossary/de#Qualifier|Zusatz]]''' || Wie sicher das Anfangsdatum ist, zum Beispiel „ungefähr“, „vor“ oder „nach“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Von: Tag''' || Tag, ab dem der Name verwendet wurde, falls bekannt. || Zahl || 
+|-
+| '''Von: Monat''' || Monat, ab dem der Name verwendet wurde, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Von: Jahr''' || Jahr, ab dem der Name verwendet wurde. || Zahl || 
+|-
+| '''Bis: Zusatz''' || Wie sicher das Enddatum ist, zum Beispiel „ungefähr“, „vor“ oder „spätestens“. || Liste || ungefähr, exakt, Schätzung, Minimum, unbekannt, frühestens, nach, vor, spätestens, nicht verifiziert, unbegrenzt, zum Teil
+|-
+| '''Bis: Tag''' || Tag, bis zu dem der Name verwendet wurde, falls bekannt. || Zahl || 
+|-
+| '''Bis: Monat''' || Monat, bis zu dem der Name verwendet wurde, falls bekannt. || Monat (1 bis 12) || 
+|-
+| '''Bis: Jahr''' || Jahr, bis zu dem der Name verwendet wurde. || Zahl || 
+|-
+| '''Bemerkung zum Zeitraum''' || Was die beiden Daten nicht sagen können, in wenigen Worten. || Text || 
+|-
+| '''Auf öffentlichen Seiten zeigen''' || Anhaken, um diesen Namen zu veröffentlichen. || Ankreuzfeld || 
+|}
+
 == Verknüpfte Personen und Organisationen ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Feld !! Bedeutung !! style="width:14%" | Eingabe !! style="width:28%" | Werte

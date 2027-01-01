@@ -10,7 +10,7 @@ Begriffe aus Werkverzeichnissen und aus openCR, alphabetisch geordnet nach dem e
 
 <!--T:34-->
 ; <span id="Alias"></span>Alias
-: In openCR der Kurzname eines Künstlers, einer Person oder Institution, einer Publikation oder eines Ereignisses. Er steht in den Listen, aus denen Sie auswählen, zum Beispiel wenn Sie zu einem Werk eine Ausstellung hinzufügen.
+: In openCR der Kurzname eines Künstlers, einer Person oder Institution, einer Publikation oder eines Ereignisses. Er steht in den Listen, aus denen Sie auswählen, zum Beispiel wenn Sie zu einem Werk eine Ausstellung hinzufügen. Pseudonyme und frühere Namen sind keine Aliasse; sie werden als [[Directory/de#Weitere Namen|weitere Namen]] erfasst.
 
 <!--T:35-->
 ; <span id="AAT"></span>Art & Architecture Thesaurus (AAT)

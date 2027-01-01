@@ -71,7 +71,7 @@ Una [[Glossary/it#Suite|suite]] conta come un’opera. Di una persona è indicat
 
 <!--T:10-->
 == Cercare ==
-Il campo di '''ricerca''' in alto nella pagina (una lente d’ingrandimento nella pagina iniziale) cerca contemporaneamente in tutti i cataloghi pubblicati. Scriva una parola, per esempio parte di un titolo, un nome o un luogo. I risultati sono raggruppati per tipo (artisti, opere, eventi, pubblicazioni e voci della rubrica, come gallerie o collezionisti), con il numero di risultati per ciascuno; apra un gruppo per vederne le voci.
+Il campo di '''ricerca''' in alto nella pagina (una lente d’ingrandimento nella pagina iniziale) cerca contemporaneamente in tutti i cataloghi pubblicati. Scriva una parola, per esempio parte di un titolo, un nome o un luogo. I risultati sono raggruppati per tipo (artisti, opere, eventi, pubblicazioni e voci della rubrica, come gallerie o collezionisti), con il numero di risultati per ciascuno; apra un gruppo per vederne le voci. Una persona o un’istituzione della rubrica si trova anche con i suoi altri nomi, per esempio un nome precedente.
 
 <!--T:11-->
 Per cercare tra le opere di un solo artista, con filtri per tipo, anno e parole chiave, usi invece la pagina '''Opere''' dell’artista (si veda [[Browsing a catalogue/it|Sfogliare un catalogo]]).

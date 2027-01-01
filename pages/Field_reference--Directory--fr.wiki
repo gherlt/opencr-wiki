@@ -95,6 +95,43 @@ Tous les champs des formulaires « [[Directory/fr|Carnet d’adresses]] », sous
 | '''Public''' || Cochez pour publier ce contact. || case à cocher || 
 |}
 
+== Autres noms ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
+|-
+| '''Prénom ou nom de l’organisation''' || Le nom ; pour une personne, le prénom. || texte<br />'''obligatoire''' || 
+|-
+| '''Nom de famille, département ou organisme de rattachement''' || Le nom de famille d’une personne, ou le service d’une organisation. || texte || 
+|-
+| '''Type de nom''' || De quel type de nom il s’agit : pseudonyme, nom de naissance, abréviation, nom modifié, etc. Si vous ne le savez pas, laissez « Autre nom ». || liste<br />'''obligatoire''' || Abréviation, Nom de l’âge adulte, Autre nom, Appellation, Nom d’artiste, À éviter, Nom de naissance, Nom changé, Nom choisi, Nom usuel, Nom qui n’est plus préféré, Nom complet, Nom marital, Graphie erronée, Nom officiel, Nom péjoratif, Nom posthume, Pseudonyme, Nom de règne, Nom religieux, Signature, Nom standard
+|-
+| '''Langue du nom''' || La langue du nom, s’il s’agit d’une traduction ou s’il appartient à une langue précise. || liste || 141 entrées, voir [[Field reference/Base tables/fr#Langues|Langues]]
+|-
+| '''Le nom préféré dans cette langue''' || Cochez si c’est le nom à utiliser dans cette langue. Un seul par langue. || case à cocher || 
+|-
+| '''Historique : n’est plus utilisé aujourd’hui''' || Cochez si le nom n’est plus utilisé aujourd’hui. || case à cocher || 
+|-
+| '''De: [[Glossary/fr#Qualifier|Précision]]''' || Degré de certitude de la date de début, par exemple approximatif, avant ou après. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''De: Jour''' || Jour à partir duquel le nom a été utilisé, si on le connaît. || nombre || 
+|-
+| '''De: Mois''' || Mois à partir duquel le nom a été utilisé, si on le connaît. || mois (1 à 12) || 
+|-
+| '''De: Année''' || Année à partir de laquelle le nom a été utilisé. || nombre || 
+|-
+| '''À: Précision''' || Degré de certitude de la date de fin, par exemple approximatif, avant ou au plus tard. || liste || approximatif, exact, estimation, minimum, inconnu, au plus tôt, après, avant, au plus tard, non vérifié, illimité, en partie
+|-
+| '''À: Jour''' || Jour jusqu’auquel le nom a été utilisé, si on le connaît. || nombre || 
+|-
+| '''À: Mois''' || Mois jusqu’auquel le nom a été utilisé, si on le connaît. || mois (1 à 12) || 
+|-
+| '''À: Année''' || Année jusqu’à laquelle le nom a été utilisé. || nombre || 
+|-
+| '''Remarque sur la période''' || Ce que les deux dates ne peuvent pas dire, en quelques mots. || texte || 
+|-
+| '''Afficher sur les pages publiques''' || Cochez pour publier ce nom. || case à cocher || 
+|}
+
 == Personnes et organisations liées ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs

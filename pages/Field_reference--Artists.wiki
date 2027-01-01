@@ -15,7 +15,7 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 |-
 | '''First name''' || The artist's first name or names as used in the catalogue. || text || 
 |-
-| '''[[Glossary#Alias|Alias]]''' || Short name of the artist shown in lists and dropdowns. Other names of the artist go into the alternative names. || text<br />'''required''' || 
+| '''[[Glossary#Alias|Alias]]''' || Short name of the artist shown in lists and dropdowns. Other names of the artist go into the section "Other names". || text<br />'''required''' || 
 |-
 | '''Gender''' || The artist's gender. || list<br />'''required''' || female, male, another gender, trans woman, trans man, intersex, non-binary, unknown, not applicable
 |-
@@ -91,17 +91,6 @@ Every field of the [[Artists]] forms, under the headings of the page. Fields are
 | '''Language''' || Language of the biography; one entry per language and type. || one text per language<br />'''required''' || German, English, Spanish, French, Italian
 |-
 | '''Text''' || Plain text; the line breaks are kept. The artist's main page shows the start of it. || long text || 
-|}
-
-== Alias of the artist ==
-{| class="wikitable" style="width:100%"
-! style="width:18%" | Field !! Meaning !! style="width:14%" | Input !! style="width:28%" | Values
-|-
-| '''[[Glossary#Alias|Alias]]''' || The alternative name. || text<br />'''required''' || 
-|-
-| '''Kind of name''' || The kind of name: translated, pseudonym, a spelling used by the artist, or one used by others. || list<br />'''required''' || Translated, Pseudonym, Alternative (by artist), Alternative (by 3rd parties)
-|-
-| '''Public''' || Tick to publish this name. || tick box || 
 |}
 
 == Contact details ==

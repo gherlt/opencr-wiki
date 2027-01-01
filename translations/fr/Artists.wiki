@@ -15,7 +15,7 @@ Ce sont deux questions distinctes : ce que vous saisissez sur un artiste, et pou
 |-
 | '''Minimum''' || le nom et le sexe, qui sont obligatoires ; l’[[Glossary/fr#PlatformAdministrator|administrateur de la plateforme]] les saisit quand il crée l’artiste, et vous pouvez commencer par les œuvres || un seul : l’artiste dont vous cataloguez les œuvres
 |-
-| '''Maximum''' || en plus, les dates et les lieux de naissance et de décès, la nationalité, des [[#Biographies|biographies]] dans chaque langue, les coordonnées, les autres formes du nom dans ''Alias de l’artiste'', ''Artiste - Relations avec le carnet d’adresses'', ''Œuvres dans des collections'', ''Publications utilisées comme référence'' et une [[Sources and citations/fr|source]] pour chaque information || plusieurs : tous les artistes dont vous voulez cataloguer les œuvres, par exemple ceux d’une même famille ou d’une même galerie
+| '''Maximum''' || en plus, les dates et les lieux de naissance et de décès, la nationalité, des [[#Biographies|biographies]] dans chaque langue, les coordonnées, les [[#Autres noms|autres noms]], ''Artiste - Relations avec le carnet d’adresses'', ''Œuvres dans des collections'', ''Publications utilisées comme référence'' et une [[Sources and citations/fr|source]] pour chaque information || plusieurs : tous les artistes dont vous voulez cataloguer les œuvres, par exemple ceux d’une même famille ou d’une même galerie
 |}
 Un autre artiste qui n’a pas de catalogue ici, par exemple un ami ou un professeur, se saisit plutôt dans le [[Directory/fr|carnet d’adresses]]. Les [[#Mots-clés|mots-clés]], les [[#Modèles|modèles]] et les catégories personnelles font gagner du temps, mais aucun catalogue n’est obligé de les utiliser.
 
@@ -36,7 +36,7 @@ Les données principales d’un artiste se modifient dans une fenêtre contextue
 === Nom et personne ===
 * '''Nom de famille''' et '''Prénom''' sont les noms de l’artiste tels qu’ils sont utilisés dans le catalogue. Le nom de famille est obligatoire.
 * '''Sexe''' (obligatoire) et '''Nationalité''' proviennent de listes communes.
-* Les autres formes du nom, comme les pseudonymes, les traductions et les autres graphies, ne se saisissent '''pas''' ici, mais dans les autres noms (voir [[#Autres noms|plus bas]]).
+* Les autres formes du nom, comme les pseudonymes, les traductions et les autres graphies, ne se saisissent '''pas''' ici, mais sous les autres noms (voir [[#Autres noms|plus bas]]).
 
 <!--T:6-->
 === Naissance et décès ===
@@ -77,14 +77,10 @@ Rédigez une biographie pour chaque langue dans laquelle le catalogue est publi�
 
 <!--T:11-->
 == Autres noms ==
-Toute autre forme connue du nom de l’artiste s’enregistre comme '''autre nom''', dans la section ''Alias de l’artiste'' de la page de détail. Chacune a son ''Type de nom'' :
-* ''Traduit'' : le nom dans une autre langue ou une autre écriture ;
-* ''Pseudonyme'' ;
-* ''Alternatif (par l’artiste)'' : une graphie que l’artiste a utilisée ;
-* ''Alternatif (par des tiers)'' : une graphie utilisée par d’autres, par exemple dans des publications.
+Toute autre forme connue du nom de l’artiste, comme un pseudonyme, un nom de naissance, un nom dans une autre langue ou une graphie différente, s’enregistre sous '''Autres noms''' sur la page de détail. Ce sont les noms de l’''Entrée propre du carnet d’adresses'' de l’artiste : la page de cette entrée montre la même liste, et ce que vous modifiez sur une page apparaît aussi sur l’autre. Les champs sont expliqués sous [[Directory/fr#Autres noms|Carnet d’adresses]]. Tant que l’artiste n’a pas d’entrée propre, aucun nom ne peut être saisi ; l’administrateur de la plateforme peut choisir l’entrée.
 
 <!--T:12-->
-Chaque autre nom a sa propre case ''Public'', cochée au départ pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le livre après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
+Chaque nom a sa propre case ''Afficher sur les pages publiques'', qui n’est pas cochée pour un nouveau nom. Le même nom ne peut pas être saisi deux fois. L’endroit où un nom a été trouvé s’enregistre comme citation, que la page de l’artiste signale par une icône après le nom. Dans la vue des rédacteurs, le livre après le nom en ajoute une ; voir [[Sources and citations/fr#Ajouter des citations|Ajouter des citations]].
 
 <!--T:13-->
 == Contacts, relations et collections ==
@@ -132,13 +128,13 @@ Les modèles pour les nouvelles œuvres se trouvent dans la section ''Gestion de
 Vérifiez ces points dans la mesure où votre catalogue en a besoin (voir [[#Ce qui suffit, ce qui est en plus|Ce qui suffit, ce qui est en plus]]) :
 * Les noms, les dates de vie et la nationalité sont complets, dans la mesure où on les connaît.
 * Une biographie existe dans chaque langue dans laquelle le catalogue est publié.
-* ''Public'' ou ''Publique'' n’est coché que pour les coordonnées, les autres noms et les relations qui peuvent être publics.
+* ''Public'', ''Publique'' ou ''Afficher sur les pages publiques'' n’est coché que pour les coordonnées, les autres noms et les relations qui peuvent être publics.
 * ''Adresse publique'' n’est coché que si l’adresse peut vraiment être publiée.
 Demandez ensuite à l’administrateur de la plateforme de cocher ''Public (affiché sur open.cr)''.
 
 <!--T:23-->
 == Pièges fréquents ==
-* '''Alias et autres noms.''' L’''Alias'' des données principales est le nom court utilisé dans le catalogue. Les pseudonymes et les autres noms ont leur place dans les autres noms, même si leur section s’intitule ''Alias de l’artiste''.
+* '''Alias et autres noms.''' L’''Alias'' des données principales est le nom court utilisé dans le catalogue. Les pseudonymes et les autres formes du nom ont leur place sous ''Autres noms''.
 * '''Adresse publiée avec l’artiste.''' ''Public (affiché sur open.cr)'' et ''Adresse publique'' sont deux cases distinctes ; vérifiez les deux.
 * '''Relations et liens avec le catalogue.''' Une relation (galeriste, éditeur, etc.) se saisit sous ''Artiste - Relations avec le carnet d’adresses''. Associer une entrée du carnet d’adresses au catalogue permet seulement aux rédacteurs de l’artiste de la modifier et de l’utiliser.
 * '''Des biographies dans une seule langue.''' Sans traduction, les visiteurs qui lisent le catalogue dans une autre langue voient un texte en langue étrangère.

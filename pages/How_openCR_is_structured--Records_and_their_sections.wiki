@@ -62,7 +62,7 @@ The artist's home page shows the main data. The sections are on the details page
 |-
 | Contact details || Phone numbers, email addresses, websites, social media
 |-
-| Alias of the artist || The alternative names: translations, pseudonyms and other spellings of the artist's name
+| Other names || Pseudonyms, names in other languages and other spellings of the artist's name
 |-
 | Artist - Relations with the directory || Links to people and institutions: gallerist, publisher, family, mentor, heir and others
 |-
@@ -128,6 +128,8 @@ The biographies have a page of their own, ''About the artist'', with one text pe
 ! Section !! What goes there
 |-
 | Pictures || Pictures of the person or institution
+|-
+| Other names || Former names, pseudonyms, abbreviations and names in other languages
 |-
 | Address || The addresses, the primary one first, each with its type and period of validity; in ''Edit Mode'', a link to the page ''Addresses'', where they are entered and changed
 |-

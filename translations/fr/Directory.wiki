@@ -15,13 +15,13 @@ Ce sont deux questions distinctes : ce que vous saisissez sur une personne ou un
 |-
 | '''Minimum''' || ''Type'', le nom, ''[[Glossary/fr#Alias|Alias]]'' et une activité ; ces quatre champs sont obligatoires || les auteurs de vos publications, les musées et les galeries, peut-être les propriétaires actuels des œuvres
 |-
-| '''Maximum''' || en plus, des images, les coordonnées, les [[#Adresses|adresses]] actuelles et anciennes avec leurs dates, toutes les activités, les relations avec d’autres personnes et institutions, les événements auxquels l’entrée a participé, une description et une [[Sources and citations/fr|source]] pour chaque information || en plus, tous les anciens propriétaires, tous ceux qui ont participé aux œuvres, comme les imprimeurs et les photographes, et les personnes qui vous ont donné des informations
+| '''Maximum''' || en plus, les anciens noms et les [[#Autres noms|autres noms]], des images, les coordonnées, les [[#Adresses|adresses]] actuelles et anciennes avec leurs dates, toutes les activités, les relations avec d’autres personnes et institutions, les événements auxquels l’entrée a participé, une description et une [[Sources and citations/fr|source]] pour chaque information || en plus, tous les anciens propriétaires, tous ceux qui ont participé aux œuvres, comme les imprimeurs et les photographes, et les personnes qui vous ont donné des informations
 |}
 Les deux questions sont indépendantes : vous pouvez saisir de nombreux anciens propriétaires avec le seul minimum, et un musée avec tout ce que vous en savez. Un catalogue qui ne montre que des œuvres n’a besoin d’aucune entrée ici. Même si vous saisissez peu de choses sur une personne privée ou sur un groupe de personnes, comme une famille, vérifiez les trois cases de confidentialité (voir [[#Ce que voit le public|Ce que voit le public]]).
 
 <!--T:3-->
 == Avant de créer une entrée ==
-* '''Cherchez d’abord.''' La personne ou l’institution existe peut-être déjà, saisie pour un autre artiste. Les doublons répartissent sur deux [[Glossary/fr#Record|fiches]] les informations sur un même propriétaire ou une même galerie.
+* '''Cherchez d’abord.''' La personne ou l’institution existe peut-être déjà, saisie pour un autre artiste. La recherche la trouve aussi par ses [[#Autres noms|autres noms]]. Les doublons répartissent sur deux [[Glossary/fr#Record|fiches]] les informations sur un même propriétaire ou une même galerie.
 * '''Choisissez le nom court avec soin.''' L’''[[Glossary/fr#Alias|Alias]]'' est ce qui apparaît dans toutes les listes où l’on peut choisir une entrée du carnet d’adresses, et on en choisit partout. Donnez-lui une forme unique et reconnaissable. Un alias renommé change dans toutes les listes à la fois, ce qui est normal mais peut surprendre les autres personnes qui travaillent avec cette entrée.
 
 <!--T:4-->
@@ -33,12 +33,27 @@ Les [[Glossary/fr#MainData|données principales]] d’une entrée du carnet d’
 ** pour une personne, '''Prénom''' et '''Nom de famille'''. Si la personne n’a qu’un seul nom, saisissez-le sous ''Prénom'' ;
 ** pour une organisation, '''Nom''', avec le nom complet, et '''Département ou organisme de rattachement''' ; s’il n’y en a pas, laissez le champ vide ;
 ** pour un groupe de personnes, seulement '''Nom'''.
+** Les anciens noms, les pseudonymes et les noms dans d’autres langues ont leur place sous [[#Autres noms|Autres noms]].
 * '''Alias''' : le nom court (voir ci-dessus). Si une autre entrée a déjà le même alias, la fenêtre contextuelle le refuse, et nomme l’autre entrée si vous avez le droit de la voir.
 * Les trois cases de confidentialité décrites [[#Ce que voit le public|plus bas]].
 Les remarques internes ont leur place dans des notes privées, dans le bloc ''Notes'' de l’entrée (voir [[Objects/fr#Notes|Notes]]). La corbeille derrière la fiche principale supprime l’entrée (voir [[#Partage entre les catalogues|plus bas]]).
 
 <!--T:5-->
 Les nouvelles entrées se créent avec '''Création simple d’une entrée du carnet d’adresses''' dans le ''[[Glossary/fr#PROMenu|Menu PRO]]'' ou, en ''Mode édition'', avec l’icône « + » en haut de la page d’une entrée, qui ouvre le même formulaire dans un nouvel onglet. Le formulaire demande le type, le nom et l’alias, une première adresse, les cases de confidentialité, jusqu’à deux activités, ainsi qu’un numéro de téléphone, un numéro de portable, un site web et une adresse e-mail ; le type, le nom (pour une personne, ''Prénom''), l’alias et la première activité sont obligatoires. Lorsque vous choisissez le type, le formulaire adapte les champs du nom (voir ci-dessus) et règle les cases : pour une personne ou un groupe de personnes, ''Publique'' n’est pas coché et les trois cases de confidentialité le sont, de sorte que les provenances et les ventes gardent le nom caché même une fois que ''Publique'' est coché ; pour une organisation, ''Publique'' est coché et les trois cases de confidentialité ne le sont pas. Vérifiez-les avant d’enregistrer. L’adresse, les numéros de téléphone, le site web et l’adresse e-mail d’une personne ou d’un groupe de personnes ne sont pas publics au départ, même si l’entrée l’est. Pour une organisation, les coordonnées sont publiques, et l’adresse l’est si l’entrée est publique. Vous pouvez ensuite modifier les deux sur la page de l’entrée. Comme la fenêtre contextuelle, le formulaire refuse un alias qu’une autre entrée a déjà, et nomme l’autre entrée si vous avez le droit de la voir. La nouvelle entrée est associée au catalogue de l’artiste (voir [[#Partage entre les catalogues|plus bas]]).
+
+<!--T:24-->
+== Autres noms ==
+'''Autres noms''' réunit les noms qu’une entrée porte en plus du sien : anciens noms, pseudonymes, abréviations, noms dans d’autres langues. Le titre de la page montre toujours le nom propre de l’entrée. En ''Mode édition'', l’icône « + » à côté de ''Autres noms'' ajoute un nom, le crayon devant un nom l’ouvre et la corbeille derrière lui le supprime. Seul le nom est obligatoire ; tout le reste est en plus :
+* '''Type de nom''' : par exemple ''Abréviation'', ''Nom changé'', ''Nom de naissance'', ''Pseudonyme'' ou ''Graphie erronée''. Si vous ne le savez pas, laissez ''Autre nom''.
+* '''Afficher sur les pages publiques''' : coché automatiquement pour les organisations, pas pour les personnes ni les groupes de personnes.
+* '''Langue du nom''', et '''Le nom préféré dans cette langue''' si c’est celui à utiliser dans cette langue. Une entrée a au plus un nom préféré par langue.
+* '''Historique : n’est plus utilisé aujourd’hui''', la période pendant laquelle le nom a été utilisé et une remarque sur la période.
+Une entrée ne peut pas avoir deux fois le même nom. Chaque nom peut avoir ses propres [[Sources and citations/fr|sources]] et notes. Les autres noms d’un artiste sont ceux de sa propre entrée, et la page de l’artiste les montre aussi (voir [[Artists/fr#Autres noms|Artistes]]).
+
+<!--T:25-->
+* '''Quand une entrée change de nom''', modifiez le nom dans la fiche principale. openCR demande alors s’il faut conserver l’ancien nom comme nom antérieur. Avec ''Oui'', il reste sous ''Autres noms'' comme ''Nom changé'', historique. Si vous n’avez corrigé qu’une faute de frappe, répondez ''Non''.
+* '''Chaque nom mène à l’entrée.''' Quand seul un autre nom correspond à la recherche, le résultat montre les deux, par exemple ''deFrancony → Éditions d'Art de Francony''. Un nom qui n’est pas public n’est trouvé que par les personnes qui peuvent modifier l’entrée.
+* '''Une maison ou deux ?''' Ne saisissez que les noms de la même maison. Une maison fondée à nouveau, ou qui a d’autres propriétaires et d’autres contenus, a sa propre entrée et la relation ''est le successeur de''.
 
 <!--T:6-->
 == Sections ==
@@ -156,7 +171,7 @@ Les '''filtres''' se trouvent au-dessus de chaque liste : ''Ordre'', ''Type d’
 * Le type, les noms et l’alias sont complets.
 * Les activités sont enregistrées.
 * Les cases de confidentialité correspondent à ce que la personne ou l’institution a accepté.
-* ''Public'', ''Publique'' ou ''Afficher sur les pages publiques'' n’est coché que pour les coordonnées, les adresses et les relations qui peuvent être publiques.
+* ''Public'', ''Publique'' ou ''Afficher sur les pages publiques'' n’est coché que pour les coordonnées, les adresses, les autres noms et les relations qui peuvent être publics.
 Cochez ensuite ''Publique (affichée sur open.cr)'' dans la fiche principale.
 
 <!--T:16-->

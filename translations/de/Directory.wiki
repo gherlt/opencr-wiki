@@ -15,13 +15,13 @@ Das sind zwei getrennte Fragen: was Sie über eine Person oder Institution erfas
 |-
 | '''Minimum''' || ''Typ'', der Name, ''[[Glossary/de#Alias|Alias]]'' und eine Aktivität; diese vier sind Pflicht || die Autoren Ihrer Publikationen, Museen und Galerien, vielleicht die heutigen Eigentümer der Werke
 |-
-| '''Maximum''' || außerdem Bilder, Kontaktdaten, heutige und frühere [[#Adressen|Adressen]] mit ihrem Zeitraum, alle Aktivitäten, Beziehungen zu anderen Personen und Institutionen, die Ereignisse, an denen der Eintrag beteiligt war, eine Beschreibung und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || außerdem alle früheren Eigentümer, alle, die an den Werken mitgewirkt haben, etwa Drucker und Fotografen, und die Personen, von denen Sie Auskünfte haben
+| '''Maximum''' || außerdem frühere und [[#Weitere Namen|weitere Namen]], Bilder, Kontaktdaten, heutige und frühere [[#Adressen|Adressen]] mit ihrem Zeitraum, alle Aktivitäten, Beziehungen zu anderen Personen und Institutionen, die Ereignisse, an denen der Eintrag beteiligt war, eine Beschreibung und eine [[Sources and citations/de|Quelle]] für jede einzelne Angabe || außerdem alle früheren Eigentümer, alle, die an den Werken mitgewirkt haben, etwa Drucker und Fotografen, und die Personen, von denen Sie Auskünfte haben
 |}
 Die beiden Fragen sind voneinander unabhängig: Sie können viele frühere Eigentümer nur mit dem Minimum erfassen und ein einzelnes Museum mit allem, was Sie darüber wissen. Ein Werkverzeichnis, das nur Werke zeigt, braucht hier keine Einträge. Auch wenn Sie über eine Privatperson oder eine Personengruppe, etwa eine Familie, nur wenig erfassen: Prüfen Sie die drei Haken zum Datenschutz (siehe [[#Was die Öffentlichkeit sieht|Was die Öffentlichkeit sieht]]).
 
 <!--T:3-->
 == Bevor Sie einen Eintrag anlegen ==
-* '''Zuerst suchen.''' Die Person oder Institution existiert vielleicht schon, für einen anderen Künstler erfasst. Duplikate verteilen die Informationen über einen Eigentümer oder eine Galerie auf zwei [[Glossary/de#Record|Datensätze]].
+* '''Zuerst suchen.''' Die Person oder Institution existiert vielleicht schon, für einen anderen Künstler erfasst. Die Suche findet sie auch über ihre [[#Weitere Namen|weiteren Namen]]. Duplikate verteilen die Informationen über einen Eigentümer oder eine Galerie auf zwei [[Glossary/de#Record|Datensätze]].
 * '''Den Kurznamen sorgfältig wählen.''' Der ''[[Glossary/de#Alias|Alias]]'' erscheint in jeder Liste, in der ein Adressbucheintrag gewählt werden kann, und das Adressbuch wird überall gewählt. Machen Sie ihn eindeutig und wiedererkennbar. Ein umbenannter Alias ändert sich in allen Listen zugleich; das ist richtig, kann aber andere überraschen, die mit dem Eintrag arbeiten.
 
 <!--T:4-->
@@ -33,12 +33,27 @@ Die [[Glossary/de#MainData|Hauptdaten]] eines Adressbucheintrags werden in einem
 ** bei einer Person '''Vorname''' und '''Nachname'''. Hat die Person nur einen Namen, tragen Sie ihn bei ''Vorname'' ein;
 ** bei einer Organisation '''Name''' für den vollständigen Namen und '''Abteilung oder übergeordnete Einrichtung'''; gibt es keine, bleibt das Feld leer;
 ** bei einer Personengruppe nur '''Name'''.
+** Frühere Namen, Pseudonyme und Namen in anderen Sprachen gehören unter [[#Weitere Namen|Weitere Namen]].
 * '''Alias''': der Kurzname (siehe oben). Hat ein anderer Eintrag bereits denselben Alias, lehnt das Pop-up ihn ab und nennt den anderen Eintrag, wenn Sie ihn sehen dürfen.
 * Die drei Datenschutz-Haken, die [[#Was die Öffentlichkeit sieht|unten]] beschrieben sind.
 Interne Bemerkungen gehören in nicht öffentliche Notizen im Block ''Notizen'' des Eintrags (siehe [[Objects/de#Anmerkungen|Notizen]]). Der Papierkorb hinter dem Hauptdatensatz löscht den Eintrag (siehe [[#Gemeinsam für mehrere Werkverzeichnisse|unten]]).
 
 <!--T:5-->
 Neue Einträge werden mit '''Adressbuch-Erstellung''' im ''[[Glossary/de#PROMenu|PRO-Menü]]'' angelegt oder im ''Bearbeitungsmodus'' mit dem Plus-Symbol oben auf der Seite eines Eintrags, das dasselbe Formular in einem neuen Tab öffnet. Das Formular fragt nach dem Typ, dem Namen und dem Alias, einer ersten Adresse, den Datenschutz-Haken, bis zu zwei Aktivitäten sowie einer Telefonnummer, Handynummer, Website und E-Mail-Adresse; Typ, Name (bei einer Person der ''Vorname''), Alias und die erste Aktivität sind Pflicht. Wenn Sie den Typ wählen, benennt das Formular die Namensfelder (siehe oben) und setzt die Haken: Bei einer Person oder einer Personengruppe ist ''Öffentlich'' nicht gesetzt und die drei Datenschutz-Haken sind gesetzt, sodass Provenienz und Verkäufe ihren Namen auch dann nicht zeigen, wenn ''Öffentlich'' später gesetzt wird; bei einer Organisation ist ''Öffentlich'' gesetzt und die drei Datenschutz-Haken sind nicht gesetzt. Prüfen Sie sie vor dem Speichern. Adresse, Telefonnummern, Website und E-Mail-Adresse einer Person oder einer Personengruppe sind zunächst nicht öffentlich, auch wenn der Eintrag es ist. Bei einer Organisation sind die Kontaktdaten öffentlich, und die Adresse ist es, wenn der Eintrag öffentlich ist. Beides können Sie danach auf der Seite des Eintrags ändern. Wie das Pop-up lehnt das Formular einen Alias ab, den ein anderer Eintrag bereits hat, und nennt den anderen Eintrag, wenn Sie ihn sehen dürfen. Der neue Eintrag wird mit dem Werkverzeichnis des Künstlers verknüpft (siehe [[#Gemeinsam für mehrere Werkverzeichnisse|unten]]).
+
+<!--T:24-->
+== Weitere Namen ==
+Unter '''Weitere Namen''' stehen die Namen, die ein Eintrag neben seinem eigenen hat: frühere Namen, Pseudonyme, Abkürzungen, Namen in anderen Sprachen. Die Überschrift der Seite zeigt immer den eigenen Namen des Eintrags. Im ''Bearbeitungsmodus'' fügt das Plus-Symbol neben ''Weitere Namen'' einen Namen hinzu, der Stift vor einem Namen öffnet ihn, und der Papierkorb dahinter löscht ihn. Nur der Name ist Pflicht, alles andere ist zusätzlich:
+* '''Art des Namens''': zum Beispiel ''Abkürzung'', ''Geänderter Name'', ''Geburtsname'', ''Pseudonym'' oder ''Falsche Schreibweise''. Wenn Sie es nicht wissen, lassen Sie ''Alternativer Name'' stehen.
+* '''Auf öffentlichen Seiten zeigen''': bei Organisationen von selbst angehakt, bei Personen und Personengruppen nicht.
+* '''Sprache des Namens''' und '''In dieser Sprache der bevorzugte Name''', wenn er in dieser Sprache zu verwenden ist. Ein Eintrag hat höchstens einen bevorzugten Namen je Sprache.
+* '''Historisch: heute nicht mehr in Gebrauch''', der Zeitraum, in dem der Name verwendet wurde, und eine Bemerkung zum Zeitraum.
+Ein Eintrag kann denselben Namen nicht zweimal haben. Jeder Name kann eigene [[Sources and citations/de|Quellen]] und Notizen haben. Die weiteren Namen eines Künstlers sind die seines eigenen Eintrags; die Seite des Künstlers zeigt sie ebenfalls (siehe [[Artists/de#Weitere Namen|Künstler]]).
+
+<!--T:25-->
+* '''Wenn ein Eintrag anders heißt als bisher''', ändern Sie den Namen im Hauptdatensatz. openCR fragt dann, ob der alte Name als früherer Name bleiben soll. Mit ''Ja'' steht er unter ''Weitere Namen'' als ''Geänderter Name'', historisch. Haben Sie nur einen Tippfehler berichtigt, antworten Sie mit ''Nein''.
+* '''Jeder Name führt zum Eintrag.''' Passt nur ein weiterer Name zur Suche, zeigt das Ergebnis beide, zum Beispiel ''deFrancony → Éditions d'Art de Francony''. Einen Namen, der nicht öffentlich ist, finden nur diejenigen, die den Eintrag bearbeiten dürfen.
+* '''Ein Haus oder zwei?''' Erfassen Sie nur Namen desselben Hauses. Ein neu gegründetes Haus oder eines mit neuen Inhabern und neuen Inhalten bekommt einen eigenen Eintrag und die Beziehung ''ist Nachfolger von''.
 
 <!--T:6-->
 == Abschnitte ==
@@ -156,7 +171,7 @@ Die Listen entstehen aus Ihren Daten. Fehlt jemand, tragen Sie die Person oder I
 * Typ, Namen und Alias sind vollständig.
 * Aktivitäten sind erfasst.
 * Die Datenschutz-Haken entsprechen dem, womit die Person oder Institution einverstanden ist.
-* Nur Kontaktdaten, Adressen und Beziehungen, die öffentlich sein dürfen, sind bei ''Öffentlich'' oder ''Auf öffentlichen Seiten zeigen'' angehakt.
+* Nur Kontaktdaten, Adressen, weitere Namen und Beziehungen, die öffentlich sein dürfen, sind bei ''Öffentlich'' oder ''Auf öffentlichen Seiten zeigen'' angehakt.
 Haken Sie dann im Hauptdatensatz ''Öffentlich (auf open.cr sichtbar)'' an.
 
 <!--T:16-->

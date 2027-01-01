@@ -27,7 +27,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Components (materials and techniques)|Components (materials and techniques)]] (344)
 * [[#Countries|Countries]] (264)
 * [[#Currencies|Currencies]] (7)
-* [[#Directory relation types|Directory relation types]] (20)
+* [[#Directory relation types|Directory relation types]] (21)
 * [[#Directory types|Directory types]] (4)
 * [[#Edition types|Edition types]] (53)
 * [[#Editorial status|Editorial status]] (5)
@@ -35,7 +35,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Event types|Event types]] (63)
 * [[#Genders|Genders]] (9)
 * [[#Groupings|Groupings]] (6)
-* [[#Kinds of alternative names|Kinds of alternative names]] (4)
+* [[#Kinds of other names|Kinds of other names]] (22)
 * [[#Kinds of provenance entry|Kinds of provenance entry]] (3)
 * [[#Languages|Languages]] (141)
 * [[#Levels of the duplicate check|Levels of the duplicate check]] (2)
@@ -52,7 +52,7 @@ To delete the entry, change each of these records to another entry or clear the 
 * [[#Publication relation types|Publication relation types]] (9)
 * [[#Publication types|Publication types]] (23)
 * [[#Qualifiers|Qualifiers]] (31)
-* [[#Record kinds|Record kinds]] (57)
+* [[#Record kinds|Record kinds]] (58)
 * [[#Record types|Record types]] (4)
 * [[#Relationship of an image to the work|Relationship of an image to the work]] (7)
 * [[#Source types|Source types]] (16)
@@ -1814,15 +1814,33 @@ The lists "Artists" and "Persons and institutions" of an event each offer only t
 * Series
 </div>
 
-== Kinds of alternative names ==
-'''Used in:''' Artists ([[Field reference/Artists#Alias of the artist|Alias of the artist]]).
+== Kinds of other names ==
+'''Used in:''' Directory ([[Field reference/Directory#Other names|Other names]]).
 
-4 entries:
+22 entries:
 <div style="column-width:15em; column-gap:2em;">
-* Translated
+* Abbreviation
+* Adult name
+* Alternate name
+* Appellation
+* Art name
+* Avoid use
+* Birth name
+* Changed name
+* Chosen name
+* Common name
+* Deprecated name
+* Full name
+* Married name
+* Misspelling
+* Official name
+* Pejorative name
+* Posthumous name
 * Pseudonym
-* Alternative (by artist)
-* Alternative (by 3rd parties)
+* Regnal name
+* Religious name
+* Signature
+* Standard name
 </div>
 
 == Kinds of provenance entry ==
@@ -1838,9 +1856,9 @@ The lists "Artists" and "Persons and institutions" of an event each offer only t
 </div>
 
 == Languages ==
-'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Other Titles|Other Titles]], [[Field reference/Objects#Texts of a note|Texts of a note]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#About the artist|About the artist]], [[Field reference/Artists#Artist - selected languages|Artist - selected languages]], [[Field reference/Artists#Translations|Translations]]); Publications ([[Field reference/Publications#Languages|Languages]]); Events ([[Field reference/Events#Description|Description]]); Dealers and offers ([[Field reference/Dealers and offers#Other languages|Other languages]]); Sources ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Description|Description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Comments of a citation|Comments of a citation]]).
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Other Titles|Other Titles]], [[Field reference/Objects#Texts of a note|Texts of a note]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#About the artist|About the artist]], [[Field reference/Artists#Artist - selected languages|Artist - selected languages]], [[Field reference/Artists#Translations|Translations]]); Publications ([[Field reference/Publications#Languages|Languages]]); Events ([[Field reference/Events#Description|Description]]); Directory ([[Field reference/Directory#Other names|Other names]]); Dealers and offers ([[Field reference/Dealers and offers#Other languages|Other languages]]); Sources ([[Field reference/Sources#Source|Source]], [[Field reference/Sources#Description|Description]], [[Field reference/Sources#Citations|Citations]], [[Field reference/Sources#Comments of a citation|Comments of a citation]]).
 
-The list holds the languages of the world. Most language fields offer only the five system languages (German, English, French, Italian, Spanish); the languages a publication is written in, the language of a source and the language of a quote can be any language.
+The list holds the languages of the world. Most language fields offer only the five system languages (German, English, French, Italian, Spanish); the languages a publication is written in, the language of a source, of a quote and of another name can be any language.
 
 141 entries:
 <div style="column-width:15em; column-gap:2em;">
@@ -2407,7 +2425,7 @@ Most locators have an abbreviation per language, which is put in front of the va
 </div>
 
 == Qualifiers ==
-'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Dimensions|Dimensions]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Copies|Copies]], [[Field reference/Objects#Dates|Dates]], [[Field reference/Objects#Provenance|Provenance]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#Artist-specific tags|Artist-specific tags]]); Events ([[Field reference/Events#Places and dates|Places and dates]]); Directory ([[Field reference/Directory#Addresses|Addresses]], [[Field reference/Directory#Related persons and organizations|Related persons and organizations]]); Sources ([[Field reference/Sources#Source|Source]]).
+'''Used in:''' Objects ([[Field reference/Objects#Main data|Main data]], [[Field reference/Objects#Materials & Techniques|Materials & Techniques]], [[Field reference/Objects#Dimensions|Dimensions]], [[Field reference/Objects#Editions|Editions]], [[Field reference/Objects#Copies|Copies]], [[Field reference/Objects#Dates|Dates]], [[Field reference/Objects#Provenance|Provenance]]); Artists ([[Field reference/Artists#Main data|Main data]], [[Field reference/Artists#Artist-specific tags|Artist-specific tags]]); Events ([[Field reference/Events#Places and dates|Places and dates]]); Directory ([[Field reference/Directory#Addresses|Addresses]], [[Field reference/Directory#Other names|Other names]], [[Field reference/Directory#Related persons and organizations|Related persons and organizations]]); Sources ([[Field reference/Sources#Source|Source]]).
 
 Date fields offer the qualifiers that suit a date, such as before, after and at latest; fields for quantities, measurements and print runs those that suit a number, such as maximum or framed. Some, such as approximate, are in both. ''probably'' and ''possibly'' are offered only for the certainty of an owner in the provenance.
 
@@ -2449,7 +2467,7 @@ Date fields offer the qualifiers that suit a date, such as before, after and at 
 == Record kinds ==
 '''Used in:''' Dealers and offers ([[Field reference/Dealers and offers#Offers|Offers]]).
 
-57 entries:
+58 entries:
 <div style="column-width:15em; column-gap:2em;">
 * Artist alias
 * Artist biography
@@ -2465,6 +2483,7 @@ Date fields offer the qualifiers that suit a date, such as before, after and at 
 * Directory contact detail
 * Description
 * Directory
+* Directory name
 * Directory relation
 * Event agent
 * Event artist

@@ -15,13 +15,13 @@ Son dos preguntas distintas: qué introduce sobre una persona o una institución
 |-
 | '''Mínimo''' || ''Tipo'', el nombre, ''[[Glossary/es#Alias|Alias]]'' y una actividad; estos cuatro son obligatorios || los autores de sus publicaciones, museos y galerías, quizá los propietarios actuales de las obras
 |-
-| '''Máximo''' || además, imágenes, los datos de contacto, las [[#Direcciones|direcciones]] actuales y anteriores con sus fechas, todas las actividades, las relaciones con otras personas e instituciones, los eventos en los que participó la entrada, una descripción y una [[Sources and citations/es|fuente]] para cada dato || además, todos los propietarios anteriores, todos los que intervinieron en las obras, como impresores y fotógrafos, y las personas que le han dado información
+| '''Máximo''' || además, los nombres anteriores y [[#Otros nombres|otros nombres]], imágenes, los datos de contacto, las [[#Direcciones|direcciones]] actuales y anteriores con sus fechas, todas las actividades, las relaciones con otras personas e instituciones, los eventos en los que participó la entrada, una descripción y una [[Sources and citations/es|fuente]] para cada dato || además, todos los propietarios anteriores, todos los que intervinieron en las obras, como impresores y fotógrafos, y las personas que le han dado información
 |}
 Las dos preguntas son independientes: puede introducir muchos propietarios anteriores solo con el mínimo, y un único museo con todo lo que sabe de él. Un catálogo que solo muestra obras no necesita entradas aquí. Por poco que introduzca sobre una persona privada o un grupo de personas, como una familia, compruebe las tres casillas de privacidad (véase [[#Lo que ve el público|Lo que ve el público]]).
 
 <!--T:3-->
 == Antes de crear una entrada ==
-* '''Busque primero.''' Puede que la persona o la institución ya exista, introducida para otro artista. Los duplicados reparten la información sobre un mismo propietario o una misma galería entre dos [[Glossary/es#Record|registros]].
+* '''Busque primero.''' Puede que la persona o la institución ya exista, introducida para otro artista. La búsqueda la encuentra también por sus [[#Otros nombres|otros nombres]]. Los duplicados reparten la información sobre un mismo propietario o una misma galería entre dos [[Glossary/es#Record|registros]].
 * '''Elija el nombre corto con cuidado.''' El ''[[Glossary/es#Alias|Alias]]'' es lo que aparece en todas las listas en las que puede elegirse una entrada del directorio, y el directorio se elige en todas partes. Hágalo único y reconocible. Un alias renombrado cambia en todas las listas a la vez, lo cual es correcto, pero puede sorprender a otros que trabajan con la entrada.
 
 <!--T:4-->
@@ -33,12 +33,27 @@ Los [[Glossary/es#MainData|datos principales]] de una entrada del directorio se 
 ** en una persona, '''Nombre''' y '''Apellidos'''. Si la persona solo tiene un nombre, introdúzcalo en ''Nombre'';
 ** en una organización, '''Nombre''', con el nombre completo, y '''Departamento o entidad a la que pertenece'''; si no hay ninguno, deje el campo vacío;
 ** en un grupo de personas, solo '''Nombre'''.
+** Los nombres anteriores, los seudónimos y los nombres en otros idiomas van en [[#Otros nombres|Otros nombres]].
 * '''Alias''': el nombre corto (véase más arriba). Cuando otra entrada ya tiene el mismo alias, la ventana emergente lo rechaza y nombra la otra entrada si usted puede verla.
 * Las tres casillas de privacidad descritas [[#Lo que ve el público|más abajo]].
 Las observaciones internas van en notas privadas en el bloque ''Notas'' de la entrada (véase [[Objects/es#Observaciones|notas]]). La papelera detrás del registro principal borra la entrada (véase [[#Compartido entre catálogos|más abajo]]).
 
 <!--T:5-->
 Las entradas nuevas se crean con '''Creación rápida de directorio''' en el ''[[Glossary/es#PROMenu|Menú PRO]]'' o, en el ''Modo de edición'', con el icono de más de la parte superior de la página de una entrada, que abre el mismo formulario en una pestaña nueva. El formulario pide el tipo, el nombre y el alias, una primera dirección, las casillas de privacidad, hasta dos actividades y un teléfono, un móvil, un sitio web y una dirección de correo electrónico; el tipo, el nombre, el alias y la primera actividad son obligatorios. Al elegir el tipo, el formulario adapta los campos del nombre (véase más arriba) y fija las casillas: en una persona o un grupo de personas, ''Público'' queda sin marcar y se marcan las tres casillas de privacidad, de modo que el historial de propiedad y las ventas siguen sin mostrar su nombre aunque después se marque ''Público''; en una organización, se marca ''Público'' y las tres casillas de privacidad quedan sin marcar. Compruébelas antes de guardar. La dirección, los teléfonos, el sitio web y el correo electrónico de una persona o de un grupo de personas no son públicos al principio, aunque la entrada lo sea. En una organización, los datos de contacto son públicos, y la dirección lo es cuando la entrada es pública. Después puede cambiar ambas cosas en la página de la entrada. Como la ventana emergente, el formulario rechaza un alias que otra entrada ya tiene y nombra la otra entrada si usted puede verla. La entrada nueva queda vinculada al catálogo del artista (véase [[#Compartido entre catálogos|más abajo]]).
+
+<!--T:24-->
+== Otros nombres ==
+'''Otros nombres''' reúne los nombres que una entrada tiene además del suyo: nombres anteriores, seudónimos, abreviaturas, nombres en otros idiomas. El encabezado de la página muestra siempre el nombre propio de la entrada. En el ''Modo de edición'', el icono de más junto a ''Otros nombres'' añade un nombre, el lápiz delante de un nombre lo abre y la papelera detrás de él lo borra. Solo el nombre es obligatorio; todo lo demás es adicional:
+* '''Tipo de nombre''': por ejemplo ''Abreviación'', ''Nombre cambiado'', ''Nombre de nacimiento'', ''Seudónimo'' o ''Grafía errónea''. Si no lo sabe, deje ''Nombre alternativo''.
+* '''Mostrar en las páginas públicas''': se marca sola en las organizaciones, no en las personas ni en los grupos de personas.
+* '''Idioma del nombre''', y '''El nombre preferido en este idioma''' si es el que debe usarse en ese idioma. Una entrada tiene como máximo un nombre preferido por idioma.
+* '''Histórico: ya no se usa''', el período en que se usó el nombre y una observación sobre el período.
+Una entrada no puede tener dos veces el mismo nombre. Cada nombre puede tener sus propias [[Sources and citations/es|fuentes]] y notas. Los otros nombres de un artista son los de su propia entrada, y la página del artista también los muestra (véase [[Artists/es#Otros nombres|Artistas]]).
+
+<!--T:25-->
+* '''Cuando una entrada cambia de nombre''', cambie el nombre en el registro principal. openCR pregunta entonces si debe conservar el nombre antiguo como nombre anterior. Con ''Sí'', queda en ''Otros nombres'' como ''Nombre cambiado'', histórico. Si solo ha corregido una errata, responda ''No''.
+* '''Cada nombre lleva a la entrada.''' Cuando solo otro nombre coincide con la búsqueda, el resultado muestra los dos, por ejemplo ''deFrancony → Éditions d'Art de Francony''. Un nombre que no es público solo lo encuentran quienes pueden editar la entrada.
+* '''¿Una casa o dos?''' Introduzca solo nombres de la misma casa. Una casa fundada de nuevo, o con otros propietarios y otros contenidos, tiene su propia entrada y la relación ''es el sucesor de''.
 
 <!--T:6-->
 == Secciones ==
@@ -156,7 +171,7 @@ Los '''filtros''' están encima de cada listado: ''Orden'', ''Tipo de entrada'',
 * El tipo, los nombres y el alias están completos.
 * Las actividades están registradas.
 * Las casillas de privacidad corresponden a lo que la persona o la institución ha aceptado.
-* Solo los datos de contacto, las direcciones y las relaciones que pueden ser públicos tienen marcado ''Público'' o ''Mostrar en las páginas públicas''.
+* Solo los datos de contacto, las direcciones, los otros nombres y las relaciones que pueden ser públicos tienen marcado ''Público'' o ''Mostrar en las páginas públicas''.
 Después marque ''Público (se muestra en open.cr)'' en el registro principal.
 
 <!--T:16-->

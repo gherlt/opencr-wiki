@@ -62,7 +62,7 @@ La page principale de l’artiste montre les données principales. Les sections 
 |-
 | Coordonnées || Les numéros de téléphone, les adresses e-mail, les sites web, les réseaux sociaux
 |-
-| Alias de l’artiste || Les autres noms : traductions, pseudonymes et autres graphies du nom de l’artiste
+| Autres noms || Pseudonymes, noms dans d’autres langues et autres graphies du nom de l’artiste
 |-
 | Artiste - Relations avec le carnet d’adresses || Les liens vers des personnes et des institutions : galeriste, éditeur, famille, mentor, héritier, etc.
 |-
@@ -128,6 +128,8 @@ Les biographies ont leur propre page, ''À propos de l’artiste'', avec un text
 ! Section !! Ce qu’on y trouve
 |-
 | Images || Des images de la personne ou de l’institution
+|-
+| Autres noms || Anciens noms, pseudonymes, abréviations et noms dans d’autres langues
 |-
 | Adresse || Les adresses, la principale en premier, chacune avec son type et sa période de validité ; en ''Mode édition'', un lien vers la page ''Adresses'', où elles se saisissent et se modifient
 |-

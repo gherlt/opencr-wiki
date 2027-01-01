@@ -95,6 +95,43 @@ Tutti i campi dei moduli «[[Directory/it|Rubrica]]», sotto i titoli della pagi
 | '''Pubblico''' || Selezionare per pubblicare questo recapito. || casella di spunta || 
 |}
 
+== Altri nomi ==
+{| class="wikitable" style="width:100%"
+! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori
+|-
+| '''Nome della persona o dell’organizzazione''' || Il nome; per una persona, il nome di battesimo. || testo<br />'''obbligatorio''' || 
+|-
+| '''Cognome, dipartimento o ente di appartenenza''' || Il cognome di una persona, o il reparto di un’organizzazione. || testo || 
+|-
+| '''Tipo di nome''' || Di che tipo di nome si tratta: pseudonimo, nome di nascita, abbreviazione, nome cambiato e così via. Se non lo si sa, lasciare «Nome alternativo». || elenco<br />'''obbligatorio''' || Abbreviazione, Nome dell’età adulta, Nome alternativo, Appellativo, Nome d’arte, Da evitare, Nome di nascita, Nome cambiato, Nome scelto, Nome usuale, Nome non più preferito, Nome completo, Nome da coniugato/a, Grafia errata, Nome ufficiale, Nome spregiativo, Nome postumo, Pseudonimo, Nome regnale, Nome religioso, Firma, Nome standard
+|-
+| '''Lingua del nome''' || La lingua del nome, se è una traduzione o appartiene a una lingua precisa. || elenco || 141 voci, si veda [[Field reference/Base tables/it#Lingue|Lingue]]
+|-
+| '''Il nome preferito in questa lingua''' || Selezionare se questo è il nome da usare in quella lingua. Uno per lingua. || casella di spunta || 
+|-
+| '''Storico: oggi non più in uso''' || Selezionare se il nome oggi non è più in uso. || casella di spunta || 
+|-
+| '''Da: [[Glossary/it#Qualifier|Precisazione]]''' || Quanto è certa la data di inizio, per esempio «approssimativo», «prima» o «dopo». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''Da: Giorno''' || Giorno dal quale il nome è stato usato, se noto. || numero || 
+|-
+| '''Da: Mese''' || Mese dal quale il nome è stato usato, se noto. || mese (da 1 a 12) || 
+|-
+| '''Da: Anno''' || Anno dal quale il nome è stato usato. || numero || 
+|-
+| '''A: Precisazione''' || Quanto è certa la data di fine, per esempio «approssimativo», «prima» o «al più tardi». || elenco || approssimativo, esatto, stima, minimo, sconosciuto, non prima, dopo, prima, al più tardi, non verificato, illimitato, in parte
+|-
+| '''A: Giorno''' || Giorno fino al quale il nome è stato usato, se noto. || numero || 
+|-
+| '''A: Mese''' || Mese fino al quale il nome è stato usato, se noto. || mese (da 1 a 12) || 
+|-
+| '''A: Anno''' || Anno fino al quale il nome è stato usato. || numero || 
+|-
+| '''Nota sul periodo''' || Ciò che le due date non possono dire, in poche parole. || testo || 
+|-
+| '''Mostra nelle pagine pubbliche''' || Selezionare per pubblicare questo nome. || casella di spunta || 
+|}
+
 == Persone e organizzazioni correlate ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significato !! style="width:14%" | Inserimento !! style="width:28%" | Valori

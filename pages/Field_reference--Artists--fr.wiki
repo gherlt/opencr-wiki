@@ -15,7 +15,7 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 |-
 | '''Prénom''' || Le ou les prénoms de l’artiste tels qu’ils sont utilisés dans le catalogue. || texte || 
 |-
-| '''[[Glossary/fr#Alias|Alias]]''' || Nom court de l’artiste, affiché dans les listes et les menus déroulants. Les autres formes de son nom vont dans les autres noms. || texte<br />'''obligatoire''' || 
+| '''[[Glossary/fr#Alias|Alias]]''' || Nom court de l’artiste, affiché dans les listes et les menus déroulants. Les autres formes de son nom vont dans la section « Autres noms ». || texte<br />'''obligatoire''' || 
 |-
 | '''Sexe''' || Le sexe de l’artiste. || liste<br />'''obligatoire''' || féminin, masculin, autre genre, femme trans, homme trans, intersexe, non-binaire, inconnu, non applicable
 |-
@@ -91,17 +91,6 @@ Tous les champs des formulaires « [[Artists/fr|Artistes]] », sous les intitul�
 | '''Langue''' || Langue de la biographie ; une entrée par langue et par type. || un texte par langue<br />'''obligatoire''' || Allemand, Anglais, Espagnol, Français, Italien
 |-
 | '''Texte''' || Texte simple ; les sauts de ligne sont conservés. La page principale de l’artiste en affiche le début. || texte long || 
-|}
-
-== Alias de l’artiste ==
-{| class="wikitable" style="width:100%"
-! style="width:18%" | Champ !! Signification !! style="width:14%" | Saisie !! style="width:28%" | Valeurs
-|-
-| '''[[Glossary/fr#Alias|Alias]]''' || L’autre nom. || texte<br />'''obligatoire''' || 
-|-
-| '''Type de nom''' || Le type de nom : traduit, pseudonyme, une graphie utilisée par l’artiste, ou une graphie utilisée par d’autres. || liste<br />'''obligatoire''' || Traduit, Pseudonyme, Alternatif (par l’artiste), Alternatif (par des tiers)
-|-
-| '''Public''' || Cochez pour publier ce nom. || case à cocher || 
 |}
 
 == Coordonnées ==

@@ -22,7 +22,7 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Calificadores|Calificadores]] (31)
 * [[#Calificadores de título|Calificadores de título]] (32)
 * [[#Categorías de obra|Categorías de obra]] (20)
-* [[#Clases de registro|Clases de registro]] (57)
+* [[#Clases de registro|Clases de registro]] (58)
 * [[#Colores|Colores]] (524)
 * [[#Componentes (materiales y técnicas)|Componentes (materiales y técnicas)]] (344)
 * [[#Estado editorial|Estado editorial]] (5)
@@ -50,13 +50,13 @@ Para eliminar la entrada, cambie cada uno de esos registros a otra entrada o vac
 * [[#Tipos de evento|Tipos de evento]] (63)
 * [[#Tipos de fuente|Tipos de fuente]] (16)
 * [[#Tipos de medida|Tipos de medida]] (20)
-* [[#Tipos de nombres alternativos|Tipos de nombres alternativos]] (4)
+* [[#Tipos de nombre|Tipos de nombre]] (22)
 * [[#Tipos de nota|Tipos de nota]] (5)
 * [[#Tipos de obra|Tipos de obra]] (26)
 * [[#Tipos de publicación|Tipos de publicación]] (23)
 * [[#Tipos de registro|Tipos de registro]] (4)
 * [[#Tipos de relación artista–directorio|Tipos de relación artista–directorio]] (22)
-* [[#Tipos de relación del directorio|Tipos de relación del directorio]] (20)
+* [[#Tipos de relación del directorio|Tipos de relación del directorio]] (21)
 * [[#Tipos de relación entre obras|Tipos de relación entre obras]] (43)
 * [[#Tipos de relación entre publicaciones|Tipos de relación entre publicaciones]] (9)
 * [[#Tipos de transacción|Tipos de transacción]] (7)
@@ -317,7 +317,7 @@ Los términos siguen las categorías del Getty para la descripción de obras de 
 </div>
 
 == Calificadores ==
-'''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]], [[Field reference/Objects/es#Materiales & Técnicas|Materiales & Técnicas]], [[Field reference/Objects/es#Dimensiones|Dimensiones]], [[Field reference/Objects/es#Ediciones|Ediciones]], [[Field reference/Objects/es#Ejemplares|Ejemplares]], [[Field reference/Objects/es#Fechas|Fechas]], [[Field reference/Objects/es#Proveniencia|Proveniencia]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Marcadores de contenido específicos del artista|Marcadores de contenido específicos del artista]]); Eventos ([[Field reference/Events/es#Lugares y fechas|Lugares y fechas]]); Directorio ([[Field reference/Directory/es#Direcciones|Direcciones]], [[Field reference/Directory/es#Personas y organizaciones relacionadas|Personas y organizaciones relacionadas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]]).
+'''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]], [[Field reference/Objects/es#Materiales & Técnicas|Materiales & Técnicas]], [[Field reference/Objects/es#Dimensiones|Dimensiones]], [[Field reference/Objects/es#Ediciones|Ediciones]], [[Field reference/Objects/es#Ejemplares|Ejemplares]], [[Field reference/Objects/es#Fechas|Fechas]], [[Field reference/Objects/es#Proveniencia|Proveniencia]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Marcadores de contenido específicos del artista|Marcadores de contenido específicos del artista]]); Eventos ([[Field reference/Events/es#Lugares y fechas|Lugares y fechas]]); Directorio ([[Field reference/Directory/es#Direcciones|Direcciones]], [[Field reference/Directory/es#Otros nombres|Otros nombres]], [[Field reference/Directory/es#Personas y organizaciones relacionadas|Personas y organizaciones relacionadas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]]).
 
 Los campos de fecha ofrecen los calificadores que sirven para una fecha, como antes de, después de y como muy tarde; los campos de cantidades, medidas y tiradas, los que sirven para un número, como máximo o enmarcado. Algunos, como aproximado, están en ambos. ''probablemente'' y ''posiblemente'' solo se ofrecen para la certeza de un propietario en la proveniencia.
 
@@ -425,7 +425,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 == Clases de registro ==
 '''Se usa en:''' Marchantes y ofertas ([[Field reference/Dealers and offers/es#Ofertas|Ofertas]]).
 
-57 entradas:
+58 entradas:
 <div style="column-width:15em; column-gap:2em;">
 * Alias del artista
 * Biografía del artista
@@ -441,6 +441,7 @@ Los campos de fecha ofrecen los calificadores que sirven para una fecha, como an
 * Contacto del directorio
 * Descripción
 * Directorio
+* Nombre del directorio
 * Relación del directorio
 * Agente del evento
 * Artista del evento
@@ -1462,9 +1463,9 @@ Las listas «Artistas» y «Personas e instituciones» de un evento ofrecen cada
 </div>
 
 == Idiomas ==
-'''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]], [[Field reference/Objects/es#Otros títulos|Otros títulos]], [[Field reference/Objects/es#Textos de una nota|Textos de una nota]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Sobre el artista|Sobre el artista]], [[Field reference/Artists/es#Artista - idiomas seleccionados|Artista - idiomas seleccionados]], [[Field reference/Artists/es#Traducciones|Traducciones]]); Publicaciones ([[Field reference/Publications/es#Idiomas|Idiomas]]); Eventos ([[Field reference/Events/es#Descripción|Descripción]]); Marchantes y ofertas ([[Field reference/Dealers and offers/es#Otros idiomas|Otros idiomas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]], [[Field reference/Sources/es#Descripción|Descripción]], [[Field reference/Sources/es#Citas|Citas]], [[Field reference/Sources/es#Comentarios de una cita|Comentarios de una cita]]).
+'''Se usa en:''' Obras ([[Field reference/Objects/es#Datos principales|Datos principales]], [[Field reference/Objects/es#Otros títulos|Otros títulos]], [[Field reference/Objects/es#Textos de una nota|Textos de una nota]]); Artistas ([[Field reference/Artists/es#Datos principales|Datos principales]], [[Field reference/Artists/es#Sobre el artista|Sobre el artista]], [[Field reference/Artists/es#Artista - idiomas seleccionados|Artista - idiomas seleccionados]], [[Field reference/Artists/es#Traducciones|Traducciones]]); Publicaciones ([[Field reference/Publications/es#Idiomas|Idiomas]]); Eventos ([[Field reference/Events/es#Descripción|Descripción]]); Directorio ([[Field reference/Directory/es#Otros nombres|Otros nombres]]); Marchantes y ofertas ([[Field reference/Dealers and offers/es#Otros idiomas|Otros idiomas]]); Fuentes ([[Field reference/Sources/es#Fuente|Fuente]], [[Field reference/Sources/es#Descripción|Descripción]], [[Field reference/Sources/es#Citas|Citas]], [[Field reference/Sources/es#Comentarios de una cita|Comentarios de una cita]]).
 
-La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofrecen solo los cinco idiomas del sistema (alemán, español, francés, inglés e italiano); los idiomas en los que está escrita una publicación, el idioma de una fuente y el idioma de una cita textual pueden ser cualquiera.
+La lista contiene los idiomas del mundo. La mayoría de los campos de idioma ofrecen solo los cinco idiomas del sistema (alemán, español, francés, inglés e italiano); los idiomas en los que está escrita una publicación, el idioma de una fuente, el de una cita textual y el de otro nombre pueden ser cualquiera.
 
 141 entradas:
 <div style="column-width:15em; column-gap:2em;">
@@ -2422,15 +2423,33 @@ Cada tipo tiene sus propios papeles y decide qué campos muestra el formulario d
 * Grosor del material
 </div>
 
-== Tipos de nombres alternativos ==
-'''Se usa en:''' Artistas ([[Field reference/Artists/es#Alias del artista|Alias del artista]]).
+== Tipos de nombre ==
+'''Se usa en:''' Directorio ([[Field reference/Directory/es#Otros nombres|Otros nombres]]).
 
-4 entradas:
+22 entradas:
 <div style="column-width:15em; column-gap:2em;">
-* Traducido
+* Abreviación
+* Nombre de la edad adulta
+* Nombre alternativo
+* Apelativo
+* Nombre artístico
+* Evitar su uso
+* Nombre de nacimiento
+* Nombre cambiado
+* Nombre elegido
+* Nombre usual
+* Nombre ya no preferido
+* Nombre completo
+* Nombre de casado/a
+* Grafía errónea
+* Nombre oficial
+* Nombre peyorativo
+* Nombre póstumo
 * Seudónimo
-* Alternativa (por el artista)
-* Alternativa (por terceros)
+* Nombre de reinado
+* Nombre religioso
+* Firma
+* Nombre estándar
 </div>
 
 == Tipos de nota ==
@@ -2526,7 +2545,7 @@ Solo los datos principales aparecen como obras; los datos de corrección y los d
 
 22 entradas:
 <div style="column-width:15em; column-gap:2em;">
-* Editor
+* Editorial
 * Galerista
 * Familia
 * Descendiente

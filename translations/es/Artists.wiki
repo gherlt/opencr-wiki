@@ -15,7 +15,7 @@ Son dos preguntas distintas: qué introduce sobre un artista, y para cuántos ar
 |-
 | '''Mínimo''' || el nombre y el género, que son obligatorios; el [[Glossary/es#PlatformAdministrator|administrador de la plataforma]] los introduce al dar de alta al artista, y usted puede empezar con las obras || uno: el artista cuyas obras cataloga
 |-
-| '''Máximo''' || además, las fechas y los lugares de nacimiento y muerte, la nacionalidad, [[#Biografías|biografías]] en cada idioma, los datos de contacto, otras formas del nombre en ''Alias del artista'', ''Artista - Relaciones con el directorio'', ''Obras en colecciones'', ''Publicaciones usadas como referencia'' y una [[Sources and citations/es|fuente]] para cada dato || varios: todos los artistas cuyas obras quiere catalogar, por ejemplo los de una familia o una galería
+| '''Máximo''' || además, las fechas y los lugares de nacimiento y muerte, la nacionalidad, [[#Biografías|biografías]] en cada idioma, los datos de contacto, [[#Otros nombres|otros nombres]], ''Artista - Relaciones con el directorio'', ''Obras en colecciones'', ''Publicaciones usadas como referencia'' y una [[Sources and citations/es|fuente]] para cada dato || varios: todos los artistas cuyas obras quiere catalogar, por ejemplo los de una familia o una galería
 |}
 Otro artista que no tiene catálogo aquí, como un amigo o un profesor, se introduce en cambio en el [[Directory/es|directorio]]. Los [[#Marcadores de contenido|marcadores de contenido]], las [[#Plantillas|plantillas]] y las categorías propias ahorran trabajo, pero ningún catálogo está obligado a usarlos.
 
@@ -36,7 +36,7 @@ Los datos principales de un artista se editan en una ventana emergente: en la p�
 === Nombre y persona ===
 * '''Apellidos''' y '''Nombre''' son los nombres del artista tal como se usan en el catálogo. Los apellidos son obligatorios.
 * '''Género''' (obligatorio) y '''Nacionalidad''' proceden de listas compartidas.
-* Otras formas del nombre, como seudónimos, traducciones y grafías alternativas, '''no''' se introducen aquí sino como nombres alternativos (véase [[#Nombres alternativos|más abajo]]).
+* Otras formas del nombre, como seudónimos, traducciones y grafías alternativas, '''no''' se introducen aquí sino como otros nombres (véase [[#Otros nombres|más abajo]]).
 
 <!--T:6-->
 === Nacimiento y fallecimiento ===
@@ -76,15 +76,11 @@ La página de inicio muestra en el recuadro ''Sobre el artista'' el comienzo del
 Redacte una biografía para cada idioma en que se publica el catálogo. Si falta alguna, los visitantes ven el texto en inglés o, en su defecto, en otro idioma, con el nombre de ese idioma. Los textos no llevan formato; se conservan los saltos de línea.
 
 <!--T:11-->
-== Nombres alternativos ==
-Toda otra forma conocida del nombre del artista se registra como '''nombre alternativo''', en la sección ''Alias del artista'' de la página de detalles. Cada uno tiene su ''Tipo de nombre'':
-* ''Traducido'': el nombre en otro idioma o alfabeto;
-* ''Seudónimo'';
-* ''Alternativa (por el artista)'': una grafía que usó el artista;
-* ''Alternativa (por terceros)'': una grafía que usan otros, por ejemplo en la bibliografía.
+== Otros nombres ==
+Toda otra forma conocida del nombre del artista, como un seudónimo, un nombre de nacimiento, un nombre en otro idioma o una grafía distinta, se registra en '''Otros nombres''', en la página de detalles. Son los nombres de ''Entrada propia en el directorio'' del artista: la página de esa entrada muestra la misma lista, y lo que se cambia en una página aparece también en la otra. Los campos se explican en [[Directory/es#Otros nombres|Directorio]]. Mientras el artista no tenga una entrada propia, no se puede introducir ningún nombre; el administrador de la plataforma puede elegir la entrada.
 
 <!--T:12-->
-Cada nombre alternativo tiene su propia casilla ''Público'', que está marcada en un nombre nuevo. El mismo nombre no puede introducirse dos veces. Dónde se encontró un nombre se registra como una cita, que la página del artista muestra como un marcador detrás del nombre. En la vista de los editores, el libro detrás del nombre añade una; véase [[Sources and citations/es#Añadir citas|Añadir citas]].
+Cada nombre tiene su propia casilla ''Mostrar en las páginas públicas'', que no está marcada en un nombre nuevo. El mismo nombre no puede introducirse dos veces. Dónde se encontró un nombre se registra como una cita, que la página del artista muestra como un marcador detrás del nombre. En la vista de los editores, el libro detrás del nombre añade una; véase [[Sources and citations/es#Añadir citas|Añadir citas]].
 
 <!--T:13-->
 == Contactos, relaciones y colecciones ==
@@ -132,13 +128,13 @@ Las plantillas para obras nuevas se guardan en la sección ''Gestión de plantil
 Compruebe estos puntos en la medida en que su catálogo los necesite (véase [[#Qué basta y qué es adicional|Qué basta y qué es adicional]]):
 * Los nombres, las fechas de vida y la nacionalidad están completos, en la medida en que se conocen.
 * Existe una biografía en cada idioma en que se publica el catálogo.
-* Solo tienen marcada la casilla ''Público'' los datos de contacto, los nombres alternativos y las relaciones que pueden ser públicos.
+* Solo tienen marcada la casilla ''Público'' o ''Mostrar en las páginas públicas'' los datos de contacto, los otros nombres y las relaciones que pueden ser públicos.
 * ''Dirección pública'' solo está marcada si la dirección puede publicarse de verdad.
 Después pida al administrador de la plataforma que marque ''Público (se muestra en open.cr)''.
 
 <!--T:23-->
 == Errores frecuentes ==
-* '''Alias frente a nombres alternativos.''' El ''Alias'' de los datos principales es el nombre corto del catálogo. Los seudónimos y otros nombres van en los nombres alternativos, aunque su sección se titule ''Alias del artista''.
+* '''Alias frente a otros nombres.''' El ''Alias'' de los datos principales es el nombre corto del catálogo. Los seudónimos y otras formas del nombre van en ''Otros nombres''.
 * '''Dirección publicada junto con el artista.''' ''Público (se muestra en open.cr)'' y ''Dirección pública'' son interruptores separados; compruebe ambos.
 * '''Relaciones frente a vínculos con el catálogo.''' Una relación (galerista, editor, etc.) se introduce en ''Artista - Relaciones con el directorio''. Vincular una entrada del directorio al catálogo solo permite a los editores del artista editarla y usarla.
 * '''Biografías en un solo idioma.''' Sin traducción, los visitantes que leen el catálogo en otro idioma encuentran un texto en lengua extranjera.

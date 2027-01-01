@@ -15,7 +15,7 @@ Todos los campos de los formularios de [[Artists/es|Artistas]], bajo los encabez
 |-
 | '''Nombre''' || El nombre o los nombres del artista tal como se usan en el catálogo. || texto || 
 |-
-| '''[[Glossary/es#Alias|Alias]]''' || Nombre corto del artista que se muestra en listas y desplegables. Los demás nombres del artista van en los nombres alternativos. || texto<br />'''obligatorio''' || 
+| '''[[Glossary/es#Alias|Alias]]''' || Nombre corto del artista que se muestra en listas y desplegables. Los demás nombres del artista van en la sección «Otros nombres». || texto<br />'''obligatorio''' || 
 |-
 | '''Género''' || El género del artista. || lista<br />'''obligatorio''' || femenino, masculino, otro género, mujer trans, hombre trans, intersexual, no binario, desconocido, no aplicable
 |-
@@ -93,17 +93,6 @@ Todos los campos de los formularios de [[Artists/es|Artistas]], bajo los encabez
 | '''Texto''' || Texto sin formato; se conservan los saltos de línea. La página de inicio del artista muestra su comienzo. || texto largo || 
 |}
 
-== Alias del artista ==
-{| class="wikitable" style="width:100%"
-! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
-|-
-| '''[[Glossary/es#Alias|Alias]]''' || El nombre alternativo. || texto<br />'''obligatorio''' || 
-|-
-| '''Tipo de nombre''' || La clase de nombre: traducido, seudónimo, una grafía usada por el artista o una usada por otros. || lista<br />'''obligatorio''' || Traducido, Seudónimo, Alternativa (por el artista), Alternativa (por terceros)
-|-
-| '''Público''' || Marque para publicar este nombre. || casilla || 
-|}
-
 == Información de contacto ==
 {| class="wikitable" style="width:100%"
 ! style="width:18%" | Campo !! Significado !! style="width:14%" | Tipo de campo !! style="width:28%" | Valores
@@ -121,7 +110,7 @@ Todos los campos de los formularios de [[Artists/es|Artistas]], bajo los encabez
 |-
 | '''Entrada del directorio''' || La persona o institución. || enlace a una entrada del directorio<br />'''obligatorio''' || 
 |-
-| '''Relación''' || Cómo se relaciona la persona o institución con el artista: galerista, editor, coleccionista, amigo, mentor, familia, heredero y otros. || lista<br />'''obligatorio''' || Editor, Galerista, Familia, Descendiente, Coleccionista, Amigo, Mentor, Discípulo, Propietario, Empleado, Padre/Madre, Familia (cercana), Amante, Cliente, Comitente, Pareja/Cónyuge, Representante, Mecenas, Galerista (coop.), Heredero, tiene una colección pública, Catalogador
+| '''Relación''' || Cómo se relaciona la persona o institución con el artista: galerista, editor, coleccionista, amigo, mentor, familia, heredero y otros. || lista<br />'''obligatorio''' || Editorial, Galerista, Familia, Descendiente, Coleccionista, Amigo, Mentor, Discípulo, Propietario, Empleado, Padre/Madre, Familia (cercana), Amante, Cliente, Comitente, Pareja/Cónyuge, Representante, Mecenas, Galerista (coop.), Heredero, tiene una colección pública, Catalogador
 |-
 | '''Evento''' || Un evento vinculado a la relación, si lo hay. || enlace a un evento || 
 |-

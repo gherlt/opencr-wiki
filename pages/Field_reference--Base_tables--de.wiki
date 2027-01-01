@@ -13,13 +13,12 @@ Die Listen bearbeitet der Plattform-Administrator unter ''Übersicht'' → '''Ba
 Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen anderen Eintrag oder leeren Sie das Feld; laden Sie dann die Seite neu. ''Datensatz löschen'' entfernt den Eintrag mit allen seinen Übersetzungen, nach zwei Rückfragen. Wird ein Eintrag von vielen Datensätzen verwendet, ist es meist besser, ihn zu behalten.
 
 == Überblick ==
-* [[#Adressbuch-Beziehungstypen|Adressbuch-Beziehungstypen]] (20)
+* [[#Adressbuch-Beziehungstypen|Adressbuch-Beziehungstypen]] (21)
 * [[#Adresstypen|Adresstypen]] (8)
 * [[#Aktivitäten|Aktivitäten]] (92)
-* [[#Arten alternativer Namen|Arten alternativer Namen]] (4)
 * [[#Arten von Auflagen|Arten von Auflagen]] (53)
 * [[#Arten von Beziehungen zum Künstler|Arten von Beziehungen zum Künstler]] (22)
-* [[#Arten von Datensätzen|Arten von Datensätzen]] (57)
+* [[#Arten von Datensätzen|Arten von Datensätzen]] (58)
 * [[#Arten von Gruppen|Arten von Gruppen]] (6)
 * [[#Arten von Handlungen|Arten von Handlungen]] (27)
 * [[#Arten von Provenienzeinträgen|Arten von Provenienzeinträgen]] (3)
@@ -39,6 +38,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * [[#Länder|Länder]] (264)
 * [[#Maßeinheiten|Maßeinheiten]] (21)
 * [[#Messtypen|Messtypen]] (20)
+* [[#Namensarten|Namensarten]] (22)
 * [[#Notiztypen|Notiztypen]] (5)
 * [[#Objekttypen|Objekttypen]] (26)
 * [[#Positionen auf dem Werk|Positionen auf dem Werk]] (35)
@@ -205,17 +205,6 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * Lieferant
 </div>
 
-== Arten alternativer Namen ==
-'''Verwendet in:''' Künstler ([[Field reference/Artists/de#Alias des Künstlers|Alias des Künstlers]]).
-
-4 Einträge:
-<div style="column-width:15em; column-gap:2em;">
-* Übersetzt
-* Pseudonym
-* Alternative (vom Künstler)
-* Alternative (von Dritten)
-</div>
-
 == Arten von Auflagen ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]]).
 
@@ -308,7 +297,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 == Arten von Datensätzen ==
 '''Verwendet in:''' Händler und Angebote ([[Field reference/Dealers and offers/de#Angebote|Angebote]]).
 
-57 Einträge:
+58 Einträge:
 <div style="column-width:15em; column-gap:2em;">
 * Künstleralias
 * Künstlerbiografie
@@ -324,6 +313,7 @@ Um den Eintrag zu löschen, wählen Sie in jedem dieser Datensätze einen andere
 * Adressbuch-Kontaktdaten
 * Beschreibung
 * Adressbuch
+* Adressbuch-Name
 * Adressbuch-Beziehung
 * Ereignis-Beteiligter
 * Künstler des Ereignisses
@@ -2012,6 +2002,35 @@ Die meisten Fundstellen haben je Sprache eine Abkürzung, die dem Wert in der Sp
 * Materialstärke
 </div>
 
+== Namensarten ==
+'''Verwendet in:''' Adressbuch ([[Field reference/Directory/de#Weitere Namen|Weitere Namen]]).
+
+22 Einträge:
+<div style="column-width:15em; column-gap:2em;">
+* Abkürzung
+* Erwachsenenname
+* Alternativer Name
+* Bezeichnung
+* Künstlername
+* Zu vermeiden
+* Geburtsname
+* Geänderter Name
+* Gewählter Name
+* Gebräuchlicher Name
+* Nicht mehr bevorzugter Name
+* Vollständiger Name
+* Ehename
+* Falsche Schreibweise
+* Offizieller Name
+* Abwertender Name
+* Posthumer Name
+* Pseudonym
+* Herrschername
+* Religiöser Name
+* Signatur
+* Standardname
+</div>
+
 == Notiztypen ==
 '''Verwendet in:''' Werke ([[Field reference/Objects/de#Anmerkungen|Anmerkungen]]).
 
@@ -2229,9 +2248,9 @@ Die Listen „Künstler“ und „Personen und Institutionen“ eines Ereignisse
 </div>
 
 == Sprachen ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Weitere Titel|Weitere Titel]], [[Field reference/Objects/de#Texte einer Notiz|Texte einer Notiz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Über den Künstler|Über den Künstler]], [[Field reference/Artists/de#Künstler - ausgewählte Sprachen|Künstler - ausgewählte Sprachen]], [[Field reference/Artists/de#Übersetzungen|Übersetzungen]]); Publikationen ([[Field reference/Publications/de#Sprachen|Sprachen]]); Ereignisse ([[Field reference/Events/de#Beschreibung|Beschreibung]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Andere Sprachen|Andere Sprachen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]], [[Field reference/Sources/de#Beschreibung|Beschreibung]], [[Field reference/Sources/de#Quellenangaben|Quellenangaben]], [[Field reference/Sources/de#Kommentare zu einer Quellenangabe|Kommentare zu einer Quellenangabe]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Weitere Titel|Weitere Titel]], [[Field reference/Objects/de#Texte einer Notiz|Texte einer Notiz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Über den Künstler|Über den Künstler]], [[Field reference/Artists/de#Künstler - ausgewählte Sprachen|Künstler - ausgewählte Sprachen]], [[Field reference/Artists/de#Übersetzungen|Übersetzungen]]); Publikationen ([[Field reference/Publications/de#Sprachen|Sprachen]]); Ereignisse ([[Field reference/Events/de#Beschreibung|Beschreibung]]); Adressbuch ([[Field reference/Directory/de#Weitere Namen|Weitere Namen]]); Händler und Angebote ([[Field reference/Dealers and offers/de#Andere Sprachen|Andere Sprachen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]], [[Field reference/Sources/de#Beschreibung|Beschreibung]], [[Field reference/Sources/de#Quellenangaben|Quellenangaben]], [[Field reference/Sources/de#Kommentare zu einer Quellenangabe|Kommentare zu einer Quellenangabe]]).
 
-Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur die fünf Systemsprachen an (Deutsch, Englisch, Französisch, Italienisch, Spanisch); bei den Sprachen, in denen eine Publikation geschrieben ist, bei der Sprache einer Quelle und bei der Sprache eines Zitats ist jede Sprache möglich.
+Die Liste enthält die Sprachen der Welt. Die meisten Sprachfelder bieten nur die fünf Systemsprachen an (Deutsch, Englisch, Französisch, Italienisch, Spanisch); bei den Sprachen, in denen eine Publikation geschrieben ist, bei der Sprache einer Quelle, eines Zitats und eines weiteren Namens ist jede Sprache möglich.
 
 141 Einträge:
 <div style="column-width:15em; column-gap:2em;">
@@ -2691,7 +2710,7 @@ Die Begriffe folgen den Kategorien von Getty für die Beschreibung von Kunstwerk
 </div>
 
 == Zusätze ==
-'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]], [[Field reference/Objects/de#Daten/Dauer|Daten/Dauer]], [[Field reference/Objects/de#Provenienz|Provenienz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]], [[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
+'''Verwendet in:''' Werke ([[Field reference/Objects/de#Hauptdaten|Hauptdaten]], [[Field reference/Objects/de#Materialien & Techniken|Materialien & Techniken]], [[Field reference/Objects/de#Maße|Maße]], [[Field reference/Objects/de#Auflagen|Auflagen]], [[Field reference/Objects/de#Exemplare|Exemplare]], [[Field reference/Objects/de#Daten/Dauer|Daten/Dauer]], [[Field reference/Objects/de#Provenienz|Provenienz]]); Künstler ([[Field reference/Artists/de#Hauptdaten|Hauptdaten]], [[Field reference/Artists/de#Künstlerspezifische Tags/Inhaltsmarkierungen|Künstlerspezifische Tags/Inhaltsmarkierungen]]); Ereignisse ([[Field reference/Events/de#Orte und Daten|Orte und Daten]]); Adressbuch ([[Field reference/Directory/de#Adressen|Adressen]], [[Field reference/Directory/de#Weitere Namen|Weitere Namen]], [[Field reference/Directory/de#Verknüpfte Personen und Organisationen|Verknüpfte Personen und Organisationen]]); Quellen ([[Field reference/Sources/de#Quelle|Quelle]]).
 
 Datumsfelder bieten die Zusätze an, die zu einem Datum passen, etwa vor, nach und spätestens; Felder für Mengen, Maße und Auflagenhöhen die, die zu einer Zahl passen, etwa Maximum oder gerahmt. Einige, etwa ungefähr, gibt es in beiden. ''wahrscheinlich'' und ''möglicherweise'' gibt es nur für die Sicherheit eines Eigentümers in der Provenienz.
 

@@ -62,7 +62,7 @@ Die Startseite des Künstlers zeigt die Hauptdaten. Die Abschnitte stehen auf de
 |-
 | Kontaktinformation || Telefonnummern, E-Mail-Adressen, Websites, soziale Medien
 |-
-| Alias des Künstlers || Die alternativen Namen: Übersetzungen, Pseudonyme und andere Schreibweisen des Künstlernamens
+| Weitere Namen || Pseudonyme, Namen in anderen Sprachen und andere Schreibweisen des Künstlernamens
 |-
 | Künstler - Beziehungen Adressbuch || Verknüpfungen mit Personen und Institutionen: Galerist, Verleger, Familie, Mentor, Erbe und andere
 |-
@@ -128,6 +128,8 @@ Die Biographien haben eine eigene Seite, ''Über den Künstler'', mit einem Text
 ! Abschnitt !! Was hier erfasst wird
 |-
 | Bilder || Bilder der Person oder Institution
+|-
+| Weitere Namen || Frühere Namen, Pseudonyme, Abkürzungen und Namen in anderen Sprachen
 |-
 | Adresse || Die Adressen, die Hauptadresse zuerst, jede mit ihrer Art und ihrem Gültigkeitszeitraum; im ''Bearbeitungsmodus'' ein Link zur Seite ''Adressen'', auf der sie erfasst und geändert werden
 |-

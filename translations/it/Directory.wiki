@@ -15,13 +15,13 @@ Sono due domande distinte: che cosa inserisce su una persona o un’istituzione,
 |-
 | '''Minimo''' || ''Tipo'', il nome, ''[[Glossary/it#Alias|Alias]]'' e un’attività; questi quattro sono obbligatori || gli autori delle sue pubblicazioni, musei e gallerie, forse i proprietari attuali delle opere
 |-
-| '''Massimo''' || inoltre immagini, i recapiti, gli [[#Indirizzi|indirizzi]] attuali e precedenti con le relative date, tutte le attività, le relazioni con altre persone e istituzioni, gli eventi a cui la voce ha partecipato, una descrizione e una [[Sources and citations/it|fonte]] per ogni singolo dato || inoltre tutti i proprietari precedenti, tutti coloro che hanno contribuito alle opere, come stampatori e fotografi, e le persone che le hanno dato informazioni
+| '''Massimo''' || inoltre i nomi precedenti e gli [[#Altri nomi|altri nomi]], immagini, i recapiti, gli [[#Indirizzi|indirizzi]] attuali e precedenti con le relative date, tutte le attività, le relazioni con altre persone e istituzioni, gli eventi a cui la voce ha partecipato, una descrizione e una [[Sources and citations/it|fonte]] per ogni singolo dato || inoltre tutti i proprietari precedenti, tutti coloro che hanno contribuito alle opere, come stampatori e fotografi, e le persone che le hanno dato informazioni
 |}
 Le due domande sono indipendenti: può inserire molti proprietari precedenti solo con il minimo, e un unico museo con tutto ciò che ne sa. Un catalogo che mostra soltanto opere non ha bisogno di voci qui. Anche se inserisce poco su una persona privata o su un gruppo di persone, come una famiglia, controlli le tre caselle sulla privacy (si veda [[#Che cosa vede il pubblico|Che cosa vede il pubblico]]).
 
 <!--T:3-->
 == Prima di creare una voce ==
-* '''Prima cerchi.''' La persona o l’istituzione potrebbe esistere già, inserita per un altro artista. I doppioni dividono tra due [[Glossary/it#Record|schede]] le informazioni su uno stesso proprietario o su una stessa galleria.
+* '''Prima cerchi.''' La persona o l’istituzione potrebbe esistere già, inserita per un altro artista. La ricerca la trova anche con i suoi [[#Altri nomi|altri nomi]]. I doppioni dividono tra due [[Glossary/it#Record|schede]] le informazioni su uno stesso proprietario o su una stessa galleria.
 * '''Scelga con cura il nome breve.''' L’''[[Glossary/it#Alias|Alias]]'' è ciò che compare in ogni elenco in cui si può scegliere una voce della rubrica, e dalla rubrica si sceglie ovunque. Scelga un alias unico e riconoscibile. Se si cambia un alias, cambia in tutti gli elenchi contemporaneamente: è corretto, ma può sorprendere gli altri che lavorano con quella voce.
 
 <!--T:4-->
@@ -33,12 +33,27 @@ I [[Glossary/it#MainData|dati principali]] di una voce della rubrica si modifica
 ** per una persona, '''Nome''' e '''Cognome'''. Se la persona ha un solo nome, lo inserisca in ''Nome'';
 ** per un’organizzazione, '''Nome''', con il nome completo, e '''Dipartimento o ente di appartenenza'''; se non c’è, lasci vuoto il campo;
 ** per un gruppo di persone, solo '''Nome'''.
+** I nomi precedenti, gli pseudonimi e i nomi in altre lingue vanno in [[#Altri nomi|Altri nomi]].
 * '''Alias''': il nome breve (si veda sopra). Se un’altra voce ha già lo stesso alias, la finestra lo rifiuta e indica l’altra voce, se lei può vederla.
 * Le tre caselle di privacy descritte [[#Che cosa vede il pubblico|sotto]].
 Le osservazioni interne vanno in note private nel blocco ''Note'' della voce (si veda [[Objects/it#Note|Note]]). Il cestino dopo la scheda principale elimina la voce (si veda [[#Comune a più cataloghi|sotto]]).
 
 <!--T:5-->
 Le nuove voci si creano con '''Creazione semplice di una voce della rubrica''' nel ''[[Glossary/it#PROMenu|Menu PRO]]'' oppure, in ''Modalità di modifica'', con l’icona (+) in alto nella pagina di una voce, che apre lo stesso modulo in una nuova scheda del browser. Il modulo chiede il tipo, il nome e l’alias, un primo indirizzo, le caselle di privacy, fino a due attività e un numero di telefono, un cellulare, un sito web e un indirizzo e-mail; il tipo, il nome, l’alias e la prima attività sono obbligatori. Quando si sceglie il tipo, il modulo adatta i campi del nome (si veda sopra) e imposta le caselle: per una persona o un gruppo di persone, ''Pubblica'' è deselezionato e le tre caselle di privacy sono selezionate, in modo che la storia della proprietà e le vendite nascondano il nome anche dopo che ''Pubblica'' è stato selezionato; per un’organizzazione, ''Pubblica'' è selezionato e le tre caselle di privacy sono deselezionate. Le controlli prima di salvare. L’indirizzo, i numeri di telefono, il sito web e l’indirizzo e-mail di una persona o di un gruppo di persone all’inizio non sono pubblici, anche se la voce lo è. Per un’organizzazione i recapiti sono pubblici, e l’indirizzo lo è se la voce è pubblica. In seguito può modificare entrambi nella pagina della voce. Come la finestra pop-up, il modulo rifiuta un alias che un’altra voce ha già e indica l’altra voce, se lei può vederla. La nuova voce viene collegata al catalogo dell’artista (si veda [[#Comune a più cataloghi|sotto]]).
+
+<!--T:24-->
+== Altri nomi ==
+'''Altri nomi''' raccoglie i nomi che una voce ha oltre al proprio: nomi precedenti, pseudonimi, abbreviazioni, nomi in altre lingue. Il titolo della pagina mostra sempre il nome proprio della voce. In ''Modalità di modifica'', l’icona (+) accanto ad ''Altri nomi'' aggiunge un nome, la matita prima di un nome lo apre e il cestino dopo il nome lo elimina. Solo il nome è obbligatorio; tutto il resto è in più:
+* '''Tipo di nome''': per esempio ''Abbreviazione'', ''Nome cambiato'', ''Nome di nascita'', ''Pseudonimo'' o ''Grafia errata''. Se non lo sa, lasci ''Nome alternativo''.
+* '''Mostra nelle pagine pubbliche''': selezionato automaticamente per le organizzazioni, non per le persone né per i gruppi di persone.
+* '''Lingua del nome''', e '''Il nome preferito in questa lingua''' se è quello da usare in quella lingua. Una voce ha al massimo un nome preferito per lingua.
+* '''Storico: oggi non più in uso''', il periodo in cui il nome è stato usato e una nota sul periodo.
+Una voce non può avere due volte lo stesso nome. Ogni nome può avere le proprie [[Sources and citations/it|fonti]] e note. Gli altri nomi di un artista sono quelli della sua voce propria, e anche la pagina dell’artista li mostra (si veda [[Artists/it#Altri nomi|Artisti]]).
+
+<!--T:25-->
+* '''Quando una voce cambia nome''', modifichi il nome nella scheda principale. openCR chiede allora se conservare il vecchio nome come nome precedente. Con ''Sì'', resta in ''Altri nomi'' come ''Nome cambiato'', storico. Se ha soltanto corretto un errore di battitura, risponda ''No''.
+* '''Ogni nome porta alla voce.''' Quando solo un altro nome corrisponde alla ricerca, il risultato mostra entrambi, per esempio ''deFrancony → Éditions d'Art de Francony''. Un nome che non è pubblico lo trova soltanto chi può modificare la voce.
+* '''Una casa o due?''' Inserisca solo nomi della stessa casa. Una casa fondata di nuovo, o con altri proprietari e altri contenuti, ha una propria voce e la relazione ''è il successore di''.
 
 <!--T:6-->
 == Sezioni ==
@@ -156,7 +171,7 @@ I '''filtri''' stanno sopra ogni elenco: ''Ordine'', ''Tipo di voce'', ''Paese''
 * Il tipo, i nomi e l’alias sono completi.
 * Le attività sono registrate.
 * Le caselle di privacy corrispondono a ciò che la persona o l’istituzione ha accettato.
-* Solo i recapiti, gli indirizzi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'', ''Pubblica'' o ''Mostra nelle pagine pubbliche''.
+* Solo i recapiti, gli indirizzi, gli altri nomi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'', ''Pubblica'' o ''Mostra nelle pagine pubbliche''.
 Poi selezioni ''Pubblica (visibile su open.cr)'' nella scheda principale.
 
 <!--T:16-->

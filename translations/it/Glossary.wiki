@@ -10,7 +10,7 @@ Termini usati nei cataloghi ragionati e su openCR, in ordine alfabetico secondo 
 
 <!--T:34-->
 ; <span id="Alias"></span>Alias
-: Su openCR, il nome breve di un artista, di una persona o istituzione, di una pubblicazione o di un evento. Compare negli elenchi da cui si sceglie, per esempio quando si aggiunge una mostra a un’opera.
+: Su openCR, il nome breve di un artista, di una persona o istituzione, di una pubblicazione o di un evento. Compare negli elenchi da cui si sceglie, per esempio quando si aggiunge una mostra a un’opera. Gli pseudonimi e i nomi precedenti non sono alias; si inseriscono come [[Directory/it#Altri nomi|altri nomi]].
 
 <!--T:35-->
 ; <span id="AAT"></span>Art & Architecture Thesaurus (AAT)

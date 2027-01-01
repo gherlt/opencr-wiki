@@ -15,7 +15,7 @@ Sono due domande distinte: che cosa inserisce su un artista, e per quanti artist
 |-
 | '''Minimo''' || il nome e il sesso, che sono obbligatori; li inserisce l’[[Glossary/it#PlatformAdministrator|amministratore della piattaforma]] quando crea l’artista, e lei può cominciare dalle opere || uno solo: l’artista di cui cataloga le opere
 |-
-| '''Massimo''' || inoltre le date e i luoghi di nascita e di morte, la nazionalità, [[#Biografie|biografie]] in ogni lingua, i recapiti, altre forme del nome in ''Alias dell’artista'', ''Artista - Relazioni con la rubrica'', ''Opere in collezioni'', ''Pubblicazioni usate come riferimento'' e una [[Sources and citations/it|fonte]] per ogni singolo dato || più di uno: tutti gli artisti di cui vuole catalogare le opere, per esempio quelli di una famiglia o di una galleria
+| '''Massimo''' || inoltre le date e i luoghi di nascita e di morte, la nazionalità, [[#Biografie|biografie]] in ogni lingua, i recapiti, gli [[#Altri nomi|altri nomi]], ''Artista - Relazioni con la rubrica'', ''Opere in collezioni'', ''Pubblicazioni usate come riferimento'' e una [[Sources and citations/it|fonte]] per ogni singolo dato || più di uno: tutti gli artisti di cui vuole catalogare le opere, per esempio quelli di una famiglia o di una galleria
 |}
 Un altro artista che qui non ha un catalogo, per esempio un amico o un insegnante, si inserisce invece nella [[Directory/it|rubrica]]. I [[#Tag|tag]], i [[#Modelli|modelli]] e le categorie proprie fanno risparmiare lavoro, ma nessun catalogo è obbligato a usarli.
 
@@ -36,7 +36,7 @@ I dati principali di un artista si modificano in una finestra pop-up: nella pagi
 === Nome e persona ===
 * '''Cognome''' e '''Nome''' sono i nomi dell’artista usati nel catalogo. Il cognome è obbligatorio.
 * '''Sesso''' (obbligatorio) e '''Nazionalità''' si scelgono da elenchi comuni.
-* Altre forme del nome, come pseudonimi, traduzioni e grafie alternative, '''non''' si inseriscono qui, ma come nomi alternativi (si veda [[#Nomi alternativi|sotto]]).
+* Altre forme del nome, come pseudonimi, traduzioni e grafie alternative, '''non''' si inseriscono qui, ma come altri nomi (si veda [[#Altri nomi|sotto]]).
 
 <!--T:6-->
 === Nascita e morte ===
@@ -76,15 +76,11 @@ Nel riquadro ''Sull’artista'', la pagina iniziale mostra l’inizio del testo 
 Scriva una biografia per ogni lingua in cui viene pubblicato il catalogo. Se ne manca una, i visitatori vedono il testo inglese o, in mancanza, quello in un’altra lingua, con il nome di quella lingua. I testi sono in testo semplice; gli a capo vengono mantenuti.
 
 <!--T:11-->
-== Nomi alternativi ==
-Ogni altra forma conosciuta del nome dell’artista si registra come '''nome alternativo''', nella sezione ''Alias dell’artista'' della pagina dei dettagli. Ogni nome ha il suo ''Tipo di nome'':
-* ''Tradotto'': il nome in un’altra lingua o in un altro alfabeto;
-* ''Pseudonimo'';
-* ''Alternativo (dell’artista)'': una grafia usata dall’artista;
-* ''Alternativo (da terzi)'': una grafia usata da altri, per esempio nella bibliografia.
+== Altri nomi ==
+Ogni altra forma conosciuta del nome dell’artista, come uno pseudonimo, un nome di nascita, un nome in un’altra lingua o una grafia diversa, si registra in '''Altri nomi''', nella pagina dei dettagli. Sono i nomi della ''Voce propria della rubrica'' dell’artista: la pagina di quella voce mostra lo stesso elenco, e ciò che si modifica in una pagina compare anche nell’altra. I campi sono spiegati in [[Directory/it#Altri nomi|Rubrica]]. Finché l’artista non ha una voce propria, non si può inserire alcun nome; l’amministratore della piattaforma può scegliere la voce.
 
 <!--T:12-->
-Ogni nome alternativo ha la propria casella ''Pubblico'', già selezionata per un nome nuovo. Lo stesso nome non si può inserire due volte. La fonte in cui è stato trovato un nome si registra come citazione, che la pagina dell’artista mostra con un segno dopo il nome. Nella vista dei curatori, il libro dopo il nome ne aggiunge una; si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
+Ogni nome ha la propria casella ''Mostra nelle pagine pubbliche'', che per un nome nuovo non è selezionata. Lo stesso nome non si può inserire due volte. La fonte in cui è stato trovato un nome si registra come citazione, che la pagina dell’artista mostra con un segno dopo il nome. Nella vista dei curatori, il libro dopo il nome ne aggiunge una; si veda [[Sources and citations/it#Aggiungere citazioni|Aggiungere citazioni]].
 
 <!--T:13-->
 == Recapiti, relazioni e collezioni ==
@@ -132,13 +128,13 @@ I modelli per le nuove opere si trovano nella sezione ''Gestione dei modelli'', 
 Controlli questi punti nella misura in cui servono al suo catalogo (si veda [[#Che cosa basta, che cosa è in più|Che cosa basta, che cosa è in più]]):
 * I nomi, le date di nascita e di morte e la nazionalità sono completi, per quanto noti.
 * Esiste una biografia in ogni lingua in cui viene pubblicato il catalogo.
-* Solo i recapiti, i nomi alternativi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'' o ''Pubblica''.
+* Solo i recapiti, gli altri nomi e le relazioni che possono essere pubblici sono segnati come ''Pubblico'', ''Pubblica'' o ''Mostra nelle pagine pubbliche''.
 * ''Indirizzo pubblico'' è selezionato solo se l’indirizzo può davvero essere pubblicato.
 Chieda poi all’amministratore della piattaforma di selezionare ''Pubblico (visibile su open.cr)''.
 
 <!--T:23-->
 == Errori frequenti ==
-* '''Alias e nomi alternativi.''' L’''Alias'' nei dati principali è il nome breve del catalogo. Gli pseudonimi e gli altri nomi vanno tra i nomi alternativi, anche se la loro sezione si intitola ''Alias dell’artista''.
+* '''Alias e altri nomi.''' L’''Alias'' nei dati principali è il nome breve del catalogo. Gli pseudonimi e le altre forme del nome vanno in ''Altri nomi''.
 * '''Indirizzo pubblicato insieme all’artista.''' ''Pubblico (visibile su open.cr)'' e ''Indirizzo pubblico'' sono interruttori separati; li controlli entrambi.
 * '''Relazioni e collegamenti al catalogo.''' Una relazione (gallerista, editore e così via) si inserisce in ''Artista - Relazioni con la rubrica''. Collegare una voce della rubrica al catalogo permette soltanto ai curatori dell’artista di modificarla e usarla.
 * '''Biografie in una sola lingua.''' Senza traduzione, i visitatori che leggono il catalogo in un’altra lingua trovano un testo in una lingua straniera.

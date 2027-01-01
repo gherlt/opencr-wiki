@@ -36,14 +36,14 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Stato redazionale|Stato redazionale]] (5)
 * [[#Tipi di biografia|Tipi di biografia]] (2)
 * [[#Tipi di date|Tipi di date]] (27)
-* [[#Tipi di dati|Tipi di dati]] (57)
+* [[#Tipi di dati|Tipi di dati]] (58)
 * [[#Tipi di dimensioni|Tipi di dimensioni]] (20)
 * [[#Tipi di edizione|Tipi di edizione]] (53)
 * [[#Tipi di eventi|Tipi di eventi]] (63)
 * [[#Tipi di fonti|Tipi di fonti]] (16)
 * [[#Tipi di gruppi di opere|Tipi di gruppi di opere]] (6)
 * [[#Tipi di indirizzo|Tipi di indirizzo]] (8)
-* [[#Tipi di nomi alternativi|Tipi di nomi alternativi]] (4)
+* [[#Tipi di nome|Tipi di nome]] (22)
 * [[#Tipi di note|Tipi di note]] (5)
 * [[#Tipi di opere|Tipi di opere]] (26)
 * [[#Tipi di provenienza|Tipi di provenienza]] (3)
@@ -52,7 +52,7 @@ Per eliminare la voce, scegliere un’altra voce in ciascuna di queste schede o 
 * [[#Tipi di recapito|Tipi di recapito]] (10)
 * [[#Tipi di relazione con un evento|Tipi di relazione con un evento]] (19)
 * [[#Tipi di relazione tra artista e rubrica|Tipi di relazione tra artista e rubrica]] (22)
-* [[#Tipi di relazioni della rubrica|Tipi di relazioni della rubrica]] (20)
+* [[#Tipi di relazioni della rubrica|Tipi di relazioni della rubrica]] (21)
 * [[#Tipi di relazioni tra opere|Tipi di relazioni tra opere]] (43)
 * [[#Tipi di relazioni tra pubblicazioni|Tipi di relazioni tra pubblicazioni]] (9)
 * [[#Tipi di schede|Tipi di schede]] (4)
@@ -1336,9 +1336,9 @@ I termini seguono le categorie del Getty per la descrizione delle opere d’arte
 </div>
 
 == Lingue ==
-'''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]], [[Field reference/Objects/it#Altri titoli|Altri titoli]], [[Field reference/Objects/it#Testi di una nota|Testi di una nota]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Sull’artista|Sull’artista]], [[Field reference/Artists/it#Artista - lingue scelte|Artista - lingue scelte]], [[Field reference/Artists/it#Traduzioni|Traduzioni]]); Pubblicazioni ([[Field reference/Publications/it#Lingue|Lingue]]); Eventi ([[Field reference/Events/it#Descrizione|Descrizione]]); Mercanti d’arte e offerte ([[Field reference/Dealers and offers/it#Altre lingue|Altre lingue]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]], [[Field reference/Sources/it#Descrizione|Descrizione]], [[Field reference/Sources/it#Citazioni|Citazioni]], [[Field reference/Sources/it#Commenti di una citazione|Commenti di una citazione]]).
+'''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]], [[Field reference/Objects/it#Altri titoli|Altri titoli]], [[Field reference/Objects/it#Testi di una nota|Testi di una nota]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Sull’artista|Sull’artista]], [[Field reference/Artists/it#Artista - lingue scelte|Artista - lingue scelte]], [[Field reference/Artists/it#Traduzioni|Traduzioni]]); Pubblicazioni ([[Field reference/Publications/it#Lingue|Lingue]]); Eventi ([[Field reference/Events/it#Descrizione|Descrizione]]); Rubrica ([[Field reference/Directory/it#Altri nomi|Altri nomi]]); Mercanti d’arte e offerte ([[Field reference/Dealers and offers/it#Altre lingue|Altre lingue]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]], [[Field reference/Sources/it#Descrizione|Descrizione]], [[Field reference/Sources/it#Citazioni|Citazioni]], [[Field reference/Sources/it#Commenti di una citazione|Commenti di una citazione]]).
 
-L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua propone solo le cinque lingue del sistema (tedesco, inglese, francese, italiano, spagnolo); le lingue in cui è scritta una pubblicazione, la lingua di una fonte e la lingua di una citazione testuale possono essere qualsiasi lingua.
+L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua propone solo le cinque lingue del sistema (tedesco, inglese, francese, italiano, spagnolo); le lingue in cui è scritta una pubblicazione, la lingua di una fonte, quella di una citazione testuale e quella di un altro nome possono essere qualsiasi lingua.
 
 141 voci:
 <div style="column-width:15em; column-gap:2em;">
@@ -1896,7 +1896,7 @@ L’elenco contiene le lingue del mondo. La maggior parte dei campi di lingua pr
 </div>
 
 == Precisazioni ==
-'''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]], [[Field reference/Objects/it#Materiali e tecniche|Materiali e tecniche]], [[Field reference/Objects/it#Dimensioni|Dimensioni]], [[Field reference/Objects/it#Edizioni|Edizioni]], [[Field reference/Objects/it#Esemplari|Esemplari]], [[Field reference/Objects/it#Date|Date]], [[Field reference/Objects/it#Provenienza|Provenienza]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Tag specifici dell’artista|Tag specifici dell’artista]]); Eventi ([[Field reference/Events/it#Luoghi e date|Luoghi e date]]); Rubrica ([[Field reference/Directory/it#Indirizzi|Indirizzi]], [[Field reference/Directory/it#Persone e organizzazioni correlate|Persone e organizzazioni correlate]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]]).
+'''Usato in:''' Opere ([[Field reference/Objects/it#Dati principali|Dati principali]], [[Field reference/Objects/it#Materiali e tecniche|Materiali e tecniche]], [[Field reference/Objects/it#Dimensioni|Dimensioni]], [[Field reference/Objects/it#Edizioni|Edizioni]], [[Field reference/Objects/it#Esemplari|Esemplari]], [[Field reference/Objects/it#Date|Date]], [[Field reference/Objects/it#Provenienza|Provenienza]]); Artisti ([[Field reference/Artists/it#Dati principali|Dati principali]], [[Field reference/Artists/it#Tag specifici dell’artista|Tag specifici dell’artista]]); Eventi ([[Field reference/Events/it#Luoghi e date|Luoghi e date]]); Rubrica ([[Field reference/Directory/it#Indirizzi|Indirizzi]], [[Field reference/Directory/it#Altri nomi|Altri nomi]], [[Field reference/Directory/it#Persone e organizzazioni correlate|Persone e organizzazioni correlate]]); Fonti ([[Field reference/Sources/it#Fonte|Fonte]]).
 
 I campi di data offrono le precisazioni adatte a una data, come prima, dopo e al più tardi; i campi per quantità, misure e tirature quelle adatte a un numero, come massimo o incorniciato. Alcune, come approssimativo, sono in entrambi. ''probabilmente'' e ''forse'' sono offerti solo per la certezza di un proprietario nella provenienza.
 
@@ -2042,7 +2042,7 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 == Tipi di dati ==
 '''Usato in:''' Mercanti d’arte e offerte ([[Field reference/Dealers and offers/it#Offerte|Offerte]]).
 
-57 voci:
+58 voci:
 <div style="column-width:15em; column-gap:2em;">
 * Alias dell’artista
 * Biografia dell’artista
@@ -2058,6 +2058,7 @@ Stato redazionale per i team che seguono le fasi di revisione. Non mostra e non 
 * Contatto della rubrica
 * Descrizione
 * Rubrica
+* Nome della rubrica
 * Relazione tra voci di rubrica
 * Persona/ente dell’evento
 * Artista dell’evento
@@ -2313,15 +2314,33 @@ Ogni tipo ha i propri ruoli e determina quali campi mostra il modulo della fonte
 * Magazzino / Deposito
 </div>
 
-== Tipi di nomi alternativi ==
-'''Usato in:''' Artisti ([[Field reference/Artists/it#Alias dell’artista|Alias dell’artista]]).
+== Tipi di nome ==
+'''Usato in:''' Rubrica ([[Field reference/Directory/it#Altri nomi|Altri nomi]]).
 
-4 voci:
+22 voci:
 <div style="column-width:15em; column-gap:2em;">
-* Tradotto
+* Abbreviazione
+* Nome dell’età adulta
+* Nome alternativo
+* Appellativo
+* Nome d’arte
+* Da evitare
+* Nome di nascita
+* Nome cambiato
+* Nome scelto
+* Nome usuale
+* Nome non più preferito
+* Nome completo
+* Nome da coniugato/a
+* Grafia errata
+* Nome ufficiale
+* Nome spregiativo
+* Nome postumo
 * Pseudonimo
-* Alternativo (dell’artista)
-* Alternativo (da terzi)
+* Nome regnale
+* Nome religioso
+* Firma
+* Nome standard
 </div>
 
 == Tipi di note ==

@@ -15,13 +15,13 @@ There are two separate questions: what you enter about a person or an institutio
 |-
 | '''Minimum''' || ''Type'', the name, ''[[Glossary#Alias|Alias]]'' and one activity; these four are required || the authors of your publications, museums and galleries, perhaps the current owners of the works
 |-
-| '''Maximum''' || also pictures, contact details, present and earlier [[#Addresses|addresses]] with their dates, all activities, relations with other people and institutions, the events in which the entry took part, a description, and a [[Sources and citations|source]] for each single fact || also all earlier owners, everyone involved in the works, such as printers and photographers, and the people who gave you information
+| '''Maximum''' || also former names and [[#Other names|other names]], pictures, contact details, present and earlier [[#Addresses|addresses]] with their dates, all activities, relations with other people and institutions, the events in which the entry took part, a description, and a [[Sources and citations|source]] for each single fact || also all earlier owners, everyone involved in the works, such as printers and photographers, and the people who gave you information
 |}
 The two questions are independent: you can enter many earlier owners with only the minimum, and one museum with everything you know about it. A catalogue that only shows works needs no entries here. However little you enter about a private person or a group of persons, such as a family, check the three privacy ticks (see [[#What the public sees|What the public sees]]).
 
 <!--T:3-->
 == Before creating an entry ==
-* '''Search first.''' The person or institution may already exist, entered for another artist. Duplicates split the information about one owner or gallery across two [[Glossary#Record|records]].
+* '''Search first.''' The person or institution may already exist, entered for another artist. The search finds it by its [[#Other names|other names]] too. Duplicates split the information about one owner or gallery across two [[Glossary#Record|records]].
 * '''Choose the short name carefully.''' The ''[[Glossary#Alias|Alias]]'' is what appears in every list where a directory entry can be picked, and the directory is picked everywhere. Make it unique and recognisable. A renamed alias changes in every list at once, which is correct but can surprise others who work with the entry.
 
 <!--T:4-->
@@ -33,12 +33,27 @@ The [[Glossary#MainData|main data]] of a directory entry are edited in a pop-up:
 ** for a person, '''First name''' and '''Surname'''. If the person has only one name, enter it in ''First name'';
 ** for an organisation, '''Name''', with the full name, and '''Department or parent body'''; if there is none, leave the field empty;
 ** for a group of persons, only '''Name'''.
+** Former names, pseudonyms and names in other languages go under [[#Other names|Other names]].
 * '''Alias''': the short name (see above). When another entry already has the same alias, the pop-up refuses it, and names the other entry if you may see it.
 * The three privacy ticks described [[#What the public sees|below]].
 Internal remarks go into private notes in the entry's ''Notes'' block (see [[Objects#Notes|notes]]). The bin after the main record deletes the entry (see [[#Shared between catalogues|below]]).
 
 <!--T:5-->
 New entries are created with '''Easy directory creation''' in the ''[[Glossary#PROMenu|PRO menu]]'', or, in ''Edit Mode'', with the plus icon at the top of an entry's page, which opens the same form in a new tab. The form asks for the type, the name and the alias, a first address, the privacy ticks, up to two activities and a phone number, mobile number, website and email address; the type, the name (for a person, ''First name''), the alias and the first activity are required. When you choose the type, the form names the fields of the name (see above) and sets the ticks: for a person or a group of persons, ''Public'' is unticked and the three privacy ticks are ticked, so ownership histories and sales keep the name hidden even after ''Public'' is ticked; for an organisation, ''Public'' is ticked and the three privacy ticks are unticked. Check them before saving. The address, phone numbers, website and email address of a person or a group of persons are not public at first, even when the entry is. Of an organisation, the contact details are public, and the address is public when the entry is. You can change both afterwards on the entry's page. Like the pop-up, the form refuses an alias that another entry already has, and names the other entry if you may see it. The new entry is linked to the artist's catalogue (see [[#Shared between catalogues|below]]).
+
+<!--T:24-->
+== Other names ==
+'''Other names''' holds the names an entry has besides its own: former names, pseudonyms, abbreviations, names in other languages. The heading of the page always shows the entry's own name. In ''Edit Mode'', the plus icon next to ''Other names'' adds a name, the pencil before a name opens it, and the bin after it deletes it. Only the name is required; everything else is extra:
+* '''Kind of name''': for example ''Abbreviation'', ''Changed name'', ''Birth name'', ''Pseudonym'' or ''Misspelling''. If you do not know it, leave ''Alternate name''.
+* '''Show on public pages''': ticked by itself for organisations, not for persons and groups of persons.
+* '''Language of the name''', and '''The preferred name in this language''' if it is the one to use in that language. An entry has one preferred name per language at most.
+* '''Historical: no longer in use today''', the period during which the name was used, and a remark on the period.
+An entry cannot have the same name twice. Each name can have its own [[Sources and citations|sources]] and notes. The other names of an artist are those of the artist's own entry, and the artist's page shows them too (see [[Artists#Other names|Artists]]).
+
+<!--T:25-->
+* '''When an entry changes its name''', change the name in the main record. openCR then asks whether to keep the old name as a former name. With ''Yes'', it stays under ''Other names'' as a historical ''Changed name''. If you only corrected a typing error, answer ''No''.
+* '''Every name finds the entry.''' Where only another name matches the search, the result shows both, for example ''deFrancony → Éditions d'Art de Francony''. A name that is not public is found only by those who may edit the entry.
+* '''One house or two?''' Enter only names of the same house. A house that was founded anew, or that has new owners and new contents, gets an entry of its own and the relation ''is successor of''.
 
 <!--T:6-->
 == Sections ==
@@ -156,7 +171,7 @@ The lists are made from your data. If somebody is missing, enter them in the pla
 * Type, names and alias are complete.
 * Activities are recorded.
 * The privacy ticks match what the person or institution has agreed to.
-* Only contact details, addresses and relations that may be public are ticked ''Public'' or ''Show on public pages''.
+* Only contact details, addresses, other names and relations that may be public are ticked ''Public'' or ''Show on public pages''.
 Then tick ''Public (shown on open.cr)'' in the main record.
 
 <!--T:16-->
